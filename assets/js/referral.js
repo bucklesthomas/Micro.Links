@@ -9,7 +9,7 @@ NoteForm({
       { id: 'reason', k: 'chips', l: 'Reason', to: 'question', o: ['Antimicrobial advice', 'Positive culture', 'Fever, source unclear', 'Returned traveller', 'Possible HCID', 'Endocarditis', 'Bone or joint infection', 'CNS infection', 'HIV-related', 'TB query', 'Exposure or PEP', 'Review or transfer request', 'OPAT'] },
       { id: 'question', k: 'area', l: 'Reason and specific question' }] },
     { id: 'pt', t: 'Patient', note: '', ask: ['Age, sex and weight (no name, date of birth or hospital number)', 'Allergies, and what actually happened'], f: [
-      { id: 'age', k: 'num', l: 'Age', u: 'years', group: 'pt', gbare: true, gsep: '' }, { id: 'sex', k: 'one', l: 'Sex', o: ['Male', 'Female'], group: 'pt', gab: { Male: 'M', Female: 'F' } }, { id: 'wt', k: 'num', l: 'Weight', u: 'kg', group: 'pt' },
+      { id: 'age', k: 'num', l: 'Age', u: 'years', group: 'pt', gbare: true, gsep: '' }, { id: 'sex', k: 'one', l: 'Sex', o: ['Male', 'Female'], group: 'pt', gab: { Male: 'M', Female: 'F' }, gsep: ' ' }, { id: 'wt', k: 'num', l: 'Weight', u: 'kg', group: 'pt', gtight: true },
       { id: 'allergy', k: 'chips', l: 'Allergies', to: 'allergyd', o: ['No known drug allergies', 'Penicillin: rash', 'Penicillin: anaphylaxis', 'Other drug allergy'] },
       { id: 'allergyd', k: 'area', l: 'Allergies and details', rows: 2 }] },
     { id: 'hpc', t: 'Presenting illness', ask: ['When and how it started', 'Fever pattern and rigors', 'Localising symptoms', 'What has happened since admission'], f: [

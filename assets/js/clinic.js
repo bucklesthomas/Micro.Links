@@ -8,8 +8,8 @@ NoteForm({
       { id: 'clin', k: 'one', to: 'q', l: 'Clinic', o: ['General ID', 'Bone and joint', 'TB', 'HIV', 'Travel and tropical', 'Endocarditis', 'OPAT', 'Viral hepatitis'], out: 'Clinic: ' },
       { id: 'from', k: 'text', l: 'Referred by', ph: 'e.g. GP, orthopaedics, AMU', out: 'Referred by: ' },
       { id: 'q', k: 'area', l: 'Visit, clinic and reason for referral or review', rows: 3 }] },
-    { id: 'pt', t: 'Patient', ask: ['Age, sex and weight (no name, date of birth or hospital number)', 'Allergies, and what actually happened'], f: [
-      { id: 'age', k: 'num', l: 'Age', u: 'years', group: 'pt' }, { id: 'sex', k: 'one', l: 'Sex', o: ['Male', 'Female'], group: 'pt' }, { id: 'wt', k: 'num', l: 'Weight', u: 'kg', group: 'pt' },
+    { id: 'pt', t: 'Patient', note: '', ask: ['Age, sex and weight (no name, date of birth or hospital number)', 'Allergies, and what actually happened'], f: [
+      { id: 'age', k: 'num', l: 'Age', u: 'years', group: 'pt', gbare: true, gsep: '' }, { id: 'sex', k: 'one', l: 'Sex', o: ['Male', 'Female'], group: 'pt', gab: { Male: 'M', Female: 'F' }, gsep: ' ' }, { id: 'wt', k: 'num', l: 'Weight', u: 'kg', group: 'pt', gtight: true },
       { id: 'allergy', k: 'chips', to: 'allergyd', l: 'Allergies', o: ['No known drug allergies', 'Penicillin: rash', 'Penicillin: anaphylaxis', 'Other drug allergy'] },
       { id: 'allergyd', k: 'area', l: 'Allergies and details', rows: 2, nil: 'No allergy details' }] },
     { id: 'dx', t: 'Diagnosis and history', ask: ['Working diagnosis and organism', 'What has happened since the last review', 'Symptoms now'], f: [

@@ -9,8 +9,8 @@ NoteForm({
       { id: 'line', k: 'one', to: 'opd', l: 'Access', o: ['Peripheral cannula', 'Midline', 'PICC', 'Tunnelled line or port', 'Oral only'], out: 'Access: ' },
       { id: 'pump', k: 'one', to: 'opd', l: 'Administration', o: ['Bolus', 'Short infusion', 'Elastomeric pump (continuous)', 'Subcutaneous'], out: 'Administration: ' },
       { id: 'opd', k: 'area', l: 'Review type, delivery, access and details', rows: 3 }] },
-    { id: 'pt', t: 'Patient', ask: ['Age, sex and weight (no name, date of birth or hospital number)', 'Allergies'], f: [
-      { id: 'age', k: 'num', l: 'Age', u: 'years', group: 'pt' }, { id: 'sex', k: 'one', l: 'Sex', o: ['Male', 'Female'], group: 'pt' }, { id: 'wt', k: 'num', l: 'Weight', u: 'kg', group: 'pt' },
+    { id: 'pt', t: 'Patient', note: '', ask: ['Age, sex and weight (no name, date of birth or hospital number)', 'Allergies'], f: [
+      { id: 'age', k: 'num', l: 'Age', u: 'years', group: 'pt', gbare: true, gsep: '' }, { id: 'sex', k: 'one', l: 'Sex', o: ['Male', 'Female'], group: 'pt', gab: { Male: 'M', Female: 'F' }, gsep: ' ' }, { id: 'wt', k: 'num', l: 'Weight', u: 'kg', group: 'pt', gtight: true },
       { id: 'allergy', k: 'chips', to: 'allergyd', l: 'Allergies', o: ['No known drug allergies', 'Penicillin: rash', 'Penicillin: anaphylaxis', 'Other drug allergy'] },
       { id: 'allergyd', k: 'area', l: 'Allergies and details', rows: 2, nil: 'No allergy details' }] },
     { id: 'ind', t: 'Indication and treatment', ask: ['Diagnosis and organism', 'Antimicrobials, dose and start date', 'Day of treatment and planned end date'], f: [

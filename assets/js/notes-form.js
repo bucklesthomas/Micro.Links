@@ -2,7 +2,7 @@
    A page calls NoteForm({ host, prefix, key, title, sections, ... }); each section lists fields:
      text | area | num | one | chips (none: exclusive option, neg: label for negatives, ins: id of a textarea to add a line to)
      obs | labs | abx | links | sir (S / I / R per antibiotic) | pn (positive / negative per test, e.g. CMV IgM, IgG, PCR; base: name in the note)
-   Field options: out (prefix in the note; default "Label: " for text, chips and num, nothing for area), group (join on one line; gsep separator after this value, gbare drops the unit, gab abbreviates options), section note '' drops the heading,
+   Field options: out (prefix in the note; default "Label: " for text, chips and num, nothing for area), group (join on one line; gsep separator after this value, gbare drops the unit, gtight joins the unit without a space, gab abbreviates options), section note '' drops the heading,
    head (start a new heading in the note), mine (your own name: remembered on this device, put in the note header).
    No patient identifiers are asked for. Entries are kept in this browser tab only (sessionStorage) until cleared or the tab closes. */
 (function () {
@@ -275,7 +275,7 @@
       }
       return [];
     }
-    function gval(f) { var v = val(f.id); if (v === '') return ''; if (f.gab && f.gab[v]) return f.gab[v]; return f.k === 'num' && f.u && !f.gbare ? v + ' ' + f.u : v; }
+    function gval(f) { var v = val(f.id); if (v === '') return ''; if (f.gab && f.gab[v]) return f.gab[v]; return f.k === 'num' && f.u && !f.gbare ? v + (f.gtight ? '' : ' ') + f.u : v; }
 
     function build() {
       var L = [cfg.title, 'Date and time: ' + stamp()];
