@@ -257,10 +257,10 @@
       url: "/contact-prophylaxis/"
       note: Meningococcal, iGAS, varicella, measles, pertussis, hepatitis A and Hib contacts
       tags: contact prophylaxis pep post exposure chemoprophylaxis meningococcal ciprofloxacin igas group a strep varicella chickenpox shingles vzig measles hnig ivig pertussis whooping cough hepatitis a hib rifampicin
-    - name: Endocarditis therapy
+    - name: Endocarditis workup and treatment
       url: "/endocarditis/"
-      note: Antibiotic choice by organism, based on ESC 2023
-      tags: ie infective endocarditis antibiotics regimen treatment staphylococcus streptococcus enterococcus hacek empirical esc guide
+      note: Start-to-finish pathway (ECG, echo, CTA, PET, surgery triggers, oral step-down) and antibiotic choice, ESC 2023
+      tags: ie infective endocarditis workup pathway ecg av block toe tte cta ct pet spect surgery surgeon cardiac surgery embolism stroke cied pacemaker oral step down poet opat follow up antibiotics regimen treatment staphylococcus streptococcus enterococcus hacek empirical esc guide
     - name: Exclusion and clearance
       url: "/exclusion/"
       note: Cases and contacts in risk groups (food handlers, care staff, childcare); school exclusion periods

@@ -2133,3 +2133,33 @@ table.bl-spec .spec-corner { min-width: 210px; }
 .sc-back a { font-weight: 600; }
 .grid.scores.sc-one { grid-template-columns: minmax(0, 760px); }
 .grid.scores.sc-one .card.score { grid-column: 1 / -1; }
+
+/* ── Endocarditis pathway ─────────────────────────── */
+.iep { display: flex; flex-direction: column; gap: 14px; margin-bottom: 14px; }
+.iep-toc { margin: 0; }
+.iep-toc .tw-seg-l { cursor: pointer; }
+.iep-key { margin: 0; font-family: var(--sans); font-size: 12.5px; color: var(--muted); display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.iep-key .iep-c + .iep-c, .iep-key .pp { margin-left: 8px; }
+.iep-ph { padding: 16px 18px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.iep-ph h2 { margin: 0 0 6px; font-size: 20px; }
+.iep-n { margin: 0 0 2px; font-family: var(--sans); font-size: 11.5px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--accent-ink); }
+.iep-lede { margin: 0 0 12px; font-family: var(--sans); font-size: 14.5px; line-height: 1.55; color: var(--muted); }
+.iep-list { display: grid; gap: 6px; }
+.iep-i { align-items: flex-start; }
+.iep-i .tick { margin-top: 1px; }
+.iep-i .opt-text small { display: block; margin-top: 2px; font-family: var(--sans); font-size: 12.5px; line-height: 1.45; color: var(--muted); }
+.iep-c { flex: none; display: inline-block; padding: 2px 7px; border-radius: 999px; font-family: var(--sans); font-size: 11px; font-weight: 700; white-space: nowrap; color: var(--accent-ink); background: var(--accent-soft); }
+.iep-c.pp { color: var(--muted); background: var(--bg, #f4f6f8); border: 1px solid var(--line); }
+.iep-c.ref { color: var(--ink); background: transparent; border: 1px solid var(--line); font-weight: 600; }
+.iep-c.vs { color: var(--mid); background: var(--mid-bg); }
+.iep-help { margin-bottom: 12px; }
+.iep-help .ab-sec:first-child { margin-top: 0; }
+.iep-adv { margin: 12px 0 0; padding: 10px 14px 10px 30px; font-size: 14px; line-height: 1.55; background: var(--accent-soft); border-radius: 8px; }
+.iep-adv li + li { margin-top: 4px; }
+#iep-surg, #iep-oral { margin-top: 14px; }
+.iep-ph .ie-result h3 { margin: 0 0 6px; font-size: 17px; }
+.iep-ph .ie-result p, .iep-ph .ie-result ul { margin: 0 0 6px; font-size: 14px; line-height: 1.5; }
+.iep-sp ul { margin: 0; padding: 10px 14px 12px 32px; font-size: 14px; line-height: 1.55; }
+.iep-sp li + li { margin-top: 4px; }
+.iep-abx { margin-bottom: 14px; }
+@media (max-width: 640px) { .iep-ph { padding: 14px 12px 14px; } .iep-i { flex-wrap: wrap; row-gap: 6px; } .opt.toggle.iep-i .opt-text { flex: 1 1 calc(100% - 32px); } .iep-i .iep-c { margin-left: 31px; } }

@@ -18,7 +18,7 @@
 
 - title: Endocarditis
   items:
-    - { name: "Endocarditis therapy", url: /endocarditis/, kind: guide }
+    - { name: "Endocarditis workup and treatment", url: /endocarditis/, kind: guide }
     - { name: "S. aureus bacteraemia", url: /sab/, kind: guide }
     - { name: "Strep species and endocarditis risk", url: /strep-ie-risk/, kind: tool }
     - { name: "Duke-ISCVID criteria (2023)", url: "/scores/#duke", kind: score }

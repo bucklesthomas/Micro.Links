@@ -3,21 +3,31 @@ layout: default
 title: Endocarditis
 permalink: /endocarditis/
 scripts:
+  - /assets/js/iepath.js
   - /assets/js/guides/ie.js
   - /assets/js/guide.js
 ---
 <div class="ie-wrap">
   <header class="page-head">
     <p class="page-kind k-guide">Guide</p>
-    <h1 class="page-title">Endocarditis therapy</h1>
-    <p class="lede">Answer each question to reach a suggested antibiotic regimen for adults, based on the 2023 ESC guidelines. Tap any earlier answer to change it.</p>
+    <h1 class="page-title">Endocarditis: workup and treatment</h1>
+    <p class="lede">A step-by-step pathway for adults with suspected infective endocarditis, from the first blood cultures to follow-up: ECG and echo, when to use cardiac CT and PET, monitoring, when to call the surgeons and when to step down to oral antibiotics. The antibiotic chooser is at the end.</p>
     <p class="page-meta"><span class="pm-check">Checked November 2026</span><span>Main source: ESC 2023</span></p>
   </header>
-  <p class="ie-disclaimer">A guide only. Confirm every regimen with microbiology/ID and the Endocarditis Team, and adjust doses to weight, renal function and local guidelines. For diagnosis, use the <a href="{{ '/scores/#duke' | relative_url }}">2023 Duke-ISCVID criteria</a>.</p>
+  <p class="ie-disclaimer">A guide only. Manage every case with microbiology/ID and the Endocarditis Team, and follow local guidelines. Ticks are not saved and the copied note contains no patient details. For diagnosis, use the <a href="{{ '/scores/#duke' | relative_url }}">2023 Duke-ISCVID criteria</a>.</p>
 
-  <div id="ie" class="ie" data-guide="ie" aria-live="polite">
-    <noscript>This guide needs JavaScript turned on.</noscript>
+  <div id="iep" class="iep">
+    <noscript>This pathway needs JavaScript turned on.</noscript>
   </div>
 
-  <p class="ie-source">Source: <a href="https://doi.org/10.1093/eurheartj/ehad193" target="_blank" rel="noopener">2023 ESC Guidelines for the management of endocarditis</a> (Delgado V et al. Eur Heart J 2023;44:3948). Regimens, doses and classes are taken from Recommendation Tables 7–10, Table 11 and Section 7.</p>
+  <section class="iep-ph iep-abx" id="ie-abx">
+    <p class="iep-n">Antibiotics</p>
+    <h2>Antibiotic chooser</h2>
+    <p class="iep-lede">Answer each question to reach a suggested regimen. Tap any earlier answer to change it.</p>
+    <div id="ie" class="ie" data-guide="ie" aria-live="polite">
+      <noscript>This guide needs JavaScript turned on.</noscript>
+    </div>
+  </section>
+
+  <p class="ie-source">Source: <a href="https://doi.org/10.1093/eurheartj/ehad193" target="_blank" rel="noopener">2023 ESC Guidelines for the management of endocarditis</a> (Delgado V et al. Eur Heart J 2023;44:3948). Classes and levels are from its recommendation tables. Items marked Practice are common UK practice without an ESC class; prophylaxis advice also cites <a href="https://www.nice.org.uk/guidance/cg64" target="_blank" rel="noopener">NICE CG64</a>.</p>
 </div>
