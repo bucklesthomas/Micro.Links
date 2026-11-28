@@ -2171,3 +2171,15 @@ table.bl-spec .spec-corner { min-width: 210px; }
 .iep-sp li + li { margin-top: 4px; }
 .iep-abx { margin-bottom: 14px; }
 @media (max-width: 640px) { .iep-ph { padding: 14px 12px 14px; } .iep-i { flex-wrap: wrap; row-gap: 6px; } .opt.toggle.iep-i .opt-text { flex: 1 1 calc(100% - 32px); } .iep-i .iep-c { margin-left: 31px; } }
+
+/* Eosinophilia guide */
+.eo-tog { margin-top: 10px; }
+.eo-tbl-wrap { padding: 4px 14px; overflow-x: auto; }
+.eo-tbl { width: 100%; }
+.eo-tbl thead th { font-family: var(--sans); font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--accent-ink); }
+.eo-tbl th { width: 30%; vertical-align: top; }
+#eo-out .ie-result { margin-bottom: 12px; }
+#eo-out .ie-result ul { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.5; }
+.org-dx { margin: 0; font-size: 14.5px; line-height: 1.55; }
+.aw-para { background: var(--accent-soft); color: var(--accent-ink); }
+.aw-para.unlic { background: var(--mid-bg); color: var(--mid); }

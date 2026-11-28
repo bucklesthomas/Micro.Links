@@ -107,6 +107,7 @@
   items:
     - { name: "Returned traveller with fever", url: /returned-traveller/, kind: guide }
     - { name: "Malaria treatment", url: /malaria/, kind: guide }
+    - { name: "Eosinophilia in travellers and migrants", url: /eosinophilia/, kind: guide }
     - { name: "Rabies post-exposure advice", url: /rabies/, kind: guide }
     - { name: "Country lookup", url: /countries/, kind: tool }
     - { name: "Lab test finder: malaria, arboviruses, rickettsia, leptospira", url: /lab-tests/, kind: tool }

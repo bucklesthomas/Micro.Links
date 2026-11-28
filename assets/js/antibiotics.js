@@ -10,8 +10,9 @@
   function shy(n) { return String(n).replace(/([a-z]{5,}?)(penicillin|cillin|mycin|floxacin|cycline|sporin|azole|bactam|penem)/gi, '$1\u00AD$2'); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function slug(s) { return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+  var ALL = A.drugs.concat(A.para || []);
   var CLASSES = [];
-  A.drugs.forEach(function (d) { if (CLASSES.indexOf(d.cls) === -1) CLASSES.push(d.cls); });
+  ALL.forEach(function (d) { if (CLASSES.indexOf(d.cls) === -1) CLASSES.push(d.cls); });
   var st = { aware: 'All', q: '', pick: null };
 
   // Internal links: site base path on the website; #view hashes in the single-page hosted copy
@@ -22,24 +23,26 @@
     return sbase + u;
   }
 
+  function pass(d) { return st.aware === 'All' || (st.aware === 'Para' ? !!d.para : d.aware === st.aware); }
+  function badge(d) { return d.para ? '<span class="aw aw-para' + (/^Unlicensed/.test(d.lic) ? ' unlic' : '') + '">' + esc(/^Unlicensed/.test(d.lic) ? 'Unlicensed' : /^Specialist/.test(d.lic) ? 'Specialist' : 'Licensed') + '</span>' : awareBadge(d.aware); }
   function awareBadge(a) { return '<span class="aw aw-' + slug(a) + '">' + esc(a === 'Not listed' ? 'Not in UK-AWaRe' : a) + '</span>'; }
 
   function grid() {
     var q = st.q.toLowerCase().trim(), h = '';
     CLASSES.forEach(function (c) {
-      var ds = A.drugs.filter(function (d) {
-        return d.cls === c && (st.aware === 'All' || d.aware === st.aware) &&
+      var ds = ALL.filter(function (d) {
+        return d.cls === c && pass(d) &&
           (!q || (d.name + ' ' + d.brands + ' ' + d.cls).toLowerCase().indexOf(q) !== -1);
       });
       if (!ds.length) return;
       h += '<h3 class="ab-cls" id="cls-' + slug(c) + '">' + esc(c) + '</h3><div class="ab-grid">';
       ds.forEach(function (d) {
         h += '<button type="button" class="ab-box' + (st.pick === d.id ? ' on' : '') + '" data-id="' + d.id + '" aria-expanded="' + (st.pick === d.id) + '">' +
-          '<span class="ab-name">' + esc(shy(d.name)) + '</span><span class="ab-meta">' + awareBadge(d.aware) + '<span class="ab-route">' + esc(d.routes) + '</span></span></button>';
+          '<span class="ab-name">' + esc(shy(d.name)) + '</span><span class="ab-meta">' + badge(d) + '<span class="ab-route">' + esc(d.routes) + '</span></span></button>';
       });
       h += '</div>';
     });
-    return h || '<p class="ir-empty">No antibiotics match.</p>';
+    return h || '<p class="ir-empty">No drugs match.</p>';
   }
 
   function spectrum(d) {
@@ -66,7 +69,26 @@
     }).join('') + '</p></div>';
   }
 
+  function paraDetail(d) {
+    var h = '<div class="ab-detail card" id="ab-detail" tabindex="-1">';
+    h += '<div class="ab-head"><div><p class="ir-eyebrow">' + esc(d.cls) + '</p><h3>' + esc(d.name) + '</h3><p class="ab-sub">' + badge(d) + ' <span>' + esc(d.routes) + '</span></p></div>' +
+      '<button type="button" class="sp-chip" data-close>Close</button></div>';
+    h += '<div class="ab-cols"><div>';
+    h += '<div class="ab-sec"><h4>Usual adult dose</h4><table class="ab-tbl">' + d.dose.map(function (r) { return '<tr><th>' + esc(r[0]) + '</th><td>' + esc(r[1]) + '</td></tr>'; }).join('') +
+      '<tr><th>Renal</th><td>' + esc(d.renal) + '</td></tr></table></div>';
+    h += '<div class="ab-sec"><h4>Cautions</h4><ul>' + d.cautions.map(function (u) { return '<li>' + esc(u) + '</li>'; }).join('') + '</ul></div>';
+    h += '</div><div>';
+    h += '<div class="ab-sec"><h4>How it works</h4><p class="org-dx">' + esc(d.moa) + '</p></div>';
+    h += '<div class="ab-sec"><h4>Pharmacokinetics</h4><table class="ab-tbl"><tr><th>Half-life</th><td>' + esc(d.pk.t12) + '</td></tr><tr><th>Absorption</th><td>' + esc(d.pk.f) + '</td></tr><tr><th>Elimination</th><td>' + esc(d.pk.elim) + '</td></tr></table></div>';
+    h += '<div class="ab-sec"><h4>Licence and supply (UK)</h4><p class="org-dx">' + esc(d.lic) + '</p></div>';
+    h += '</div></div>';
+    if (d.acts && d.acts.length) h += '<div class="ab-sec"><h4>Used for</h4><p class="ab-pills">' + d.acts.map(function (o) { return o[1] ? '<a class="org-pill g" href="' + esc(link('/organisms/#bug-' + o[1])) + '"><i>' + esc(o[0]) + '</i></a>' : '<span class="org-pill g"><i>' + esc(o[0]) + '</i></span>'; }).join('') + '</p></div>';
+    if (d.guides && d.guides.length) h += '<div class="ab-sec"><h4>In the guides on this site</h4><p class="cov-chips">' + d.guides.map(function (g) { return '<a class="sp-chip xl-guide" href="' + esc(link(g[1])) + '">' + esc(g[0]) + '</a>'; }).join('') + '</p></div>';
+    return h + '</div>';
+  }
+
   function detail(d) {
+    if (d.para) return paraDetail(d);
     var h = '<div class="ab-detail card" id="ab-detail" tabindex="-1">';
     h += '<div class="ab-head"><div><p class="ir-eyebrow">' + esc(d.cls) + '</p><h3>' + esc(d.name) + '</h3><p class="ab-sub">' + awareBadge(d.aware) + ' <span>' + esc(d.routes) + '</span></p></div>' +
       '<button type="button" class="sp-chip" data-close>Close</button></div>';
@@ -95,10 +117,11 @@
   }
 
   function draw(focus) {
-    var d = A.drugs.filter(function (x) { return x.id === st.pick; })[0];
-    var h = '<div class="ab-bar"><input id="ab-q" type="search" placeholder="Filter antibiotics…" value="' + esc(st.q) + '" aria-label="Filter antibiotics" autocomplete="off"><div class="ab-aw" role="group" aria-label="UK-AWaRe category">';
+    var d = ALL.filter(function (x) { return x.id === st.pick; })[0];
+    var h = '<div class="ab-bar"><input id="ab-q" type="search" placeholder="Filter antibiotics and antiparasitics…" value="' + esc(st.q) + '" aria-label="Filter drugs" autocomplete="off"><div class="ab-aw" role="group" aria-label="UK-AWaRe category">';
     ['All', 'Access', 'Watch', 'Reserve'].forEach(function (a) { h += '<button type="button" class="sp-chip' + (st.aware === a ? ' on' : '') + '" data-aw="' + a + '">' + a + '</button>'; });
-    var shown = CLASSES.filter(function (c) { var q = st.q.toLowerCase().trim(); return A.drugs.some(function (d) { return d.cls === c && (st.aware === 'All' || d.aware === st.aware) && (!q || (d.name + ' ' + d.brands + ' ' + d.cls).toLowerCase().indexOf(q) !== -1); }); });
+    if (A.para && A.para.length) h += '<button type="button" class="sp-chip' + (st.aware === 'Para' ? ' on' : '') + '" data-aw="Para">Antiparasitics</button>';
+    var shown = CLASSES.filter(function (c) { var q = st.q.toLowerCase().trim(); return ALL.some(function (d) { return d.cls === c && pass(d) && (!q || (d.name + ' ' + d.brands + ' ' + d.cls).toLowerCase().indexOf(q) !== -1); }); });
     h += '</div></div>' + (shown.length > 2 ? '<nav class="jump ab-jump" aria-label="Antibiotic classes">' + shown.map(function (c) { return '<a href="#cls-' + slug(c) + '">' + esc(c) + '</a>'; }).join('') + '</nav>' : '') + '<div class="ab-list">' + grid() + '</div>';
     host.innerHTML = h;
     if (d) {
@@ -123,7 +146,7 @@
   });
   function fromHash() {
     var m = /^#drug-(.+)$/.exec(location.hash);
-    if (m && A.drugs.some(function (d) { return d.id === m[1]; })) { st.pick = m[1]; st.q = ''; st.aware = 'All'; return true; }
+    if (m && ALL.some(function (d) { return d.id === m[1]; })) { st.pick = m[1]; st.q = ''; st.aware = 'All'; return true; }
     return false;
   }
   window.addEventListener('hashchange', function () { if (fromHash()) draw(true); });

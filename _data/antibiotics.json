@@ -155,7 +155,11 @@
   "Urinary agents": "Concentrated in urine with little or no useful level in blood or tissue: lower urinary tract infection only.",
   "Nitroimidazoles": "Reduced inside anaerobes to radicals that damage DNA (bactericidal). Concentration-dependent.",
   "Polymyxins": "Cationic peptides that disrupt the outer membrane of Gram-negatives (bactericidal). Narrow therapeutic window.",
-  "Other agents": "Assorted mechanisms (see each drug)."
+  "Other agents": "Assorted mechanisms (see each drug).",
+  "Anthelmintics": "Drugs for worms (helminths). Many are unlicensed in the UK and are obtained through hospital pharmacy or specialist tropical centres.",
+  "Antiprotozoals": "Drugs for protozoa other than malaria. Metronidazole (under Nitroimidazoles) is also first line for Giardia, Entamoeba and Trichomonas.",
+  "Antimalarials": "Drugs for malaria treatment. See the malaria guide for choosing a regimen; doses here match it.",
+  "Ectoparasiticides": "Topical treatments for scabies and lice."
  },
  "drugs": [
   {
@@ -2253,6 +2257,898 @@
    "cov": "0000000000000000000000002000",
    "id": "fidaxomicin",
    "tdm": ""
+  }
+ ],
+ "para": [
+  {
+   "name": "Albendazole",
+   "cls": "Anthelmintics",
+   "routes": "Oral",
+   "brands": "eskazole, zentel",
+   "dose": [
+    [
+     "Ascaris, threadworm",
+     "400 mg single dose (threadworm: repeat at 2 weeks)"
+    ],
+    [
+     "Hookworm, cutaneous larva migrans",
+     "400 mg once daily for 3 days"
+    ],
+    [
+     "Toxocara (visceral)",
+     "400 mg twice daily for 5 days"
+    ],
+    [
+     "Trichinella",
+     "400 mg once daily for 3 days (mild) to 14 days (severe)"
+    ],
+    [
+     "Neurocysticercosis",
+     "15 mg/kg/day in 2 doses (max 1200 mg/day) for 10–14 days, specialist"
+    ],
+    [
+     "Empirical (eosinophilia)",
+     "400 mg single dose with ivermectin 200 micrograms/kg"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Binds parasite β-tubulin and blocks microtubule formation, so the worm cannot take up glucose.",
+   "pk": {
+    "t12": "≈ 8–12 hours (active sulfoxide)",
+    "f": "Poor (< 5%); a fatty meal increases absorption for tissue infections",
+    "elim": "Hepatic to albendazole sulfoxide, then biliary"
+   },
+   "lic": "Unlicensed in the UK: supplied through hospital pharmacy.",
+   "cautions": [
+    "Avoid in pregnancy; avoid conception for 1 month after a course",
+    "Long courses: FBC and LFTs every 2 weeks for 3 months, then monthly (neutropenia, hepatitis)",
+    "Neurocysticercosis: steroids and fundoscopy first; inflammation around dying cysts can cause seizures"
+   ],
+   "acts": [
+    [
+     "Ascaris",
+     "ascaris-lumbricoides"
+    ],
+    [
+     "Hookworm",
+     "hookworm"
+    ],
+    [
+     "Toxocara",
+     "toxocara"
+    ],
+    [
+     "Trichinella",
+     "trichinella"
+    ],
+    [
+     "Taenia solium (cysticercosis)",
+     "taenia-solium"
+    ],
+    [
+     "Echinococcus",
+     "echinococcus-granulosus"
+    ],
+    [
+     "Cutaneous larva migrans",
+     "cutaneous-larva-migrans"
+    ],
+    [
+     "Enterobius",
+     "enterobius-vermicularis"
+    ]
+   ],
+   "guides": [
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
+    ]
+   ],
+   "para": true,
+   "aware": "Not listed",
+   "id": "albendazole"
+  },
+  {
+   "name": "Diethylcarbamazine",
+   "cls": "Anthelmintics",
+   "routes": "Oral",
+   "brands": "dec, hetrazan",
+   "dose": [
+    [
+     "Lymphatic filariasis",
+     "6 mg/kg/day in 3 divided doses for 14 days, with doxycycline 200 mg daily for 6 weeks (specialist)"
+    ],
+    [
+     "Loa loa",
+     "Specialist only: regimen depends on microfilarial load"
+    ]
+   ],
+   "renal": "Reduce the dose in renal impairment (renally excreted).",
+   "moa": "Sensitises microfilariae to host immune killing; also acts on adult worms.",
+   "pk": {
+    "t12": "≈ 8 hours",
+    "f": "Well absorbed",
+    "elim": "Renal"
+   },
+   "lic": "Unlicensed in the UK: specialist tropical centres only.",
+   "cautions": [
+    "Exclude onchocerciasis (skin snips, slit lamp) and high Loa loa loads (> 1000/mL) first: severe reactions and encephalopathy",
+    "Avoid in pregnancy",
+    "Fever, itch and lymphadenitis as worms die (Mazzotti-type reaction)"
+   ],
+   "acts": [
+    [
+     "Wuchereria bancrofti",
+     "wuchereria-bancrofti"
+    ],
+    [
+     "Loa loa",
+     "loa-loa"
+    ]
+   ],
+   "guides": [
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
+    ]
+   ],
+   "para": true,
+   "aware": "Not listed",
+   "id": "diethylcarbamazine"
+  },
+  {
+   "name": "Ivermectin",
+   "cls": "Anthelmintics",
+   "routes": "Oral",
+   "brands": "stromectol, scabioral",
+   "dose": [
+    [
+     "Strongyloides",
+     "200 micrograms/kg single dose, rounded to the nearest 3 mg tablet; immunocompromised: days 1, 2, 15 and 16"
+    ],
+    [
+     "Scabies (crusted or outbreaks)",
+     "200 micrograms/kg, repeated after 7–14 days, with topical treatment (specialist advice)"
+    ],
+    [
+     "Cutaneous larva migrans, Gnathostoma",
+     "200 micrograms/kg once daily for 1–2 days"
+    ],
+    [
+     "Trichuris",
+     "200 micrograms/kg daily for 3 days with mebendazole"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Opens glutamate-gated chloride channels in parasite nerve and muscle, causing paralysis.",
+   "pk": {
+    "t12": "≈ 18 hours",
+    "f": "Take on an empty stomach with water",
+    "elim": "Hepatic (CYP3A4), faecal"
+   },
+   "lic": "Unlicensed in the UK: supplied through hospital pharmacy.",
+   "cautions": [
+    "Exclude Loa loa before use in anyone from Central or West Africa (fatal encephalopathy with high microfilarial loads)",
+    "Azithromycin can significantly raise ivermectin levels",
+    "Alcohol is reported to worsen side effects",
+    "Limited pregnancy data, with no harm seen so far: specialist advice"
+   ],
+   "acts": [
+    [
+     "Strongyloides",
+     "strongyloides-stercoralis"
+    ],
+    [
+     "Scabies",
+     "sarcoptes-scabiei"
+    ],
+    [
+     "Cutaneous larva migrans",
+     "cutaneous-larva-migrans"
+    ],
+    [
+     "Trichuris",
+     "trichuris-trichiura"
+    ],
+    [
+     "Ascaris",
+     "ascaris-lumbricoides"
+    ]
+   ],
+   "guides": [
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
+    ],
+    [
+     "Immunosuppression screen",
+     "/immunosuppression-screen/"
+    ]
+   ],
+   "para": true,
+   "aware": "Not listed",
+   "id": "ivermectin"
+  },
+  {
+   "name": "Mebendazole",
+   "cls": "Anthelmintics",
+   "routes": "Oral",
+   "brands": "vermox, ovex",
+   "dose": [
+    [
+     "Threadworm",
+     "100 mg single dose for the household; repeat after 2 weeks if infection persists"
+    ],
+    [
+     "Ascaris",
+     "500 mg single dose"
+    ],
+    [
+     "Trichuris",
+     "100 mg twice daily for 3 days with ivermectin"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Binds parasite β-tubulin (like albendazole); very little is absorbed, so it acts in the gut.",
+   "pk": {
+    "t12": "≈ 3–6 hours",
+    "f": "Poor (gut-acting)",
+    "elim": "Hepatic"
+   },
+   "lic": "Licensed for threadworm (available from pharmacies); other uses off licence.",
+   "cautions": [
+    "Avoid in the first trimester and in breastfeeding for threadworm: hygiene measures alone for 6 weeks",
+    "Not for tissue infections (poorly absorbed)"
+   ],
+   "acts": [
+    [
+     "Enterobius",
+     "enterobius-vermicularis"
+    ],
+    [
+     "Ascaris",
+     "ascaris-lumbricoides"
+    ],
+    [
+     "Trichuris",
+     "trichuris-trichiura"
+    ]
+   ],
+   "guides": [
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
+    ]
+   ],
+   "para": true,
+   "aware": "Not listed",
+   "id": "mebendazole"
+  },
+  {
+   "name": "Niclosamide",
+   "cls": "Anthelmintics",
+   "routes": "Oral",
+   "brands": "yomesan",
+   "dose": [
+    [
+     "Taenia (species unknown)",
+     "2 g single dose"
+    ],
+    [
+     "Hymenolepis",
+     "2 g once daily for 7 days"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Uncouples oxidative phosphorylation in tapeworm scolex; not absorbed.",
+   "pk": {
+    "t12": "—",
+    "f": "Not absorbed",
+    "elim": "Faecal"
+   },
+   "lic": "Unlicensed in the UK: specialist supply.",
+   "cautions": [
+    "Does not treat cysticercosis"
+   ],
+   "acts": [
+    [
+     "Taenia",
+     "taenia-saginata"
+    ]
+   ],
+   "guides": [
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
+    ]
+   ],
+   "para": true,
+   "aware": "Not listed",
+   "id": "niclosamide"
+  },
+  {
+   "name": "Praziquantel",
+   "cls": "Anthelmintics",
+   "routes": "Oral",
+   "brands": "biltricide",
+   "dose": [
+    [
+     "Schistosoma (African)",
+     "40 mg/kg single dose; acute disease: repeat at 8 weeks"
+    ],
+    [
+     "Schistosoma (Asian)",
+     "60 mg/kg in 2 divided doses"
+    ],
+    [
+     "Taenia (intestinal)",
+     "10 mg/kg single dose (neurocysticercosis excluded)"
+    ],
+    [
+     "Liver and lung flukes",
+     "25 mg/kg 3 times daily for 2–3 days (Clonorchis, Opisthorchis, Paragonimus)"
+    ],
+    [
+     "Neurocysticercosis",
+     "50 mg/kg/day in 3 doses with albendazole, specialist"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Opens calcium channels in the worm tegument, causing spastic paralysis and exposing antigens to the immune system.",
+   "pk": {
+    "t12": "≈ 1–1.5 hours",
+    "f": "Well absorbed, large first-pass effect; take with food",
+    "elim": "Hepatic, then renal"
+   },
+   "lic": "Unlicensed in the UK: supplied through hospital pharmacy.",
+   "cautions": [
+    "Levels are lowered by anticonvulsants and steroids; rifampicin is contraindicated",
+    "Caution in hepatic impairment",
+    "Pregnancy: no evidence of harm in the second or third trimester",
+    "Eye cysticercosis: examine the eye before treating"
+   ],
+   "acts": [
+    [
+     "Schistosoma",
+     "schistosoma"
+    ],
+    [
+     "Taenia saginata",
+     "taenia-saginata"
+    ],
+    [
+     "Taenia solium",
+     "taenia-solium"
+    ]
+   ],
+   "guides": [
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
+    ]
+   ],
+   "para": true,
+   "aware": "Not listed",
+   "id": "praziquantel"
+  },
+  {
+   "name": "Triclabendazole",
+   "cls": "Anthelmintics",
+   "routes": "Oral",
+   "brands": "egaten",
+   "dose": [
+    [
+     "Fasciola",
+     "10 mg/kg once daily for 2 days"
+    ],
+    [
+     "Paragonimus",
+     "10 mg/kg twice, 12 hours apart"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Benzimidazole active against immature and adult liver flukes.",
+   "pk": {
+    "t12": "≈ 11 hours (sulfoxide metabolite)",
+    "f": "Take with food",
+    "elim": "Hepatic, biliary"
+   },
+   "lic": "Unlicensed in the UK: specialist supply.",
+   "cautions": [
+    "Biliary colic as flukes are expelled",
+    "QT prolongation",
+    "Resistance is increasing"
+   ],
+   "acts": [
+    [
+     "Fasciola hepatica",
+     "fasciola-hepatica"
+    ]
+   ],
+   "guides": [
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
+    ]
+   ],
+   "para": true,
+   "aware": "Not listed",
+   "id": "triclabendazole"
+  },
+  {
+   "name": "Nitazoxanide",
+   "cls": "Antiprotozoals",
+   "routes": "Oral",
+   "brands": "alinia",
+   "dose": [
+    [
+     "Cryptosporidium, Giardia",
+     "500 mg twice daily for 3 days (longer if immunocompromised, specialist)"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Blocks pyruvate:ferredoxin oxidoreductase, an enzyme essential for anaerobic energy metabolism.",
+   "pk": {
+    "t12": "≈ 1–1.6 hours (tizoxanide)",
+    "f": "Take with food",
+    "elim": "Renal and biliary"
+   },
+   "lic": "Unlicensed in the UK: supplied through hospital pharmacy.",
+   "cautions": [
+    "Limited benefit in advanced HIV without immune recovery"
+   ],
+   "acts": [
+    [
+     "Cryptosporidium",
+     "cryptosporidium"
+    ],
+    [
+     "Giardia",
+     "giardia-duodenalis"
+    ]
+   ],
+   "guides": [
+    [
+     "HIV opportunistic infections",
+     "/hiv-oi/"
+    ]
+   ],
+   "para": true,
+   "aware": "Not listed",
+   "id": "nitazoxanide"
+  },
+  {
+   "name": "Paromomycin",
+   "cls": "Antiprotozoals",
+   "routes": "Oral",
+   "brands": "humatin",
+   "dose": [
+    [
+     "Luminal amoebiasis",
+     "25–35 mg/kg/day in 3 doses for 7 days, after metronidazole or tinidazole"
+    ]
+   ],
+   "renal": "Negligible absorption; caution with ulcerated bowel in renal impairment.",
+   "moa": "Aminoglycoside acting on the protozoal ribosome; stays in the gut lumen.",
+   "pk": {
+    "t12": "—",
+    "f": "Not absorbed (gut-acting)",
+    "elim": "Faecal"
+   },
+   "lic": "Unlicensed in the UK: imported through hospital pharmacy.",
+   "cautions": [
+    "Diarrhoea and nausea",
+    "Systemic absorption (and aminoglycoside toxicity) possible with severe colitis"
+   ],
+   "acts": [
+    [
+     "Entamoeba histolytica",
+     "entamoeba-histolytica"
+    ]
+   ],
+   "guides": [],
+   "para": true,
+   "aware": "Not listed",
+   "id": "paromomycin"
+  },
+  {
+   "name": "Pyrimethamine",
+   "cls": "Antiprotozoals",
+   "routes": "Oral",
+   "brands": "daraprim",
+   "dose": [
+    [
+     "Cerebral toxoplasmosis",
+     "200 mg loading dose, then 50 mg daily (< 60 kg) or 75 mg daily (≥ 60 kg), with sulfadiazine and folinic acid, for 6 weeks (BHIVA)"
+    ]
+   ],
+   "renal": "No adjustment; caution in hepatic impairment.",
+   "moa": "Inhibits protozoal dihydrofolate reductase; synergistic with sulfadiazine.",
+   "pk": {
+    "t12": "≈ 4 days",
+    "f": "Well absorbed",
+    "elim": "Hepatic, renal"
+   },
+   "lic": "Licensed but supply is limited: check with pharmacy early.",
+   "cautions": [
+    "Bone marrow suppression: always give folinic acid and check FBC",
+    "Teratogenic in the first trimester: specialist advice"
+   ],
+   "acts": [
+    [
+     "Toxoplasma gondii",
+     "toxoplasma-gondii"
+    ]
+   ],
+   "guides": [
+    [
+     "HIV opportunistic infections",
+     "/hiv-oi/"
+    ]
+   ],
+   "para": true,
+   "aware": "Not listed",
+   "id": "pyrimethamine"
+  },
+  {
+   "name": "Tinidazole",
+   "cls": "Antiprotozoals",
+   "routes": "Oral",
+   "brands": "fasigyn",
+   "dose": [
+    [
+     "Giardia",
+     "2 g single dose"
+    ],
+    [
+     "Amoebiasis",
+     "2 g once daily for 3 days (longer for liver abscess), then a luminal agent"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Nitroimidazole like metronidazole: reduced inside anaerobes and protozoa to radicals that damage DNA.",
+   "pk": {
+    "t12": "≈ 12–14 hours",
+    "f": "≈ 100%",
+    "elim": "Hepatic, renal"
+   },
+   "lic": "Check UK availability with pharmacy.",
+   "cautions": [
+    "Avoid alcohol for 72 hours",
+    "Avoid in the first trimester"
+   ],
+   "acts": [
+    [
+     "Giardia",
+     "giardia-duodenalis"
+    ],
+    [
+     "Entamoeba histolytica",
+     "entamoeba-histolytica"
+    ]
+   ],
+   "guides": [],
+   "para": true,
+   "aware": "Not listed",
+   "id": "tinidazole"
+  },
+  {
+   "name": "Artemether–lumefantrine",
+   "cls": "Antimalarials",
+   "routes": "Oral",
+   "brands": "riamet, coartem",
+   "dose": [
+    [
+     "Uncomplicated malaria",
+     "4 tablets, then 4 tablets at 8, 24, 36, 48 and 60 hours (weight > 35 kg), with fatty food"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Artemether is activated to radicals that damage the parasite; lumefantrine blocks haem detoxification and clears the rest.",
+   "pk": {
+    "t12": "Artemether ≈ 2 hours; lumefantrine 3–6 days",
+    "f": "Lumefantrine absorption needs fatty food",
+    "elim": "Hepatic (CYP3A4)"
+   },
+   "lic": "Licensed in the UK.",
+   "cautions": [
+    "QT prolongation: check interactions",
+    "If vomited within 1 hour, repeat the dose"
+   ],
+   "acts": [
+    [
+     "Plasmodium falciparum",
+     "plasmodium-falciparum"
+    ],
+    [
+     "P. vivax and ovale",
+     "plasmodium-vivax-and-p-ovale"
+    ]
+   ],
+   "guides": [
+    [
+     "Malaria treatment",
+     "/malaria/"
+    ]
+   ],
+   "para": true,
+   "aware": "Not listed",
+   "id": "artemether-lumefantrine"
+  },
+  {
+   "name": "Artesunate",
+   "cls": "Antimalarials",
+   "routes": "IV",
+   "brands": "",
+   "dose": [
+    [
+     "Severe malaria",
+     "2.4 mg/kg IV at 0, 12 and 24 hours, then once daily until able to take oral treatment (then a full oral course)"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Artemisinin: converted to dihydroartemisinin, which forms radicals inside the parasite and kills young ring stages quickly.",
+   "pk": {
+    "t12": "Minutes (dihydroartemisinin ≈ 45 minutes)",
+    "f": "IV",
+    "elim": "Hepatic"
+   },
+   "lic": "Held in designated centres and emergency stocks: know where yours is.",
+   "cautions": [
+    "Delayed haemolysis 1–3 weeks later: check haemoglobin",
+    "Follow with a full oral course"
+   ],
+   "acts": [
+    [
+     "Plasmodium falciparum",
+     "plasmodium-falciparum"
+    ]
+   ],
+   "guides": [
+    [
+     "Malaria treatment",
+     "/malaria/"
+    ]
+   ],
+   "para": true,
+   "aware": "Not listed",
+   "id": "artesunate"
+  },
+  {
+   "name": "Atovaquone–proguanil",
+   "cls": "Antimalarials",
+   "routes": "Oral",
+   "brands": "malarone",
+   "dose": [
+    [
+     "Uncomplicated malaria",
+     "4 standard tablets once daily for 3 days, with food"
+    ]
+   ],
+   "renal": "Avoid in severe renal impairment (creatinine clearance < 30 mL/min) unless no alternative.",
+   "moa": "Atovaquone blocks the parasite mitochondrial electron chain; proguanil potentiates it.",
+   "pk": {
+    "t12": "Atovaquone 2–3 days; proguanil 12–15 hours",
+    "f": "Take with food or a milky drink",
+    "elim": "Atovaquone faecal; proguanil renal"
+   },
+   "lic": "Licensed in the UK.",
+   "cautions": [
+    "Vomiting reduces absorption",
+    "Interaction with warfarin, rifampicin"
+   ],
+   "acts": [
+    [
+     "Plasmodium falciparum",
+     "plasmodium-falciparum"
+    ]
+   ],
+   "guides": [
+    [
+     "Malaria treatment",
+     "/malaria/"
+    ]
+   ],
+   "para": true,
+   "aware": "Not listed",
+   "id": "atovaquone-proguanil"
+  },
+  {
+   "name": "Chloroquine",
+   "cls": "Antimalarials",
+   "routes": "Oral",
+   "brands": "avloclor",
+   "dose": [
+    [
+     "Chloroquine-sensitive non-falciparum malaria",
+     "620 mg base, then 310 mg base 6–8 hours later, then 310 mg base on days 2 and 3"
+    ]
+   ],
+   "renal": "Reduce the dose in severe renal impairment.",
+   "moa": "Blocks haem detoxification in the parasite food vacuole.",
+   "pk": {
+    "t12": "1–2 months",
+    "f": "≈ 90%",
+    "elim": "Renal and hepatic"
+   },
+   "lic": "Licensed in the UK.",
+   "cautions": [
+    "Widespread falciparum resistance: do not use for falciparum",
+    "QT prolongation; toxic in overdose"
+   ],
+   "acts": [
+    [
+     "P. vivax and ovale",
+     "plasmodium-vivax-and-p-ovale"
+    ]
+   ],
+   "guides": [
+    [
+     "Malaria treatment",
+     "/malaria/"
+    ]
+   ],
+   "para": true,
+   "aware": "Not listed",
+   "id": "chloroquine"
+  },
+  {
+   "name": "Primaquine",
+   "cls": "Antimalarials",
+   "routes": "Oral",
+   "brands": "",
+   "dose": [
+    [
+     "P. vivax relapse prevention",
+     "30 mg (0.5 mg/kg) once daily for 14 days if G6PD normal"
+    ],
+    [
+     "P. ovale relapse prevention",
+     "15 mg (0.25 mg/kg) once daily for 14 days if G6PD normal"
+    ],
+    [
+     "Mild G6PD deficiency",
+     "0.75 mg/kg (45 mg) once weekly for 8 weeks, specialist"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "8-aminoquinoline that kills dormant liver hypnozoites.",
+   "pk": {
+    "t12": "≈ 6 hours",
+    "f": "Well absorbed",
+    "elim": "Hepatic"
+   },
+   "lic": "Unlicensed in the UK: supplied through hospital pharmacy.",
+   "cautions": [
+    "Check quantitative G6PD first: haemolysis in deficiency",
+    "Contraindicated in pregnancy and breastfeeding (until the infant’s G6PD status is known)"
+   ],
+   "acts": [
+    [
+     "P. vivax and ovale",
+     "plasmodium-vivax-and-p-ovale"
+    ]
+   ],
+   "guides": [
+    [
+     "Malaria treatment",
+     "/malaria/"
+    ]
+   ],
+   "para": true,
+   "aware": "Not listed",
+   "id": "primaquine"
+  },
+  {
+   "name": "Quinine",
+   "cls": "Antimalarials",
+   "routes": "IV, oral",
+   "brands": "",
+   "dose": [
+    [
+     "IV (if artesunate unavailable)",
+     "20 mg/kg loading dose over 4 hours, then 10 mg/kg over 4 hours every 8 hours (no loading dose if quinine or mefloquine in the last 12 hours)"
+    ],
+    [
+     "Oral",
+     "600 mg every 8 hours to complete 5–7 days, with doxycycline 200 mg daily or clindamycin 450 mg every 8 hours"
+    ]
+   ],
+   "renal": "Reduce the maintenance dose (every 12 hours) if IV beyond 48 hours or in renal failure.",
+   "moa": "Blocks haem detoxification in the parasite.",
+   "pk": {
+    "t12": "≈ 11–18 hours (longer in severe malaria)",
+    "f": "≈ 80%",
+    "elim": "Hepatic"
+   },
+   "lic": "Licensed in the UK.",
+   "cautions": [
+    "Hypoglycaemia (especially in pregnancy): monitor glucose",
+    "QT prolongation: cardiac monitoring with IV use",
+    "Cinchonism: tinnitus, deafness, nausea"
+   ],
+   "acts": [
+    [
+     "Plasmodium falciparum",
+     "plasmodium-falciparum"
+    ]
+   ],
+   "guides": [
+    [
+     "Malaria treatment",
+     "/malaria/"
+    ]
+   ],
+   "para": true,
+   "aware": "Not listed",
+   "id": "quinine"
+  },
+  {
+   "name": "Dimeticone",
+   "cls": "Ectoparasiticides",
+   "routes": "Topical",
+   "brands": "hedrin",
+   "dose": [
+    [
+     "Head lice",
+     "4% lotion to dry hair, leave on as per product (usually 8 hours or overnight), repeat after 7 days"
+    ]
+   ],
+   "renal": "Not applicable.",
+   "moa": "Silicone coats the louse and blocks water excretion; no resistance because it acts physically.",
+   "pk": {
+    "t12": "—",
+    "f": "Not absorbed",
+    "elim": "—"
+   },
+   "lic": "Licensed (pharmacy).",
+   "cautions": [
+    "Flammable while on the hair"
+   ],
+   "acts": [
+    [
+     "Head lice",
+     "pediculus-humanus-capitis"
+    ]
+   ],
+   "guides": [],
+   "para": true,
+   "aware": "Not listed",
+   "id": "dimeticone"
+  },
+  {
+   "name": "Permethrin",
+   "cls": "Ectoparasiticides",
+   "routes": "Topical",
+   "brands": "lyclear",
+   "dose": [
+    [
+     "Scabies",
+     "5% cream to the whole body (including scalp and face in older people and children), wash off after 8–12 hours, repeat after 7 days"
+    ]
+   ],
+   "renal": "Not applicable.",
+   "moa": "Pyrethroid that blocks sodium channels in mite nerve membranes.",
+   "pk": {
+    "t12": "—",
+    "f": "Minimal absorption",
+    "elim": "Hepatic hydrolysis"
+   },
+   "lic": "Licensed.",
+   "cautions": [
+    "Treat all close contacts at the same time",
+    "Itch can persist for 4 weeks after cure"
+   ],
+   "acts": [
+    [
+     "Scabies",
+     "sarcoptes-scabiei"
+    ]
+   ],
+   "guides": [],
+   "para": true,
+   "aware": "Not listed",
+   "id": "permethrin"
   }
  ],
  "groups": [

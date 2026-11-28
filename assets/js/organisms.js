@@ -67,6 +67,7 @@
     if (am) h += '<div class="ir-flag ' + am[0] + '"><b>' + (am[0] === 'high' ? 'AmpC: high risk' : 'AmpC: low risk') + '</b> ' + esc(am[1]) + '</div>';
     h += '<div class="ab-sec"><h4>Key points</h4><ul>' + o.facts.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul></div>';
     if (o.pearls && o.pearls.length) h += '<div class="ab-sec"><h4>Clinical pearls</h4><ul class="org-pearls">' + o.pearls.map(function (f) { var i = f.indexOf(': '); return '<li>' + (i > 0 ? '<b>' + esc(f.slice(0, i)) + '</b> ' + esc(f.slice(i + 2)) : esc(f)) + '</li>'; }).join('') + '</ul><p class="ab-note"><button type="button" class="org-plink" data-pick="pearls">All clinical pearls</button></p></div>';
+    if (o.dx) h += '<div class="ab-sec"><h4>Diagnosis</h4><p class="org-dx">' + esc(o.dx) + '</p></div>';
     h += '<div class="org-tx"><p class="org-lab">First-line treatment</p><p>' + esc(o.tx) + '</p>' + (o.alt ? '<p class="org-alt">' + esc(o.alt) + '</p>' : '') + '</div>';
     h += spectrum(o);
     if (o.ir && IRO[o.ir] && IRO[o.ir].length) {

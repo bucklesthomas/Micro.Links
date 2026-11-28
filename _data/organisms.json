@@ -4,7 +4,10 @@
   "Gram-negative",
   "Anaerobes",
   "Atypicals",
-  "Fungi"
+  "Fungi",
+  "Protozoa",
+  "Helminths",
+  "Ectoparasites"
  ],
  "orgs": [
   {
@@ -1180,6 +1183,934 @@
    ],
    "id": "cryptococcus-neoformans",
    "pearls": []
+  },
+  {
+   "n": "Plasmodium falciparum",
+   "g": "Protozoa",
+   "syn": "malaria falciparum plasmodium knowlesi severe malaria",
+   "facts": [
+    "Causes almost all severe and fatal malaria; incubation usually under 1 month but can be longer.",
+    "Any fever within a year of travel to an endemic area is malaria until proven otherwise.",
+    "P. knowlesi (South-East Asia) can also be rapidly severe: manage like falciparum."
+   ],
+   "dx": "Thick and thin blood films plus a rapid antigen test, repeated at 12–24 hours and again if negative (three sets). Parasitaemia on the thin film guides severity.",
+   "tx": "Severe or ≥ 2% parasitaemia: IV artesunate 2.4 mg/kg at 0, 12 and 24 hours, then daily. Uncomplicated: artemether–lumefantrine (Riamet), 6 doses over 60 hours.",
+   "alt": "Atovaquone–proguanil or artenimol–piperaquine are alternatives for uncomplicated malaria. Admit all falciparum malaria.",
+   "pearls": [
+    "Hypoglycaemia: check glucose often, especially with quinine and in pregnancy.",
+    "Delayed haemolysis: check haemoglobin 1–2 weeks after artesunate."
+   ],
+   "links": [
+    [
+     "Malaria treatment",
+     "/malaria/"
+    ],
+    [
+     "Returned traveller with fever",
+     "/returned-traveller/"
+    ],
+    [
+     "Country risks",
+     "/countries/"
+    ],
+    [
+     "Artesunate",
+     "/antibiotics/#drug-artesunate"
+    ],
+    [
+     "Artemether–lumefantrine",
+     "/antibiotics/#drug-artemether-lumefantrine"
+    ]
+   ],
+   "id": "plasmodium-falciparum",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Plasmodium vivax and P. ovale",
+   "g": "Protozoa",
+   "syn": "malaria vivax ovale malariae hypnozoite relapse primaquine",
+   "facts": [
+    "Dormant liver hypnozoites cause relapses months to years later.",
+    "Rarely severe, but vivax can cause severe anaemia, ARDS and splenic rupture.",
+    "P. malariae has no hypnozoites but can recrudesce after decades; nephrotic syndrome."
+   ],
+   "dx": "Blood films and rapid antigen test (antigen tests are less sensitive for non-falciparum species). Check G6PD before primaquine.",
+   "tx": "Artemether–lumefantrine or chloroquine (if chloroquine-sensitive), then primaquine for 14 days to clear hypnozoites if G6PD is normal (30 mg daily for vivax, 15 mg for ovale).",
+   "alt": "Pregnancy or breastfeeding: weekly chloroquine until primaquine can be given. G6PD deficiency: weekly primaquine with specialist advice.",
+   "links": [
+    [
+     "Malaria treatment",
+     "/malaria/"
+    ],
+    [
+     "Returned traveller with fever",
+     "/returned-traveller/"
+    ],
+    [
+     "Artemether–lumefantrine",
+     "/antibiotics/#drug-artemether-lumefantrine"
+    ],
+    [
+     "Primaquine",
+     "/antibiotics/#drug-primaquine"
+    ],
+    [
+     "Chloroquine",
+     "/antibiotics/#drug-chloroquine"
+    ]
+   ],
+   "pearls": [],
+   "id": "plasmodium-vivax-and-p-ovale",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Toxoplasma gondii",
+   "g": "Protozoa",
+   "syn": "toxoplasmosis toxo cats congenital chorioretinitis",
+   "facts": [
+    "From undercooked meat and cat faeces; most infections are mild or asymptomatic (glandular-fever-like).",
+    "Reactivation in advanced HIV (CD4 < 100) causes ring-enhancing brain lesions; also a risk after transplant.",
+    "Primary infection in pregnancy can cause congenital toxoplasmosis."
+   ],
+   "dx": "Serology (IgG, IgM and avidity to date infection). Brain lesions: imaging plus CSF PCR where safe. Eye: ophthalmology review.",
+   "tx": "Cerebral toxoplasmosis: pyrimethamine plus sulfadiazine plus folinic acid for 6 weeks (BHIVA). Healthy adults with mild illness: usually no treatment.",
+   "alt": "Sulfadiazine intolerance: clindamycin with pyrimethamine. Pregnancy: urgent fetal medicine advice (spiramycin).",
+   "links": [
+    [
+     "HIV opportunistic infections",
+     "/hiv-oi/"
+    ],
+    [
+     "Infections in pregnancy",
+     "/pregnancy/"
+    ],
+    [
+     "Lab test finder",
+     "/lab-tests/"
+    ],
+    [
+     "Pyrimethamine",
+     "/antibiotics/#drug-pyrimethamine"
+    ]
+   ],
+   "pearls": [],
+   "id": "toxoplasma-gondii",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Giardia duodenalis",
+   "g": "Protozoa",
+   "syn": "giardia lamblia intestinalis giardiasis",
+   "facts": [
+    "Prolonged watery diarrhoea, bloating, sulphurous burps and weight loss; lactose intolerance can persist.",
+    "Spread by water (cysts resist chlorine) and person to person.",
+    "Recurrent infection: consider IgA deficiency or hypogammaglobulinaemia."
+   ],
+   "dx": "Stool antigen or PCR (more sensitive than microscopy).",
+   "tx": "Metronidazole 400 mg 3 times daily for 5 days (or 2 g once daily for 3 days).",
+   "alt": "Tinidazole 2 g single dose. Treatment failure: repeat with a different class (e.g. albendazole or nitazoxanide) with specialist advice.",
+   "links": [
+    [
+     "Exclusion and clearance",
+     "/exclusion/"
+    ],
+    [
+     "Lab test finder",
+     "/lab-tests/"
+    ],
+    [
+     "Albendazole",
+     "/antibiotics/#drug-albendazole"
+    ],
+    [
+     "Nitazoxanide",
+     "/antibiotics/#drug-nitazoxanide"
+    ],
+    [
+     "Tinidazole",
+     "/antibiotics/#drug-tinidazole"
+    ]
+   ],
+   "pearls": [],
+   "id": "giardia-duodenalis",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Cryptosporidium",
+   "g": "Protozoa",
+   "syn": "cryptosporidium parvum hominis cryptosporidiosis swimming pool",
+   "facts": [
+    "Watery diarrhoea for 1–3 weeks; outbreaks from swimming pools, farms (lambing) and water supplies.",
+    "Oocysts resist chlorine: exclude from swimming for 14 days after diarrhoea stops.",
+    "Severe and chronic in advanced HIV and other T-cell defects."
+   ],
+   "dx": "Stool PCR, antigen or modified Ziehl–Neelsen stain (ask specifically if the lab does not test routinely).",
+   "tx": "Supportive care; most immunocompetent people recover without treatment.",
+   "alt": "Severe or immunocompromised: nitazoxanide 500 mg twice daily for 3 days (unlicensed) and, in HIV, start or optimise antiretrovirals.",
+   "links": [
+    [
+     "Exclusion and clearance",
+     "/exclusion/"
+    ],
+    [
+     "HIV opportunistic infections",
+     "/hiv-oi/"
+    ],
+    [
+     "Lab test finder",
+     "/lab-tests/"
+    ],
+    [
+     "Nitazoxanide",
+     "/antibiotics/#drug-nitazoxanide"
+    ]
+   ],
+   "pearls": [],
+   "id": "cryptosporidium",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Entamoeba histolytica",
+   "g": "Protozoa",
+   "syn": "amoeba amoebiasis amoebic dysentery liver abscess entamoeba dispar",
+   "facts": [
+    "Amoebic dysentery and amoebic liver abscess, which can appear months to years after travel.",
+    "E. dispar looks identical on microscopy but is harmless: PCR separates them.",
+    "Liver abscess: fever, right upper quadrant pain, often no diarrhoea."
+   ],
+   "dx": "Stool PCR. Liver abscess: ultrasound plus Entamoeba serology (stool is often negative).",
+   "tx": "Metronidazole 800 mg 3 times daily for 5 days (colitis) or 7–10 days (liver abscess), then a luminal agent to clear gut cysts.",
+   "alt": "Luminal agent: paromomycin 25–35 mg/kg/day in 3 doses for 7 days (unlicensed). Drain only large or left-lobe abscesses or if not responding.",
+   "links": [
+    [
+     "Returned traveller with fever",
+     "/returned-traveller/"
+    ],
+    [
+     "Lab test finder",
+     "/lab-tests/"
+    ],
+    [
+     "Paromomycin",
+     "/antibiotics/#drug-paromomycin"
+    ]
+   ],
+   "pearls": [],
+   "id": "entamoeba-histolytica",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Cyclospora cayetanensis",
+   "g": "Protozoa",
+   "syn": "cyclospora cyclosporiasis",
+   "facts": [
+    "Prolonged, relapsing watery diarrhoea and fatigue after travel (and from imported fresh produce).",
+    "Modified acid-fast oocysts that autofluoresce."
+   ],
+   "dx": "Stool PCR or modified Ziehl–Neelsen stain.",
+   "tx": "Co-trimoxazole 960 mg twice daily for 7 days.",
+   "alt": "Longer courses in HIV. No good alternative in sulfonamide allergy: seek advice.",
+   "links": [
+    [
+     "Lab test finder",
+     "/lab-tests/"
+    ]
+   ],
+   "pearls": [],
+   "id": "cyclospora-cayetanensis",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Cystoisospora belli",
+   "g": "Protozoa",
+   "syn": "isospora isosporiasis cystoisospora",
+   "facts": [
+    "Chronic diarrhoea in advanced HIV; one of the few protozoa that cause eosinophilia."
+   ],
+   "dx": "Stool microscopy (modified acid-fast stain) or PCR.",
+   "tx": "Co-trimoxazole 960 mg twice daily for 7 days (BIA 2024).",
+   "alt": "Immunocompromised: longer treatment and secondary prophylaxis; seek expert advice.",
+   "links": [
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
+    ],
+    [
+     "HIV opportunistic infections",
+     "/hiv-oi/"
+    ]
+   ],
+   "pearls": [],
+   "id": "cystoisospora-belli",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Trichomonas vaginalis",
+   "g": "Protozoa",
+   "syn": "trichomonas trichomoniasis tv",
+   "facts": [
+    "Sexually transmitted: frothy vaginal discharge and vulvitis; often asymptomatic in men.",
+    "Refer to sexual health for partner notification and screening for other STIs."
+   ],
+   "dx": "NAAT on a vaginal swab or first-void urine.",
+   "tx": "Metronidazole 400–500 mg twice daily for 7 days (BASHH).",
+   "alt": "Avoid alcohol during and for 48 hours after metronidazole. Treat partners at the same time.",
+   "links": [],
+   "pearls": [],
+   "id": "trichomonas-vaginalis",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Blastocystis",
+   "g": "Protozoa",
+   "syn": "blastocystis hominis",
+   "facts": [
+    "Common in stool samples worldwide; its role in disease is uncertain.",
+    "Usually no treatment: look for another cause of symptoms first."
+   ],
+   "dx": "Reported on stool microscopy or PCR panels.",
+   "tx": "Usually none.",
+   "alt": "Persistent symptoms with no other cause: discuss with microbiology.",
+   "links": [
+    [
+     "Lab test finder",
+     "/lab-tests/"
+    ]
+   ],
+   "pearls": [],
+   "id": "blastocystis",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Acanthamoeba",
+   "g": "Protozoa",
+   "syn": "acanthamoeba keratitis contact lens amoeba",
+   "facts": [
+    "Painful keratitis in contact lens wearers (tap water, swimming in lenses).",
+    "Rarely granulomatous amoebic encephalitis in the immunocompromised."
+   ],
+   "dx": "Corneal scrape for PCR and culture; confocal microscopy.",
+   "tx": "Ophthalmology: prolonged topical biguanides (e.g. PHMB) with or without propamidine.",
+   "alt": "",
+   "links": [],
+   "pearls": [],
+   "id": "acanthamoeba",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Leishmania",
+   "g": "Protozoa",
+   "syn": "leishmaniasis kala-azar visceral cutaneous mucocutaneous sandfly",
+   "facts": [
+    "Sandfly-borne. Cutaneous: a painless ulcer that will not heal. Visceral (kala-azar): fever, weight loss, huge spleen, pancytopenia.",
+    "Mediterranean, Middle East, South Asia, East Africa and Latin America (mucosal disease from L. braziliensis)."
+   ],
+   "dx": "Visceral: rK39 serology and PCR on blood or bone marrow. Cutaneous: biopsy or scraping for PCR and species.",
+   "tx": "Visceral: liposomal amphotericin B (specialist). Cutaneous: depends on species and site: refer to a tropical centre.",
+   "alt": "Visceral leishmaniasis in HIV relapses often: secondary prophylaxis.",
+   "links": [
+    [
+     "Returned traveller with fever",
+     "/returned-traveller/"
+    ]
+   ],
+   "pearls": [],
+   "id": "leishmania",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Trypanosoma cruzi",
+   "g": "Protozoa",
+   "syn": "chagas disease american trypanosomiasis triatomine",
+   "facts": [
+    "Chagas disease: migrants from Latin America (especially Bolivia). Chronic cardiomyopathy, arrhythmias and megaoesophagus or megacolon.",
+    "Congenital and transfusion transmission: screen pregnant women from endemic areas."
+   ],
+   "dx": "Two different serology tests (chronic); blood PCR or microscopy (acute or congenital). ECG and echo.",
+   "tx": "Benznidazole or nifurtimox (specialist, unlicensed).",
+   "alt": "",
+   "links": [
+    [
+     "Infections in pregnancy",
+     "/pregnancy/"
+    ]
+   ],
+   "pearls": [],
+   "id": "trypanosoma-cruzi",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Trypanosoma brucei",
+   "g": "Protozoa",
+   "syn": "african trypanosomiasis sleeping sickness tsetse rhodesiense gambiense",
+   "facts": [
+    "Sleeping sickness. T. b. rhodesiense (East African safari): acute febrile illness with a chancre, rapid CNS spread. T. b. gambiense (West/Central Africa): slow."
+   ],
+   "dx": "Blood film (trypomastigotes); lumbar puncture to stage CNS disease.",
+   "tx": "Medical emergency: contact the Hospital for Tropical Diseases or Liverpool School of Tropical Medicine immediately (fexinidazole, suramin or others).",
+   "alt": "",
+   "links": [
+    [
+     "Returned traveller with fever",
+     "/returned-traveller/"
+    ]
+   ],
+   "pearls": [],
+   "id": "trypanosoma-brucei",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Strongyloides stercoralis",
+   "g": "Helminths",
+   "syn": "strongyloides strongyloidiasis threadworm hyperinfection larva currens",
+   "facts": [
+    "Autoinfection lets it persist for decades after leaving an endemic area.",
+    "Steroids, HTLV-1 and other immunosuppression can trigger hyperinfection with Gram-negative sepsis and meningitis (often fatal).",
+    "Eosinophilia may be absent, especially in hyperinfection."
+   ],
+   "dx": "Serology (most sensitive), plus stool microscopy, culture or PCR. Hyperinfection: urgent stool and sputum for larvae.",
+   "tx": "Ivermectin 200 micrograms/kg orally as a single dose (normal immunity).",
+   "alt": "Immunocompromised: ivermectin 200 micrograms/kg on days 1, 2, 15 and 16, with a stool test of cure. Hyperinfection: prolonged treatment, specialist advice. Alternative: albendazole 400 mg twice daily for 3 days (less effective).",
+   "pearls": [
+    "Screen migrants from endemic areas before steroids or other immunosuppression, even without eosinophilia (BIA 2024).",
+    "Exclude Loa loa before ivermectin in people from Central or West Africa."
+   ],
+   "links": [
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
+    ],
+    [
+     "Immunosuppression screen",
+     "/immunosuppression-screen/"
+    ],
+    [
+     "Lab test finder",
+     "/lab-tests/"
+    ],
+    [
+     "Albendazole",
+     "/antibiotics/#drug-albendazole"
+    ],
+    [
+     "Ivermectin",
+     "/antibiotics/#drug-ivermectin"
+    ]
+   ],
+   "id": "strongyloides-stercoralis",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Schistosoma",
+   "g": "Helminths",
+   "syn": "schistosomiasis bilharzia katayama haematobium mansoni japonicum swimmer",
+   "facts": [
+    "Fresh water in Africa (Lake Malawi, Lake Victoria, the Nile) causes almost all UK cases.",
+    "Acute (Katayama) syndrome 2–8 weeks after exposure: fever, urticaria, cough, eosinophilia.",
+    "Chronic: S. haematobium causes haematuria, bladder fibrosis and cancer, and genital disease; S. mansoni causes periportal fibrosis and portal hypertension."
+   ],
+   "dx": "Serology (usually positive 4–8 weeks after exposure, up to 22 weeks; stays positive for years). Terminal urine (around midday) and stool for eggs.",
+   "tx": "Praziquantel 40 mg/kg orally as a single dose (60 mg/kg in two divided doses for Asian S. japonicum or S. mekongi).",
+   "alt": "Acute schistosomiasis: prednisolone 30 mg daily for 5 days may shorten symptoms, and repeat praziquantel at 8 weeks to kill worms that were immature at the first dose.",
+   "pearls": [
+    "Serology cannot confirm cure: follow symptoms and eosinophil count."
+   ],
+   "links": [
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
+    ],
+    [
+     "Returned traveller with fever",
+     "/returned-traveller/"
+    ],
+    [
+     "Lab test finder",
+     "/lab-tests/"
+    ],
+    [
+     "Praziquantel",
+     "/antibiotics/#drug-praziquantel"
+    ]
+   ],
+   "id": "schistosoma",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Enterobius vermicularis",
+   "g": "Helminths",
+   "syn": "threadworm pinworm enterobius",
+   "facts": [
+    "Commonest UK worm: night-time perianal itch, mostly in children and their families.",
+    "Rarely causes eosinophilia (it does not invade tissue)."
+   ],
+   "dx": "Usually clinical; sticky tape test on the perianal skin in the morning.",
+   "tx": "Mebendazole 100 mg single dose for the whole household, repeated after 2 weeks if infection persists, plus hygiene measures for 2 weeks.",
+   "alt": "Under 6 months, pregnancy (especially first trimester) and breastfeeding: hygiene measures alone for 6 weeks.",
+   "links": [
+    [
+     "Mebendazole",
+     "/antibiotics/#drug-mebendazole"
+    ]
+   ],
+   "pearls": [],
+   "id": "enterobius-vermicularis",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Ascaris lumbricoides",
+   "g": "Helminths",
+   "syn": "roundworm ascaris ascariasis",
+   "facts": [
+    "Large roundworm: usually asymptomatic; Löffler syndrome (cough, wheeze, eosinophilia) during larval lung migration.",
+    "Heavy loads cause bowel or biliary obstruction and pancreatitis."
+   ],
+   "dx": "Stool microscopy for eggs (from about 2 months after infection); adult worms may be passed.",
+   "tx": "Albendazole 400 mg or mebendazole 500 mg, or ivermectin 200 micrograms/kg, as a single dose.",
+   "alt": "",
+   "links": [
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
+    ],
+    [
+     "Albendazole",
+     "/antibiotics/#drug-albendazole"
+    ],
+    [
+     "Ivermectin",
+     "/antibiotics/#drug-ivermectin"
+    ],
+    [
+     "Mebendazole",
+     "/antibiotics/#drug-mebendazole"
+    ]
+   ],
+   "pearls": [],
+   "id": "ascaris-lumbricoides",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Hookworm",
+   "g": "Helminths",
+   "syn": "hookworm ancylostoma duodenale necator americanus",
+   "facts": [
+    "Larvae enter through bare skin; adults feed on blood in the gut, causing iron-deficiency anaemia.",
+    "Ground itch at the entry site; cough and eosinophilia during lung migration."
+   ],
+   "dx": "Stool microscopy or PCR.",
+   "tx": "Albendazole 400 mg once daily for 3 days.",
+   "alt": "Treat iron deficiency.",
+   "links": [
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
+    ],
+    [
+     "Albendazole",
+     "/antibiotics/#drug-albendazole"
+    ]
+   ],
+   "pearls": [],
+   "id": "hookworm",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Trichuris trichiura",
+   "g": "Helminths",
+   "syn": "whipworm trichuris trichuriasis",
+   "facts": [
+    "Whipworm: heavy infection causes colitis, rectal prolapse and anaemia in children."
+   ],
+   "dx": "Stool microscopy.",
+   "tx": "Mebendazole 100 mg twice daily plus ivermectin 200 micrograms/kg once daily, both for 3 days.",
+   "alt": "",
+   "links": [
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
+    ],
+    [
+     "Ivermectin",
+     "/antibiotics/#drug-ivermectin"
+    ],
+    [
+     "Mebendazole",
+     "/antibiotics/#drug-mebendazole"
+    ]
+   ],
+   "pearls": [],
+   "id": "trichuris-trichiura",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Cutaneous larva migrans",
+   "g": "Helminths",
+   "syn": "creeping eruption larva migrans dog hookworm ancylostoma braziliense beach",
+   "facts": [
+    "Itchy, serpiginous track moving a few millimetres to centimetres a day, usually on the feet or buttocks after tropical beaches.",
+    "Animal hookworm larvae cannot mature in humans."
+   ],
+   "dx": "Clinical.",
+   "tx": "Ivermectin 200 micrograms/kg orally once daily for 1–2 days.",
+   "alt": "Albendazole 400 mg daily for 3 days.",
+   "links": [
+    [
+     "Albendazole",
+     "/antibiotics/#drug-albendazole"
+    ],
+    [
+     "Ivermectin",
+     "/antibiotics/#drug-ivermectin"
+    ]
+   ],
+   "pearls": [],
+   "id": "cutaneous-larva-migrans",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Toxocara",
+   "g": "Helminths",
+   "syn": "toxocara canis cati toxocariasis visceral larva migrans ocular",
+   "facts": [
+    "From dog and cat faeces (sandpits, soil); children most often.",
+    "Visceral larva migrans: fever, hepatomegaly, wheeze and high eosinophils. Ocular: unilateral visual loss, can mimic retinoblastoma."
+   ],
+   "dx": "Serology (may be negative in ocular disease).",
+   "tx": "Visceral larva migrans: albendazole 400 mg twice daily for 5 days.",
+   "alt": "Ocular disease: ophthalmology, usually with steroids.",
+   "links": [
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
+    ],
+    [
+     "Albendazole",
+     "/antibiotics/#drug-albendazole"
+    ]
+   ],
+   "pearls": [],
+   "id": "toxocara",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Taenia solium",
+   "g": "Helminths",
+   "syn": "pork tapeworm cysticercosis neurocysticercosis taenia",
+   "facts": [
+    "Eating larvae in undercooked pork gives an intestinal tapeworm; swallowing eggs (faecal–oral) gives cysticercosis.",
+    "Neurocysticercosis is a leading cause of acquired epilepsy worldwide (Latin America, South Asia, Africa)."
+   ],
+   "dx": "Brain MRI or CT plus cysticercus serology (western blot). Fundoscopy before treatment for eye cysts.",
+   "tx": "Neurocysticercosis: expert advice essential. Viable parenchymal cysts: albendazole 15 mg/kg/day in 2 doses (max 1200 mg/day), with praziquantel 50 mg/kg/day if more than 2 cysts, for 10–14 days, plus steroids and antiepileptics.",
+   "alt": "Intestinal tapeworm (neurocysticercosis excluded): praziquantel 10 mg/kg single dose, or niclosamide 2 g if the species is unknown.",
+   "pearls": [
+    "Screen for Strongyloides (or treat empirically) before giving steroids for neurocysticercosis."
+   ],
+   "links": [
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
+    ],
+    [
+     "Albendazole",
+     "/antibiotics/#drug-albendazole"
+    ],
+    [
+     "Praziquantel",
+     "/antibiotics/#drug-praziquantel"
+    ],
+    [
+     "Niclosamide",
+     "/antibiotics/#drug-niclosamide"
+    ]
+   ],
+   "id": "taenia-solium",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Taenia saginata",
+   "g": "Helminths",
+   "syn": "beef tapeworm taenia saginata",
+   "facts": [
+    "Beef tapeworm from undercooked beef: usually just passing motile segments; does not cause cysticercosis."
+   ],
+   "dx": "Proglottids or eggs in stool (species needs specialist identification or PCR).",
+   "tx": "Praziquantel 10 mg/kg single dose.",
+   "alt": "Niclosamide 2 g single dose.",
+   "links": [
+    [
+     "Praziquantel",
+     "/antibiotics/#drug-praziquantel"
+    ],
+    [
+     "Niclosamide",
+     "/antibiotics/#drug-niclosamide"
+    ]
+   ],
+   "pearls": [],
+   "id": "taenia-saginata",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Echinococcus granulosus",
+   "g": "Helminths",
+   "syn": "hydatid disease echinococcosis cyst dog tapeworm multilocularis alveolar",
+   "facts": [
+    "Hydatid cysts in liver and lung from dog tapeworm eggs (sheep farming: Wales, Mediterranean, Middle East, East Africa).",
+    "Cyst rupture can cause anaphylaxis and spread. E. multilocularis causes invasive alveolar disease."
+   ],
+   "dx": "Ultrasound (WHO cyst staging) or CT, plus serology.",
+   "tx": "Manage in or under a specialist centre: depending on cyst stage, albendazole, PAIR (puncture, aspiration, injection, re-aspiration), surgery, or watch and wait.",
+   "alt": "Long albendazole courses: check FBC and LFTs every 2 weeks for 3 months, then monthly.",
+   "links": [
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
+    ],
+    [
+     "Albendazole",
+     "/antibiotics/#drug-albendazole"
+    ]
+   ],
+   "pearls": [],
+   "id": "echinococcus-granulosus",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Fasciola hepatica",
+   "g": "Helminths",
+   "syn": "liver fluke fasciola fascioliasis watercress",
+   "facts": [
+    "From wild watercress and other water plants (including in the UK).",
+    "Acute: fever, right upper quadrant pain, high eosinophils, tracks in the liver on CT. Chronic: biliary obstruction."
+   ],
+   "dx": "Serology in the acute phase; eggs in stool from about 3–4 months.",
+   "tx": "Triclabendazole 10 mg/kg once daily for 2 days (resistance is increasing).",
+   "alt": "",
+   "links": [
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
+    ],
+    [
+     "Triclabendazole",
+     "/antibiotics/#drug-triclabendazole"
+    ]
+   ],
+   "pearls": [],
+   "id": "fasciola-hepatica",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Loa loa",
+   "g": "Helminths",
+   "syn": "loiasis eye worm calabar swelling filaria",
+   "facts": [
+    "Central and West Africa (Gabon, DRC, Cameroon) and South Sudan: Calabar swellings and the eye worm.",
+    "High microfilarial loads risk fatal encephalopathy after ivermectin or DEC."
+   ],
+   "dx": "Daytime blood film between 10:00 and 14:00 (with microfilarial count), filarial serology.",
+   "tx": "Specialist only. Treatment depends on the microfilarial load: DEC when the count is below 1000/mL; corticosteroids with albendazole first if higher.",
+   "alt": "Exclude onchocerciasis (skin snips and slit-lamp examination) before DEC.",
+   "pearls": [
+    "Always exclude Loa loa before ivermectin in anyone from Central or West Africa."
+   ],
+   "links": [
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
+    ],
+    [
+     "Albendazole",
+     "/antibiotics/#drug-albendazole"
+    ],
+    [
+     "Diethylcarbamazine",
+     "/antibiotics/#drug-diethylcarbamazine"
+    ]
+   ],
+   "id": "loa-loa",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Wuchereria bancrofti",
+   "g": "Helminths",
+   "syn": "lymphatic filariasis elephantiasis brugia tropical pulmonary eosinophilia",
+   "facts": [
+    "Mosquito-borne lymphatic filariasis: lymphangitis, lymphoedema, hydrocele.",
+    "Tropical pulmonary eosinophilia: nocturnal wheeze with very high eosinophils."
+   ],
+   "dx": "Night blood film (nocturnal periodicity), filarial serology and antigen.",
+   "tx": "Specialist: DEC 6 mg/kg/day in 3 divided doses for 14 days plus doxycycline 200 mg daily for 6 weeks, after excluding Loa loa and onchocerciasis.",
+   "alt": "",
+   "links": [
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
+    ],
+    [
+     "Diethylcarbamazine",
+     "/antibiotics/#drug-diethylcarbamazine"
+    ]
+   ],
+   "pearls": [],
+   "id": "wuchereria-bancrofti",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Trichinella",
+   "g": "Helminths",
+   "syn": "trichinosis trichinellosis trichinella spiralis pork wild boar bear",
+   "facts": [
+    "Undercooked pork, wild boar or bear meat: diarrhoea, then myositis, periorbital oedema and fever.",
+    "Very high eosinophils (often > 3 ×10⁹/L) and raised CK; myocarditis and encephalitis in severe cases."
+   ],
+   "dx": "Serology (positive from about 3 weeks), CK, ECG; muscle biopsy rarely.",
+   "tx": "Albendazole 400 mg once daily for 3 days (mild) up to 14 days (severe).",
+   "alt": "Severe disease: add prednisolone 40–60 mg daily.",
+   "links": [
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
+    ],
+    [
+     "Albendazole",
+     "/antibiotics/#drug-albendazole"
+    ]
+   ],
+   "pearls": [],
+   "id": "trichinella",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Sarcoptes scabiei",
+   "g": "Ectoparasites",
+   "syn": "scabies itch mite crusted norwegian",
+   "facts": [
+    "Intense itch, worse at night, with burrows in finger webs, wrists and genitals.",
+    "Crusted scabies (immunosuppressed, elderly) carries huge numbers of mites and causes care home outbreaks."
+   ],
+   "dx": "Clinical; dermoscopy or skin scraping for mites.",
+   "tx": "Permethrin 5% cream to the whole body (including scalp and face in older people and children), repeated after 7 days. Treat all household and close contacts at the same time.",
+   "alt": "Crusted scabies or outbreaks: add oral ivermectin 200 micrograms/kg (specialist advice). Itch can last 4 weeks after successful treatment.",
+   "links": [
+    [
+     "Isolation and precautions",
+     "/isolation/"
+    ],
+    [
+     "Ivermectin",
+     "/antibiotics/#drug-ivermectin"
+    ],
+    [
+     "Permethrin",
+     "/antibiotics/#drug-permethrin"
+    ]
+   ],
+   "pearls": [],
+   "id": "sarcoptes-scabiei",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Pediculus humanus capitis",
+   "g": "Ectoparasites",
+   "syn": "head lice nits pediculosis",
+   "facts": [
+    "Head lice: very common in school children; only treat if a live louse is found."
+   ],
+   "dx": "Detection combing of wet or dry hair.",
+   "tx": "Dimeticone 4% lotion, two applications 7 days apart, or wet combing every 4 days for at least 2 weeks.",
+   "alt": "No need to exclude from school.",
+   "links": [
+    [
+     "Dimeticone",
+     "/antibiotics/#drug-dimeticone"
+    ]
+   ],
+   "pearls": [],
+   "id": "pediculus-humanus-capitis",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Pediculus humanus corporis",
+   "g": "Ectoparasites",
+   "syn": "body lice pediculosis trench fever louse-borne",
+   "facts": [
+    "Body lice live in clothing seams: homelessness, refugee camps, crowding.",
+    "Vector of Bartonella quintana (trench fever, endocarditis), Rickettsia prowazekii (epidemic typhus) and Borrelia recurrentis (relapsing fever)."
+   ],
+   "dx": "Lice and eggs in clothing seams.",
+   "tx": "Hot wash (at least 60 °C) or discard clothing and bedding; improved hygiene.",
+   "alt": "Consider blood cultures and Bartonella serology if febrile.",
+   "links": [],
+   "pearls": [],
+   "id": "pediculus-humanus-corporis",
+   "ir": "",
+   "cov": "",
+   "bp": ""
   }
  ],
  "pearls": {

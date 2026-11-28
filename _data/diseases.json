@@ -2401,20 +2401,26 @@
    "syn": "schistosomiasis bilharzia freshwater africa",
    "s": "Freshwater exposure in Africa; often asymptomatic, eosinophilia.",
    "dx": [
-    "Serology at least 6–12 weeks after last exposure; urine or stool microscopy"
+    "Serology (seroconversion usually 4–8 weeks after exposure, up to 22 weeks; repeat if negative and taken early)",
+    "Terminal urine (midday) and stool microscopy for eggs"
    ],
-   "rx": "Praziquantel 40 mg/kg (single dose or two divided doses), repeated after 6–12 weeks in many protocols.",
+   "rx": "Praziquantel 40 mg/kg as a single dose (60 mg/kg in two divided doses for Asian S. japonicum or S. mekongi) (BIA 2024).",
    "alt": "",
    "dur": "",
    "ipc": "",
    "notes": [
-    "Acute (Katayama) syndrome: specialist advice; steroids may be needed."
+    "Acute (Katayama) syndrome: prednisolone 30 mg daily for 5 days may shorten symptoms; repeat praziquantel at 8 weeks.",
+    "Serology stays positive for years and cannot confirm cure."
    ],
    "src": [],
    "site": [
     [
      "Returned traveller",
      "/returned-traveller/"
+    ],
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
     ]
    ]
   },
@@ -2425,13 +2431,15 @@
    "syn": "strongyloides strongyloidiasis hyperinfection eosinophilia",
    "s": "Lifelong infection that can become fatal hyperinfection on steroids.",
    "dx": [
-    "Serology; screen before steroids or immunosuppression if from an endemic area"
+    "Serology (most sensitive) plus stool microscopy, culture or PCR; screen before steroids or immunosuppression if from an endemic area"
    ],
-   "rx": "Ivermectin 200 micrograms/kg OD for 2 days (repeat after 2 weeks in some protocols).",
-   "alt": "",
+   "rx": "Ivermectin 200 micrograms/kg as a single dose (BIA 2024).",
+   "alt": "Immunocompromised: ivermectin 200 micrograms/kg on days 1, 2, 15 and 16 with a stool test of cure. Hyperinfection: prolonged treatment, specialist advice.",
    "dur": "",
    "ipc": "",
-   "notes": [],
+   "notes": [
+    "Exclude Loa loa before ivermectin in people from Central or West Africa."
+   ],
    "src": [],
    "site": [
     [
@@ -2441,6 +2449,10 @@
     [
      "Screen before immunosuppression",
      "/immunosuppression-screen/"
+    ],
+    [
+     "Eosinophilia workup",
+     "/eosinophilia/"
     ]
    ]
   },
