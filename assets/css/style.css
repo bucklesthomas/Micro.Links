@@ -2183,3 +2183,16 @@ table.bl-spec .spec-corner { min-width: 210px; }
 .org-dx { margin: 0; font-size: 14.5px; line-height: 1.55; }
 .aw-para { background: var(--accent-soft); color: var(--accent-ink); }
 .aw-para.unlic { background: var(--mid-bg); color: var(--mid); }
+
+/* Viral serology interpreter */
+.sero-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; padding: 7px 0; border-top: 1px solid var(--line); }
+.sero-row:first-of-type { border-top: 0; }
+.sero-lab { flex: 0 0 210px; font-family: var(--sans); font-size: 14px; font-weight: 600; }
+.sero-opts { display: flex; flex-wrap: wrap; gap: 6px; }
+.sero-opts .sp-chip.sp-pos.on { background: var(--high-bg); border-color: var(--high); color: var(--high); }
+.sero-opts .sp-chip.sp-neg.on { background: var(--low-bg); border-color: var(--low); color: var(--low); }
+.sero-ctx { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+#se-out .ie-result { margin-bottom: 12px; }
+.sero-tbl th { width: auto; }
+.sero-tbl td:last-child { min-width: 40%; }
+@media (max-width: 640px) { .sero-lab { flex-basis: 100%; } }

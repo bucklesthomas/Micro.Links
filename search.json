@@ -36,7 +36,7 @@ permalink: /search.json
 {%- endfor -%}
 {%- for d in site.data.antibiotics.para -%}
     {%- assign acts = d.acts | map: "first" | join: " " -%},
-  {"t":"abx","title":{{ d.name | jsonify }},"sub":{{ d.cls | append: " · " | append: d.routes | jsonify }},"url":{{ "/antibiotics/#drug-" | append: d.id | jsonify }},"ext":false,"k":{{ d.brands | append: " antiparasitic dose dosing " | append: acts | jsonify }}}
+  {"t":"abx","title":{{ d.name | jsonify }},"sub":{{ d.cls | append: " · " | append: d.routes | jsonify }},"url":{{ "/antibiotics/#drug-" | append: d.id | jsonify }},"ext":false,"k":{{ d.brands | append: " " | append: d.cls | append: " antiviral antiparasitic dose dosing " | append: acts | jsonify }}}
 {%- endfor -%}
 {%- for d in site.data.diseases.dz -%},
   {"t":"dz","title":{{ d.n | jsonify }},"sub":{{ "Disease · " | append: d.g | append: " · " | append: d.s | truncate: 120 | jsonify }},"url":{{ "/diseases/#dz-" | append: d.id | jsonify }},"ext":false,"k":{{ d.syn | jsonify }}}

@@ -1,0 +1,37 @@
+---
+layout: default
+title: Viral serology interpreter
+permalink: /viral-serology/
+scripts:
+  - /assets/js/serology.js
+---
+<div class="ie-wrap">
+  <header class="page-head">
+    <p class="page-kind k-interpreter">Interpreter</p>
+    <h1 class="page-title">Viral serology interpreter</h1>
+    <p class="lede">Pick the results for hepatitis A, B, C or E, EBV, CMV, VZV or measles to see the usual interpretation, the next tests and actions, and a plain note to copy into Epic.</p>
+    <p class="page-meta"><span class="pm-check">Checked November 2026</span><span>Main source: UKHSA Green Book and guidance</span></p>
+  </header>
+  <p class="ie-disclaimer">Interpretation depends on timing, symptoms, vaccination and immune status, and on the assay. Use this as a guide and discuss unexpected or discordant results with virology. Nothing you enter is stored.</p>
+
+  <section class="card af-card">
+    <div id="sero"><noscript>This tool needs JavaScript turned on.</noscript></div>
+  </section>
+
+  <h2 class="section-title">Hepatitis B patterns at a glance</h2>
+  <div class="card af-card eo-tbl-wrap">
+  <table class="ab-tbl eo-tbl sero-tbl">
+    <thead><tr><th>HBsAg</th><th>Anti-HBc</th><th>Anti-HBs</th><th>Meaning</th></tr></thead>
+    <tbody>
+      <tr><td>Negative</td><td>Negative</td><td>Negative</td><td>Never infected, not immune: vaccinate if at risk</td></tr>
+      <tr><td>Negative</td><td>Negative</td><td>Positive</td><td>Immune from vaccination</td></tr>
+      <tr><td>Negative</td><td>Positive</td><td>Positive</td><td>Past infection, resolved (reactivation risk with immunosuppression)</td></tr>
+      <tr><td>Negative</td><td>Positive</td><td>Negative</td><td>Isolated anti-HBc: past infection, occult infection, window period or false positive</td></tr>
+      <tr><td>Positive</td><td>Positive (IgM positive)</td><td>Negative</td><td>Acute hepatitis B</td></tr>
+      <tr><td>Positive</td><td>Positive (IgM negative)</td><td>Negative</td><td>Chronic hepatitis B if HBsAg positive over 6 months</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p class="ie-source">Sources: UKHSA Green Book chapter 18 (hepatitis B; anti-HBs of 10 mIU/mL or more is protective), chapter 21 (measles) and chapter 34 (varicella); UKHSA guidance on hepatitis A, hepatitis E, varicella and measles post-exposure prophylaxis; NICE PH43 (hepatitis B and C testing); EASL clinical practice guidelines on hepatitis B (2017) and hepatitis C (2020). Related: <a href="{{ '/organisms/' | relative_url }}">viruses on the organisms page</a>, <a href="{{ '/needlestick/' | relative_url }}">needlestick and BBV exposure</a>, <a href="{{ '/contact-prophylaxis/' | relative_url }}">contact prophylaxis</a>, <a href="{{ '/immunosuppression-screen/' | relative_url }}">immunosuppression screen</a>.</p>
+</div>

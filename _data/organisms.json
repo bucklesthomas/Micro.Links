@@ -5,6 +5,13 @@
   "Anaerobes",
   "Atypicals",
   "Fungi",
+  "Herpesviruses",
+  "Blood-borne viruses",
+  "Respiratory viruses",
+  "Gut and hepatitis viruses",
+  "Rash and childhood viruses",
+  "Travel and zoonotic viruses",
+  "Neurological viruses",
   "Protozoa",
   "Helminths",
   "Ectoparasites"
@@ -1183,6 +1190,932 @@
    ],
    "id": "cryptococcus-neoformans",
    "pearls": []
+  },
+  {
+   "n": "Herpes simplex virus (HSV-1 and HSV-2)",
+   "g": "Herpesviruses",
+   "syn": "hsv herpes simplex cold sore genital herpes encephalitis hsv1 hsv2",
+   "facts": [
+    "Cold sores, genital herpes, keratitis, and the commonest cause of sporadic viral encephalitis (HSV-1).",
+    "Lifelong latency in sensory ganglia with reactivation.",
+    "Neonatal herpes: highest risk with a first genital episode near delivery."
+   ],
+   "dx": "Lesion swab for HSV PCR. Encephalitis: CSF HSV PCR (can be negative in the first 72 hours: repeat if suspicion remains) and MRI.",
+   "tx": "Encephalitis: aciclovir 10 mg/kg IV every 8 hours for 14 days (21 days if immunocompromised), adjusted for renal function. First genital episode: aciclovir 400 mg 3 times daily or valaciclovir 500 mg twice daily for 5 days.",
+   "alt": "Frequent recurrences: suppressive valaciclovir or aciclovir. Aciclovir-resistant HSV (immunocompromised): foscarnet.",
+   "pearls": [
+    "Anti-NMDA receptor encephalitis follows HSV encephalitis in up to 1 in 4: think of it if symptoms return weeks later."
+   ],
+   "links": [
+    [
+     "Meningitis and encephalitis",
+     "/meningitis-encephalitis/"
+    ],
+    [
+     "Infections in pregnancy",
+     "/pregnancy/"
+    ],
+    [
+     "Aciclovir",
+     "/antibiotics/#drug-aciclovir"
+    ],
+    [
+     "Valaciclovir",
+     "/antibiotics/#drug-valaciclovir"
+    ],
+    [
+     "Foscarnet",
+     "/antibiotics/#drug-foscarnet"
+    ]
+   ],
+   "id": "herpes-simplex-virus-hsv-1-and-hsv-2",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Varicella zoster virus (VZV)",
+   "g": "Herpesviruses",
+   "syn": "vzv chickenpox varicella shingles zoster herpes zoster",
+   "facts": [
+    "Primary infection is chickenpox; reactivation is shingles.",
+    "Adults, pregnant women and the immunosuppressed get severe chickenpox (pneumonitis, encephalitis).",
+    "Airborne until all lesions crust (chickenpox and disseminated zoster); localised shingles spreads by contact."
+   ],
+   "dx": "Lesion swab for VZV PCR. Immunity: VZV IgG. CNS disease: CSF PCR.",
+   "tx": "Shingles within 72 hours: aciclovir 800 mg 5 times daily or valaciclovir 1 g 3 times daily for 7 days. Severe, disseminated or immunocompromised: aciclovir 10 mg/kg IV every 8 hours.",
+   "alt": "Chickenpox in adults within 24 hours of rash: aciclovir 800 mg 5 times daily for 7 days. Exposed and not immune (pregnant, immunosuppressed): antiviral PEP from day 7 (see contact prophylaxis).",
+   "links": [
+    [
+     "Contact prophylaxis",
+     "/contact-prophylaxis/"
+    ],
+    [
+     "Infectious period calculator",
+     "/infectious-period/"
+    ],
+    [
+     "Isolation and precautions",
+     "/isolation/"
+    ],
+    [
+     "Infections in pregnancy",
+     "/pregnancy/"
+    ],
+    [
+     "Viral serology interpreter",
+     "/viral-serology/"
+    ],
+    [
+     "Aciclovir",
+     "/antibiotics/#drug-aciclovir"
+    ],
+    [
+     "Valaciclovir",
+     "/antibiotics/#drug-valaciclovir"
+    ]
+   ],
+   "pearls": [],
+   "id": "varicella-zoster-virus-vzv",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Cytomegalovirus (CMV)",
+   "g": "Herpesviruses",
+   "syn": "cmv cytomegalovirus retinitis colitis pneumonitis congenital",
+   "facts": [
+    "Mild glandular-fever-like illness in healthy adults; serious in transplant recipients and advanced HIV (retinitis, colitis, pneumonitis).",
+    "Commonest congenital infection: hearing loss and neurodevelopmental problems.",
+    "Transplant risk is highest when a seronegative recipient gets a seropositive donor organ (D+/R−)."
+   ],
+   "dx": "Serology (IgG, IgM, avidity) for primary infection. Blood CMV PCR (viral load) in the immunocompromised; tissue biopsy for organ disease; retinal examination.",
+   "tx": "Ganciclovir 5 mg/kg IV every 12 hours, or valganciclovir 900 mg orally twice daily (if absorbing), for at least 2–3 weeks; adjust for renal function.",
+   "alt": "Ganciclovir resistance (UL97/UL54): foscarnet, cidofovir or maribavir (specialist). Prophylaxis after stem cell transplant: letermovir.",
+   "links": [
+    [
+     "HIV opportunistic infections",
+     "/hiv-oi/"
+    ],
+    [
+     "Infections in pregnancy",
+     "/pregnancy/"
+    ],
+    [
+     "Viral serology interpreter",
+     "/viral-serology/"
+    ],
+    [
+     "Ganciclovir",
+     "/antibiotics/#drug-ganciclovir"
+    ],
+    [
+     "Valganciclovir",
+     "/antibiotics/#drug-valganciclovir"
+    ],
+    [
+     "Foscarnet",
+     "/antibiotics/#drug-foscarnet"
+    ],
+    [
+     "Cidofovir",
+     "/antibiotics/#drug-cidofovir"
+    ],
+    [
+     "Letermovir",
+     "/antibiotics/#drug-letermovir"
+    ],
+    [
+     "Maribavir",
+     "/antibiotics/#drug-maribavir"
+    ]
+   ],
+   "pearls": [],
+   "id": "cytomegalovirus-cmv",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Epstein–Barr virus (EBV)",
+   "g": "Herpesviruses",
+   "syn": "ebv glandular fever infectious mononucleosis monospot ptld",
+   "facts": [
+    "Glandular fever: sore throat, lymphadenopathy, atypical lymphocytes, raised transaminases.",
+    "Ampicillin or amoxicillin causes a rash in most patients with glandular fever.",
+    "Linked to post-transplant lymphoproliferative disease, Hodgkin and Burkitt lymphoma, nasopharyngeal carcinoma."
+   ],
+   "dx": "Heterophile antibody (Monospot) or EBV serology (VCA IgM, VCA IgG, EBNA IgG). Blood EBV PCR in transplant recipients.",
+   "tx": "Supportive; avoid contact sports for at least 3–4 weeks (splenic rupture).",
+   "alt": "Steroids only for airway obstruction, severe haemolysis or thrombocytopenia. PTLD: reduce immunosuppression, rituximab (specialist).",
+   "links": [
+    [
+     "Viral serology interpreter",
+     "/viral-serology/"
+    ]
+   ],
+   "pearls": [],
+   "id": "epstein-barr-virus-ebv",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Human herpesvirus 6 (HHV-6)",
+   "g": "Herpesviruses",
+   "syn": "hhv6 hhv-6 roseola exanthem subitum",
+   "facts": [
+    "Roseola (exanthem subitum) and febrile convulsions in infants.",
+    "Encephalitis after stem cell transplant.",
+    "Chromosomally integrated HHV-6 (about 1%) gives persistently high PCR results without disease."
+   ],
+   "dx": "PCR on blood or CSF, interpreted with care (integration, latency).",
+   "tx": "Usually none. Encephalitis after transplant: ganciclovir or foscarnet (specialist).",
+   "alt": "",
+   "links": [
+    [
+     "Ganciclovir",
+     "/antibiotics/#drug-ganciclovir"
+    ],
+    [
+     "Foscarnet",
+     "/antibiotics/#drug-foscarnet"
+    ]
+   ],
+   "pearls": [],
+   "id": "human-herpesvirus-6-hhv-6",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Human herpesvirus 8 (HHV-8)",
+   "g": "Herpesviruses",
+   "syn": "hhv8 hhv-8 kaposi sarcoma kshv castleman",
+   "facts": [
+    "Causes Kaposi sarcoma, primary effusion lymphoma and multicentric Castleman disease, mainly in HIV and transplant recipients."
+   ],
+   "dx": "Biopsy (LANA staining); blood HHV-8 PCR.",
+   "tx": "Antiretroviral therapy in HIV; reduce immunosuppression after transplant; oncology for chemotherapy.",
+   "alt": "",
+   "links": [
+    [
+     "HIV opportunistic infections",
+     "/hiv-oi/"
+    ]
+   ],
+   "pearls": [],
+   "id": "human-herpesvirus-8-hhv-8",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "HIV",
+   "g": "Blood-borne viruses",
+   "syn": "hiv human immunodeficiency virus aids seroconversion",
+   "facts": [
+    "Seroconversion illness 2–6 weeks after exposure: fever, rash, sore throat, lymphadenopathy, aseptic meningitis.",
+    "Undetectable equals untransmittable (U=U) on effective treatment.",
+    "Test anyone with an indicator condition (BHIVA), and everyone in high-prevalence areas."
+   ],
+   "dx": "Fourth-generation antigen/antibody test (window about 45 days); confirm on a second sample. Viral load and CD4 count at diagnosis.",
+   "tx": "Antiretroviral therapy for everyone with HIV, started promptly, via an HIV clinic.",
+   "alt": "PEP after a significant exposure: tenofovir disoproxil/emtricitabine plus raltegravir for 28 days, ideally within 24 hours (and no later than 72 hours).",
+   "links": [
+    [
+     "Needlestick and BBV exposure",
+     "/needlestick/"
+    ],
+    [
+     "HIV opportunistic infections",
+     "/hiv-oi/"
+    ],
+    [
+     "Tenofovir disoproxil",
+     "/antibiotics/#drug-tenofovir-disoproxil"
+    ],
+    [
+     "Raltegravir",
+     "/antibiotics/#drug-raltegravir"
+    ]
+   ],
+   "pearls": [],
+   "id": "hiv",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Hepatitis B virus (HBV)",
+   "g": "Blood-borne viruses",
+   "syn": "hbv hepatitis b hbsag core antibody reactivation",
+   "facts": [
+    "Acute hepatitis in adults (most clear it); chronic infection in about 90% of those infected at birth.",
+    "Reactivation with rituximab, chemotherapy, and other immunosuppression: screen HBsAg and anti-HBc first.",
+    "Vaccine-preventable; give HBIG and vaccine after high-risk exposure."
+   ],
+   "dx": "HBsAg, anti-HBc (total and IgM), anti-HBs; then HBeAg, anti-HBe, HBV DNA and anti-HDV if HBsAg positive.",
+   "tx": "Acute: supportive (antivirals if severe). Chronic: refer to hepatology; tenofovir or entecavir depending on phase, DNA level and liver disease.",
+   "alt": "Prophylaxis before high-risk immunosuppression in HBsAg-positive or anti-HBc-positive patients: entecavir or tenofovir (specialist).",
+   "links": [
+    [
+     "Viral serology interpreter",
+     "/viral-serology/"
+    ],
+    [
+     "Needlestick and BBV exposure",
+     "/needlestick/"
+    ],
+    [
+     "Immunosuppression screen",
+     "/immunosuppression-screen/"
+    ],
+    [
+     "Tenofovir disoproxil",
+     "/antibiotics/#drug-tenofovir-disoproxil"
+    ],
+    [
+     "Entecavir",
+     "/antibiotics/#drug-entecavir"
+    ]
+   ],
+   "pearls": [],
+   "id": "hepatitis-b-virus-hbv",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Hepatitis C virus (HCV)",
+   "g": "Blood-borne viruses",
+   "syn": "hcv hepatitis c",
+   "facts": [
+    "Mostly through injecting drug use, unscreened blood products and healthcare abroad.",
+    "Most infections become chronic and are silent until cirrhosis.",
+    "Direct-acting antivirals cure over 95%; reinfection is possible."
+   ],
+   "dx": "HCV antibody, then HCV RNA (or core antigen) to confirm current infection. Antibody stays positive after cure.",
+   "tx": "Refer to the local Operational Delivery Network: sofosbuvir–velpatasvir for 12 weeks or glecaprevir–pibrentasvir for 8 weeks.",
+   "alt": "Check drug interactions (Liverpool HEP interactions) and hepatitis B status (reactivation risk) before starting.",
+   "links": [
+    [
+     "Viral serology interpreter",
+     "/viral-serology/"
+    ],
+    [
+     "Needlestick and BBV exposure",
+     "/needlestick/"
+    ],
+    [
+     "Sofosbuvir–velpatasvir",
+     "/antibiotics/#drug-sofosbuvir-velpatasvir"
+    ],
+    [
+     "Glecaprevir–pibrentasvir",
+     "/antibiotics/#drug-glecaprevir-pibrentasvir"
+    ]
+   ],
+   "pearls": [],
+   "id": "hepatitis-c-virus-hcv",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Hepatitis D virus (HDV)",
+   "g": "Blood-borne viruses",
+   "syn": "hdv hepatitis d delta",
+   "facts": [
+    "Only infects people with hepatitis B (needs HBsAg).",
+    "Causes the most severe chronic viral hepatitis; common in Eastern Europe, Central Asia, Middle East and parts of Africa."
+   ],
+   "dx": "Anti-HDV antibody in everyone with HBsAg; HDV RNA if positive.",
+   "tx": "Hepatology: bulevirtide.",
+   "alt": "",
+   "links": [
+    [
+     "Viral serology interpreter",
+     "/viral-serology/"
+    ]
+   ],
+   "pearls": [],
+   "id": "hepatitis-d-virus-hdv",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Influenza",
+   "g": "Respiratory viruses",
+   "syn": "flu influenza a b h1n1 h3n2 avian h5n1",
+   "facts": [
+    "Seasonal epidemics; severe in the elderly, pregnancy, immunosuppression and chronic disease.",
+    "Secondary bacterial pneumonia (S. aureus, pneumococcus) and myocarditis.",
+    "Droplet precautions; avian influenza (H5N1) exposure needs urgent UKHSA discussion."
+   ],
+   "dx": "Respiratory PCR (nose and throat swab).",
+   "tx": "Oseltamivir 75 mg twice daily for 5 days (10 days if severely immunocompromised); reduce the dose if creatinine clearance is 60 mL/min or less. Start in hospital even after 48 hours.",
+   "alt": "Severe immunosuppression or suspected oseltamivir resistance: zanamivir. Prophylaxis for at-risk contacts: oseltamivir 75 mg once daily for 10 days.",
+   "links": [
+    [
+     "Isolation and precautions",
+     "/isolation/"
+    ],
+    [
+     "Oseltamivir",
+     "/antibiotics/#drug-oseltamivir"
+    ],
+    [
+     "Zanamivir",
+     "/antibiotics/#drug-zanamivir"
+    ]
+   ],
+   "pearls": [],
+   "id": "influenza",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "SARS-CoV-2 (COVID-19)",
+   "g": "Respiratory viruses",
+   "syn": "covid covid-19 sars-cov-2 coronavirus",
+   "facts": [
+    "Severe disease in older age and the immunosuppressed; hypoxia drives treatment.",
+    "Prolonged shedding and chronic infection in profound B-cell depletion."
+   ],
+   "dx": "Respiratory PCR or lateral flow test.",
+   "tx": "Needing oxygen: dexamethasone 6 mg daily for up to 10 days, with tocilizumab or baricitinib if progressing (NICE). Not in hospital but at high risk: nirmatrelvir–ritonavir within 5 days of symptoms.",
+   "alt": "Remdesivir as an alternative for high-risk outpatients (3 days) or inpatients on low-flow oxygen. Always check ritonavir drug interactions.",
+   "links": [
+    [
+     "Isolation and precautions",
+     "/isolation/"
+    ],
+    [
+     "Remdesivir",
+     "/antibiotics/#drug-remdesivir"
+    ],
+    [
+     "Nirmatrelvir–ritonavir",
+     "/antibiotics/#drug-nirmatrelvir-ritonavir"
+    ]
+   ],
+   "pearls": [],
+   "id": "sars-cov-2-covid-19",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Respiratory syncytial virus (RSV)",
+   "g": "Respiratory viruses",
+   "syn": "rsv respiratory syncytial bronchiolitis",
+   "facts": [
+    "Bronchiolitis in infants; pneumonia in older adults and transplant recipients.",
+    "UK vaccine programme for older adults and in pregnancy since 2024."
+   ],
+   "dx": "Respiratory PCR.",
+   "tx": "Supportive care.",
+   "alt": "Stem cell or lung transplant recipients: ribavirin may be used (specialist).",
+   "links": [
+    [
+     "Isolation and precautions",
+     "/isolation/"
+    ]
+   ],
+   "pearls": [],
+   "id": "respiratory-syncytial-virus-rsv",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Adenovirus",
+   "g": "Respiratory viruses",
+   "syn": "adenovirus conjunctivitis keratoconjunctivitis",
+   "facts": [
+    "Pharyngitis, conjunctivitis (outbreaks in eye clinics), gastroenteritis, haemorrhagic cystitis.",
+    "Disseminated disease and hepatitis after stem cell transplant.",
+    "Survives on surfaces and resists alcohol gel: use soap and water and chlorine."
+   ],
+   "dx": "PCR on the relevant sample; blood PCR (viral load) after transplant.",
+   "tx": "Supportive. Disseminated disease after transplant: cidofovir (specialist).",
+   "alt": "",
+   "links": [
+    [
+     "Isolation and precautions",
+     "/isolation/"
+    ],
+    [
+     "Cidofovir",
+     "/antibiotics/#drug-cidofovir"
+    ]
+   ],
+   "pearls": [],
+   "id": "adenovirus",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Human metapneumovirus and parainfluenza",
+   "g": "Respiratory viruses",
+   "syn": "hmpv metapneumovirus parainfluenza croup",
+   "facts": [
+    "Common respiratory viruses: croup (parainfluenza), bronchiolitis and pneumonia; severe in transplant recipients."
+   ],
+   "dx": "Respiratory PCR.",
+   "tx": "Supportive.",
+   "alt": "",
+   "links": [
+    [
+     "Isolation and precautions",
+     "/isolation/"
+    ]
+   ],
+   "pearls": [],
+   "id": "human-metapneumovirus-and-parainfluenza",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Norovirus",
+   "g": "Gut and hepatitis viruses",
+   "syn": "norovirus winter vomiting bug gastroenteritis",
+   "facts": [
+    "Commonest cause of hospital and care home outbreaks of diarrhoea and vomiting.",
+    "Very low infectious dose; resists alcohol gel.",
+    "Exclude staff and children until 48 hours after symptoms stop."
+   ],
+   "dx": "Stool PCR.",
+   "tx": "Supportive (fluids).",
+   "alt": "Chronic norovirus in the immunosuppressed: specialist advice.",
+   "links": [
+    [
+     "Exclusion and clearance",
+     "/exclusion/"
+    ],
+    [
+     "Isolation and precautions",
+     "/isolation/"
+    ],
+    [
+     "Infectious period calculator",
+     "/infectious-period/"
+    ]
+   ],
+   "pearls": [],
+   "id": "norovirus",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Rotavirus",
+   "g": "Gut and hepatitis viruses",
+   "syn": "rotavirus gastroenteritis",
+   "facts": [
+    "Severe gastroenteritis in infants; much less common since the UK infant vaccine (2013)."
+   ],
+   "dx": "Stool antigen or PCR.",
+   "tx": "Supportive (fluids).",
+   "alt": "",
+   "links": [
+    [
+     "Exclusion and clearance",
+     "/exclusion/"
+    ]
+   ],
+   "pearls": [],
+   "id": "rotavirus",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Hepatitis A virus (HAV)",
+   "g": "Gut and hepatitis viruses",
+   "syn": "hav hepatitis a",
+   "facts": [
+    "Faecal–oral: travel, food outbreaks, men who have sex with men. Severity increases with age.",
+    "Notifiable. Contacts need vaccine (or immunoglobulin) within 14 days."
+   ],
+   "dx": "HAV IgM (acute); HAV IgG (immunity).",
+   "tx": "Supportive. Monitor INR for acute liver failure.",
+   "alt": "Exclude from work or school for 7 days after jaundice (or symptom) onset.",
+   "links": [
+    [
+     "Viral serology interpreter",
+     "/viral-serology/"
+    ],
+    [
+     "Contact prophylaxis",
+     "/contact-prophylaxis/"
+    ],
+    [
+     "Exclusion and clearance",
+     "/exclusion/"
+    ]
+   ],
+   "pearls": [],
+   "id": "hepatitis-a-virus-hav",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Hepatitis E virus (HEV)",
+   "g": "Gut and hepatitis viruses",
+   "syn": "hev hepatitis e pork",
+   "facts": [
+    "In the UK mostly genotype 3 from undercooked pork: often mistaken for drug-induced liver injury.",
+    "Chronic infection in transplant recipients; severe in pregnancy (genotype 1, abroad).",
+    "Neurological features: Guillain–Barré syndrome and neuralgic amyotrophy."
+   ],
+   "dx": "HEV IgM and IgG; confirm with HEV RNA in blood or stool.",
+   "tx": "Usually self-limiting.",
+   "alt": "Chronic HEV (RNA over 3 months) in transplant recipients: reduce immunosuppression, then ribavirin (specialist).",
+   "links": [
+    [
+     "Viral serology interpreter",
+     "/viral-serology/"
+    ]
+   ],
+   "pearls": [],
+   "id": "hepatitis-e-virus-hev",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Measles virus",
+   "g": "Rash and childhood viruses",
+   "syn": "measles rubeola koplik",
+   "facts": [
+    "Fever, cough, coryza and conjunctivitis, then a maculopapular rash from the face down; Koplik spots.",
+    "Airborne and highly infectious from 4 days before to 4 days after the rash appears.",
+    "Complications: pneumonia, encephalitis, SSPE years later. Notifiable."
+   ],
+   "dx": "Oral fluid or throat swab for measles PCR, and measles IgM. Check IgG in exposed contacts.",
+   "tx": "Supportive; isolate. Vitamin A in children (WHO).",
+   "alt": "Exposed, susceptible contacts: MMR within 72 hours, or immunoglobulin within 6 days if pregnant, immunosuppressed or an infant (UKHSA).",
+   "links": [
+    [
+     "Contact prophylaxis",
+     "/contact-prophylaxis/"
+    ],
+    [
+     "Infectious period calculator",
+     "/infectious-period/"
+    ],
+    [
+     "Isolation and precautions",
+     "/isolation/"
+    ],
+    [
+     "Infections in pregnancy",
+     "/pregnancy/"
+    ]
+   ],
+   "pearls": [],
+   "id": "measles-virus",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Rubella virus",
+   "g": "Rash and childhood viruses",
+   "syn": "rubella german measles congenital rubella",
+   "facts": [
+    "Mild rash illness with lymphadenopathy and arthralgia.",
+    "In early pregnancy causes congenital rubella syndrome (deafness, cataracts, heart defects). Notifiable."
+   ],
+   "dx": "Oral fluid or serum IgM, and PCR.",
+   "tx": "Supportive.",
+   "alt": "Rubella contact in pregnancy: urgent serology and fetal medicine advice.",
+   "links": [
+    [
+     "Infections in pregnancy",
+     "/pregnancy/"
+    ]
+   ],
+   "pearls": [],
+   "id": "rubella-virus",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Parvovirus B19",
+   "g": "Rash and childhood viruses",
+   "syn": "parvovirus b19 slapped cheek fifth disease erythema infectiosum",
+   "facts": [
+    "Slapped cheek syndrome in children; symmetrical small-joint arthritis in adults.",
+    "Aplastic crisis in haemolytic anaemias (sickle cell); chronic anaemia in the immunosuppressed.",
+    "Fetal anaemia and hydrops if acquired in the first 20 weeks of pregnancy."
+   ],
+   "dx": "Parvovirus IgM and IgG; blood PCR in the immunosuppressed.",
+   "tx": "Supportive.",
+   "alt": "Chronic anaemia in the immunosuppressed: IVIG. Pregnancy exposure: serology and fetal medicine.",
+   "links": [
+    [
+     "Infections in pregnancy",
+     "/pregnancy/"
+    ]
+   ],
+   "pearls": [],
+   "id": "parvovirus-b19",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Mumps virus",
+   "g": "Rash and childhood viruses",
+   "syn": "mumps parotitis orchitis",
+   "facts": [
+    "Parotitis; orchitis in post-pubertal males; aseptic meningitis. Notifiable."
+   ],
+   "dx": "Oral fluid or buccal swab for PCR; IgM.",
+   "tx": "Supportive.",
+   "alt": "Exclude for 5 days after parotid swelling starts.",
+   "links": [
+    [
+     "Exclusion and clearance",
+     "/exclusion/"
+    ]
+   ],
+   "pearls": [],
+   "id": "mumps-virus",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Enteroviruses",
+   "g": "Rash and childhood viruses",
+   "syn": "enterovirus coxsackie echovirus hand foot mouth parechovirus viral meningitis",
+   "facts": [
+    "Commonest cause of viral meningitis; hand, foot and mouth disease; myocarditis and pericarditis.",
+    "Severe sepsis-like illness in neonates; acute flaccid myelitis (EV-D68)."
+   ],
+   "dx": "CSF, throat or stool PCR.",
+   "tx": "Supportive.",
+   "alt": "Severe neonatal disease or agammaglobulinaemia: IVIG (specialist).",
+   "links": [
+    [
+     "Meningitis and encephalitis",
+     "/meningitis-encephalitis/"
+    ]
+   ],
+   "pearls": [],
+   "id": "enteroviruses",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Dengue virus",
+   "g": "Travel and zoonotic viruses",
+   "syn": "dengue",
+   "facts": [
+    "Commonest arbovirus in UK travellers (Asia, Latin America, Africa); fever, myalgia, rash, low platelets.",
+    "Warning signs (abdominal pain, vomiting, bleeding, rising haematocrit) usually appear as the fever settles.",
+    "Second infection with a different serotype raises the risk of severe dengue."
+   ],
+   "dx": "Dengue NS1 antigen and PCR in the first week; IgM after about day 5.",
+   "tx": "Supportive: fluids, paracetamol; avoid NSAIDs and aspirin.",
+   "alt": "",
+   "links": [
+    [
+     "Returned traveller with fever",
+     "/returned-traveller/"
+    ],
+    [
+     "Country risks",
+     "/countries/"
+    ]
+   ],
+   "pearls": [],
+   "id": "dengue-virus",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Chikungunya and Zika viruses",
+   "g": "Travel and zoonotic viruses",
+   "syn": "chikungunya zika arbovirus",
+   "facts": [
+    "Chikungunya: fever with severe, sometimes prolonged polyarthralgia.",
+    "Zika: mild rash illness; congenital microcephaly if infected in pregnancy; sexual transmission."
+   ],
+   "dx": "PCR in the first week, then serology (cross-reacts with dengue).",
+   "tx": "Supportive.",
+   "alt": "Zika in pregnancy or a partner: follow UKHSA travel and pregnancy advice.",
+   "links": [
+    [
+     "Returned traveller with fever",
+     "/returned-traveller/"
+    ],
+    [
+     "Infections in pregnancy",
+     "/pregnancy/"
+    ],
+    [
+     "Country risks",
+     "/countries/"
+    ]
+   ],
+   "pearls": [],
+   "id": "chikungunya-and-zika-viruses",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Rabies virus",
+   "g": "Travel and zoonotic viruses",
+   "syn": "rabies lyssavirus bat dog bite",
+   "facts": [
+    "Almost always fatal once symptoms start; preventable with prompt post-exposure treatment.",
+    "Dogs abroad cause most cases; UK bats carry European bat lyssavirus."
+   ],
+   "dx": "Specialist testing via UKHSA (saliva, skin biopsy, CSF).",
+   "tx": "Post-exposure: wound washing, vaccine and rabies immunoglobulin as advised by UKHSA.",
+   "alt": "",
+   "links": [
+    [
+     "Rabies post-exposure advice",
+     "/rabies/"
+    ],
+    [
+     "Returned traveller with fever",
+     "/returned-traveller/"
+    ]
+   ],
+   "pearls": [],
+   "id": "rabies-virus",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Mpox virus",
+   "g": "Travel and zoonotic viruses",
+   "syn": "mpox monkeypox orthopoxvirus clade",
+   "facts": [
+    "Clade II: mostly sexual contact networks since 2022; clade I (Central and East Africa) can be more severe.",
+    "Painful genital, anal or oral lesions, proctitis, fever, lymphadenopathy."
+   ],
+   "dx": "Lesion swab for orthopoxvirus/mpox PCR; inform the laboratory.",
+   "tx": "Supportive.",
+   "alt": "Severe disease or high risk: tecovirimat via national guidance. Vaccine for eligible contacts and groups.",
+   "links": [
+    [
+     "Isolation and precautions",
+     "/isolation/"
+    ],
+    [
+     "Tecovirimat",
+     "/antibiotics/#drug-tecovirimat"
+    ]
+   ],
+   "pearls": [],
+   "id": "mpox-virus",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Viral haemorrhagic fever viruses",
+   "g": "Travel and zoonotic viruses",
+   "syn": "vhf ebola lassa marburg cchf crimean congo",
+   "facts": [
+    "Ebola, Marburg, Lassa and Crimean–Congo haemorrhagic fever: high consequence infectious diseases.",
+    "Consider within 21 days of return from an affected area with fever."
+   ],
+   "dx": "Follow the UKHSA VHF risk assessment algorithm before any routine tests; malaria test first.",
+   "tx": "Isolate and discuss urgently with the infection consultant on call and the Imported Fever Service.",
+   "alt": "",
+   "links": [
+    [
+     "Returned traveller with fever",
+     "/returned-traveller/"
+    ],
+    [
+     "Isolation and precautions",
+     "/isolation/"
+    ],
+    [
+     "Country risks",
+     "/countries/"
+    ]
+   ],
+   "pearls": [],
+   "id": "viral-haemorrhagic-fever-viruses",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "JC virus",
+   "g": "Neurological viruses",
+   "syn": "jc virus pml progressive multifocal leukoencephalopathy polyomavirus bk",
+   "facts": [
+    "Progressive multifocal leukoencephalopathy in advanced HIV, and with natalizumab, rituximab and other immunosuppression.",
+    "Related BK virus causes nephropathy after kidney transplant and haemorrhagic cystitis after stem cell transplant."
+   ],
+   "dx": "CSF JC virus PCR and MRI. BK: blood and urine PCR.",
+   "tx": "Immune recovery: antiretrovirals in HIV, stop the causative drug.",
+   "alt": "",
+   "links": [
+    [
+     "HIV opportunistic infections",
+     "/hiv-oi/"
+    ],
+    [
+     "Meningitis and encephalitis",
+     "/meningitis-encephalitis/"
+    ]
+   ],
+   "pearls": [],
+   "id": "jc-virus",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "Tick-borne and West Nile encephalitis viruses",
+   "g": "Neurological viruses",
+   "syn": "tbe tick-borne encephalitis west nile japanese encephalitis flavivirus",
+   "facts": [
+    "Tick-borne encephalitis: Europe (now also in England) after tick bites; vaccine available.",
+    "West Nile: southern and central Europe, Americas, Africa; Japanese encephalitis: Asia."
+   ],
+   "dx": "Serum and CSF serology and PCR (via UKHSA Rare and Imported Pathogens Laboratory).",
+   "tx": "Supportive.",
+   "alt": "",
+   "links": [
+    [
+     "Meningitis and encephalitis",
+     "/meningitis-encephalitis/"
+    ],
+    [
+     "Returned traveller with fever",
+     "/returned-traveller/"
+    ]
+   ],
+   "pearls": [],
+   "id": "tick-borne-and-west-nile-encephalitis-viruses",
+   "ir": "",
+   "cov": "",
+   "bp": ""
   },
   {
    "n": "Plasmodium falciparum",

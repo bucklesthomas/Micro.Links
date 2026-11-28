@@ -53,6 +53,7 @@
   items:
     - { name: "C. difficile treatment", url: /cdiff/, kind: guide }
     - { name: "Spontaneous bacterial peritonitis", url: /sbp/, kind: guide }
+    - { name: "Viral serology interpreter (hepatitis A, B, C, E)", url: /viral-serology/, kind: tool }
     - { name: "Exclusion and clearance (enteric fever, STEC, Shigella)", url: /exclusion/, kind: guide }
     - { name: "Returned traveller with fever (enteric fever)", url: /returned-traveller/, kind: guide }
     - { name: "Lab test finder: stool, C. difficile, parasites", url: /lab-tests/, kind: tool }

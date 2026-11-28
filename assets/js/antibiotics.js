@@ -23,7 +23,7 @@
     return sbase + u;
   }
 
-  function pass(d) { return st.aware === 'All' || (st.aware === 'Para' ? !!d.para : d.aware === st.aware); }
+  function pass(d) { return st.aware === 'All' || (st.aware === 'Para' ? d.para && d.kind !== 'vir' : st.aware === 'Vir' ? d.kind === 'vir' : d.aware === st.aware); }
   function badge(d) { return d.para ? '<span class="aw aw-para' + (/^Unlicensed/.test(d.lic) ? ' unlic' : '') + '">' + esc(/^Unlicensed/.test(d.lic) ? 'Unlicensed' : /^Specialist/.test(d.lic) ? 'Specialist' : 'Licensed') + '</span>' : awareBadge(d.aware); }
   function awareBadge(a) { return '<span class="aw aw-' + slug(a) + '">' + esc(a === 'Not listed' ? 'Not in UK-AWaRe' : a) + '</span>'; }
 
@@ -118,9 +118,9 @@
 
   function draw(focus) {
     var d = ALL.filter(function (x) { return x.id === st.pick; })[0];
-    var h = '<div class="ab-bar"><input id="ab-q" type="search" placeholder="Filter antibiotics and antiparasitics…" value="' + esc(st.q) + '" aria-label="Filter drugs" autocomplete="off"><div class="ab-aw" role="group" aria-label="UK-AWaRe category">';
+    var h = '<div class="ab-bar"><input id="ab-q" type="search" placeholder="Filter antibiotics, antivirals and antiparasitics…" value="' + esc(st.q) + '" aria-label="Filter drugs" autocomplete="off"><div class="ab-aw" role="group" aria-label="UK-AWaRe category">';
     ['All', 'Access', 'Watch', 'Reserve'].forEach(function (a) { h += '<button type="button" class="sp-chip' + (st.aware === a ? ' on' : '') + '" data-aw="' + a + '">' + a + '</button>'; });
-    if (A.para && A.para.length) h += '<button type="button" class="sp-chip' + (st.aware === 'Para' ? ' on' : '') + '" data-aw="Para">Antiparasitics</button>';
+    if (A.para && A.para.length) { h += '<button type="button" class="sp-chip' + (st.aware === 'Vir' ? ' on' : '') + '" data-aw="Vir">Antivirals</button>'; h += '<button type="button" class="sp-chip' + (st.aware === 'Para' ? ' on' : '') + '" data-aw="Para">Antiparasitics</button>'; }
     var shown = CLASSES.filter(function (c) { var q = st.q.toLowerCase().trim(); return ALL.some(function (d) { return d.cls === c && pass(d) && (!q || (d.name + ' ' + d.brands + ' ' + d.cls).toLowerCase().indexOf(q) !== -1); }); });
     h += '</div></div>' + (shown.length > 2 ? '<nav class="jump ab-jump" aria-label="Antibiotic classes">' + shown.map(function (c) { return '<a href="#cls-' + slug(c) + '">' + esc(c) + '</a>'; }).join('') + '</nav>' : '') + '<div class="ab-list">' + grid() + '</div>';
     host.innerHTML = h;

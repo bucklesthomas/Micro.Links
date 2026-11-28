@@ -192,6 +192,10 @@
       url: "https://www.rcpath.org/profession/publications/standards-for-microbiology-investigations.html"
       note: Royal College of Pathologists
       tags: smi lab methods rcpath ukhsa
+    - name: Viral serology interpreter
+      url: "/viral-serology/"
+      note: Hepatitis A, B, C and E, EBV, CMV, VZV and measles results, with next steps and a note for Epic
+      tags: serology virology hepatitis b hbsag anti-hbc anti-hbs core hepatitis c hcv antibody rna hepatitis a hepatitis e hev ebv vca ebna glandular fever cmv avidity vzv varicella immunity measles igg igm interpreter
 
 - category: Public health & notification
   links:
