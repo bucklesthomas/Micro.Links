@@ -2,7 +2,7 @@
    A page calls NoteForm({ host, prefix, key, title, sections, ... }); each section lists fields:
      text | area | num | one | chips (none: exclusive option, neg: label for negatives, ins: id of a textarea to add a line to)
      obs | labs | abx | links | sir (S / I / R per antibiotic) | pn (positive / negative per test, e.g. CMV IgM, IgG, PCR; base: name in the note)
-   Field options: out (prefix in the note; default "Label: " for text, chips and num, nothing for area), group (join on one line),
+   Field options: out (prefix in the note; default "Label: " for text, chips and num, nothing for area), group (join on one line; gsep separator after this value, gbare drops the unit, gab abbreviates options), section note '' drops the heading,
    head (start a new heading in the note), mine (your own name: remembered on this device, put in the note header).
    No patient identifiers are asked for. Entries are kept in this browser tab only (sessionStorage) until cleared or the tab closes. */
 (function () {
@@ -275,23 +275,23 @@
       }
       return [];
     }
-    function gval(f) { var v = val(f.id); return v === '' ? '' : (f.k === 'num' && f.u ? v + ' ' + f.u : v); }
+    function gval(f) { var v = val(f.id); if (v === '') return ''; if (f.gab && f.gab[v]) return f.gab[v]; return f.k === 'num' && f.u && !f.gbare ? v + ' ' + f.u : v; }
 
     function build() {
       var L = [cfg.title, 'Date and time: ' + stamp()];
       S.forEach(function (s) { s.f.forEach(function (f) { if (f.mine && val(f.id)) L.push((f.out || 'By: ') + val(f.id)); }); });
       S.forEach(function (s) {
-        var head = s.note || s.t.toUpperCase(), buf = [];
-        function flush() { if (buf.length) { L.push(''); L.push(head); buf.forEach(function (x) { L.push(x); }); } buf = []; }
+        var head = s.note != null ? s.note : s.t.toUpperCase(), buf = [];
+        function flush() { if (buf.length) { L.push(''); if (head) L.push(head); buf.forEach(function (x) { L.push(x); }); } buf = []; }
         for (var i = 0; i < s.f.length; i++) {
           var f = s.f[i];
           if (f.mine) continue;
           if (f.head) { flush(); head = f.head; }
           if (f.group) {
             var g = [];
-            while (i < s.f.length && s.f[i].group === f.group) { var x = gval(s.f[i]); if (x) g.push(x); i++; }
+            while (i < s.f.length && s.f[i].group === f.group) { var x = gval(s.f[i]); if (x) g.push([x, s.f[i].gsep != null ? s.f[i].gsep : ', ']); i++; }
             i--;
-            if (g.length) buf.push((f.gout || '') + g.join(', '));
+            if (g.length) buf.push((f.gout || '') + g.map(function (p, j) { return p[0] + (j < g.length - 1 ? p[1] : ''); }).join(''));
             continue;
           }
           buf = buf.concat(lines(f));
