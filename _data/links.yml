@@ -261,6 +261,10 @@
 
 - category: Click-through guides
   links:
+    - name: Bone and joint infection
+      url: "/bone-joint/"
+      note: Septic arthritis, prosthetic joint, vertebral, diabetic foot and fracture-related infection pathways
+      tags: bone joint septic arthritis prosthetic joint infection pji dair revision vertebral osteomyelitis discitis diabetic foot osteomyelitis fracture-related infection fri rifampicin oviva datipo boa orthopaedic
     - name: C. difficile treatment
       url: "/cdiff/"
       note: First episode, relapse, recurrence, life-threatening (NICE NG199)

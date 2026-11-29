@@ -71,6 +71,7 @@
 
 - title: Bone, joint and soft tissue
   items:
+    - { name: "Bone and joint infection pathways", url: /bone-joint/, kind: guide }
     - { name: "S. aureus bacteraemia (bone, joint and implant foci)", url: /sab/, kind: guide }
     - { name: "LRINEC", url: "/scores/#lrinec", kind: score }
     - { name: "IV-to-oral switch and durations", url: /iv-oral-durations/, kind: tool }
