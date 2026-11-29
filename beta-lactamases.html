@@ -5,6 +5,7 @@ permalink: /beta-lactamases/
 scripts:
   - /assets/js/abx-data.js
   - /assets/js/betalactamases.js
+  - /assets/js/cpemap.js
 ---
 <div class="ie-wrap bl-wrap">
   <header class="page-head">
@@ -107,6 +108,12 @@ scripts:
       <p class="ab-note">Patterns point the way; confirmation is by the laboratory’s phenotypic and molecular tests.</p>
     </section>
 
+    <h2 class="section-title" id="cpe-treatment">Treating carbapenem-resistant Gram negatives</h2>
+    <section class="card af-card">
+      <p class="af-sub">Pick the mechanism (from the laboratory's carbapenemase test) and the site. Recommendations follow ESCMID 2022, the European guideline used in UK practice, and the IDSA 2026 update, with differences flagged and UK availability shown for each drug. Always discuss with microbiology or ID and use the isolate's susceptibilities.</p>
+      <div id="cpemap"><noscript>This tool needs JavaScript turned on.</noscript></div>
+    </section>
+
     <h2 class="section-title">Key points</h2>
     <ul class="vc-notes">
       <li><b>Inoculum effect:</b> with a high bacterial load, MICs of piperacillin–tazobactam and cefepime against ESBL producers rise, one reason they fail in serious infection.</li>
@@ -117,5 +124,5 @@ scripts:
     </ul>
   </div>
 
-  <p class="ie-source">Sources: Tamma PD et al. Infectious Diseases Society of America 2024 guidance on the treatment of antimicrobial-resistant Gram-negative infections. Clin Infect Dis 2024; EUCAST guidelines for detection of resistance mechanisms and specific resistances of clinical and/or epidemiological importance, version 2.0 (2017); Harris PNA et al. Effect of piperacillin-tazobactam vs meropenem on 30-day mortality for patients with E coli or Klebsiella pneumoniae bloodstream infection and ceftriaxone resistance: the MERINO randomized clinical trial. JAMA 2018;320:984–94; Chow JW et al. Enterobacter bacteremia: clinical features and emergence of antibiotic resistance during therapy. Ann Intern Med 1991;115:585–90; Bush K, Jacoby GA. Updated functional classification of β-lactamases. Antimicrob Agents Chemother 2010;54:969–76; UKHSA framework of actions to contain carbapenemase-producing Enterobacterales. Expected resistance in the <a href="{{ '/intrinsic-resistance/' | relative_url }}">intrinsic resistance table</a>; drug details on the <a href="{{ '/antibiotics/' | relative_url }}">antibiotics page</a>; where β-lactams act on the <a href="{{ '/mechanisms/' | relative_url }}">mechanisms diagram</a>.</p>
+  <p class="ie-source">Sources: Paul M et al. ESCMID guidelines for the treatment of infections caused by multidrug-resistant Gram-negative bacilli. Clin Microbiol Infect 2022;28:521. Infectious Diseases Society of America 2026 guidance on the treatment of antimicrobial-resistant Gram-negative infections (published 30 July 2026), updating Tamma PD et al. Clin Infect Dis 2024; UK SmPCs (emc); UKHSA framework of actions to contain carbapenemase-producing Enterobacterales; EUCAST guidelines for detection of resistance mechanisms and specific resistances of clinical and/or epidemiological importance, version 2.0 (2017); Harris PNA et al. Effect of piperacillin-tazobactam vs meropenem on 30-day mortality for patients with E coli or Klebsiella pneumoniae bloodstream infection and ceftriaxone resistance: the MERINO randomized clinical trial. JAMA 2018;320:984–94; Chow JW et al. Enterobacter bacteremia: clinical features and emergence of antibiotic resistance during therapy. Ann Intern Med 1991;115:585–90; Bush K, Jacoby GA. Updated functional classification of β-lactamases. Antimicrob Agents Chemother 2010;54:969–76; UKHSA framework of actions to contain carbapenemase-producing Enterobacterales. Expected resistance in the <a href="{{ '/intrinsic-resistance/' | relative_url }}">intrinsic resistance table</a>; drug details on the <a href="{{ '/antibiotics/' | relative_url }}">antibiotics page</a>; where β-lactams act on the <a href="{{ '/mechanisms/' | relative_url }}">mechanisms diagram</a>.</p>
 </div>
