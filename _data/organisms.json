@@ -1421,8 +1421,12 @@
     "Test anyone with an indicator condition (BHIVA), and everyone in high-prevalence areas."
    ],
    "dx": "Fourth-generation antigen/antibody test (window about 45 days); confirm on a second sample. Viral load and CD4 count at diagnosis.",
-   "tx": "Antiretroviral therapy for everyone with HIV, started promptly, via an HIV clinic.",
-   "alt": "PEP after a significant exposure: tenofovir disoproxil/emtricitabine plus raltegravir for 28 days, ideally within 24 hours (and no later than 72 hours).",
+   "tx": "Antiretroviral therapy for everyone with HIV, started promptly by an HIV clinic. BHIVA 2025 preferred first line: Biktarvy, dolutegravir plus emtricitabine/tenofovir, or Dovato (dolutegravir/lamivudine).",
+   "alt": "PEP after a significant exposure: Truvada plus raltegravir for 28 days, ideally within 24 hours (and no later than 72 hours). PrEP: oral Truvada, or long-acting cabotegravir for people who cannot take oral PrEP (NICE TA1106).",
+   "pearls": [
+    "Always check interactions on the Liverpool HIV checker before prescribing anything to someone on antiretrovirals, especially with ritonavir or cobicistat boosters.",
+    "Never stop emtricitabine, lamivudine or tenofovir in hepatitis B co-infection without specialist advice: risk of a severe HBV flare."
+   ],
    "links": [
     [
      "Needlestick and BBV exposure",
@@ -1433,6 +1437,22 @@
      "/hiv-oi/"
     ],
     [
+     "Biktarvy",
+     "/antibiotics/#drug-biktarvy"
+    ],
+    [
+     "Dovato",
+     "/antibiotics/#drug-dovato"
+    ],
+    [
+     "Truvada",
+     "/antibiotics/#drug-truvada"
+    ],
+    [
+     "Cabotegravir",
+     "/antibiotics/#drug-cabotegravir"
+    ],
+    [
      "Tenofovir disoproxil",
      "/antibiotics/#drug-tenofovir-disoproxil"
     ],
@@ -1441,7 +1461,6 @@
      "/antibiotics/#drug-raltegravir"
     ]
    ],
-   "pearls": [],
    "id": "hiv",
    "ir": "",
    "cov": "",
@@ -1519,6 +1538,42 @@
    ],
    "pearls": [],
    "id": "hepatitis-c-virus-hcv",
+   "ir": "",
+   "cov": "",
+   "bp": ""
+  },
+  {
+   "n": "HTLV-1",
+   "g": "Blood-borne viruses",
+   "syn": "htlv htlv-1 htlv1 human t-lymphotropic virus t-cell lymphotropic atl ham tsp tropical spastic paraparesis",
+   "facts": [
+    "Human T-lymphotropic virus type 1: common in the Caribbean, Japan, West and Central Africa, South America, Iran and Romania, and among Indigenous people in central Australia.",
+    "Spread by breastfeeding (the main route), sex, blood and organ transplant.",
+    "Most carriers stay well. About 5% develop adult T-cell leukaemia/lymphoma (ATL) or HTLV-1-associated myelopathy (HAM, tropical spastic paraparesis); also uveitis, infective dermatitis and bronchiectasis.",
+    "Predisposes to Strongyloides hyperinfection and crusted scabies."
+   ],
+   "dx": "HTLV-1/2 antibody screen, confirmed and typed by line immunoassay or western blot; proviral load at the National Centre for Human Retrovirology (St Mary’s Hospital, London).",
+   "tx": "No antiviral treatment for carriers. Refer to the National Centre for Human Retrovirology or its satellite clinics (Birmingham, Manchester) for monitoring and counselling.",
+   "alt": "ATL: haematology. HAM: neurology (steroids). Advise against breastfeeding and use condoms with HTLV-negative partners. Screen for Strongyloides.",
+   "pearls": [
+    "Antenatal screening is not routine in the UK; the UK National Screening Committee consulted on targeted antenatal screening in 2026.",
+    "Test for HTLV in unexplained spastic paraparesis, T-cell lymphoma, Strongyloides hyperinfection or crusted scabies."
+   ],
+   "links": [
+    [
+     "Immunosuppression screen",
+     "/immunosuppression-screen/"
+    ],
+    [
+     "Strongyloides",
+     "/organisms/#bug-strongyloides-stercoralis"
+    ],
+    [
+     "Infections in pregnancy",
+     "/pregnancy/"
+    ]
+   ],
+   "id": "htlv-1",
    "ir": "",
    "cov": "",
    "bp": ""

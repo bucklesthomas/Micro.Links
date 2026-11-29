@@ -162,8 +162,14 @@
   "Ectoparasiticides": "Topical treatments for scabies and lice.",
   "Anti-herpes antivirals": "Nucleoside analogues and others for HSV, VZV and CMV. Aciclovir, valaciclovir and ganciclovir need renal dose adjustment.",
   "Influenza and COVID-19 antivirals": "Neuraminidase inhibitors for influenza; protease and polymerase inhibitors for SARS-CoV-2.",
-  "Hepatitis and HIV antivirals": "Started by hepatology or HIV services, except HIV post-exposure prophylaxis. Check interactions on the Liverpool HIV and HEP checkers.",
-  "Other antivirals": "Specialist antivirals for orthopoxviruses and resistant infections."
+  "Hepatitis B and C antivirals": "Started by hepatology or the hepatitis C Operational Delivery Network. Check interactions on the Liverpool HEP checker.",
+  "Other antivirals": "Specialist antivirals for orthopoxviruses and resistant infections.",
+  "HIV NRTIs": "Nucleoside and nucleotide reverse transcriptase inhibitors: the backbone of most regimens. Emtricitabine, lamivudine and tenofovir also treat hepatitis B, so stopping them can cause an HBV flare.",
+  "HIV NNRTIs": "Non-nucleoside reverse transcriptase inhibitors. Low barrier to resistance; many interactions through CYP3A4.",
+  "HIV integrase inhibitors": "Integrase strand transfer inhibitors: the anchor of BHIVA preferred first-line regimens (dolutegravir, bictegravir). Separate from antacids and mineral supplements.",
+  "HIV protease inhibitors and boosters": "Boosted protease inhibitors have a high barrier to resistance. Ritonavir and cobicistat inhibit CYP3A4 and cause many serious interactions: always check the Liverpool HIV checker.",
+  "HIV entry, attachment and capsid inhibitors": "Specialist drugs for multidrug-resistant HIV.",
+  "HIV combination tablets and injections": "Single-tablet regimens and long-acting injections used in the UK. BHIVA 2025 preferred first-line: bictegravir/emtricitabine/tenofovir alafenamide, dolutegravir plus emtricitabine/tenofovir, or dolutegravir/lamivudine."
  },
  "drugs": [
   {
@@ -3220,60 +3226,83 @@
    "id": "aciclovir"
   },
   {
-   "name": "Valaciclovir",
+   "name": "Cidofovir",
    "cls": "Anti-herpes antivirals",
-   "routes": "Oral",
-   "brands": "valacyclovir, valtrex",
+   "routes": "IV",
+   "brands": "vistide",
    "dose": [
     [
-     "Shingles",
-     "1 g 3 times daily for 7 days"
-    ],
-    [
-     "First genital herpes",
-     "500 mg twice daily for 5 days"
-    ],
-    [
-     "VZV post-exposure",
-     "1 g 3 times daily from day 7 to 14 after exposure"
-    ],
-    [
-     "Suppression of genital herpes",
-     "500 mg once daily"
+     "Resistant CMV, adenovirus (specialist)",
+     "5 mg/kg once weekly for 2 weeks, then every 2 weeks, with probenecid and IV fluids"
     ]
    ],
-   "renal": "Shingles dose: creatinine clearance 30–49 mL/min, 1 g twice daily; 10–29, 1 g once daily; under 10, 500 mg once daily.",
-   "moa": "Prodrug of aciclovir with much better oral absorption.",
+   "renal": "Contraindicated if creatinine clearance is 55 mL/min or less or proteinuria is 2+ or more.",
+   "moa": "Nucleotide analogue that needs no viral kinase; inhibits viral DNA polymerase.",
    "pk": {
-    "t12": "≈ 3 hours (as aciclovir)",
-    "f": "≈ 55% (as aciclovir)",
+    "t12": "Long intracellular half-life (weekly dosing)",
+    "f": "IV only",
+    "elim": "Renal"
+   },
+   "lic": "Licensed for CMV retinitis; other uses off licence.",
+   "cautions": [
+    "Severe nephrotoxicity: probenecid and hydration with every dose",
+    "Neutropenia; uveitis"
+   ],
+   "acts": [
+    [
+     "CMV",
+     "cytomegalovirus-cmv"
+    ],
+    [
+     "Adenovirus",
+     "adenovirus"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "cidofovir"
+  },
+  {
+   "name": "Foscarnet",
+   "cls": "Anti-herpes antivirals",
+   "routes": "IV",
+   "brands": "foscavir",
+   "dose": [
+    [
+     "CMV (ganciclovir-resistant) or aciclovir-resistant HSV",
+     "Induction 90 mg/kg every 12 hours (or 60 mg/kg every 8 hours) for 2–3 weeks, with IV fluids (specialist)"
+    ]
+   ],
+   "renal": "Reduce by creatinine clearance per kg, using the SmPC table; avoid if possible in severe impairment.",
+   "moa": "Pyrophosphate analogue that blocks viral DNA polymerase directly; no activation by viral kinases needed.",
+   "pk": {
+    "t12": "≈ 3–4 hours",
+    "f": "IV only",
     "elim": "Renal"
    },
    "lic": "Licensed.",
    "cautions": [
-    "Neurotoxicity in renal impairment and the elderly",
-    "High doses in the immunocompromised: thrombotic microangiopathy reported"
+    "Nephrotoxic: pre-hydrate and monitor creatinine daily",
+    "Low calcium, magnesium, potassium and phosphate: seizures and arrhythmias",
+    "Genital ulceration"
    ],
    "acts": [
     [
-     "HSV",
-     "herpes-simplex-virus-hsv-1-and-hsv-2"
+     "CMV",
+     "cytomegalovirus-cmv"
     ],
     [
-     "VZV",
-     "varicella-zoster-virus-vzv"
+     "HSV",
+     "herpes-simplex-virus-hsv-1-and-hsv-2"
     ]
    ],
-   "guides": [
-    [
-     "Contact prophylaxis",
-     "/contact-prophylaxis/"
-    ]
-   ],
+   "guides": [],
    "kind": "vir",
    "para": true,
    "aware": "Not listed",
-   "id": "valaciclovir"
+   "id": "foscarnet"
   },
   {
    "name": "Ganciclovir",
@@ -3323,129 +3352,6 @@
    "para": true,
    "aware": "Not listed",
    "id": "ganciclovir"
-  },
-  {
-   "name": "Valganciclovir",
-   "cls": "Anti-herpes antivirals",
-   "routes": "Oral",
-   "brands": "valcyte",
-   "dose": [
-    [
-     "CMV induction",
-     "900 mg twice daily with food for 21 days"
-    ],
-    [
-     "Maintenance or prophylaxis",
-     "900 mg once daily with food"
-    ]
-   ],
-   "renal": "Induction: creatinine clearance 40–59 mL/min, 450 mg twice daily; 25–39, 450 mg once daily; 10–24, 450 mg every 2 days; under 10, use ganciclovir.",
-   "moa": "Prodrug of ganciclovir with good oral absorption.",
-   "pk": {
-    "t12": "≈ 4 hours (as ganciclovir)",
-    "f": "≈ 60% with food",
-    "elim": "Renal"
-   },
-   "lic": "Licensed.",
-   "cautions": [
-    "Bone marrow suppression as for ganciclovir",
-    "Cytotoxic handling; do not crush tablets"
-   ],
-   "acts": [
-    [
-     "CMV",
-     "cytomegalovirus-cmv"
-    ]
-   ],
-   "guides": [
-    [
-     "HIV opportunistic infections",
-     "/hiv-oi/"
-    ]
-   ],
-   "kind": "vir",
-   "para": true,
-   "aware": "Not listed",
-   "id": "valganciclovir"
-  },
-  {
-   "name": "Foscarnet",
-   "cls": "Anti-herpes antivirals",
-   "routes": "IV",
-   "brands": "foscavir",
-   "dose": [
-    [
-     "CMV (ganciclovir-resistant) or aciclovir-resistant HSV",
-     "Induction 90 mg/kg every 12 hours (or 60 mg/kg every 8 hours) for 2–3 weeks, with IV fluids (specialist)"
-    ]
-   ],
-   "renal": "Reduce by creatinine clearance per kg, using the SmPC table; avoid if possible in severe impairment.",
-   "moa": "Pyrophosphate analogue that blocks viral DNA polymerase directly; no activation by viral kinases needed.",
-   "pk": {
-    "t12": "≈ 3–4 hours",
-    "f": "IV only",
-    "elim": "Renal"
-   },
-   "lic": "Licensed.",
-   "cautions": [
-    "Nephrotoxic: pre-hydrate and monitor creatinine daily",
-    "Low calcium, magnesium, potassium and phosphate: seizures and arrhythmias",
-    "Genital ulceration"
-   ],
-   "acts": [
-    [
-     "CMV",
-     "cytomegalovirus-cmv"
-    ],
-    [
-     "HSV",
-     "herpes-simplex-virus-hsv-1-and-hsv-2"
-    ]
-   ],
-   "guides": [],
-   "kind": "vir",
-   "para": true,
-   "aware": "Not listed",
-   "id": "foscarnet"
-  },
-  {
-   "name": "Cidofovir",
-   "cls": "Anti-herpes antivirals",
-   "routes": "IV",
-   "brands": "vistide",
-   "dose": [
-    [
-     "Resistant CMV, adenovirus (specialist)",
-     "5 mg/kg once weekly for 2 weeks, then every 2 weeks, with probenecid and IV fluids"
-    ]
-   ],
-   "renal": "Contraindicated if creatinine clearance is 55 mL/min or less or proteinuria is 2+ or more.",
-   "moa": "Nucleotide analogue that needs no viral kinase; inhibits viral DNA polymerase.",
-   "pk": {
-    "t12": "Long intracellular half-life (weekly dosing)",
-    "f": "IV only",
-    "elim": "Renal"
-   },
-   "lic": "Licensed for CMV retinitis; other uses off licence.",
-   "cautions": [
-    "Severe nephrotoxicity: probenecid and hydration with every dose",
-    "Neutropenia; uveitis"
-   ],
-   "acts": [
-    [
-     "CMV",
-     "cytomegalovirus-cmv"
-    ],
-    [
-     "Adenovirus",
-     "adenovirus"
-    ]
-   ],
-   "guides": [],
-   "kind": "vir",
-   "para": true,
-   "aware": "Not listed",
-   "id": "cidofovir"
   },
   {
    "name": "Letermovir",
@@ -3519,6 +3425,141 @@
    "id": "maribavir"
   },
   {
+   "name": "Valaciclovir",
+   "cls": "Anti-herpes antivirals",
+   "routes": "Oral",
+   "brands": "valacyclovir, valtrex",
+   "dose": [
+    [
+     "Shingles",
+     "1 g 3 times daily for 7 days"
+    ],
+    [
+     "First genital herpes",
+     "500 mg twice daily for 5 days"
+    ],
+    [
+     "VZV post-exposure",
+     "1 g 3 times daily from day 7 to 14 after exposure"
+    ],
+    [
+     "Suppression of genital herpes",
+     "500 mg once daily"
+    ]
+   ],
+   "renal": "Shingles dose: creatinine clearance 30–49 mL/min, 1 g twice daily; 10–29, 1 g once daily; under 10, 500 mg once daily.",
+   "moa": "Prodrug of aciclovir with much better oral absorption.",
+   "pk": {
+    "t12": "≈ 3 hours (as aciclovir)",
+    "f": "≈ 55% (as aciclovir)",
+    "elim": "Renal"
+   },
+   "lic": "Licensed.",
+   "cautions": [
+    "Neurotoxicity in renal impairment and the elderly",
+    "High doses in the immunocompromised: thrombotic microangiopathy reported"
+   ],
+   "acts": [
+    [
+     "HSV",
+     "herpes-simplex-virus-hsv-1-and-hsv-2"
+    ],
+    [
+     "VZV",
+     "varicella-zoster-virus-vzv"
+    ]
+   ],
+   "guides": [
+    [
+     "Contact prophylaxis",
+     "/contact-prophylaxis/"
+    ]
+   ],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "valaciclovir"
+  },
+  {
+   "name": "Valganciclovir",
+   "cls": "Anti-herpes antivirals",
+   "routes": "Oral",
+   "brands": "valcyte",
+   "dose": [
+    [
+     "CMV induction",
+     "900 mg twice daily with food for 21 days"
+    ],
+    [
+     "Maintenance or prophylaxis",
+     "900 mg once daily with food"
+    ]
+   ],
+   "renal": "Induction: creatinine clearance 40–59 mL/min, 450 mg twice daily; 25–39, 450 mg once daily; 10–24, 450 mg every 2 days; under 10, use ganciclovir.",
+   "moa": "Prodrug of ganciclovir with good oral absorption.",
+   "pk": {
+    "t12": "≈ 4 hours (as ganciclovir)",
+    "f": "≈ 60% with food",
+    "elim": "Renal"
+   },
+   "lic": "Licensed.",
+   "cautions": [
+    "Bone marrow suppression as for ganciclovir",
+    "Cytotoxic handling; do not crush tablets"
+   ],
+   "acts": [
+    [
+     "CMV",
+     "cytomegalovirus-cmv"
+    ]
+   ],
+   "guides": [
+    [
+     "HIV opportunistic infections",
+     "/hiv-oi/"
+    ]
+   ],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "valganciclovir"
+  },
+  {
+   "name": "Nirmatrelvir–ritonavir",
+   "cls": "Influenza and COVID-19 antivirals",
+   "routes": "Oral",
+   "brands": "paxlovid",
+   "dose": [
+    [
+     "COVID-19, high risk, within 5 days of symptoms",
+     "300 mg/100 mg twice daily for 5 days"
+    ]
+   ],
+   "renal": "eGFR 30–60: 150 mg/100 mg twice daily. Under 30: follow the current SmPC and specialist advice.",
+   "moa": "Nirmatrelvir blocks the SARS-CoV-2 main protease; ritonavir boosts its levels by inhibiting CYP3A4.",
+   "pk": {
+    "t12": "≈ 6 hours",
+    "f": "Good",
+    "elim": "Renal (nirmatrelvir), hepatic (ritonavir)"
+   },
+   "lic": "Licensed (NICE TA878).",
+   "cautions": [
+    "Many serious interactions (statins, tacrolimus, DOACs, amiodarone): always use the Liverpool COVID-19 checker",
+    "Avoid in severe hepatic impairment"
+   ],
+   "acts": [
+    [
+     "SARS-CoV-2",
+     "sars-cov-2-covid-19"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "nirmatrelvir-ritonavir"
+  },
+  {
    "name": "Oseltamivir",
    "cls": "Influenza and COVID-19 antivirals",
    "routes": "Oral",
@@ -3556,6 +3597,41 @@
    "para": true,
    "aware": "Not listed",
    "id": "oseltamivir"
+  },
+  {
+   "name": "Remdesivir",
+   "cls": "Influenza and COVID-19 antivirals",
+   "routes": "IV",
+   "brands": "veklury",
+   "dose": [
+    [
+     "COVID-19",
+     "200 mg on day 1, then 100 mg once daily: 3 days for high-risk outpatients, up to 5 days in hospital"
+    ]
+   ],
+   "renal": "No adjustment in the current SmPC.",
+   "moa": "Nucleotide analogue that stalls the SARS-CoV-2 RNA polymerase.",
+   "pk": {
+    "t12": "≈ 1 hour (active metabolite longer)",
+    "f": "IV only",
+    "elim": "Renal (metabolites)"
+   },
+   "lic": "Licensed.",
+   "cautions": [
+    "Raised transaminases: check LFTs",
+    "Bradycardia"
+   ],
+   "acts": [
+    [
+     "SARS-CoV-2",
+     "sars-cov-2-covid-19"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "remdesivir"
   },
   {
    "name": "Zanamivir",
@@ -3596,78 +3672,8 @@
    "id": "zanamivir"
   },
   {
-   "name": "Nirmatrelvir–ritonavir",
-   "cls": "Influenza and COVID-19 antivirals",
-   "routes": "Oral",
-   "brands": "paxlovid",
-   "dose": [
-    [
-     "COVID-19, high risk, within 5 days of symptoms",
-     "300 mg/100 mg twice daily for 5 days"
-    ]
-   ],
-   "renal": "eGFR 30–60: 150 mg/100 mg twice daily. Under 30: follow the current SmPC and specialist advice.",
-   "moa": "Nirmatrelvir blocks the SARS-CoV-2 main protease; ritonavir boosts its levels by inhibiting CYP3A4.",
-   "pk": {
-    "t12": "≈ 6 hours",
-    "f": "Good",
-    "elim": "Renal (nirmatrelvir), hepatic (ritonavir)"
-   },
-   "lic": "Licensed (NICE TA878).",
-   "cautions": [
-    "Many serious interactions (statins, tacrolimus, DOACs, amiodarone): always use the Liverpool COVID-19 checker",
-    "Avoid in severe hepatic impairment"
-   ],
-   "acts": [
-    [
-     "SARS-CoV-2",
-     "sars-cov-2-covid-19"
-    ]
-   ],
-   "guides": [],
-   "kind": "vir",
-   "para": true,
-   "aware": "Not listed",
-   "id": "nirmatrelvir-ritonavir"
-  },
-  {
-   "name": "Remdesivir",
-   "cls": "Influenza and COVID-19 antivirals",
-   "routes": "IV",
-   "brands": "veklury",
-   "dose": [
-    [
-     "COVID-19",
-     "200 mg on day 1, then 100 mg once daily: 3 days for high-risk outpatients, up to 5 days in hospital"
-    ]
-   ],
-   "renal": "No adjustment in the current SmPC.",
-   "moa": "Nucleotide analogue that stalls the SARS-CoV-2 RNA polymerase.",
-   "pk": {
-    "t12": "≈ 1 hour (active metabolite longer)",
-    "f": "IV only",
-    "elim": "Renal (metabolites)"
-   },
-   "lic": "Licensed.",
-   "cautions": [
-    "Raised transaminases: check LFTs",
-    "Bradycardia"
-   ],
-   "acts": [
-    [
-     "SARS-CoV-2",
-     "sars-cov-2-covid-19"
-    ]
-   ],
-   "guides": [],
-   "kind": "vir",
-   "para": true,
-   "aware": "Not listed",
-   "id": "remdesivir"
-  },
-  {
    "name": "Entecavir",
-   "cls": "Hepatitis and HIV antivirals",
+   "cls": "Hepatitis B and C antivirals",
    "routes": "Oral",
    "brands": "baraclude",
    "dose": [
@@ -3706,47 +3712,36 @@
    "id": "entecavir"
   },
   {
-   "name": "Tenofovir disoproxil",
-   "cls": "Hepatitis and HIV antivirals",
+   "name": "Glecaprevir–pibrentasvir",
+   "cls": "Hepatitis B and C antivirals",
    "routes": "Oral",
-   "brands": "viread, tdf, truvada",
+   "brands": "maviret",
    "dose": [
     [
-     "Chronic hepatitis B",
-     "245 mg once daily with food"
-    ],
-    [
-     "HIV PEP",
-     "With emtricitabine (Truvada) 245 mg/200 mg once daily, plus raltegravir 1200 mg once daily, for 28 days"
+     "Chronic hepatitis C (all genotypes), treatment-naive",
+     "3 tablets (300 mg/120 mg) once daily with food for 8 weeks"
     ]
    ],
-   "renal": "Hepatitis B: creatinine clearance 30–49 mL/min, every 48 hours; avoid below 30 if possible (or tenofovir alafenamide). Monitor renal function and phosphate.",
-   "moa": "Nucleotide analogue that inhibits HBV polymerase and HIV reverse transcriptase.",
+   "renal": "No adjustment.",
+   "moa": "Glecaprevir inhibits NS3/4A protease; pibrentasvir inhibits NS5A.",
    "pk": {
-    "t12": "≈ 17 hours",
-    "f": "≈ 25% (better with food)",
-    "elim": "Renal"
+    "t12": "≈ 6 hours (glecaprevir), 13 hours (pibrentasvir)",
+    "f": "Take with food",
+    "elim": "Biliary"
    },
-   "lic": "Licensed.",
+   "lic": "Licensed; prescribed through Operational Delivery Networks.",
    "cautions": [
-    "Renal tubular toxicity (Fanconi) and bone loss: tenofovir alafenamide is an alternative",
-    "Hepatitis B flare on stopping in HBV carriers"
+    "Avoid in decompensated cirrhosis",
+    "Interactions: statins, ethinylestradiol, dabigatran",
+    "Hepatitis B reactivation: check HBV status first"
    ],
    "acts": [
     [
-     "Hepatitis B",
-     "hepatitis-b-virus-hbv"
-    ],
-    [
-     "HIV",
-     "hiv"
+     "Hepatitis C",
+     "hepatitis-c-virus-hcv"
     ]
    ],
    "guides": [
-    [
-     "Needlestick and BBV exposure",
-     "/needlestick/"
-    ],
     [
      "Viral serology interpreter",
      "/viral-serology/"
@@ -3755,51 +3750,11 @@
    "kind": "vir",
    "para": true,
    "aware": "Not listed",
-   "id": "tenofovir-disoproxil"
-  },
-  {
-   "name": "Raltegravir",
-   "cls": "Hepatitis and HIV antivirals",
-   "routes": "Oral",
-   "brands": "isentress",
-   "dose": [
-    [
-     "HIV PEP (with Truvada)",
-     "1200 mg once daily for 28 days; in pregnancy 400 mg twice daily"
-    ]
-   ],
-   "renal": "No adjustment.",
-   "moa": "Integrase inhibitor: stops HIV DNA integrating into the host genome.",
-   "pk": {
-    "t12": "≈ 9 hours",
-    "f": "Moderate",
-    "elim": "Hepatic (glucuronidation)"
-   },
-   "lic": "Licensed.",
-   "cautions": [
-    "Separate from antacids and supplements containing aluminium, magnesium, calcium or iron",
-    "Myopathy and rash (rare)"
-   ],
-   "acts": [
-    [
-     "HIV",
-     "hiv"
-    ]
-   ],
-   "guides": [
-    [
-     "Needlestick and BBV exposure",
-     "/needlestick/"
-    ]
-   ],
-   "kind": "vir",
-   "para": true,
-   "aware": "Not listed",
-   "id": "raltegravir"
+   "id": "glecaprevir-pibrentasvir"
   },
   {
    "name": "Sofosbuvir–velpatasvir",
-   "cls": "Hepatitis and HIV antivirals",
+   "cls": "Hepatitis B and C antivirals",
    "routes": "Oral",
    "brands": "epclusa",
    "dose": [
@@ -3839,36 +3794,214 @@
    "id": "sofosbuvir-velpatasvir"
   },
   {
-   "name": "Glecaprevir–pibrentasvir",
-   "cls": "Hepatitis and HIV antivirals",
+   "name": "Abacavir",
+   "cls": "HIV NRTIs",
    "routes": "Oral",
-   "brands": "maviret",
+   "brands": "ziagen, kivexa, triumeq",
    "dose": [
     [
-     "Chronic hepatitis C (all genotypes), treatment-naive",
-     "3 tablets (300 mg/120 mg) once daily with food for 8 weeks"
+     "HIV",
+     "600 mg once daily (or 300 mg twice daily)"
     ]
    ],
    "renal": "No adjustment.",
-   "moa": "Glecaprevir inhibits NS3/4A protease; pibrentasvir inhibits NS5A.",
+   "moa": "Guanosine analogue that terminates HIV DNA chains.",
    "pk": {
-    "t12": "≈ 6 hours (glecaprevir), 13 hours (pibrentasvir)",
-    "f": "Take with food",
-    "elim": "Biliary"
+    "t12": "≈ 1.5 hours (intracellular ≈ 20 hours)",
+    "f": "Good",
+    "elim": "Hepatic (not CYP)"
    },
-   "lic": "Licensed; prescribed through Operational Delivery Networks.",
+   "lic": "Licensed; started and supplied by HIV services.",
    "cautions": [
-    "Avoid in decompensated cirrhosis",
-    "Interactions: statins, ethinylestradiol, dabigatran",
-    "Hepatitis B reactivation: check HBV status first"
+    "Test HLA-B*57:01 first: positive means hypersensitivity risk, never use",
+    "Never rechallenge after suspected hypersensitivity (can be fatal)",
+    "Possible cardiovascular risk: BHIVA 2025 removed it from first-line and advises switching away where appropriate"
    ],
    "acts": [
     [
-     "Hepatitis C",
-     "hepatitis-c-virus-hcv"
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "abacavir"
+  },
+  {
+   "name": "Emtricitabine",
+   "cls": "HIV NRTIs",
+   "routes": "Oral",
+   "brands": "emtriva, truvada, descovy",
+   "dose": [
+    [
+     "HIV (usually in a combination tablet)",
+     "200 mg once daily"
+    ]
+   ],
+   "renal": "Creatinine clearance 30–49 mL/min, 200 mg every 48 hours; 15–29, every 72 hours; under 15, every 96 hours (capsules).",
+   "moa": "Cytidine analogue that terminates HIV DNA chains; also active against hepatitis B.",
+   "pk": {
+    "t12": "≈ 10 hours (intracellular ≈ 39 hours)",
+    "f": "≈ 90%",
+    "elim": "Renal"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Hepatitis B flare on stopping in HBV co-infection",
+    "Skin hyperpigmentation (palms and soles)"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ],
+    [
+     "Hepatitis B",
+     "hepatitis-b-virus-hbv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "emtricitabine"
+  },
+  {
+   "name": "Lamivudine",
+   "cls": "HIV NRTIs",
+   "routes": "Oral",
+   "brands": "epivir, dovato, kivexa, triumeq, delstrigo",
+   "dose": [
+    [
+     "HIV",
+     "300 mg once daily (or 150 mg twice daily)"
+    ],
+    [
+     "Hepatitis B (not first choice)",
+     "100 mg once daily"
+    ]
+   ],
+   "renal": "Reduce the dose below creatinine clearance 50 mL/min (SmPC table; oral solution for small doses).",
+   "moa": "Cytidine analogue that terminates HIV DNA chains; also active against hepatitis B.",
+   "pk": {
+    "t12": "≈ 5–7 hours (intracellular ≈ 15–22 hours)",
+    "f": "≈ 80%",
+    "elim": "Renal"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Hepatitis B flare on stopping; HBV resistance develops if used alone for HBV",
+    "Very well tolerated"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ],
+    [
+     "Hepatitis B",
+     "hepatitis-b-virus-hbv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "lamivudine"
+  },
+  {
+   "name": "Tenofovir alafenamide",
+   "cls": "HIV NRTIs",
+   "routes": "Oral",
+   "brands": "taf, vemlidy, descovy, biktarvy, odefsey, genvoya, symtuza",
+   "dose": [
+    [
+     "HIV (in combination tablets)",
+     "10 mg with a booster, 25 mg without"
+    ],
+    [
+     "Chronic hepatitis B (Vemlidy)",
+     "25 mg once daily with food"
+    ]
+   ],
+   "renal": "No adjustment if creatinine clearance is 15 mL/min or more (and in haemodialysis for some products: check the SmPC).",
+   "moa": "Prodrug of tenofovir that concentrates in cells, so plasma levels are low.",
+   "pk": {
+    "t12": "Intracellular tenofovir diphosphate ≈ 150 hours",
+    "f": "Take with food",
+    "elim": "Intracellular, then renal"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Less renal and bone toxicity than tenofovir disoproxil",
+    "Slightly more weight gain and lipid rise",
+    "Avoid with rifampicin (not recommended)"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ],
+    [
+     "Hepatitis B",
+     "hepatitis-b-virus-hbv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "tenofovir-alafenamide"
+  },
+  {
+   "name": "Tenofovir disoproxil",
+   "cls": "HIV NRTIs",
+   "routes": "Oral",
+   "brands": "viread, tdf, truvada",
+   "dose": [
+    [
+     "HIV treatment (usually in a combination tablet)",
+     "245 mg once daily with food"
+    ],
+    [
+     "Chronic hepatitis B",
+     "245 mg once daily with food"
+    ],
+    [
+     "HIV PEP",
+     "With emtricitabine (Truvada) 245 mg/200 mg once daily, plus raltegravir 1200 mg once daily, for 28 days"
+    ]
+   ],
+   "renal": "Hepatitis B: creatinine clearance 30–49 mL/min, every 48 hours; avoid below 30 if possible (or tenofovir alafenamide). Monitor renal function and phosphate.",
+   "moa": "Nucleotide analogue that inhibits HBV polymerase and HIV reverse transcriptase.",
+   "pk": {
+    "t12": "≈ 17 hours",
+    "f": "≈ 25% (better with food)",
+    "elim": "Renal"
+   },
+   "lic": "Licensed.",
+   "cautions": [
+    "Renal tubular toxicity (Fanconi) and bone loss: tenofovir alafenamide is an alternative",
+    "BHIVA 2025: avoid in severe osteopenia or established kidney disease",
+    "Hepatitis B flare on stopping in HBV carriers"
+   ],
+   "acts": [
+    [
+     "Hepatitis B",
+     "hepatitis-b-virus-hbv"
+    ],
+    [
+     "HIV",
+     "hiv"
     ]
    ],
    "guides": [
+    [
+     "Needlestick and BBV exposure",
+     "/needlestick/"
+    ],
     [
      "Viral serology interpreter",
      "/viral-serology/"
@@ -3877,7 +4010,1337 @@
    "kind": "vir",
    "para": true,
    "aware": "Not listed",
-   "id": "glecaprevir-pibrentasvir"
+   "id": "tenofovir-disoproxil"
+  },
+  {
+   "name": "Zidovudine",
+   "cls": "HIV NRTIs",
+   "routes": "Oral, IV",
+   "brands": "azt, retrovir, combivir",
+   "dose": [
+    [
+     "IV in labour (if viral load not suppressed)",
+     "2 mg/kg over 1 hour, then 1 mg/kg/hour until the cord is clamped"
+    ],
+    [
+     "Infant post-exposure prophylaxis",
+     "Per BHIVA pregnancy guidelines"
+    ],
+    [
+     "Oral (rarely used)",
+     "250–300 mg twice daily"
+    ]
+   ],
+   "renal": "Reduce in severe renal impairment.",
+   "moa": "Thymidine analogue (AZT), the first antiretroviral.",
+   "pk": {
+    "t12": "≈ 1 hour",
+    "f": "≈ 65%",
+    "elim": "Hepatic glucuronidation, renal"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Anaemia and neutropenia",
+    "Mitochondrial toxicity: lipoatrophy, lactic acidosis",
+    "Now used mainly in pregnancy and for infants"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "zidovudine"
+  },
+  {
+   "name": "Doravirine",
+   "cls": "HIV NNRTIs",
+   "routes": "Oral",
+   "brands": "pifeltro, delstrigo",
+   "dose": [
+    [
+     "HIV",
+     "100 mg once daily (100 mg twice daily with rifabutin)"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Binds reverse transcriptase near the active site and locks it.",
+   "pk": {
+    "t12": "≈ 15 hours",
+    "f": "Good, with or without food",
+    "elim": "Hepatic (CYP3A4)"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Contraindicated with strong inducers (rifampicin, carbamazepine, St John’s wort)",
+    "Few CNS side effects; lipid-neutral"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "doravirine"
+  },
+  {
+   "name": "Efavirenz",
+   "cls": "HIV NNRTIs",
+   "routes": "Oral",
+   "brands": "sustiva, atripla",
+   "dose": [
+    [
+     "HIV",
+     "600 mg once daily at bedtime on an empty stomach (400 mg is also effective)"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "NNRTI: binds reverse transcriptase near the active site.",
+   "pk": {
+    "t12": "≈ 40–55 hours",
+    "f": "Fat increases absorption and side effects: take on an empty stomach",
+    "elim": "Hepatic (CYP2B6)"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Vivid dreams, dizziness, low mood and suicidal thoughts",
+    "Enzyme inducer: lowers hormonal contraception (including implants), many other drugs",
+    "Usable with rifampicin",
+    "Raised cholesterol, rash, QT"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "efavirenz"
+  },
+  {
+   "name": "Etravirine",
+   "cls": "HIV NNRTIs",
+   "routes": "Oral",
+   "brands": "intelence",
+   "dose": [
+    [
+     "HIV (resistant virus)",
+     "200 mg twice daily after food"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Second-generation NNRTI active against some efavirenz-resistant virus.",
+   "pk": {
+    "t12": "≈ 30–40 hours",
+    "f": "Take after food",
+    "elim": "Hepatic"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Severe rash (including SJS) in the first weeks",
+    "Many interactions"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "etravirine"
+  },
+  {
+   "name": "Nevirapine",
+   "cls": "HIV NNRTIs",
+   "routes": "Oral",
+   "brands": "viramune",
+   "dose": [
+    [
+     "HIV (rarely started now)",
+     "200 mg once daily for 14 days, then 200 mg twice daily or 400 mg prolonged-release once daily"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "First-generation NNRTI.",
+   "pk": {
+    "t12": "≈ 25–30 hours",
+    "f": "≈ 90%",
+    "elim": "Hepatic"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Hepatotoxicity and rash, worst in the first 18 weeks and in women with CD4 over 250 (men over 400)",
+    "Restart the lead-in if stopped for more than 7 days"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "nevirapine"
+  },
+  {
+   "name": "Rilpivirine",
+   "cls": "HIV NNRTIs",
+   "routes": "Oral, IM",
+   "brands": "edurant, rekambys, juluca, odefsey, eviplera",
+   "dose": [
+    [
+     "HIV",
+     "25 mg once daily with a meal"
+    ],
+    [
+     "Long-acting (with cabotegravir)",
+     "900 mg IM every 2 months (or 600 mg monthly): see Cabotegravir with rilpivirine"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Second-generation NNRTI.",
+   "pk": {
+    "t12": "≈ 45–50 hours (injection: months)",
+    "f": "Needs a meal and stomach acid",
+    "elim": "Hepatic (CYP3A4)"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Proton pump inhibitors contraindicated; H2 blockers 12 hours before or 4 hours after",
+    "Not for viral load over 100,000 copies/mL at start",
+    "Contraindicated with rifampicin; QT prolongation at high levels"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "rilpivirine"
+  },
+  {
+   "name": "Bictegravir",
+   "cls": "HIV integrase inhibitors",
+   "routes": "Oral",
+   "brands": "biktarvy",
+   "dose": [
+    [
+     "HIV",
+     "Only available in Biktarvy: 1 tablet once daily"
+    ]
+   ],
+   "renal": "No adjustment above creatinine clearance 30 mL/min (Biktarvy).",
+   "moa": "Integrase strand transfer inhibitor with a high barrier to resistance.",
+   "pk": {
+    "t12": "≈ 17 hours",
+    "f": "Good, with or without food",
+    "elim": "Hepatic (CYP3A4, UGT1A1)"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Contraindicated with rifampicin and St John’s wort",
+    "Separate from antacids and mineral supplements (take 2 hours before, or with food for calcium and iron)",
+    "Raises metformin levels"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "bictegravir"
+  },
+  {
+   "name": "Cabotegravir",
+   "cls": "HIV integrase inhibitors",
+   "routes": "Oral, IM",
+   "brands": "vocabria, apretude",
+   "dose": [
+    [
+     "HIV treatment (with rilpivirine)",
+     "600 mg IM at months 1 and 2, then every 2 months (or 400 mg monthly after a 600 mg start), optional oral lead-in 30 mg daily"
+    ],
+    [
+     "PrEP (Apretude)",
+     "600 mg IM at months 1 and 2, then every 2 months (NICE TA1106: for people who cannot have oral PrEP)"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Long-acting integrase inhibitor given into the gluteal muscle.",
+   "pk": {
+    "t12": "≈ 41 hours oral; 6–12 weeks injected (detectable for a year or more)",
+    "f": "IM depot",
+    "elim": "Hepatic (UGT1A1)"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Delayed or missed injections: oral bridging or re-initiation per SmPC",
+    "Long pharmacokinetic tail: resistance risk if stopped without cover",
+    "BHIVA 2025: exclude if hepatitis B risk (no HBV activity) or BMI over 30 with subtype A1",
+    "Contraindicated with rifampicin"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "cabotegravir"
+  },
+  {
+   "name": "Dolutegravir",
+   "cls": "HIV integrase inhibitors",
+   "routes": "Oral",
+   "brands": "tivicay, triumeq, dovato, juluca",
+   "dose": [
+    [
+     "HIV",
+     "50 mg once daily"
+    ],
+    [
+     "With rifampicin, efavirenz or INSTI resistance",
+     "50 mg twice daily"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Integrase strand transfer inhibitor with a high barrier to resistance.",
+   "pk": {
+    "t12": "≈ 14 hours",
+    "f": "Good, with or without food",
+    "elim": "Hepatic (UGT1A1, CYP3A4)"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Take 2 hours before or 6 hours after antacids, iron, calcium and magnesium (or together with food for iron and calcium)",
+    "Raises metformin levels: limit metformin to 1 g daily when starting",
+    "Insomnia, headache, weight gain",
+    "Preferred in pregnancy and conception (the neural tube signal was not confirmed)"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [
+    [
+     "HIV opportunistic infections",
+     "/hiv-oi/"
+    ]
+   ],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "dolutegravir"
+  },
+  {
+   "name": "Raltegravir",
+   "cls": "HIV integrase inhibitors",
+   "routes": "Oral",
+   "brands": "isentress",
+   "dose": [
+    [
+     "HIV treatment",
+     "400 mg twice daily, or 1200 mg (2 × 600 mg) once daily"
+    ],
+    [
+     "HIV PEP (with Truvada)",
+     "1200 mg once daily for 28 days; in pregnancy 400 mg twice daily"
+    ],
+    [
+     "With rifampicin",
+     "400 mg twice daily is not enough: use 800 mg twice daily (specialist)"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Integrase inhibitor: stops HIV DNA integrating into the host genome.",
+   "pk": {
+    "t12": "≈ 9 hours",
+    "f": "Moderate",
+    "elim": "Hepatic (glucuronidation)"
+   },
+   "lic": "Licensed.",
+   "cautions": [
+    "Separate from antacids and supplements containing aluminium, magnesium, calcium or iron",
+    "Myopathy and rash (rare)"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [
+    [
+     "Needlestick and BBV exposure",
+     "/needlestick/"
+    ]
+   ],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "raltegravir"
+  },
+  {
+   "name": "Atazanavir",
+   "cls": "HIV protease inhibitors and boosters",
+   "routes": "Oral",
+   "brands": "reyataz, evotaz",
+   "dose": [
+    [
+     "HIV",
+     "300 mg once daily with ritonavir 100 mg or cobicistat 150 mg, with food"
+    ]
+   ],
+   "renal": "No adjustment (avoid in haemodialysis if treatment-experienced).",
+   "moa": "Protease inhibitor: stops cleavage of viral polyproteins so new virus is immature.",
+   "pk": {
+    "t12": "≈ 7–9 hours (boosted)",
+    "f": "Needs food and stomach acid",
+    "elim": "Hepatic (CYP3A4)"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Unconjugated hyperbilirubinaemia and jaundice (harmless but distressing)",
+    "Proton pump inhibitors not recommended; renal stones and gallstones",
+    "All booster interactions"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "atazanavir"
+  },
+  {
+   "name": "Cobicistat",
+   "cls": "HIV protease inhibitors and boosters",
+   "routes": "Oral",
+   "brands": "tybost",
+   "dose": [
+    [
+     "Booster",
+     "150 mg once daily, only in Genvoya, Symtuza, Rezolsta and Evotaz (or with atazanavir or darunavir)"
+    ]
+   ],
+   "renal": "Raises serum creatinine by about 10–15 µmol/L by blocking tubular secretion, without changing true GFR.",
+   "moa": "Pharmacokinetic booster: inhibits CYP3A4; no antiviral activity.",
+   "pk": {
+    "t12": "≈ 3–4 hours",
+    "f": "Take with food",
+    "elim": "Hepatic"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Same serious interactions as ritonavir (inhaled and injected steroids, statins, DOACs, amiodarone, midazolam)",
+    "Not recommended in pregnancy (low drug levels in the third trimester)"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "cobicistat"
+  },
+  {
+   "name": "Darunavir",
+   "cls": "HIV protease inhibitors and boosters",
+   "routes": "Oral",
+   "brands": "prezista, rezolsta, symtuza",
+   "dose": [
+    [
+     "HIV (no PI resistance)",
+     "800 mg once daily with ritonavir 100 mg or cobicistat 150 mg, with food"
+    ],
+    [
+     "HIV (PI resistance)",
+     "600 mg twice daily with ritonavir 100 mg twice daily"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Protease inhibitor with a high barrier to resistance.",
+   "pk": {
+    "t12": "≈ 15 hours (boosted)",
+    "f": "Take with food",
+    "elim": "Hepatic (CYP3A4)"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Contains a sulfonamide group: caution in sulfonamide allergy",
+    "Rash; raised lipids",
+    "All booster interactions"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "darunavir"
+  },
+  {
+   "name": "Lopinavir–ritonavir",
+   "cls": "HIV protease inhibitors and boosters",
+   "routes": "Oral",
+   "brands": "kaletra",
+   "dose": [
+    [
+     "HIV (rarely used now)",
+     "400 mg/100 mg twice daily"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Co-formulated boosted protease inhibitor.",
+   "pk": {
+    "t12": "≈ 5–6 hours",
+    "f": "Good",
+    "elim": "Hepatic (CYP3A4)"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Diarrhoea, raised lipids, PR and QT prolongation",
+    "All ritonavir interactions"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "lopinavir-ritonavir"
+  },
+  {
+   "name": "Ritonavir",
+   "cls": "HIV protease inhibitors and boosters",
+   "routes": "Oral",
+   "brands": "norvir",
+   "dose": [
+    [
+     "Booster",
+     "100 mg once or twice daily with the protease inhibitor"
+    ],
+    [
+     "COVID-19",
+     "Only as part of nirmatrelvir–ritonavir"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Protease inhibitor used only as a booster: strong CYP3A4 (and P-gp) inhibitor.",
+   "pk": {
+    "t12": "≈ 3–5 hours",
+    "f": "Take with food",
+    "elim": "Hepatic"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Iatrogenic Cushing’s syndrome with inhaled or injected fluticasone, budesonide and triamcinolone",
+    "Contraindicated with simvastatin, amiodarone, oral midazolam and many others: always use the Liverpool HIV checker",
+    "Induces some enzymes too (lowers levothyroxine, ethinylestradiol)"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "ritonavir"
+  },
+  {
+   "name": "Enfuvirtide",
+   "cls": "HIV entry, attachment and capsid inhibitors",
+   "routes": "Subcutaneous",
+   "brands": "fuzeon, t-20",
+   "dose": [
+    [
+     "Multidrug-resistant HIV (rarely used)",
+     "90 mg subcutaneously twice daily"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Fusion inhibitor: binds gp41 and blocks virus–cell fusion.",
+   "pk": {
+    "t12": "≈ 4 hours",
+    "f": "Subcutaneous",
+    "elim": "Catabolism"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Injection site reactions in almost everyone",
+    "Higher rate of bacterial pneumonia"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "enfuvirtide"
+  },
+  {
+   "name": "Fostemsavir",
+   "cls": "HIV entry, attachment and capsid inhibitors",
+   "routes": "Oral",
+   "brands": "rukobia",
+   "dose": [
+    [
+     "Multidrug-resistant HIV",
+     "600 mg prolonged-release twice daily"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Prodrug of temsavir, which binds gp120 and stops attachment to CD4.",
+   "pk": {
+    "t12": "≈ 11 hours (temsavir)",
+    "f": "Good",
+    "elim": "Hydrolysis, hepatic"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Contraindicated with rifampicin and other strong inducers",
+    "QT prolongation at high exposure",
+    "Raises statin levels"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "fostemsavir"
+  },
+  {
+   "name": "Lenacapavir",
+   "cls": "HIV entry, attachment and capsid inhibitors",
+   "routes": "Oral, subcutaneous",
+   "brands": "sunlenca",
+   "dose": [
+    [
+     "Multidrug-resistant HIV (BHIVA 2025 option)",
+     "Oral loading over days 1, 2 and 8, then 927 mg subcutaneously every 6 months, with an optimised background regimen (specialist)"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Capsid inhibitor: disrupts several stages of the HIV life cycle.",
+   "pk": {
+    "t12": "About 8–12 weeks after subcutaneous injection",
+    "f": "Subcutaneous depot (oral loading)",
+    "elim": "Hepatic"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Injection site nodules",
+    "Contraindicated with strong CYP3A inducers",
+    "Long tail: needs a fully active regimen"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "lenacapavir"
+  },
+  {
+   "name": "Maraviroc",
+   "cls": "HIV entry, attachment and capsid inhibitors",
+   "routes": "Oral",
+   "brands": "celsentri",
+   "dose": [
+    [
+     "CCR5-tropic HIV only",
+     "300 mg twice daily (150 mg with strong CYP3A4 inhibitors, 600 mg with inducers)"
+    ]
+   ],
+   "renal": "Caution in renal impairment with CYP3A4 inhibitors.",
+   "moa": "CCR5 co-receptor antagonist: blocks entry of R5-tropic virus.",
+   "pk": {
+    "t12": "≈ 14–18 hours",
+    "f": "Moderate",
+    "elim": "Hepatic (CYP3A4)"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Needs a tropism test first",
+    "Hepatotoxicity; postural hypotension"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "maraviroc"
+  },
+  {
+   "name": "Atripla",
+   "cls": "HIV combination tablets and injections",
+   "routes": "Oral",
+   "brands": "efavirenz emtricitabine tenofovir disoproxil",
+   "dose": [
+    [
+     "HIV (legacy regimen)",
+     "1 tablet once daily at bedtime on an empty stomach (efavirenz 600 mg, emtricitabine 200 mg, tenofovir disoproxil 245 mg)"
+    ]
+   ],
+   "renal": "Not recommended below creatinine clearance 50 mL/min.",
+   "moa": "NNRTI plus two NRTIs.",
+   "pk": {
+    "t12": "See the individual drugs",
+    "f": "Empty stomach",
+    "elim": "See the individual drugs"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Efavirenz neuropsychiatric effects and interactions"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ],
+    [
+     "Hepatitis B",
+     "hepatitis-b-virus-hbv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "atripla"
+  },
+  {
+   "name": "Biktarvy",
+   "cls": "HIV combination tablets and injections",
+   "routes": "Oral",
+   "brands": "bictegravir emtricitabine tenofovir alafenamide b/f/taf",
+   "dose": [
+    [
+     "HIV (BHIVA preferred first line)",
+     "1 tablet once daily (bictegravir 50 mg, emtricitabine 200 mg, tenofovir alafenamide 25 mg)"
+    ]
+   ],
+   "renal": "Not recommended below creatinine clearance 30 mL/min unless on haemodialysis (SmPC).",
+   "moa": "Integrase inhibitor plus two NRTIs.",
+   "pk": {
+    "t12": "See the individual drugs",
+    "f": "With or without food",
+    "elim": "See the individual drugs"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Contraindicated with rifampicin",
+    "Separate from antacids and mineral supplements"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ],
+    [
+     "Hepatitis B",
+     "hepatitis-b-virus-hbv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "biktarvy"
+  },
+  {
+   "name": "Cabotegravir with rilpivirine (long-acting)",
+   "cls": "HIV combination tablets and injections",
+   "routes": "IM",
+   "brands": "vocabria rekambys cab/rpv la",
+   "dose": [
+    [
+     "HIV, suppressed on oral treatment",
+     "Cabotegravir 600 mg plus rilpivirine 900 mg as separate gluteal IM injections at months 1 and 2, then every 2 months (or monthly 400 mg plus 600 mg)"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Long-acting integrase inhibitor plus NNRTI.",
+   "pk": {
+    "t12": "Weeks to months (long tail)",
+    "f": "IM depot",
+    "elim": "Hepatic"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Injections within a 7-day window of the target date; oral bridging for planned missed doses",
+    "BHIVA 2025: shared decision on small failure risk; exclusions include hepatitis B risk and BMI over 30 with subtype A1",
+    "Contraindicated with rifampicin and other inducers"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "cabotegravir-with-rilpivirine-long-acting"
+  },
+  {
+   "name": "Delstrigo",
+   "cls": "HIV combination tablets and injections",
+   "routes": "Oral",
+   "brands": "doravirine lamivudine tenofovir disoproxil",
+   "dose": [
+    [
+     "HIV",
+     "1 tablet once daily (doravirine 100 mg, lamivudine 300 mg, tenofovir disoproxil 245 mg)"
+    ]
+   ],
+   "renal": "Not recommended below creatinine clearance 50 mL/min.",
+   "moa": "NNRTI plus two NRTIs.",
+   "pk": {
+    "t12": "See the individual drugs",
+    "f": "With or without food",
+    "elim": "See the individual drugs"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Contraindicated with strong inducers"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ],
+    [
+     "Hepatitis B",
+     "hepatitis-b-virus-hbv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "delstrigo"
+  },
+  {
+   "name": "Descovy",
+   "cls": "HIV combination tablets and injections",
+   "routes": "Oral",
+   "brands": "emtricitabine tenofovir alafenamide f/taf",
+   "dose": [
+    [
+     "NRTI backbone",
+     "1 tablet once daily (emtricitabine 200 mg with tenofovir alafenamide 10 mg if boosted, or 25 mg unboosted)"
+    ]
+   ],
+   "renal": "No adjustment if creatinine clearance is 30 mL/min or more.",
+   "moa": "Two NRTIs, given with a third drug.",
+   "pk": {
+    "t12": "See the individual drugs",
+    "f": "With or without food",
+    "elim": "Renal"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Hepatitis B flare on stopping"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ],
+    [
+     "Hepatitis B",
+     "hepatitis-b-virus-hbv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "descovy"
+  },
+  {
+   "name": "Dovato",
+   "cls": "HIV combination tablets and injections",
+   "routes": "Oral",
+   "brands": "dolutegravir lamivudine dtg/3tc",
+   "dose": [
+    [
+     "HIV (BHIVA preferred first line, any CD4 count, since 2025)",
+     "1 tablet once daily (dolutegravir 50 mg, lamivudine 300 mg)"
+    ]
+   ],
+   "renal": "Not recommended below creatinine clearance 30 mL/min (SmPC).",
+   "moa": "Two-drug regimen: integrase inhibitor plus NRTI.",
+   "pk": {
+    "t12": "See the individual drugs",
+    "f": "With or without food",
+    "elim": "See the individual drugs"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Not for hepatitis B co-infection (lamivudine alone is not enough for HBV)",
+    "Exclude HBV and lamivudine (M184V) resistance first"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "dovato"
+  },
+  {
+   "name": "Eviplera",
+   "cls": "HIV combination tablets and injections",
+   "routes": "Oral",
+   "brands": "emtricitabine rilpivirine tenofovir disoproxil",
+   "dose": [
+    [
+     "HIV",
+     "1 tablet once daily with a meal (emtricitabine 200 mg, rilpivirine 25 mg, tenofovir disoproxil 245 mg)"
+    ]
+   ],
+   "renal": "Not recommended below creatinine clearance 50 mL/min.",
+   "moa": "NNRTI plus two NRTIs.",
+   "pk": {
+    "t12": "See the individual drugs",
+    "f": "With a meal",
+    "elim": "See the individual drugs"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Proton pump inhibitors contraindicated"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ],
+    [
+     "Hepatitis B",
+     "hepatitis-b-virus-hbv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "eviplera"
+  },
+  {
+   "name": "Evotaz",
+   "cls": "HIV combination tablets and injections",
+   "routes": "Oral",
+   "brands": "atazanavir cobicistat",
+   "dose": [
+    [
+     "HIV (with an NRTI backbone)",
+     "1 tablet once daily with food (atazanavir 300 mg, cobicistat 150 mg)"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Boosted protease inhibitor.",
+   "pk": {
+    "t12": "See the individual drugs",
+    "f": "With food",
+    "elim": "Hepatic"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Hyperbilirubinaemia; avoid PPIs",
+    "All cobicistat interactions"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "evotaz"
+  },
+  {
+   "name": "Genvoya",
+   "cls": "HIV combination tablets and injections",
+   "routes": "Oral",
+   "brands": "elvitegravir cobicistat emtricitabine tenofovir alafenamide",
+   "dose": [
+    [
+     "HIV",
+     "1 tablet once daily with food (elvitegravir 150 mg, cobicistat 150 mg, emtricitabine 200 mg, tenofovir alafenamide 10 mg)"
+    ]
+   ],
+   "renal": "No adjustment if creatinine clearance is 30 mL/min or more.",
+   "moa": "Boosted integrase inhibitor plus two NRTIs.",
+   "pk": {
+    "t12": "See the individual drugs",
+    "f": "With food",
+    "elim": "See the individual drugs"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "All cobicistat interactions",
+    "Not recommended in pregnancy"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ],
+    [
+     "Hepatitis B",
+     "hepatitis-b-virus-hbv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "genvoya"
+  },
+  {
+   "name": "Juluca",
+   "cls": "HIV combination tablets and injections",
+   "routes": "Oral",
+   "brands": "dolutegravir rilpivirine",
+   "dose": [
+    [
+     "HIV (switch in people already suppressed)",
+     "1 tablet once daily with a meal (dolutegravir 50 mg, rilpivirine 25 mg)"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Two-drug regimen without NRTIs.",
+   "pk": {
+    "t12": "See the individual drugs",
+    "f": "With a meal",
+    "elim": "See the individual drugs"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "No hepatitis B activity",
+    "Proton pump inhibitors contraindicated"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "juluca"
+  },
+  {
+   "name": "Kivexa",
+   "cls": "HIV combination tablets and injections",
+   "routes": "Oral",
+   "brands": "abacavir lamivudine",
+   "dose": [
+    [
+     "NRTI backbone (rarely started now)",
+     "1 tablet once daily (abacavir 600 mg, lamivudine 300 mg)"
+    ]
+   ],
+   "renal": "Not recommended below creatinine clearance 30 mL/min.",
+   "moa": "Two NRTIs.",
+   "pk": {
+    "t12": "See the individual drugs",
+    "f": "With or without food",
+    "elim": "See the individual drugs"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "HLA-B*57:01 must be negative",
+    "BHIVA 2025: switch away from abacavir where appropriate"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "kivexa"
+  },
+  {
+   "name": "Odefsey",
+   "cls": "HIV combination tablets and injections",
+   "routes": "Oral",
+   "brands": "emtricitabine rilpivirine tenofovir alafenamide",
+   "dose": [
+    [
+     "HIV",
+     "1 tablet once daily with a meal (emtricitabine 200 mg, rilpivirine 25 mg, tenofovir alafenamide 25 mg)"
+    ]
+   ],
+   "renal": "No adjustment if creatinine clearance is 30 mL/min or more.",
+   "moa": "NNRTI plus two NRTIs.",
+   "pk": {
+    "t12": "See the individual drugs",
+    "f": "With a meal",
+    "elim": "See the individual drugs"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Proton pump inhibitors contraindicated",
+    "Contraindicated with rifampicin"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ],
+    [
+     "Hepatitis B",
+     "hepatitis-b-virus-hbv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "odefsey"
+  },
+  {
+   "name": "Rezolsta",
+   "cls": "HIV combination tablets and injections",
+   "routes": "Oral",
+   "brands": "darunavir cobicistat",
+   "dose": [
+    [
+     "HIV (with an NRTI backbone)",
+     "1 tablet once daily with food (darunavir 800 mg, cobicistat 150 mg)"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Boosted protease inhibitor.",
+   "pk": {
+    "t12": "See the individual drugs",
+    "f": "With food",
+    "elim": "Hepatic"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "All cobicistat interactions"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "rezolsta"
+  },
+  {
+   "name": "Symtuza",
+   "cls": "HIV combination tablets and injections",
+   "routes": "Oral",
+   "brands": "darunavir cobicistat emtricitabine tenofovir alafenamide",
+   "dose": [
+    [
+     "HIV",
+     "1 tablet once daily with food (darunavir 800 mg, cobicistat 150 mg, emtricitabine 200 mg, tenofovir alafenamide 10 mg)"
+    ]
+   ],
+   "renal": "No adjustment if creatinine clearance is 30 mL/min or more.",
+   "moa": "Boosted protease inhibitor plus two NRTIs: high barrier to resistance.",
+   "pk": {
+    "t12": "See the individual drugs",
+    "f": "With food",
+    "elim": "See the individual drugs"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "All cobicistat interactions",
+    "Not recommended in pregnancy"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ],
+    [
+     "Hepatitis B",
+     "hepatitis-b-virus-hbv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "symtuza"
+  },
+  {
+   "name": "Triumeq",
+   "cls": "HIV combination tablets and injections",
+   "routes": "Oral",
+   "brands": "dolutegravir abacavir lamivudine dtg/abc/3tc",
+   "dose": [
+    [
+     "HIV (BHIVA 2025: switch away from abacavir where appropriate)",
+     "1 tablet once daily (dolutegravir 50 mg, abacavir 600 mg, lamivudine 300 mg)"
+    ]
+   ],
+   "renal": "Not recommended below creatinine clearance 30 mL/min (SmPC).",
+   "moa": "Integrase inhibitor plus two NRTIs.",
+   "pk": {
+    "t12": "See the individual drugs",
+    "f": "With or without food",
+    "elim": "See the individual drugs"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "HLA-B*57:01 must be negative",
+    "Often switched to Dovato (BHIVA 2025)"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ]
+   ],
+   "guides": [],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "triumeq"
+  },
+  {
+   "name": "Truvada",
+   "cls": "HIV combination tablets and injections",
+   "routes": "Oral",
+   "brands": "emtricitabine tenofovir disoproxil prep pep f/tdf",
+   "dose": [
+    [
+     "NRTI backbone",
+     "1 tablet once daily (emtricitabine 200 mg, tenofovir disoproxil 245 mg)"
+    ],
+    [
+     "PrEP",
+     "1 tablet daily; or event-based 2–1–1 for anal sex (2 tablets 2–24 hours before, then 1 at 24 and 48 hours)"
+    ],
+    [
+     "PEP",
+     "1 tablet daily with raltegravir 1200 mg daily for 28 days"
+    ]
+   ],
+   "renal": "Creatinine clearance 30–49 mL/min: every 48 hours (treatment only); not recommended below 30. PrEP: not if under 60.",
+   "moa": "Two NRTIs; the standard oral PrEP tablet (generic).",
+   "pk": {
+    "t12": "See the individual drugs",
+    "f": "With food preferred",
+    "elim": "Renal"
+   },
+   "lic": "Licensed; started and supplied by HIV services.",
+   "cautions": [
+    "Check renal function and hepatitis B status before PrEP",
+    "Event-based PrEP is not for vaginal sex or HBV co-infection"
+   ],
+   "acts": [
+    [
+     "HIV",
+     "hiv"
+    ],
+    [
+     "Hepatitis B",
+     "hepatitis-b-virus-hbv"
+    ]
+   ],
+   "guides": [
+    [
+     "Needlestick and BBV exposure",
+     "/needlestick/"
+    ]
+   ],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "truvada"
   },
   {
    "name": "Tecovirimat",
