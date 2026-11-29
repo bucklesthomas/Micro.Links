@@ -430,10 +430,6 @@
       url: "/scores/"
       note: CURB-65, qSOFA, LRINEC, PEN-FAST, Duke criteria, EORTC/MSGERC aspergillosis
       tags: curb qsofa lrinec duke endocarditis necrotising fasciitis
-    - name: CICE flashcards
-      url: "/flashcards/"
-      note: Revision cards for the Combined Infection Certificate Examination
-      tags: cice exam revision flashcards quiz frcpath combined infection certificate training study
     - name: Infection screen before immunosuppression
       url: "/immunosuppression-screen/"
       note: Tests, vaccines and prophylaxis before biologics, steroids, chemotherapy or transplant
