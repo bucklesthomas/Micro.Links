@@ -2225,3 +2225,5 @@ a.hv-drug { font-weight: 600; }
 .cq-score { margin: 0 0 4px; font-size: 40px; }
 .cq-miss { columns: 2; column-gap: 24px; }
 @media (max-width: 640px) { .cq-grid { grid-template-columns: repeat(2, 1fr); } .cq-miss { columns: 1; } }
+.cq-best { font-family: var(--sans); font-size: 14px; color: var(--muted); }
+.cq-btn.cq-ghost { background: transparent; color: var(--accent-ink); }
