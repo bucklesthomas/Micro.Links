@@ -12,6 +12,26 @@ permalink: /search.json
   {"t":"link","title":{{ l.name | jsonify }},"sub":{{ sub | jsonify }},"url":{{ l.url | jsonify }},"ext":{% if c0 == "/" %}false{% else %}true{% endif %},"k":{{ l.tags | default: "" | jsonify }}}
   {%- endfor -%}
 {%- endfor -%}
+{%- assign seen = "|" -%}
+{%- for cat in site.data.links -%}{%- for l in cat.links -%}{%- assign seen = seen | append: l.url | append: "|" -%}{%- endfor -%}{%- endfor -%}
+{%- for x in site.data.teaching.topics -%}
+  {%- assign key = "|" | append: x.url | append: "|" -%}
+  {%- if x.url != "/" -%}{%- unless seen contains key -%}{%- assign seen = seen | append: x.url | append: "|" -%},
+  {"t":"link","title":{{ x.name | jsonify }},"sub":{{ "Teaching · " | append: x.note | jsonify }},"url":{{ x.url | jsonify }},"ext":false,"k":{{ "teaching revision learn quiz practice " | append: x.name | jsonify }}}
+  {%- endunless -%}{%- endif -%}
+{%- endfor -%}
+{%- for x in site.data.teaching.tools -%}
+  {%- assign key = "|" | append: x.url | append: "|" -%}
+  {%- if x.url != "/" -%}{%- unless seen contains key -%}{%- assign seen = seen | append: x.url | append: "|" -%},
+  {"t":"link","title":{{ x.name | jsonify }},"sub":{{ "Teaching · " | append: x.note | jsonify }},"url":{{ x.url | jsonify }},"ext":false,"k":{{ "teaching revision learn quiz practice " | append: x.name | jsonify }}}
+  {%- endunless -%}{%- endif -%}
+{%- endfor -%}
+{%- for x in site.data.teaching.practice -%}
+  {%- assign key = "|" | append: x.url | append: "|" -%}
+  {%- if x.url != "/" -%}{%- unless seen contains key -%}{%- assign seen = seen | append: x.url | append: "|" -%},
+  {"t":"link","title":{{ x.name | jsonify }},"sub":{{ "Teaching · " | append: x.note | jsonify }},"url":{{ x.url | jsonify }},"ext":false,"k":{{ "teaching revision learn quiz practice " | append: x.name | jsonify }}}
+  {%- endunless -%}{%- endif -%}
+{%- endfor -%}
 {%- for s in site.data.search_scores %},
   {"t":"score","title":{{ s.name | jsonify }},"sub":{{ s.sub | jsonify }},"url":{{ "/scores/#" | append: s.id | jsonify }},"ext":false,"k":{{ s.keywords | jsonify }}}
 {%- endfor -%}

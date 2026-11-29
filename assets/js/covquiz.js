@@ -59,6 +59,16 @@
     'chloramphenicol': ['gp gn atyp ana', 'Very broad (including anaerobes and atypicals) but rarely used systemically because of marrow toxicity. No Pseudomonas or MRSA.']
   };
   var SKIP = { 'vancomycin-oral': 1, 'fidaxomicin': 1, 'rifampicin': 1 };
+  // Memory hooks shown when a box is answered wrongly
+  var TIPS = {
+    gp: 'Nearly every β-lactam covers streptococci. The Gram-negative-only drugs are aminoglycosides, aztreonam, temocillin, ceftazidime and the newer β-lactamase inhibitor combinations, colistin, the urinary agents and ciprofloxacin (weak against streptococci).',
+    mrsa: 'No β-lactam covers MRSA except ceftaroline. Think glycopeptides (vancomycin, teicoplanin), daptomycin, linezolid and tigecycline; orally, doxycycline, co-trimoxazole, clindamycin and fusidic acid if susceptible.',
+    gn: 'Drugs built for Gram positives miss Gram negatives: glycopeptides, daptomycin, linezolid, macrolides, clindamycin, fusidic acid, plain penicillins and flucloxacillin. Gram negatives have an outer membrane that big molecules like vancomycin cannot cross.',
+    psa: 'Learn the antipseudomonal list: piperacillin-tazobactam, ceftazidime, cefepime, meropenem (not ertapenem), aztreonam, aminoglycosides, ciprofloxacin and levofloxacin (not moxifloxacin), colistin, and the reserve cephalosporins. Ceftriaxone, co-amoxiclav and ertapenem do not.',
+    atyp: 'Atypicals have no proper cell wall (Mycoplasma) or live inside cells (Chlamydia, Legionella), so β-lactams and glycopeptides never work. Think macrolides, doxycycline and quinolones (plus tigecycline and chloramphenicol).',
+    ana: 'Anaerobe cover: metronidazole, clindamycin, β-lactamase inhibitor combinations (co-amoxiclav, piperacillin-tazobactam), carbapenems, plus tigecycline, moxifloxacin and chloramphenicol. Aminoglycosides need oxygen to enter cells, so they never work; ceftriaxone and penicillin miss Bacteroides.'
+  };
+  function coverers(c) { return POOL.filter(function (d) { return KEY[d.id][0].split(' ').indexOf(c) !== -1; }).map(function (d) { return d.name; }).join(', '); }
 
   // High score kept on this device only (localStorage); fails silently where storage is unavailable
   var HS = 'mc-covquiz-best-v2'; // v2: each antibiotic scored right or wrong
@@ -91,10 +101,18 @@
       }).join('') + '</div>';
     if (ans) {
       var right = CATS.filter(function (c) { return !!st.pick[c[0]] === !!k[c[0]]; }).length;
-      h += '<div class="ie-result" data-tone="' + (right === 6 ? 'green' : 'red') + '"><p class="ie-eyebrow">' + (right === 6 ? 'Correct: 1 point' : 'Incorrect: 0 points') + '</p><p>' + esc(KEY[d.id][1]) + '</p></div>' +
+      h += '<div class="ie-result" data-tone="' + (right === 6 ? 'green' : 'red') + '"><p class="ie-eyebrow">' + (right === 6 ? 'Correct: 1 point' : 'Incorrect: 0 points') + '</p><p>' + esc(KEY[d.id][1]) + '</p></div>' + tips(d, k) +
         '<button type="button" class="cq-btn" data-next>' + (st.i + 1 < st.order.length ? 'Next antibiotic' : 'See my score') + '</button>';
     } else h += '<button type="button" class="cq-btn" data-check>Check answer</button>';
     host.innerHTML = h;
+  }
+  function tips(d, k) {
+    var wrong = CATS.filter(function (c) { return !!st.pick[c[0]] !== !!k[c[0]]; });
+    if (!wrong.length) return '';
+    return '<div class="cq-tips"><h4 class="vc-h">Tips</h4>' + wrong.map(function (c) {
+      var said = st.pick[c[0]] ? 'You ticked ' + c[1] + ', but ' + d.name + ' does not cover it.' : d.name + ' does cover ' + c[1] + '.';
+      return '<details class="tp-dp cq-tip"><summary><span><b>' + esc(c[1]) + ':</b> ' + esc(said) + '</span></summary><div class="cq-tip-b"><p>' + esc(TIPS[c[0]]) + '</p><p class="ab-note">On this quiz, ' + esc(c[1]) + ' is covered by: ' + esc(coverers(c[0])) + '.</p></div></details>';
+    }).join('') + '</div>';
   }
   function end() {
     var pct = Math.round(100 * st.perfect / st.order.length), prev = getBest();

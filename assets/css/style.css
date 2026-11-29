@@ -2227,3 +2227,9 @@ a.hv-drug { font-weight: 600; }
 @media (max-width: 640px) { .cq-grid { grid-template-columns: repeat(2, 1fr); } .cq-miss { columns: 1; } }
 .cq-best { font-family: var(--sans); font-size: 14px; color: var(--muted); }
 .cq-btn.cq-ghost { background: transparent; color: var(--accent-ink); }
+.cq-tips { margin-top: 12px; }
+.cq-tip { margin-top: 6px; }
+.cq-tip summary { font-size: 14.5px; line-height: 1.45; }
+.cq-tip summary > span { flex: 1; font-weight: 400; }
+.cq-tip-b { padding: 4px 14px 10px; }
+.cq-tip-b p { margin: 6px 0 0; font-size: 14px; line-height: 1.55; }
