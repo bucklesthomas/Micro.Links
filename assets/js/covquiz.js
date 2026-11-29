@@ -61,10 +61,10 @@
   var SKIP = { 'vancomycin-oral': 1, 'fidaxomicin': 1, 'rifampicin': 1 };
 
   // High score kept on this device only (localStorage); fails silently where storage is unavailable
-  var HS = 'mc-covquiz-best';
+  var HS = 'mc-covquiz-best-v2'; // v2: each antibiotic scored right or wrong
   function getBest() { try { var v = JSON.parse(localStorage.getItem(HS) || 'null'); return v && typeof v.pct === 'number' ? v : null; } catch (e) { return null; } }
   function setBest(v) { try { localStorage.setItem(HS, JSON.stringify(v)); return true; } catch (e) { return false; } }
-  function bestLine(b) { return b ? 'Your best on this device: <b>' + b.pct + '%</b> (' + b.perfect + ' of ' + b.n + ' fully correct, ' + esc(b.date) + ')' : 'No high score on this device yet.'; }
+  function bestLine(b) { return b ? 'Your best on this device: <b>' + b.pct + '%</b> (' + b.perfect + ' of ' + b.n + ', ' + esc(b.date) + ')' : 'No high score on this device yet.'; }
   var POOL = A.drugs.filter(function (d) { return KEY[d.id] && !SKIP[d.id]; });
   var st;
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
@@ -72,7 +72,7 @@
   function key(d) { var k = {}; KEY[d.id][0].split(' ').forEach(function (c) { k[c] = 1; }); return k; }
 
   function intro() {
-    host.innerHTML = '<div class="cq-intro"><p>You will see each of the <b>' + POOL.length + ' antibiotics</b> on this site once, in random order. Tick every group it covers, then check your answer. You cannot go back or skip, and you get a percentage score at the end.</p>' +
+    host.innerHTML = '<div class="cq-intro"><p>You will see each of the <b>' + POOL.length + ' antibiotics</b> on this site once, in random order. Tick every group it covers, then check your answer. Each antibiotic scores 1 point only if every box is right. You cannot go back or skip, and you get a percentage score at the end.</p>' +
       '<ul class="cq-legend">' + CATS.map(function (c) { return '<li><b>' + esc(c[1]) + '</b>' + (c[2] ? ' <span>' + esc(c[2]) + '</span>' : '') + '</li>'; }).join('') + '</ul>' +
       '<p class="ab-note">Broad brush strokes only: minimal or unreliable activity counts as no cover. Oral vancomycin, fidaxomicin and rifampicin are not included.</p>' +
       '<p class="cq-best">' + bestLine(getBest()) + '</p>' +
@@ -80,7 +80,7 @@
   }
   function q() {
     var d = st.order[st.i], k = key(d), ans = st.done;
-    var h = '<div class="cq-top"><span>Antibiotic ' + (st.i + 1) + ' of ' + st.order.length + '</span><span>Score so far ' + (st.boxes ? Math.round(100 * st.boxRight / st.boxes) : 0) + '%</span></div>' +
+    var h = '<div class="cq-top"><span>Antibiotic ' + (st.i + 1) + ' of ' + st.order.length + '</span><span>Score so far ' + st.perfect + ' of ' + st.i + '</span></div>' +
       '<div class="cq-bar"><i style="width:' + Math.round(100 * st.i / st.order.length) + '%"></i></div>' +
       '<p class="ir-eyebrow">' + esc(d.cls) + '</p><h3 class="cq-drug">' + esc(d.name) + '</h3><p class="ab-note">' + esc(d.routes) + '</p>' +
       '<div class="cq-grid">' + CATS.map(function (c) {
@@ -91,17 +91,17 @@
       }).join('') + '</div>';
     if (ans) {
       var right = CATS.filter(function (c) { return !!st.pick[c[0]] === !!k[c[0]]; }).length;
-      h += '<div class="ie-result" data-tone="' + (right === 6 ? 'green' : right >= 4 ? 'amber' : 'red') + '"><p class="ie-eyebrow">' + right + ' of 6 correct</p><p>' + esc(KEY[d.id][1]) + '</p></div>' +
+      h += '<div class="ie-result" data-tone="' + (right === 6 ? 'green' : 'red') + '"><p class="ie-eyebrow">' + (right === 6 ? 'Correct: 1 point' : 'Incorrect: 0 points') + '</p><p>' + esc(KEY[d.id][1]) + '</p></div>' +
         '<button type="button" class="cq-btn" data-next>' + (st.i + 1 < st.order.length ? 'Next antibiotic' : 'See my score') + '</button>';
     } else h += '<button type="button" class="cq-btn" data-check>Check answer</button>';
     host.innerHTML = h;
   }
   function end() {
-    var pct = Math.round(100 * st.boxRight / st.boxes), prev = getBest();
-    var isBest = !prev || pct > prev.pct || (pct === prev.pct && st.perfect > prev.perfect);
+    var pct = Math.round(100 * st.perfect / st.order.length), prev = getBest();
+    var isBest = !prev || pct > prev.pct;
     var d = new Date(), date = ('0' + d.getDate()).slice(-2) + '/' + ('0' + (d.getMonth() + 1)).slice(-2) + '/' + d.getFullYear();
     if (isBest) setBest({ pct: pct, perfect: st.perfect, n: st.order.length, date: date });
-    var h = '<div class="ie-result" data-tone="' + (pct >= 85 ? 'green' : pct >= 65 ? 'amber' : 'red') + '"><p class="ie-eyebrow">' + (isBest ? (prev ? 'New high score' : 'Final score (your first high score)') : 'Final score') + '</p><h3 class="cq-score">' + pct + '%</h3><p>' + st.boxRight + ' of ' + st.boxes + ' boxes correct. ' + st.perfect + ' of ' + st.order.length + ' antibiotics fully correct.</p>' +
+    var h = '<div class="ie-result" data-tone="' + (pct >= 85 ? 'green' : pct >= 65 ? 'amber' : 'red') + '"><p class="ie-eyebrow">' + (isBest ? (prev ? 'New high score' : 'Final score (your first high score)') : 'Final score') + '</p><h3 class="cq-score">' + pct + '%</h3><p>' + st.perfect + ' of ' + st.order.length + ' antibiotics correct.</p>' +
       (!isBest && prev ? '<p>' + bestLine(prev) + '</p>' : isBest && prev ? '<p>Previous best: ' + prev.pct + '% (' + esc(prev.date) + ').</p>' : '') + '</div>';
     if (st.misses.length) h += '<h4 class="vc-h">Worth another look</h4><ul class="is-list cq-miss">' + st.misses.map(function (m) { return '<li><b>' + esc(m[0]) + '</b>: covers ' + esc(m[1]) + '</li>'; }).join('') + '</ul>';
     h += '<button type="button" class="cq-btn" data-start>Try again (new order)</button>' + (getBest() ? ' <button type="button" class="cq-btn cq-ghost" data-clearbest>Reset high score</button>' : '');
