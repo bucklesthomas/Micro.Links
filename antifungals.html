@@ -3,14 +3,22 @@ layout: default
 title: Antifungals
 permalink: /antifungals/
 scripts:
+  - /assets/js/abx-data.js
+  - /assets/js/antibiotics.js
   - /assets/js/antifungals.js
 ---
 <header class="page-head">
   <p class="page-kind k-reference">Reference</p>
   <h1 class="page-title">Antifungals</h1>
-  <p class="lede">Which drugs cover which fungi, and how to interpret antifungal levels.</p>
+  <p class="lede">Antifungal drugs with doses and cautions, which drugs cover which fungi, and how to interpret antifungal levels.</p>
   <p class="page-meta"><span class="pm-check">Checked November 2026</span><span>Main source: ECMM/ISHAM global guidelines; BSMM TDM</span></p>
 </header>
+
+<section class="card af-card" id="drugs-section">
+  <h2>Antifungal drugs</h2>
+  <p class="af-sub">Usual adult doses for normal renal function. Doses match the candidaemia, aspergillosis and cryptococcal guides on this site.</p>
+  <div id="afx" data-druglist="fun"><noscript>This list needs JavaScript turned on.</noscript></div>
+</section>
 
 <section class="card af-card" id="spectrum-section">
   <h2>Antifungal spectrum</h2>

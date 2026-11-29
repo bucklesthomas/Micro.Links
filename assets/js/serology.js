@@ -134,7 +134,7 @@
     h += '<div class="ie-actions"><button type="button" class="reset" data-copy>Copy for Epic</button></div>';
     // Plain note: minimal punctuation
     var res = vir.m.filter(function (m) { return R(m[0]); }).map(function (m) { var v = R(m[0]); return m[2] + ' ' + ({ P: 'pos', N: 'neg', E: 'equivocal', L: 'low', H: 'high' }[v]); });
-    function plain(s) { return s.replace(/\s*\([^)]*\)/g, '').replace(/[:;,.]/g, '').replace(/\s+/g, ' ').trim(); }
+    function plain(s) { return s.replace(/\s*\([^)]*\)/g, '').replace(/[:;,.](?=\s|$)/g, '').replace(/\s+/g, ' ').trim(); }
     var T = [vir.n + ' serology', res.join(' '), plain(o.t)].concat(o.extra.map(plain)).concat(o.next.length ? ['', 'Plan'].concat(o.next.map(plain)) : []);
     var out = host.querySelector('#se-out'); out.innerHTML = h; out.setAttribute('data-text', T.join('\n'));
   }

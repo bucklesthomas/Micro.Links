@@ -1,8 +1,14 @@
 /* Antibiotic reference: clickable boxes grouped by class, with a detail card. Data in abx-data.js (and intrinsic-data.js for EUCAST expected resistance). */
 (function () {
-  var host = document.getElementById('abx');
   var A = window.ABX_DATA, IR = window.IR_DATA;
-  if (!host || !A) return;
+  if (!A) return;
+  var hosts = document.querySelectorAll('[data-druglist], #abx');
+  Array.prototype.forEach.call(hosts, function (host) { if (!host.__drugs) { host.__drugs = true; init(host); } });
+  function init(host) {
+  // Mode: abx (antibacterials), vir (antivirals), fun (antifungals), par (antiparasitics)
+  var mode = host.getAttribute('data-druglist') || 'abx';
+  var DID = host.id === 'abx' ? 'ab-detail' : host.id + '-detail', QID = host.id === 'abx' ? 'ab-q' : host.id + '-q';
+  var NOUN = { abx: 'antibiotics', vir: 'antivirals', fun: 'antifungals', par: 'antiparasitics' }[mode];
   var covHref = host.getAttribute('data-coverage') || '';
   var irHref = host.getAttribute('data-intrinsic') || '';
 
@@ -10,7 +16,7 @@
   function shy(n) { return String(n).replace(/([a-z]{5,}?)(penicillin|cillin|mycin|floxacin|cycline|sporin|azole|bactam|penem)/gi, '$1\u00AD$2'); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function slug(s) { return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
-  var ALL = A.drugs.concat(A.para || []);
+  var ALL = mode === 'abx' ? A.drugs : (A.para || []).filter(function (d) { return (d.kind || 'par') === mode; });
   var CLASSES = [];
   ALL.forEach(function (d) { if (CLASSES.indexOf(d.cls) === -1) CLASSES.push(d.cls); });
   var st = { aware: 'All', q: '', pick: null };
@@ -23,7 +29,7 @@
     return sbase + u;
   }
 
-  function pass(d) { return st.aware === 'All' || (st.aware === 'Para' ? d.para && d.kind !== 'vir' : st.aware === 'Vir' ? d.kind === 'vir' : d.aware === st.aware); }
+  function pass(d) { return st.aware === 'All' || d.aware === st.aware; }
   function badge(d) { return d.para ? '<span class="aw aw-para' + (/^Unlicensed/.test(d.lic) ? ' unlic' : '') + '">' + esc(/^Unlicensed/.test(d.lic) ? 'Unlicensed' : /^Specialist/.test(d.lic) ? 'Specialist' : 'Licensed') + '</span>' : awareBadge(d.aware); }
   function awareBadge(a) { return '<span class="aw aw-' + slug(a) + '">' + esc(a === 'Not listed' ? 'Not in UK-AWaRe' : a) + '</span>'; }
 
@@ -70,7 +76,7 @@
   }
 
   function paraDetail(d) {
-    var h = '<div class="ab-detail card" id="ab-detail" tabindex="-1">';
+    var h = '<div class="ab-detail card" id="' + DID + '" tabindex="-1">';
     h += '<div class="ab-head"><div><p class="ir-eyebrow">' + esc(d.cls) + '</p><h3>' + esc(d.name) + '</h3><p class="ab-sub">' + badge(d) + ' <span>' + esc(d.routes) + '</span></p></div>' +
       '<button type="button" class="sp-chip" data-close>Close</button></div>';
     h += '<div class="ab-cols"><div>';
@@ -89,7 +95,7 @@
 
   function detail(d) {
     if (d.para) return paraDetail(d);
-    var h = '<div class="ab-detail card" id="ab-detail" tabindex="-1">';
+    var h = '<div class="ab-detail card" id="' + DID + '" tabindex="-1">';
     h += '<div class="ab-head"><div><p class="ir-eyebrow">' + esc(d.cls) + '</p><h3>' + esc(d.name) + '</h3><p class="ab-sub">' + awareBadge(d.aware) + ' <span>' + esc(d.routes) + '</span></p></div>' +
       '<button type="button" class="sp-chip" data-close>Close</button></div>';
     if (d.site) h += '<div class="ir-flag low"><b>Site limitation</b> ' + esc(d.site) + '</div>';
@@ -118,9 +124,8 @@
 
   function draw(focus) {
     var d = ALL.filter(function (x) { return x.id === st.pick; })[0];
-    var h = '<div class="ab-bar"><input id="ab-q" type="search" placeholder="Filter antibiotics, antivirals and antiparasitics…" value="' + esc(st.q) + '" aria-label="Filter drugs" autocomplete="off"><div class="ab-aw" role="group" aria-label="UK-AWaRe category">';
-    ['All', 'Access', 'Watch', 'Reserve'].forEach(function (a) { h += '<button type="button" class="sp-chip' + (st.aware === a ? ' on' : '') + '" data-aw="' + a + '">' + a + '</button>'; });
-    if (A.para && A.para.length) { h += '<button type="button" class="sp-chip' + (st.aware === 'Vir' ? ' on' : '') + '" data-aw="Vir">Antivirals</button>'; h += '<button type="button" class="sp-chip' + (st.aware === 'Para' ? ' on' : '') + '" data-aw="Para">Antiparasitics</button>'; }
+    var h = '<div class="ab-bar"><input id="' + QID + '" class="ab-q" type="search" placeholder="Filter ' + NOUN + '…" value="' + esc(st.q) + '" aria-label="Filter ' + NOUN + '" autocomplete="off"><div class="ab-aw" role="group" aria-label="UK-AWaRe category">';
+    if (mode === 'abx') ['All', 'Access', 'Watch', 'Reserve'].forEach(function (a) { h += '<button type="button" class="sp-chip' + (st.aware === a ? ' on' : '') + '" data-aw="' + a + '">' + a + '</button>'; });
     var shown = CLASSES.filter(function (c) { var q = st.q.toLowerCase().trim(); return ALL.some(function (d) { return d.cls === c && pass(d) && (!q || (d.name + ' ' + d.brands + ' ' + d.cls).toLowerCase().indexOf(q) !== -1); }); });
     h += '</div></div>' + (shown.length > 2 ? '<nav class="jump ab-jump" aria-label="Antibiotic classes">' + shown.map(function (c) { return '<a href="#cls-' + slug(c) + '">' + esc(c) + '</a>'; }).join('') + '</nav>' : '') + '<div class="ab-list">' + grid() + '</div>';
     host.innerHTML = h;
@@ -129,7 +134,7 @@
       var wrap = document.createElement('div'); wrap.innerHTML = detail(d);
       var after = box ? box.parentNode : host.querySelector('.ab-list');
       after.parentNode.insertBefore(wrap.firstChild, after.nextSibling);
-      if (focus) { var el = document.getElementById('ab-detail'); el.scrollIntoView({ block: 'start', behavior: 'smooth' }); el.focus({ preventScroll: true }); }
+      if (focus) { var el = host.querySelector('.ab-detail'); el.scrollIntoView({ block: 'start', behavior: 'smooth' }); el.focus({ preventScroll: true }); }
     }
   }
 
@@ -140,9 +145,9 @@
     else if (e.target.closest('[data-close]')) { var id = st.pick; st.pick = null; draw(false); var bx = host.querySelector('.ab-box[data-id="' + id + '"]'); if (bx) { bx.focus(); bx.scrollIntoView({ block: 'center' }); } }
   });
   host.addEventListener('input', function (e) {
-    if (e.target.id !== 'ab-q') return;
+    if (e.target.id !== QID) return;
     st.q = e.target.value; var pos = e.target.selectionStart; draw(false);
-    var inp = host.querySelector('#ab-q'); inp.focus(); inp.setSelectionRange(pos, pos);
+    var inp = host.querySelector('.ab-q'); inp.focus(); inp.setSelectionRange(pos, pos);
   });
   function fromHash() {
     var m = /^#drug-(.+)$/.exec(location.hash);
@@ -151,4 +156,5 @@
   }
   window.addEventListener('hashchange', function () { if (fromHash()) draw(true); });
   var deep = fromHash(); draw(deep);
+  }
 })();

@@ -55,6 +55,14 @@
       url: "/pregnancy/"
       note: Which antimicrobials are safe, by trimester and in breastfeeding
       tags: pregnancy pregnant breastfeeding lactation trimester teratogen uktis antibiotics antifungals antivirals antimalarials safe
+    - name: Antiparasitics
+      url: "/antiparasitics/"
+      note: Anthelmintics, antiprotozoals, antimalarials, scabies and lice treatments, with UK supply status
+      tags: antiparasitic ivermectin albendazole mebendazole praziquantel nitazoxanide antimalarial artesunate riamet malarone primaquine permethrin
+    - name: Antivirals
+      url: "/antivirals/"
+      note: Doses and renal adjustment, including all UK HIV antiretrovirals
+      tags: antiviral aciclovir ganciclovir oseltamivir paxlovid hiv antiretroviral
     - name: BNF
       url: "https://bnf.nice.org.uk/"
       tags: drugs dosing formulary
@@ -340,9 +348,9 @@
       url: "https://antifungalinteractions.org/"
       note: Fungal Infection Trust interaction database
       tags: interactions azole voriconazole posaconazole tacrolimus antifungal
-    - name: Antifungal spectrum and TDM
+    - name: Antifungals (doses, spectrum and TDM)
       url: "/antifungals/"
-      note: Drug-by-fungus coverage chart and levels helper
+      note: Antifungal drug doses, drug-by-fungus coverage chart and levels helper
       tags: antifungal spectrum coverage tdm levels voriconazole posaconazole itraconazole isavuconazole flucytosine trough mucorales
     - name: Aspergillus website (NAC)
       url: "https://www.aspergillus.org.uk/"
@@ -372,6 +380,49 @@
       url: "https://www.gov.uk/guidance/mycology-reference-laboratory-mrl-reference-and-diagnostic-services"
       note: "Bristol: identification, susceptibility and antifungal assays"
       tags: mrl bristol reference lab mycology send away assay levels susceptibility
+
+- category: Virology
+  links:
+    - name: Antivirals
+      url: "/antivirals/"
+      note: Herpes, CMV, influenza, COVID-19, hepatitis B and C, mpox and every UK HIV antiretroviral, with doses and renal adjustment
+      tags: antiviral antivirals aciclovir valaciclovir ganciclovir valganciclovir foscarnet letermovir oseltamivir paxlovid remdesivir tenofovir entecavir epclusa maviret biktarvy dovato truvada dolutegravir antiretroviral arv hiv
+    - name: BHIVA guidelines
+      url: "https://www.bhiva.org/guidelines"
+      note: British HIV Association treatment, pregnancy, PEP and PrEP guidelines
+      tags: bhiva hiv guidelines art pregnancy pep prep
+    - name: Hepatitis drug interactions (Liverpool)
+      url: "https://www.hep-druginteractions.org/checker"
+      note: Interaction checker for hepatitis B and C antivirals
+      tags: interactions hepatitis hcv hbv epclusa maviret liverpool
+    - name: HIV drug interactions (Liverpool)
+      url: "https://www.hiv-druginteractions.org/checker"
+      note: Check every co-prescribed drug, especially with ritonavir or cobicistat
+      tags: interactions hiv antiretroviral liverpool ritonavir cobicistat booster
+    - name: HIV opportunistic infections
+      url: "/hiv-oi/"
+      note: PCP, toxoplasmosis, CMV, cryptococcus and more by CD4 count
+      tags: hiv oi opportunistic pcp toxoplasma cmv retinitis pml cryptococcus cd4
+    - name: HIV treatment step by step
+      url: "/hiv-art/"
+      note: Starting, switching, failure, pregnancy, PEP and PrEP choices (BHIVA 2025)
+      tags: hiv art antiretroviral regimen first line switch failure resistance pregnancy pep prep biktarvy dovato dolutegravir cabotegravir bhiva
+    - name: Needlestick and BBV exposure
+      url: "/needlestick/"
+      note: HIV PEP, hepatitis B and C after exposure
+      tags: needlestick sharps bbv blood-borne pep hiv hepatitis b hbig exposure
+    - name: Rabies post-exposure advice
+      url: "/rabies/"
+      note: Wound care, vaccine and immunoglobulin
+      tags: rabies bite bat dog lyssavirus pep vaccine immunoglobulin
+    - name: Viral serology interpreter
+      url: "/viral-serology/"
+      note: Hepatitis A, B, C and E, EBV, CMV, VZV and measles patterns
+      tags: serology hepatitis hbsag anti-hbc ebv vca ebna cmv avidity vzv measles interpreter
+    - name: Viruses
+      url: "/organisms/#bug-herpes-simplex-virus-hsv-1-and-hsv-2"
+      note: Key points, diagnosis and treatment for 32 viruses including HTLV-1
+      tags: virus viruses virology herpes hsv vzv cmv ebv hiv htlv hepatitis influenza rsv covid norovirus measles dengue mpox organisms
 
 - category: Calculators & tools
   links:

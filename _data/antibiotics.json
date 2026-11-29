@@ -169,7 +169,11 @@
   "HIV integrase inhibitors": "Integrase strand transfer inhibitors: the anchor of BHIVA preferred first-line regimens (dolutegravir, bictegravir). Separate from antacids and mineral supplements.",
   "HIV protease inhibitors and boosters": "Boosted protease inhibitors have a high barrier to resistance. Ritonavir and cobicistat inhibit CYP3A4 and cause many serious interactions: always check the Liverpool HIV checker.",
   "HIV entry, attachment and capsid inhibitors": "Specialist drugs for multidrug-resistant HIV.",
-  "HIV combination tablets and injections": "Single-tablet regimens and long-acting injections used in the UK. BHIVA 2025 preferred first-line: bictegravir/emtricitabine/tenofovir alafenamide, dolutegravir plus emtricitabine/tenofovir, or dolutegravir/lamivudine."
+  "HIV combination tablets and injections": "Single-tablet regimens and long-acting injections used in the UK. BHIVA 2025 preferred first-line: bictegravir/emtricitabine/tenofovir alafenamide, dolutegravir plus emtricitabine/tenofovir, or dolutegravir/lamivudine.",
+  "Azoles": "Inhibit ergosterol synthesis (lanosterol 14-α-demethylase). Strong CYP3A4 inhibitors with many interactions; voriconazole, posaconazole and itraconazole need levels.",
+  "Echinocandins": "Block β-1,3-glucan synthesis in the fungal cell wall. First line for candidaemia; inactive against Cryptococcus and Mucorales.",
+  "Polyenes": "Bind ergosterol and make pores in the fungal membrane. Broadest spectrum; nephrotoxic.",
+  "Other antifungals": "Flucytosine (used only in combination) and terbinafine (dermatophytes)."
  },
  "drugs": [
   {
@@ -2271,6 +2275,616 @@
  ],
  "para": [
   {
+   "name": "Fluconazole",
+   "cls": "Azoles",
+   "routes": "IV, oral",
+   "brands": "diflucan",
+   "dose": [
+    [
+     "Candidaemia (susceptible, step-down)",
+     "800 mg (12 mg/kg) loading dose, then 400 mg (6 mg/kg) once daily"
+    ],
+    [
+     "Cryptococcal meningitis consolidation",
+     "800 mg once daily for 8 weeks, then 200 mg maintenance in HIV"
+    ],
+    [
+     "Oesophageal candidiasis",
+     "200–400 mg once daily for 14–21 days"
+    ],
+    [
+     "Vulvovaginal candidiasis",
+     "150 mg single dose"
+    ]
+   ],
+   "renal": "After the loading dose: creatinine clearance 50 mL/min or less, give 50% of the usual dose.",
+   "moa": "Triazole: blocks ergosterol synthesis.",
+   "pk": {
+    "t12": "≈ 30 hours",
+    "f": "≈ 90% (oral = IV)",
+    "elim": "Renal, mostly unchanged"
+   },
+   "cautions": [
+    "Inactive against moulds, C. krusei (Pichia kudriavzevii) and most C. auris; reduced activity against C. glabrata",
+    "QT prolongation; raises levels of many drugs (warfarin, sulfonylureas, ciclosporin)",
+    "Avoid in pregnancy (high doses teratogenic)"
+   ],
+   "acts": [
+    [
+     "Candida albicans",
+     ""
+    ],
+    [
+     "Cryptococcus",
+     ""
+    ]
+   ],
+   "guides": [
+    [
+     "Candidaemia",
+     "/candidaemia/"
+    ],
+    [
+     "Cryptococcal disease",
+     "/cryptococcus/"
+    ],
+    [
+     "Antifungal spectrum and TDM",
+     "/antifungals/"
+    ]
+   ],
+   "kind": "fun",
+   "lic": "Licensed.",
+   "para": true,
+   "aware": "Not listed",
+   "id": "fluconazole"
+  },
+  {
+   "name": "Isavuconazole",
+   "cls": "Azoles",
+   "routes": "IV, oral",
+   "brands": "cresemba",
+   "dose": [
+    [
+     "Aspergillosis or mucormycosis",
+     "200 mg every 8 hours for 6 doses (48 hours), then 200 mg once daily"
+    ]
+   ],
+   "renal": "No adjustment (IV form has no cyclodextrin).",
+   "moa": "Triazole (prodrug isavuconazonium sulfate): blocks ergosterol synthesis.",
+   "pk": {
+    "t12": "≈ 130 hours",
+    "f": "≈ 98%",
+    "elim": "Hepatic"
+   },
+   "cautions": [
+    "Shortens the QT interval: contraindicated in familial short QT",
+    "Fewer visual and liver side effects than voriconazole",
+    "CYP3A4 interactions (moderate)"
+   ],
+   "acts": [
+    [
+     "Aspergillus",
+     ""
+    ],
+    [
+     "Mucorales",
+     ""
+    ]
+   ],
+   "guides": [
+    [
+     "Aspergillosis",
+     "/aspergillosis/"
+    ],
+    [
+     "Antifungal spectrum and TDM",
+     "/antifungals/"
+    ]
+   ],
+   "kind": "fun",
+   "lic": "Licensed.",
+   "para": true,
+   "aware": "Not listed",
+   "id": "isavuconazole"
+  },
+  {
+   "name": "Itraconazole",
+   "cls": "Azoles",
+   "routes": "Oral",
+   "brands": "sporanox",
+   "dose": [
+    [
+     "Aspergillosis (chronic) or endemic mycoses",
+     "200 mg twice daily (capsules with food; liquid on an empty stomach)"
+    ],
+    [
+     "Prophylaxis",
+     "200 mg twice daily (liquid)"
+    ]
+   ],
+   "renal": "No adjustment (oral).",
+   "moa": "Triazole: blocks ergosterol synthesis.",
+   "pk": {
+    "t12": "≈ 1–2 days",
+    "f": "Variable: capsules need food and acid, liquid is better absorbed fasting",
+    "elim": "Hepatic"
+   },
+   "cautions": [
+    "Trough level at day 5–7: target 0.5 mg/L or more for prophylaxis, 1 mg/L or more for treatment (HPLC)",
+    "Negative inotrope: avoid in heart failure",
+    "Strong CYP3A4 inhibitor"
+   ],
+   "acts": [
+    [
+     "Aspergillus",
+     ""
+    ],
+    [
+     "Histoplasma",
+     ""
+    ]
+   ],
+   "guides": [
+    [
+     "Aspergillosis",
+     "/aspergillosis/"
+    ],
+    [
+     "Antifungal spectrum and TDM",
+     "/antifungals/"
+    ]
+   ],
+   "kind": "fun",
+   "lic": "Licensed.",
+   "para": true,
+   "aware": "Not listed",
+   "id": "itraconazole"
+  },
+  {
+   "name": "Posaconazole",
+   "cls": "Azoles",
+   "routes": "IV, oral",
+   "brands": "noxafil",
+   "dose": [
+    [
+     "Prophylaxis or treatment",
+     "300 mg (tablets or IV) every 12 hours on day 1, then 300 mg once daily"
+    ]
+   ],
+   "renal": "Tablets: no adjustment. IV: avoid if creatinine clearance is under 50 mL/min unless the benefit justifies it (cyclodextrin).",
+   "moa": "Triazole: blocks ergosterol synthesis; active against Mucorales.",
+   "pk": {
+    "t12": "≈ 30 hours",
+    "f": "Tablets good with food; the oral suspension is poorly absorbed",
+    "elim": "Hepatic (glucuronidation), faecal"
+   },
+   "cautions": [
+    "Trough at about day 3–5: 0.7 mg/L or more for prophylaxis, over 1 mg/L for treatment",
+    "Tablets and suspension are not interchangeable mg for mg",
+    "Strong CYP3A4 inhibitor; QT"
+   ],
+   "acts": [
+    [
+     "Aspergillus",
+     ""
+    ],
+    [
+     "Mucorales",
+     ""
+    ],
+    [
+     "Candida",
+     ""
+    ]
+   ],
+   "guides": [
+    [
+     "Aspergillosis",
+     "/aspergillosis/"
+    ],
+    [
+     "Antifungal spectrum and TDM",
+     "/antifungals/"
+    ]
+   ],
+   "kind": "fun",
+   "lic": "Licensed.",
+   "para": true,
+   "aware": "Not listed",
+   "id": "posaconazole"
+  },
+  {
+   "name": "Voriconazole",
+   "cls": "Azoles",
+   "routes": "IV, oral",
+   "brands": "vfend",
+   "dose": [
+    [
+     "IV",
+     "6 mg/kg every 12 hours for 2 doses, then 4 mg/kg every 12 hours"
+    ],
+    [
+     "Oral (40 kg or more)",
+     "400 mg every 12 hours for 2 doses, then 200–300 mg (3–4 mg/kg) every 12 hours"
+    ]
+   ],
+   "renal": "Oral: no adjustment. IV: cyclodextrin vehicle accumulates if creatinine clearance is under 50 mL/min; switch to oral if possible.",
+   "moa": "Triazole: blocks ergosterol synthesis. First line for invasive aspergillosis.",
+   "pk": {
+    "t12": "Dose-dependent (non-linear); CYP2C19 genotype matters",
+    "f": "≈ 95% on an empty stomach",
+    "elim": "Hepatic (CYP2C19, 2C9, 3A4)"
+   },
+   "cautions": [
+    "Trough on day 2–5: target 1–5.5 mg/L (2 or more for severe disease)",
+    "Visual disturbance, hallucinations, hepatotoxicity, photosensitivity and skin cancer with long use, periostitis (fluoride)",
+    "Many interactions: contraindicated with rifampicin, carbamazepine, sirolimus"
+   ],
+   "acts": [
+    [
+     "Aspergillus",
+     ""
+    ],
+    [
+     "Candida",
+     ""
+    ]
+   ],
+   "guides": [
+    [
+     "Aspergillosis",
+     "/aspergillosis/"
+    ],
+    [
+     "Antifungal spectrum and TDM",
+     "/antifungals/"
+    ]
+   ],
+   "kind": "fun",
+   "lic": "Licensed.",
+   "para": true,
+   "aware": "Not listed",
+   "id": "voriconazole"
+  },
+  {
+   "name": "Anidulafungin",
+   "cls": "Echinocandins",
+   "routes": "IV",
+   "brands": "ecalta",
+   "dose": [
+    [
+     "Candidaemia",
+     "200 mg on day 1, then 100 mg once daily"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Echinocandin: blocks β-1,3-glucan synthesis.",
+   "pk": {
+    "t12": "≈ 40–50 hours",
+    "f": "IV only",
+    "elim": "Slow chemical degradation (no liver or kidney adjustment)"
+   },
+   "cautions": [
+    "Few interactions",
+    "Infusion reactions if given too fast"
+   ],
+   "acts": [
+    [
+     "Candida",
+     ""
+    ]
+   ],
+   "guides": [
+    [
+     "Candidaemia",
+     "/candidaemia/"
+    ]
+   ],
+   "kind": "fun",
+   "lic": "Licensed.",
+   "para": true,
+   "aware": "Not listed",
+   "id": "anidulafungin"
+  },
+  {
+   "name": "Caspofungin",
+   "cls": "Echinocandins",
+   "routes": "IV",
+   "brands": "cancidas",
+   "dose": [
+    [
+     "Candidaemia or empirical antifungal",
+     "70 mg on day 1, then 50 mg once daily (70 mg daily if over 80 kg)"
+    ]
+   ],
+   "renal": "No adjustment. Moderate hepatic impairment: 35 mg daily after the loading dose.",
+   "moa": "Echinocandin: blocks β-1,3-glucan synthesis.",
+   "pk": {
+    "t12": "≈ 9–11 hours (longer terminal phase)",
+    "f": "IV only",
+    "elim": "Hepatic (non-CYP)"
+   },
+   "cautions": [
+    "Rifampicin and other inducers: use 70 mg daily",
+    "Raises tacrolimus less than azoles; ciclosporin raises caspofungin"
+   ],
+   "acts": [
+    [
+     "Candida",
+     ""
+    ],
+    [
+     "Aspergillus (salvage)",
+     ""
+    ]
+   ],
+   "guides": [
+    [
+     "Candidaemia",
+     "/candidaemia/"
+    ]
+   ],
+   "kind": "fun",
+   "lic": "Licensed.",
+   "para": true,
+   "aware": "Not listed",
+   "id": "caspofungin"
+  },
+  {
+   "name": "Micafungin",
+   "cls": "Echinocandins",
+   "routes": "IV",
+   "brands": "mycamine",
+   "dose": [
+    [
+     "Candidaemia",
+     "100 mg once daily (200 mg if poor response)"
+    ],
+    [
+     "Oesophageal candidiasis",
+     "150 mg once daily"
+    ],
+    [
+     "Prophylaxis",
+     "50 mg once daily"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Echinocandin: blocks β-1,3-glucan synthesis.",
+   "pk": {
+    "t12": "≈ 10–17 hours",
+    "f": "IV only",
+    "elim": "Hepatic, faecal"
+   },
+   "cautions": [
+    "EU warning about liver tumours in rats: use when other antifungals are unsuitable (SmPC)"
+   ],
+   "acts": [
+    [
+     "Candida",
+     ""
+    ]
+   ],
+   "guides": [
+    [
+     "Candidaemia",
+     "/candidaemia/"
+    ]
+   ],
+   "kind": "fun",
+   "lic": "Licensed.",
+   "para": true,
+   "aware": "Not listed",
+   "id": "micafungin"
+  },
+  {
+   "name": "Rezafungin",
+   "cls": "Echinocandins",
+   "routes": "IV",
+   "brands": "rezzayo",
+   "dose": [
+    [
+     "Candidaemia",
+     "400 mg in week 1, then 200 mg once weekly"
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Long-acting echinocandin allowing weekly dosing (useful for OPAT).",
+   "pk": {
+    "t12": "≈ 130–150 hours",
+    "f": "IV only",
+    "elim": "Faecal"
+   },
+   "lic": "Licensed; check local formulary.",
+   "cautions": [
+    "Limited data outside candidaemia",
+    "Photosensitivity reported"
+   ],
+   "acts": [
+    [
+     "Candida",
+     ""
+    ]
+   ],
+   "guides": [
+    [
+     "Candidaemia",
+     "/candidaemia/"
+    ]
+   ],
+   "kind": "fun",
+   "para": true,
+   "aware": "Not listed",
+   "id": "rezafungin"
+  },
+  {
+   "name": "Liposomal amphotericin B",
+   "cls": "Polyenes",
+   "routes": "IV",
+   "brands": "ambisome amphotericin",
+   "dose": [
+    [
+     "Most invasive fungal infections",
+     "3 mg/kg once daily"
+    ],
+    [
+     "Mucormycosis",
+     "5–10 mg/kg once daily"
+    ],
+    [
+     "Cryptococcal meningitis induction",
+     "3–4 mg/kg daily with flucytosine, or a single 10 mg/kg dose with flucytosine and fluconazole (AMBITION)"
+    ],
+    [
+     "Visceral leishmaniasis",
+     "Specialist regimen"
+    ]
+   ],
+   "renal": "No adjustment, but nephrotoxic: monitor creatinine, potassium and magnesium daily.",
+   "moa": "Polyene: binds ergosterol and forms membrane pores.",
+   "pk": {
+    "t12": "≈ 7–10 hours initially; very long terminal phase",
+    "f": "IV only",
+    "elim": "Slow tissue release"
+   },
+   "cautions": [
+    "Test dose and infusion reactions (fever, rigors, back pain)",
+    "Hypokalaemia and hypomagnesaemia: replace",
+    "Not interchangeable with conventional amphotericin (Fungizone) mg for mg"
+   ],
+   "acts": [
+    [
+     "Cryptococcus",
+     ""
+    ],
+    [
+     "Mucorales",
+     ""
+    ],
+    [
+     "Candida",
+     ""
+    ],
+    [
+     "Aspergillus",
+     ""
+    ]
+   ],
+   "guides": [
+    [
+     "Cryptococcal disease",
+     "/cryptococcus/"
+    ],
+    [
+     "Aspergillosis",
+     "/aspergillosis/"
+    ],
+    [
+     "Antifungal spectrum and TDM",
+     "/antifungals/"
+    ]
+   ],
+   "kind": "fun",
+   "lic": "Licensed.",
+   "para": true,
+   "aware": "Not listed",
+   "id": "liposomal-amphotericin-b"
+  },
+  {
+   "name": "Flucytosine",
+   "cls": "Other antifungals",
+   "routes": "Oral, IV",
+   "brands": "5-fc ancotil",
+   "dose": [
+    [
+     "Cryptococcal meningitis (with amphotericin)",
+     "25 mg/kg every 6 hours (100 mg/kg/day) for 2 weeks"
+    ],
+    [
+     "Candida (selected: urinary, CNS, endocarditis)",
+     "Specialist, with another agent"
+    ]
+   ],
+   "renal": "Reduce by renal function (lengthen the interval) and use levels.",
+   "moa": "Converted inside fungi to 5-fluorouracil, which disrupts RNA and DNA synthesis.",
+   "pk": {
+    "t12": "≈ 3–4 hours (much longer in renal failure)",
+    "f": "≈ 90%",
+    "elim": "Renal"
+   },
+   "cautions": [
+    "Never alone: resistance develops quickly",
+    "Levels within 72 hours: trough 20–40 mg/L, peak 50–100 mg/L",
+    "Bone marrow suppression and hepatotoxicity: FBC and LFTs twice weekly"
+   ],
+   "acts": [
+    [
+     "Cryptococcus",
+     ""
+    ],
+    [
+     "Candida",
+     ""
+    ]
+   ],
+   "guides": [
+    [
+     "Cryptococcal disease",
+     "/cryptococcus/"
+    ],
+    [
+     "Antifungal spectrum and TDM",
+     "/antifungals/"
+    ]
+   ],
+   "kind": "fun",
+   "lic": "Licensed.",
+   "para": true,
+   "aware": "Not listed",
+   "id": "flucytosine"
+  },
+  {
+   "name": "Terbinafine",
+   "cls": "Other antifungals",
+   "routes": "Oral, topical",
+   "brands": "lamisil",
+   "dose": [
+    [
+     "Dermatophyte nail infection",
+     "250 mg once daily: 6 weeks to 3 months for fingernails, 3–6 months for toenails"
+    ],
+    [
+     "Tinea capitis, corporis (oral)",
+     "250 mg once daily for 2–4 weeks"
+    ]
+   ],
+   "renal": "Avoid oral use if creatinine clearance is under 50 mL/min (SmPC) unless the benefit justifies it.",
+   "moa": "Allylamine: blocks squalene epoxidase in ergosterol synthesis.",
+   "pk": {
+    "t12": "≈ 36 hours (terminal much longer in skin and nails)",
+    "f": "≈ 70–80%",
+    "elim": "Hepatic, renal"
+   },
+   "cautions": [
+    "Hepatotoxicity: check LFTs before starting",
+    "Taste disturbance; severe skin reactions",
+    "Inhibits CYP2D6"
+   ],
+   "acts": [
+    [
+     "Dermatophytes",
+     ""
+    ]
+   ],
+   "guides": [],
+   "kind": "fun",
+   "lic": "Licensed.",
+   "para": true,
+   "aware": "Not listed",
+   "id": "terbinafine"
+  },
+  {
    "name": "Albendazole",
    "cls": "Anthelmintics",
    "routes": "Oral",
@@ -4300,7 +4914,7 @@
    "cautions": [
     "Delayed or missed injections: oral bridging or re-initiation per SmPC",
     "Long pharmacokinetic tail: resistance risk if stopped without cover",
-    "BHIVA 2025: exclude if hepatitis B risk (no HBV activity) or BMI over 30 with subtype A1",
+    "BHIVA 2025: exclude if hepatitis B risk (no HBV activity) or BMI over 30 with subtype A6/A1",
     "Contraindicated with rifampicin"
    ],
    "acts": [
@@ -4835,7 +5449,7 @@
    "lic": "Licensed; started and supplied by HIV services.",
    "cautions": [
     "Injections within a 7-day window of the target date; oral bridging for planned missed doses",
-    "BHIVA 2025: shared decision on small failure risk; exclusions include hepatitis B risk and BMI over 30 with subtype A1",
+    "BHIVA 2025: shared decision on small failure risk; exclusions include hepatitis B risk and BMI over 30 with subtype A6/A1",
     "Contraindicated with rifampicin and other inducers"
    ],
    "acts": [
@@ -5301,8 +5915,8 @@
      "1 tablet once daily (emtricitabine 200 mg, tenofovir disoproxil 245 mg)"
     ],
     [
-     "PrEP",
-     "1 tablet daily; or event-based 2–1–1 for anal sex (2 tablets 2–24 hours before, then 1 at 24 and 48 hours)"
+     "PrEP (BASHH/BHIVA 2025)",
+     "1 tablet daily, or event-based for anyone: 2:1:1 (2 tablets 2–24 hours before sex, then 1 at 24 and 48 hours) or 2:7; a double first dose protects after about 2 hours"
     ],
     [
      "PEP",
@@ -5319,7 +5933,7 @@
    "lic": "Licensed; started and supplied by HIV services.",
    "cautions": [
     "Check renal function and hepatitis B status before PrEP",
-    "Event-based PrEP is not for vaginal sex or HBV co-infection"
+    "Hepatitis B co-infection: specialist advice before PrEP (flare risk on stopping)"
    ],
    "acts": [
     [

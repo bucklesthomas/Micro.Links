@@ -93,7 +93,9 @@
 
 - title: HIV, TB and sexual health
   items:
+    - { name: "HIV treatment step by step", url: /hiv-art/, kind: guide }
     - { name: "HIV opportunistic infections", url: /hiv-oi/, kind: guide }
+    - { name: "Antivirals including HIV antiretrovirals", url: /antivirals/, kind: tool }
     - { name: "Tuberculosis", url: /tb/, kind: guide }
     - { name: "TB drug monographs", url: "https://www.tbdrugmonographs.co.uk/", kind: link }
     - { name: "Syphilis serology", url: /syphilis/, kind: guide }
@@ -109,6 +111,7 @@
     - { name: "Returned traveller with fever", url: /returned-traveller/, kind: guide }
     - { name: "Malaria treatment", url: /malaria/, kind: guide }
     - { name: "Eosinophilia in travellers and migrants", url: /eosinophilia/, kind: guide }
+    - { name: "Antiparasitics", url: /antiparasitics/, kind: tool }
     - { name: "Rabies post-exposure advice", url: /rabies/, kind: guide }
     - { name: "Country lookup", url: /countries/, kind: tool }
     - { name: "Lab test finder: malaria, arboviruses, rickettsia, leptospira", url: /lab-tests/, kind: tool }

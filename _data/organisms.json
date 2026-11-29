@@ -1217,15 +1217,15 @@
     ],
     [
      "Aciclovir",
-     "/antibiotics/#drug-aciclovir"
+     "/antivirals/#drug-aciclovir"
     ],
     [
      "Valaciclovir",
-     "/antibiotics/#drug-valaciclovir"
+     "/antivirals/#drug-valaciclovir"
     ],
     [
      "Foscarnet",
-     "/antibiotics/#drug-foscarnet"
+     "/antivirals/#drug-foscarnet"
     ]
    ],
    "id": "herpes-simplex-virus-hsv-1-and-hsv-2",
@@ -1268,11 +1268,11 @@
     ],
     [
      "Aciclovir",
-     "/antibiotics/#drug-aciclovir"
+     "/antivirals/#drug-aciclovir"
     ],
     [
      "Valaciclovir",
-     "/antibiotics/#drug-valaciclovir"
+     "/antivirals/#drug-valaciclovir"
     ]
    ],
    "pearls": [],
@@ -1308,27 +1308,27 @@
     ],
     [
      "Ganciclovir",
-     "/antibiotics/#drug-ganciclovir"
+     "/antivirals/#drug-ganciclovir"
     ],
     [
      "Valganciclovir",
-     "/antibiotics/#drug-valganciclovir"
+     "/antivirals/#drug-valganciclovir"
     ],
     [
      "Foscarnet",
-     "/antibiotics/#drug-foscarnet"
+     "/antivirals/#drug-foscarnet"
     ],
     [
      "Cidofovir",
-     "/antibiotics/#drug-cidofovir"
+     "/antivirals/#drug-cidofovir"
     ],
     [
      "Letermovir",
-     "/antibiotics/#drug-letermovir"
+     "/antivirals/#drug-letermovir"
     ],
     [
      "Maribavir",
-     "/antibiotics/#drug-maribavir"
+     "/antivirals/#drug-maribavir"
     ]
    ],
    "pearls": [],
@@ -1376,11 +1376,11 @@
    "links": [
     [
      "Ganciclovir",
-     "/antibiotics/#drug-ganciclovir"
+     "/antivirals/#drug-ganciclovir"
     ],
     [
      "Foscarnet",
-     "/antibiotics/#drug-foscarnet"
+     "/antivirals/#drug-foscarnet"
     ]
    ],
    "pearls": [],
@@ -1438,27 +1438,27 @@
     ],
     [
      "Biktarvy",
-     "/antibiotics/#drug-biktarvy"
+     "/antivirals/#drug-biktarvy"
     ],
     [
      "Dovato",
-     "/antibiotics/#drug-dovato"
+     "/antivirals/#drug-dovato"
     ],
     [
      "Truvada",
-     "/antibiotics/#drug-truvada"
+     "/antivirals/#drug-truvada"
     ],
     [
      "Cabotegravir",
-     "/antibiotics/#drug-cabotegravir"
+     "/antivirals/#drug-cabotegravir"
     ],
     [
      "Tenofovir disoproxil",
-     "/antibiotics/#drug-tenofovir-disoproxil"
+     "/antivirals/#drug-tenofovir-disoproxil"
     ],
     [
      "Raltegravir",
-     "/antibiotics/#drug-raltegravir"
+     "/antivirals/#drug-raltegravir"
     ]
    ],
    "id": "hiv",
@@ -1493,11 +1493,11 @@
     ],
     [
      "Tenofovir disoproxil",
-     "/antibiotics/#drug-tenofovir-disoproxil"
+     "/antivirals/#drug-tenofovir-disoproxil"
     ],
     [
      "Entecavir",
-     "/antibiotics/#drug-entecavir"
+     "/antivirals/#drug-entecavir"
     ]
    ],
    "pearls": [],
@@ -1529,11 +1529,11 @@
     ],
     [
      "Sofosbuvir–velpatasvir",
-     "/antibiotics/#drug-sofosbuvir-velpatasvir"
+     "/antivirals/#drug-sofosbuvir-velpatasvir"
     ],
     [
      "Glecaprevir–pibrentasvir",
-     "/antibiotics/#drug-glecaprevir-pibrentasvir"
+     "/antivirals/#drug-glecaprevir-pibrentasvir"
     ]
    ],
    "pearls": [],
@@ -1620,11 +1620,11 @@
     ],
     [
      "Oseltamivir",
-     "/antibiotics/#drug-oseltamivir"
+     "/antivirals/#drug-oseltamivir"
     ],
     [
      "Zanamivir",
-     "/antibiotics/#drug-zanamivir"
+     "/antivirals/#drug-zanamivir"
     ]
    ],
    "pearls": [],
@@ -1651,11 +1651,11 @@
     ],
     [
      "Remdesivir",
-     "/antibiotics/#drug-remdesivir"
+     "/antivirals/#drug-remdesivir"
     ],
     [
      "Nirmatrelvir–ritonavir",
-     "/antibiotics/#drug-nirmatrelvir-ritonavir"
+     "/antivirals/#drug-nirmatrelvir-ritonavir"
     ]
    ],
    "pearls": [],
@@ -1706,7 +1706,7 @@
     ],
     [
      "Cidofovir",
-     "/antibiotics/#drug-cidofovir"
+     "/antivirals/#drug-cidofovir"
     ]
    ],
    "pearls": [],
@@ -2078,7 +2078,7 @@
     ],
     [
      "Tecovirimat",
-     "/antibiotics/#drug-tecovirimat"
+     "/antivirals/#drug-tecovirimat"
     ]
    ],
    "pearls": [],
@@ -2203,11 +2203,11 @@
     ],
     [
      "Artesunate",
-     "/antibiotics/#drug-artesunate"
+     "/antiparasitics/#drug-artesunate"
     ],
     [
      "Artemether–lumefantrine",
-     "/antibiotics/#drug-artemether-lumefantrine"
+     "/antiparasitics/#drug-artemether-lumefantrine"
     ]
    ],
    "id": "plasmodium-falciparum",
@@ -2238,15 +2238,15 @@
     ],
     [
      "Artemether–lumefantrine",
-     "/antibiotics/#drug-artemether-lumefantrine"
+     "/antiparasitics/#drug-artemether-lumefantrine"
     ],
     [
      "Primaquine",
-     "/antibiotics/#drug-primaquine"
+     "/antiparasitics/#drug-primaquine"
     ],
     [
      "Chloroquine",
-     "/antibiotics/#drug-chloroquine"
+     "/antiparasitics/#drug-chloroquine"
     ]
    ],
    "pearls": [],
@@ -2282,7 +2282,7 @@
     ],
     [
      "Pyrimethamine",
-     "/antibiotics/#drug-pyrimethamine"
+     "/antiparasitics/#drug-pyrimethamine"
     ]
    ],
    "pearls": [],
@@ -2314,15 +2314,15 @@
     ],
     [
      "Albendazole",
-     "/antibiotics/#drug-albendazole"
+     "/antiparasitics/#drug-albendazole"
     ],
     [
      "Nitazoxanide",
-     "/antibiotics/#drug-nitazoxanide"
+     "/antiparasitics/#drug-nitazoxanide"
     ],
     [
      "Tinidazole",
-     "/antibiotics/#drug-tinidazole"
+     "/antiparasitics/#drug-tinidazole"
     ]
    ],
    "pearls": [],
@@ -2358,7 +2358,7 @@
     ],
     [
      "Nitazoxanide",
-     "/antibiotics/#drug-nitazoxanide"
+     "/antiparasitics/#drug-nitazoxanide"
     ]
    ],
    "pearls": [],
@@ -2390,7 +2390,7 @@
     ],
     [
      "Paromomycin",
-     "/antibiotics/#drug-paromomycin"
+     "/antiparasitics/#drug-paromomycin"
     ]
    ],
    "pearls": [],
@@ -2606,11 +2606,11 @@
     ],
     [
      "Albendazole",
-     "/antibiotics/#drug-albendazole"
+     "/antiparasitics/#drug-albendazole"
     ],
     [
      "Ivermectin",
-     "/antibiotics/#drug-ivermectin"
+     "/antiparasitics/#drug-ivermectin"
     ]
    ],
    "id": "strongyloides-stercoralis",
@@ -2648,7 +2648,7 @@
     ],
     [
      "Praziquantel",
-     "/antibiotics/#drug-praziquantel"
+     "/antiparasitics/#drug-praziquantel"
     ]
    ],
    "id": "schistosoma",
@@ -2670,7 +2670,7 @@
    "links": [
     [
      "Mebendazole",
-     "/antibiotics/#drug-mebendazole"
+     "/antiparasitics/#drug-mebendazole"
     ]
    ],
    "pearls": [],
@@ -2697,15 +2697,15 @@
     ],
     [
      "Albendazole",
-     "/antibiotics/#drug-albendazole"
+     "/antiparasitics/#drug-albendazole"
     ],
     [
      "Ivermectin",
-     "/antibiotics/#drug-ivermectin"
+     "/antiparasitics/#drug-ivermectin"
     ],
     [
      "Mebendazole",
-     "/antibiotics/#drug-mebendazole"
+     "/antiparasitics/#drug-mebendazole"
     ]
    ],
    "pearls": [],
@@ -2732,7 +2732,7 @@
     ],
     [
      "Albendazole",
-     "/antibiotics/#drug-albendazole"
+     "/antiparasitics/#drug-albendazole"
     ]
    ],
    "pearls": [],
@@ -2758,11 +2758,11 @@
     ],
     [
      "Ivermectin",
-     "/antibiotics/#drug-ivermectin"
+     "/antiparasitics/#drug-ivermectin"
     ],
     [
      "Mebendazole",
-     "/antibiotics/#drug-mebendazole"
+     "/antiparasitics/#drug-mebendazole"
     ]
    ],
    "pearls": [],
@@ -2785,11 +2785,11 @@
    "links": [
     [
      "Albendazole",
-     "/antibiotics/#drug-albendazole"
+     "/antiparasitics/#drug-albendazole"
     ],
     [
      "Ivermectin",
-     "/antibiotics/#drug-ivermectin"
+     "/antiparasitics/#drug-ivermectin"
     ]
    ],
    "pearls": [],
@@ -2816,7 +2816,7 @@
     ],
     [
      "Albendazole",
-     "/antibiotics/#drug-albendazole"
+     "/antiparasitics/#drug-albendazole"
     ]
    ],
    "pearls": [],
@@ -2846,15 +2846,15 @@
     ],
     [
      "Albendazole",
-     "/antibiotics/#drug-albendazole"
+     "/antiparasitics/#drug-albendazole"
     ],
     [
      "Praziquantel",
-     "/antibiotics/#drug-praziquantel"
+     "/antiparasitics/#drug-praziquantel"
     ],
     [
      "Niclosamide",
-     "/antibiotics/#drug-niclosamide"
+     "/antiparasitics/#drug-niclosamide"
     ]
    ],
    "id": "taenia-solium",
@@ -2875,11 +2875,11 @@
    "links": [
     [
      "Praziquantel",
-     "/antibiotics/#drug-praziquantel"
+     "/antiparasitics/#drug-praziquantel"
     ],
     [
      "Niclosamide",
-     "/antibiotics/#drug-niclosamide"
+     "/antiparasitics/#drug-niclosamide"
     ]
    ],
    "pearls": [],
@@ -2906,7 +2906,7 @@
     ],
     [
      "Albendazole",
-     "/antibiotics/#drug-albendazole"
+     "/antiparasitics/#drug-albendazole"
     ]
    ],
    "pearls": [],
@@ -2933,7 +2933,7 @@
     ],
     [
      "Triclabendazole",
-     "/antibiotics/#drug-triclabendazole"
+     "/antiparasitics/#drug-triclabendazole"
     ]
    ],
    "pearls": [],
@@ -2963,11 +2963,11 @@
     ],
     [
      "Albendazole",
-     "/antibiotics/#drug-albendazole"
+     "/antiparasitics/#drug-albendazole"
     ],
     [
      "Diethylcarbamazine",
-     "/antibiotics/#drug-diethylcarbamazine"
+     "/antiparasitics/#drug-diethylcarbamazine"
     ]
    ],
    "id": "loa-loa",
@@ -2993,7 +2993,7 @@
     ],
     [
      "Diethylcarbamazine",
-     "/antibiotics/#drug-diethylcarbamazine"
+     "/antiparasitics/#drug-diethylcarbamazine"
     ]
    ],
    "pearls": [],
@@ -3020,7 +3020,7 @@
     ],
     [
      "Albendazole",
-     "/antibiotics/#drug-albendazole"
+     "/antiparasitics/#drug-albendazole"
     ]
    ],
    "pearls": [],
@@ -3047,11 +3047,11 @@
     ],
     [
      "Ivermectin",
-     "/antibiotics/#drug-ivermectin"
+     "/antiparasitics/#drug-ivermectin"
     ],
     [
      "Permethrin",
-     "/antibiotics/#drug-permethrin"
+     "/antiparasitics/#drug-permethrin"
     ]
    ],
    "pearls": [],
@@ -3073,7 +3073,7 @@
    "links": [
     [
      "Dimeticone",
-     "/antibiotics/#drug-dimeticone"
+     "/antiparasitics/#drug-dimeticone"
     ]
    ],
    "pearls": [],

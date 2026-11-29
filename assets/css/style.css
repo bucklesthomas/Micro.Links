@@ -2196,3 +2196,10 @@ table.bl-spec .spec-corner { min-width: 210px; }
 .sero-tbl th { width: auto; }
 .sero-tbl td:last-child { min-width: 40%; }
 @media (max-width: 640px) { .sero-lab { flex-basis: 100%; } }
+
+/* HIV treatment step by step */
+.hv-tog { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.hv-picks li { margin-bottom: 4px; }
+.hv-avoid li::marker { color: var(--high); }
+a.hv-drug { font-weight: 600; }
+#hv-out .ie-result { margin-top: 14px; }
