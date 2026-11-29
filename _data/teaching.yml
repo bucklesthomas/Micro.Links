@@ -22,6 +22,7 @@ tools:
   - { name: "Beta-lactamases: ESBL, AmpC, CPE", url: /beta-lactamases/, note: "How resistance enzymes work, with diagrams" }
   - { name: "HIV: CD4 explorer", url: /hiv-oi/, note: "Drag the CD4 count to see which infections become possible" }
 practice:
+  - { name: "Antibiotic coverage quiz", url: /coverage-quiz/, note: "Every antibiotic on the site: tick Gram positive, MRSA, Gram negative, Pseudomonas, atypicals, anaerobes" }
   - { name: "Case of the day", url: /, note: "A new short case every day on the home page" }
   - { name: "Flashcards", url: /flashcards/, note: "Quick-fire revision cards" }
   - { name: "Disease lookup", url: /diseases/, note: "Quick guideline-directed summaries for over 90 infections" }
