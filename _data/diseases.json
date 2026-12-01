@@ -183,8 +183,12 @@
    ],
    "src": [
     [
-     "UKHSA guidance (GOV.UK)",
-     "https://www.gov.uk/search/guidance-and-regulation?keywords=influenza+treatment+and+prophylaxis"
+     "NICE TA168 antivirals for influenza",
+     "https://www.nice.org.uk/guidance/ta168"
+    ],
+    [
+     "UKHSA guidance on antivirals for influenza",
+     "https://www.gov.uk/government/publications/influenza-treatment-and-prophylaxis-using-anti-viral-agents"
     ]
    ],
    "site": [
@@ -254,11 +258,15 @@
    ],
    "src": [
     [
-     "UKHSA guidance (GOV.UK)",
-     "https://www.gov.uk/search/guidance-and-regulation?keywords=pertussis"
+     "NICE CKS whooping cough",
+     "https://cks.nice.org.uk/topics/whooping-cough/"
     ],
     [
-     "Notifiable diseases (GOV.UK)",
+     "UKHSA pertussis guidance",
+     "https://www.gov.uk/government/collections/pertussis-guidance-data-and-analysis"
+    ],
+    [
+     "Notifiable diseases (UKHSA)",
      "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
     ]
    ],
@@ -298,12 +306,16 @@
    "notes": [],
    "src": [
     [
-     "Notifiable diseases (GOV.UK)",
-     "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
+     "NICE NG250 pneumonia",
+     "https://www.nice.org.uk/guidance/ng250"
     ],
     [
-     "UKHSA guidance (GOV.UK)",
-     "https://www.gov.uk/search/guidance-and-regulation?keywords=legionella"
+     "UKHSA Legionnaires disease guidance",
+     "https://www.gov.uk/government/collections/legionnaires-disease-guidance-data-and-analysis"
+    ],
+    [
+     "Notifiable diseases (UKHSA)",
+     "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
     ]
    ],
    "site": [],
@@ -335,8 +347,8 @@
    ],
    "src": [
     [
-     "BTS guidelines",
-     "https://www.brit-thoracic.org.uk/quality-improvement/guidelines/"
+     "BTS pleural disease guideline 2023",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Roberts+British+Thoracic+Society+guideline+pleural+disease+2023+Thorax"
     ]
    ],
    "site": []
@@ -412,7 +424,16 @@
    "dur": "At least 6 weeks, often longer.",
    "ipc": "",
    "notes": [],
-   "src": [],
+   "src": [
+    [
+     "NICE CKS otitis externa (refer necrotising cases)",
+     "https://cks.nice.org.uk/topics/otitis-externa/"
+    ],
+    [
+     "BNF",
+     "https://bnf.nice.org.uk/"
+    ]
+   ],
    "site": []
   },
   {
@@ -469,12 +490,16 @@
    ],
    "src": [
     [
-     "Notifiable diseases (GOV.UK)",
-     "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
+     "UKHSA invasive group A streptococcal infection guidelines 2023",
+     "https://www.gov.uk/government/publications/invasive-group-a-streptococcal-disease-managing-close-contacts-in-community-settings"
     ],
     [
-     "UKHSA guidance (GOV.UK)",
-     "https://www.gov.uk/search/guidance-and-regulation?keywords=invasive+group+A+streptococcal"
+     "IDSA skin and soft tissue guideline 2014",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Stevens+practice+guidelines+diagnosis+management+skin+soft+tissue+infections+2014+IDSA"
+    ],
+    [
+     "Notifiable diseases (UKHSA)",
+     "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
     ]
    ],
    "site": [
@@ -593,8 +618,8 @@
    "notes": [],
    "src": [
     [
-     "UKHSA guidance (GOV.UK)",
-     "https://www.gov.uk/search/guidance-and-regulation?keywords=Panton-Valentine+leukocidin"
+     "UKHSA PVL guidance",
+     "https://www.gov.uk/government/collections/panton-valentine-leukocidin-pvl-guidance-data-and-analysis"
     ]
    ],
    "site": [
@@ -618,8 +643,12 @@
    "notes": [],
    "src": [
     [
-     "UKHSA guidance (GOV.UK)",
-     "https://www.gov.uk/search/guidance-and-regulation?keywords=scabies"
+     "NICE CKS scabies",
+     "https://cks.nice.org.uk/topics/scabies/"
+    ],
+    [
+     "UKHSA scabies outbreak guidance",
+     "https://www.gov.uk/government/publications/scabies-management-advice-for-health-professionals"
     ]
    ],
    "site": [
@@ -647,8 +676,12 @@
    ],
    "src": [
     [
-     "NICE search",
-     "https://www.nice.org.uk/search?q=shingles"
+     "NICE CKS shingles",
+     "https://cks.nice.org.uk/topics/shingles/"
+    ],
+    [
+     "Green Book chapter 28a",
+     "https://www.gov.uk/government/publications/shingles-herpes-zoster-the-green-book-chapter-28a"
     ]
    ],
    "site": [
@@ -676,7 +709,24 @@
    "notes": [
     "Urgent orthopaedic washout. Prosthetic joints: see prosthetic joint infection."
    ],
-   "src": [],
+   "src": [
+    [
+     "BSR/BOA/BSAC hot swollen joint guideline 2006",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Coakley+BSR+BHPR+BOA+RCGP+BSAC+guidelines+management+hot+swollen+joint+adults"
+    ],
+    [
+     "BASHH gonorrhoea guideline",
+     "https://www.bashh.org/resources/guidelines"
+    ],
+    [
+     "Gjika trial 2019",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Gjika+two+weeks+versus+four+weeks+antibiotic+septic+arthritis+hand+native+joint"
+    ],
+    [
+     "Bone and joint guide (this site)",
+     "/bone-joint/"
+    ]
+   ],
    "site": [
     [
      "IV to oral switch",
@@ -710,7 +760,24 @@
    "notes": [
     "Rifampicin is added for staphylococci when metalwork is retained, once bacteraemia has cleared and wounds are dry (never alone)."
    ],
-   "src": [],
+   "src": [
+    [
+     "BOA Speciality Standards: PJI (2024)",
+     "https://www.boa.ac.uk/resource/speciality-standards-specs-peri-prosthetic-joint-infection.html"
+    ],
+    [
+     "DATIPO trial (NEJM 2021)",
+     "https://pubmed.ncbi.nlm.nih.gov/34042388/"
+    ],
+    [
+     "OVIVA trial (NEJM 2019)",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Li+oral+versus+intravenous+antibiotics+bone+joint+infection+OVIVA"
+    ],
+    [
+     "Bone and joint guide (this site)",
+     "/bone-joint/"
+    ]
+   ],
    "site": [],
    "cause": "S. aureus; CoNS and Cutibacterium on implants; Salmonella in sickle cell; Pseudomonas after foot puncture through trainers; polymicrobial in diabetic foot.",
    "clin": "Haematogenous in children (metaphysis) and adults (vertebral discitis); contiguous in diabetic foot; PJI early (<3 months), delayed or late.",
@@ -740,8 +807,16 @@
    "notes": [],
    "src": [
     [
-     "IDSA guidelines",
-     "https://www.idsociety.org/practice-guideline/practice-guidelines/"
+     "IDSA native vertebral osteomyelitis guideline 2015",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Berbari+2015+IDSA+clinical+practice+guidelines+native+vertebral+osteomyelitis"
+    ],
+    [
+     "Bernard trial (Lancet 2015)",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Bernard+antibiotic+treatment+6+weeks+versus+12+weeks+vertebral+osteomyelitis+Lancet+2015"
+    ],
+    [
+     "Bone and joint guide (this site)",
+     "/bone-joint/"
     ]
    ],
    "site": [
@@ -853,8 +928,8 @@
    "notes": [],
    "src": [
     [
-     "ESCMID guidelines",
-     "https://www.escmid.org/guidelines-journals/guidelines/published-guidelines/"
+     "ESCMID brain abscess guideline 2024",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=ESCMID+guidelines+diagnosis+treatment+brain+abscess+Bodilsen"
     ]
    ],
    "site": [],
@@ -885,8 +960,12 @@
    "notes": [],
    "src": [
     [
-     "ESCMID guidelines",
-     "https://www.escmid.org/guidelines-journals/guidelines/published-guidelines/"
+     "ESC 2023 endocarditis guideline",
+     "https://doi.org/10.1093/eurheartj/ehad193"
+    ],
+    [
+     "Endocarditis guide (this site)",
+     "/endocarditis/"
     ]
    ],
    "site": [
@@ -927,7 +1006,16 @@
    "dur": "At least 14 days IV from the first negative culture if uncomplicated; 4–6 weeks if complicated.",
    "ipc": "MRSA screening and decolonisation; line care bundles; mandatory surveillance; ID consultation for every case.",
    "notes": [],
-   "src": [],
+   "src": [
+    [
+     "S. aureus bacteraemia guide (this site, with sources)",
+     "/sab/"
+    ],
+    [
+     "SNAP trial",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=SNAP+Staphylococcus+aureus+Network+Adaptive+Platform+trial"
+    ]
+   ],
    "site": [
     [
      "S. aureus bacteraemia guide",
@@ -964,8 +1052,8 @@
    "notes": [],
    "src": [
     [
-     "IDSA guidelines",
-     "https://www.idsociety.org/practice-guideline/practice-guidelines/"
+     "IDSA catheter-related infection guideline 2009",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Mermel+clinical+practice+guidelines+diagnosis+management+intravascular+catheter-related+infection+2009"
     ]
    ],
    "site": [
@@ -998,7 +1086,20 @@
    "dur": "7 days for most uncomplicated cases (Yahav 2019, BALANCE 2024).",
    "ipc": "",
    "notes": [],
-   "src": [],
+   "src": [
+    [
+     "NICE NG51 sepsis",
+     "https://www.nice.org.uk/guidance/ng51"
+    ],
+    [
+     "MERINO trial (JAMA 2018)",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Harris+MERINO+piperacillin-tazobactam+meropenem+ceftriaxone-resistant+bloodstream+infection"
+    ],
+    [
+     "ESBL, AmpC and CPE page (this site)",
+     "/beta-lactamases/"
+    ]
+   ],
    "site": [
     [
      "Gram-negative bacteraemia guide",
@@ -1098,7 +1199,16 @@
    "notes": [
     "IV albumin on day 1 and day 3 reduces kidney failure and death."
    ],
-   "src": [],
+   "src": [
+    [
+     "BSG/BASL ascites guideline 2020",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Aithal+guidelines+management+ascites+cirrhosis+BSG+BASL+2020"
+    ],
+    [
+     "SBP guide (this site)",
+     "/sbp/"
+    ]
+   ],
    "site": [
     [
      "SBP guide",
@@ -1121,7 +1231,12 @@
    "dur": "4–7 days after source control (Tokyo 2018).",
    "ipc": "",
    "notes": [],
-   "src": [],
+   "src": [
+    [
+     "Tokyo Guidelines 2018 (antimicrobial therapy)",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Tokyo+Guidelines+2018+antimicrobial+therapy+acute+cholangitis+cholecystitis"
+    ]
+   ],
    "site": [
     [
      "Gram-negative bacteraemia",
@@ -1147,7 +1262,12 @@
    "notes": [
     "Hypervirulent K. pneumoniae: check eyes (endophthalmitis) and look for other abscesses."
    ],
-   "src": [],
+   "src": [
+    [
+     "Practice point: no UK guideline; see amoebic treatment in the parasite pages",
+     "/organisms/#bug-entamoeba-histolytica"
+    ]
+   ],
    "site": []
   },
   {
@@ -1165,7 +1285,16 @@
    "dur": "About 4 days after adequate source control (STOP-IT 2015).",
    "ipc": "",
    "notes": [],
-   "src": [],
+   "src": [
+    [
+     "STOP-IT trial (NEJM 2015): 4 days after source control",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Sawyer+trial+short-course+antimicrobial+therapy+intraabdominal+infection"
+    ],
+    [
+     "WSES guidelines for intra-abdominal infection",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=WSES+guidelines+management+intra-abdominal+infections+2017"
+    ]
+   ],
    "site": []
   },
   {
@@ -1322,11 +1451,15 @@
    ],
    "src": [
     [
-     "UKHSA guidance (GOV.UK)",
-     "https://www.gov.uk/search/guidance-and-regulation?keywords=hepatitis+A"
+     "Green Book chapter 17",
+     "https://www.gov.uk/government/publications/hepatitis-a-the-green-book-chapter-17"
     ],
     [
-     "Notifiable diseases (GOV.UK)",
+     "UKHSA hepatitis A guidance",
+     "https://www.gov.uk/government/collections/hepatitis-a-guidance-data-and-analysis"
+    ],
+    [
+     "Notifiable diseases (UKHSA)",
      "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
     ]
    ],
@@ -1353,8 +1486,12 @@
    "notes": [],
    "src": [
     [
-     "UKHSA guidance (GOV.UK)",
-     "https://www.gov.uk/search/guidance-and-regulation?keywords=hepatitis+E"
+     "EASL hepatitis E guideline 2018",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=EASL+clinical+practice+guidelines+hepatitis+E+virus+infection+2018"
+    ],
+    [
+     "UKHSA hepatitis E guidance",
+     "https://www.gov.uk/government/collections/hepatitis-e-guidance-data-and-analysis"
     ]
    ],
    "site": []
@@ -1375,7 +1512,11 @@
    "notes": [],
    "src": [
     [
-     "Notifiable diseases (GOV.UK)",
+     "NICE CKS gastroenteritis",
+     "https://cks.nice.org.uk/topics/gastroenteritis/"
+    ],
+    [
+     "Notifiable diseases (UKHSA)",
      "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
     ]
    ],
@@ -1411,7 +1552,15 @@
    "notes": [],
    "src": [
     [
-     "Notifiable diseases (GOV.UK)",
+     "NICE CKS gastroenteritis",
+     "https://cks.nice.org.uk/topics/gastroenteritis/"
+    ],
+    [
+     "UKHSA Salmonella guidance",
+     "https://www.gov.uk/government/collections/salmonella-guidance-data-and-analysis"
+    ],
+    [
+     "Notifiable diseases (UKHSA)",
      "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
     ]
    ],
@@ -1439,11 +1588,15 @@
    "notes": [],
    "src": [
     [
-     "UKHSA guidance (GOV.UK)",
-     "https://www.gov.uk/search/guidance-and-regulation?keywords=typhoid+paratyphoid"
+     "UKHSA typhoid and paratyphoid guidance",
+     "https://www.gov.uk/government/collections/typhoid-and-paratyphoid-guidance-data-and-analysis"
     ],
     [
-     "Notifiable diseases (GOV.UK)",
+     "NICE CKS enteric fever",
+     "https://cks.nice.org.uk/topics/enteric-fever-typhoid-paratyphoid/"
+    ],
+    [
+     "Notifiable diseases (UKHSA)",
      "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
     ]
    ],
@@ -1483,11 +1636,11 @@
    "notes": [],
    "src": [
     [
-     "UKHSA guidance (GOV.UK)",
-     "https://www.gov.uk/search/guidance-and-regulation?keywords=shigella"
+     "UKHSA Shigella guidance",
+     "https://www.gov.uk/government/collections/shigella-guidance-data-and-analysis"
     ],
     [
-     "Notifiable diseases (GOV.UK)",
+     "Notifiable diseases (UKHSA)",
      "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
     ]
    ],
@@ -1515,11 +1668,11 @@
    "notes": [],
    "src": [
     [
-     "UKHSA guidance (GOV.UK)",
-     "https://www.gov.uk/search/guidance-and-regulation?keywords=STEC"
+     "UKHSA STEC public health management guidance",
+     "https://www.gov.uk/government/publications/shiga-toxin-producing-escherichia-coli-public-health-management"
     ],
     [
-     "Notifiable diseases (GOV.UK)",
+     "Notifiable diseases (UKHSA)",
      "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
     ]
    ],
@@ -1552,7 +1705,16 @@
    "dur": "3–5 days.",
    "ipc": "Exclude risk groups until 48 hours free of symptoms.",
    "notes": [],
-   "src": [],
+   "src": [
+    [
+     "NICE CKS gastroenteritis",
+     "https://cks.nice.org.uk/topics/gastroenteritis/"
+    ],
+    [
+     "BNF metronidazole",
+     "https://bnf.nice.org.uk/drugs/metronidazole/"
+    ]
+   ],
    "site": []
   },
   {
@@ -1571,8 +1733,8 @@
    "notes": [],
    "src": [
     [
-     "UKHSA guidance (GOV.UK)",
-     "https://www.gov.uk/search/guidance-and-regulation?keywords=norovirus"
+     "UKHSA norovirus guidance",
+     "https://www.gov.uk/government/collections/norovirus-guidance-data-and-analysis"
     ]
    ],
    "site": [
@@ -1715,6 +1877,10 @@
    "notes": [],
    "src": [
     [
+     "BASHH epididymo-orchitis guideline 2020",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=British+Association+for+Sexual+Health+and+HIV+national+guideline+management+epididymo-orchitis+2020"
+    ],
+    [
      "BASHH guidelines",
      "https://www.bashh.org/resources/guidelines"
     ]
@@ -1738,6 +1904,10 @@
     "Partner notification through sexual health services."
    ],
    "src": [
+    [
+     "NICE CKS gonorrhoea",
+     "https://cks.nice.org.uk/topics/gonorrhoea/"
+    ],
     [
      "BASHH guidelines",
      "https://www.bashh.org/resources/guidelines"
@@ -1771,6 +1941,10 @@
    ],
    "src": [
     [
+     "NICE CKS chlamydia",
+     "https://cks.nice.org.uk/topics/chlamydia-uncomplicated-genital/"
+    ],
+    [
      "BASHH guidelines",
      "https://www.bashh.org/resources/guidelines"
     ]
@@ -1802,8 +1976,12 @@
    "notes": [],
    "src": [
     [
-     "BASHH guidelines",
-     "https://www.bashh.org/resources/guidelines"
+     "BASHH syphilis guideline",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=UK+national+guidelines+management+syphilis+BASHH"
+    ],
+    [
+     "Syphilis guide (this site)",
+     "/syphilis/"
     ]
    ],
    "site": [
@@ -1837,8 +2015,12 @@
    "notes": [],
    "src": [
     [
-     "BASHH guidelines",
-     "https://www.bashh.org/resources/guidelines"
+     "BASHH pelvic inflammatory disease guideline 2019",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=2019+UK+national+guideline+management+pelvic+inflammatory+disease+BASHH"
+    ],
+    [
+     "NICE CKS PID",
+     "https://cks.nice.org.uk/topics/pelvic-inflammatory-disease/"
     ]
    ],
    "site": []
@@ -1859,8 +2041,12 @@
    "notes": [],
    "src": [
     [
-     "BASHH guidelines",
-     "https://www.bashh.org/resources/guidelines"
+     "BASHH Trichomonas guideline 2021",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=2021+United+Kingdom+national+guideline+management+Trichomonas+vaginalis"
+    ],
+    [
+     "NICE CKS trichomoniasis",
+     "https://cks.nice.org.uk/topics/trichomoniasis/"
     ]
    ],
    "site": []
@@ -1878,6 +2064,10 @@
    "ipc": "",
    "notes": [],
    "src": [
+    [
+     "NICE CKS bacterial vaginosis",
+     "https://cks.nice.org.uk/topics/bacterial-vaginosis/"
+    ],
     [
      "BASHH guidelines",
      "https://www.bashh.org/resources/guidelines"
@@ -1898,6 +2088,10 @@
    "ipc": "",
    "notes": [],
    "src": [
+    [
+     "NICE CKS candida (female genital)",
+     "https://cks.nice.org.uk/topics/candida-female-genital/"
+    ],
     [
      "BASHH guidelines",
      "https://www.bashh.org/resources/guidelines"
@@ -1922,6 +2116,10 @@
     "Late pregnancy: discuss with obstetrics and sexual health."
    ],
    "src": [
+    [
+     "NICE CKS genital herpes",
+     "https://cks.nice.org.uk/topics/herpes-simplex-genital/"
+    ],
     [
      "BASHH guidelines",
      "https://www.bashh.org/resources/guidelines"
@@ -1954,8 +2152,16 @@
    "notes": [],
    "src": [
     [
-     "BHIVA guidelines",
-     "https://www.bhiva.org/guidelines"
+     "BHIVA treatment guidelines (2025 update)",
+     "https://bhiva.org/hiv-1-treatment-guidelines"
+    ],
+    [
+     "HIV treatment step by step (this site)",
+     "/hiv-art/"
+    ],
+    [
+     "Needlestick and PEP (this site)",
+     "/needlestick/"
     ]
    ],
    "site": [
@@ -1996,8 +2202,12 @@
    ],
    "src": [
     [
-     "UKHSA guidance (GOV.UK)",
-     "https://www.gov.uk/search/guidance-and-regulation?keywords=varicella+post+exposure+prophylaxis"
+     "NICE CKS chickenpox",
+     "https://cks.nice.org.uk/topics/chickenpox/"
+    ],
+    [
+     "Green Book chapter 34",
+     "https://www.gov.uk/government/publications/varicella-the-green-book-chapter-34"
     ]
    ],
    "site": [
@@ -2029,11 +2239,15 @@
    ],
    "src": [
     [
-     "UKHSA guidance (GOV.UK)",
-     "https://www.gov.uk/search/guidance-and-regulation?keywords=measles+post-exposure+prophylaxis"
+     "Green Book chapter 21",
+     "https://www.gov.uk/government/publications/measles-the-green-book-chapter-21"
     ],
     [
-     "Notifiable diseases (GOV.UK)",
+     "UKHSA measles guidance",
+     "https://www.gov.uk/government/collections/measles-guidance-data-and-analysis"
+    ],
+    [
+     "Notifiable diseases (UKHSA)",
      "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
     ]
    ],
@@ -2064,7 +2278,11 @@
    "notes": [],
    "src": [
     [
-     "Notifiable diseases (GOV.UK)",
+     "Green Book chapter 23",
+     "https://www.gov.uk/government/publications/mumps-the-green-book-chapter-23"
+    ],
+    [
+     "Notifiable diseases (UKHSA)",
      "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
     ]
    ],
@@ -2094,11 +2312,15 @@
    ],
    "src": [
     [
-     "UKHSA guidance (GOV.UK)",
-     "https://www.gov.uk/search/guidance-and-regulation?keywords=group+A+streptococcal"
+     "NICE CKS scarlet fever",
+     "https://cks.nice.org.uk/topics/scarlet-fever/"
     ],
     [
-     "Notifiable diseases (GOV.UK)",
+     "UKHSA group A strep guidance",
+     "https://www.gov.uk/government/collections/group-a-streptococcal-infections-guidance-and-data"
+    ],
+    [
+     "Notifiable diseases (UKHSA)",
      "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
     ]
    ],
@@ -2132,7 +2354,15 @@
    ],
    "src": [
     [
-     "Notifiable diseases (GOV.UK)",
+     "UKHSA group A strep guidance",
+     "https://www.gov.uk/government/collections/group-a-streptococcal-infections-guidance-and-data"
+    ],
+    [
+     "IDSA skin and soft tissue guideline 2014",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Stevens+practice+guidelines+diagnosis+management+skin+soft+tissue+infections+2014+IDSA"
+    ],
+    [
+     "Notifiable diseases (UKHSA)",
      "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
     ]
    ],
@@ -2160,7 +2390,12 @@
    "dur": "",
    "ipc": "Avoid contact sports for at least 3–4 weeks (spleen rupture).",
    "notes": [],
-   "src": [],
+   "src": [
+    [
+     "NICE CKS glandular fever",
+     "https://cks.nice.org.uk/topics/glandular-fever-infectious-mononucleosis/"
+    ]
+   ],
    "site": []
   },
   {
@@ -2182,11 +2417,11 @@
    ],
    "src": [
     [
-     "UKHSA guidance (GOV.UK)",
-     "https://www.gov.uk/search/guidance-and-regulation?keywords=mpox"
+     "UKHSA mpox guidance",
+     "https://www.gov.uk/government/collections/mpox-guidance"
     ],
     [
-     "Notifiable diseases (GOV.UK)",
+     "Notifiable diseases (UKHSA)",
      "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
     ]
    ],
@@ -2213,8 +2448,12 @@
    ],
    "src": [
     [
-     "Green Book",
-     "https://www.gov.uk/government/collections/immunisation-against-infectious-disease-the-green-book"
+     "Green Book chapter 30",
+     "https://www.gov.uk/government/publications/tetanus-the-green-book-chapter-30"
+    ],
+    [
+     "UKHSA tetanus guidance",
+     "https://www.gov.uk/government/collections/tetanus-guidance-data-and-analysis"
     ]
    ],
    "site": []
@@ -2235,7 +2474,15 @@
    "notes": [],
    "src": [
     [
-     "Notifiable diseases (GOV.UK)",
+     "UK malaria treatment guidelines 2016",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Lalloo+UK+malaria+treatment+guidelines+2016+J+Infect"
+    ],
+    [
+     "Malaria guide (this site)",
+     "/malaria/"
+    ],
+    [
+     "Notifiable diseases (UKHSA)",
      "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
     ]
    ],
@@ -2338,7 +2585,16 @@
    "dur": "7 days.",
    "ipc": "Protective clothing for occupational exposure; doxycycline prophylaxis for short high-risk exposures; rodent control.",
    "notes": [],
-   "src": [],
+   "src": [
+    [
+     "UKHSA leptospirosis guidance",
+     "https://www.gov.uk/guidance/leptospirosis"
+    ],
+    [
+     "WHO human leptospirosis guidance",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=WHO+human+leptospirosis+guidance+diagnosis+surveillance+control"
+    ]
+   ],
    "site": [
     [
      "Returned traveller",
@@ -2371,7 +2627,11 @@
    "notes": [],
    "src": [
     [
-     "Notifiable diseases (GOV.UK)",
+     "Ioannina recommendations on brucellosis",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Ariza+perspectives+treatment+brucellosis+21st+century+Ioannina+recommendations"
+    ],
+    [
+     "Notifiable diseases (UKHSA)",
      "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
     ]
    ],
@@ -2391,7 +2651,16 @@
    "dur": "14 days (acute).",
    "ipc": "",
    "notes": [],
-   "src": [],
+   "src": [
+    [
+     "UKHSA Q fever guidance",
+     "https://www.gov.uk/guidance/q-fever"
+    ],
+    [
+     "Q fever review (Eldin, Clin Microbiol Rev 2017)",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Eldin+From+Q+fever+to+Coxiella+burnetii+infection+paradigm+change"
+    ]
+   ],
    "site": []
   },
   {
@@ -2412,7 +2681,16 @@
     "Acute (Katayama) syndrome: prednisolone 30 mg daily for 5 days may shorten symptoms; repeat praziquantel at 8 weeks.",
     "Serology stays positive for years and cannot confirm cure."
    ],
-   "src": [],
+   "src": [
+    [
+     "BIA UK eosinophilia guidelines 2024",
+     "https://doi.org/10.1016/j.jinf.2024.106328"
+    ],
+    [
+     "Eosinophilia guide (this site)",
+     "/eosinophilia/"
+    ]
+   ],
    "site": [
     [
      "Returned traveller",
@@ -2440,7 +2718,16 @@
    "notes": [
     "Exclude Loa loa before ivermectin in people from Central or West Africa."
    ],
-   "src": [],
+   "src": [
+    [
+     "BIA UK eosinophilia guidelines 2024",
+     "https://doi.org/10.1016/j.jinf.2024.106328"
+    ],
+    [
+     "UKHSA migrant health guide: helminths",
+     "https://www.gov.uk/guidance/helminth-infections-migrant-health-guide"
+    ]
+   ],
    "site": [
     [
      "Lab tests",
@@ -2545,7 +2832,16 @@
    "dur": "Bacteraemia 14 days; meningitis 21 days.",
    "ipc": "",
    "notes": [],
-   "src": [],
+   "src": [
+    [
+     "NICE NG240 meningitis",
+     "https://www.nice.org.uk/guidance/ng240"
+    ],
+    [
+     "UKHSA listeriosis guidance",
+     "https://www.gov.uk/government/collections/listeria-guidance-data-and-analysis"
+    ]
+   ],
    "site": [
     [
      "Meningitis",
@@ -2565,7 +2861,16 @@
    "dur": "",
    "ipc": "",
    "notes": [],
-   "src": [],
+   "src": [
+    [
+     "UKHSA rabies post-exposure guidelines",
+     "https://www.gov.uk/government/publications/rabies-post-exposure-prophylaxis-management-guidelines"
+    ],
+    [
+     "Rabies guide (this site)",
+     "/rabies/"
+    ]
+   ],
    "site": [
     [
      "Rabies guide",
@@ -2587,7 +2892,16 @@
    "dur": "",
    "ipc": "Quinolone prophylaxis in some high-risk haematology patients; G-CSF; neutropenic diet and line care; posaconazole in AML induction.",
    "notes": [],
-   "src": [],
+   "src": [
+    [
+     "NICE CG151 neutropenic sepsis",
+     "https://www.nice.org.uk/guidance/cg151"
+    ],
+    [
+     "Neutropenic sepsis guide (this site)",
+     "/neutropenic-sepsis/"
+    ]
+   ],
    "site": [
     [
      "Neutropenic sepsis guide",
@@ -2620,8 +2934,12 @@
    "notes": [],
    "src": [
     [
-     "BHIVA guidelines",
+     "BHIVA opportunistic infection guidelines",
      "https://www.bhiva.org/guidelines"
+    ],
+    [
+     "ECIL-5 PJP guidelines 2016",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=ECIL+guidelines+treatment+Pneumocystis+jirovecii+pneumonia+non-HIV+haematology+2016"
     ]
    ],
    "site": [
@@ -2654,7 +2972,20 @@
    "dur": "14 days after the first negative culture.",
    "ipc": "Echocardiography and fundoscopy in all candidaemia; C. auris: single room, contact precautions, admission screening (groin, axilla, nose).",
    "notes": [],
-   "src": [],
+   "src": [
+    [
+     "ESCMID/ECMM candida guideline",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=ESCMID+guideline+diagnosis+management+Candida+diseases+2012+non-neutropenic+adult"
+    ],
+    [
+     "IDSA candidiasis guideline 2016",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Pappas+clinical+practice+guideline+management+candidiasis+2016"
+    ],
+    [
+     "Candidaemia guide (this site)",
+     "/candidaemia/"
+    ]
+   ],
    "site": [
     [
      "Candidaemia guide",
@@ -2684,7 +3015,16 @@
    "dur": "",
    "ipc": "HEPA-filtered rooms for HSCT; posaconazole prophylaxis in AML and GVHD; protect patients during building works.",
    "notes": [],
-   "src": [],
+   "src": [
+    [
+     "ESCMID-ECMM-ERS aspergillus guideline 2018",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Ullmann+diagnosis+management+Aspergillus+diseases+ESCMID+ECMM+ERS+guideline"
+    ],
+    [
+     "Aspergillosis guide (this site)",
+     "/aspergillosis/"
+    ]
+   ],
    "site": [
     [
      "Aspergillosis guide",
@@ -2718,7 +3058,20 @@
    "dur": "",
    "ipc": "",
    "notes": [],
-   "src": [],
+   "src": [
+    [
+     "WHO cryptococcal guidelines 2022",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=WHO+guidelines+diagnosing+preventing+managing+cryptococcal+disease+2022"
+    ],
+    [
+     "BHIVA opportunistic infection guidelines",
+     "https://www.bhiva.org/guidelines"
+    ],
+    [
+     "Cryptococcal guide (this site)",
+     "/cryptococcus/"
+    ]
+   ],
    "site": [
     [
      "Cryptococcus guide",
@@ -2740,7 +3093,16 @@
    "dur": "5 days.",
    "ipc": "Contact precautions per local policy.",
    "notes": [],
-   "src": [],
+   "src": [
+    [
+     "HIS/IPS/BSAC MRSA guidelines 2021",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Coia+joint+healthcare+infection+society+infection+prevention+society+guidelines+prevention+control+MRSA+2021"
+    ],
+    [
+     "NICE CKS MRSA",
+     "https://cks.nice.org.uk/topics/mrsa/"
+    ]
+   ],
    "site": [
     [
      "Isolation",
@@ -2764,8 +3126,12 @@
    "notes": [],
    "src": [
     [
-     "UKHSA guidance (GOV.UK)",
-     "https://www.gov.uk/search/guidance-and-regulation?keywords=carbapenemase-producing+Enterobacterales"
+     "UKHSA framework of actions to contain CPE",
+     "https://www.gov.uk/government/publications/actions-to-contain-carbapenemase-producing-enterobacterales-cpe"
+    ],
+    [
+     "ESBL, AmpC and CPE page (this site)",
+     "/beta-lactamases/"
     ]
    ],
    "site": [

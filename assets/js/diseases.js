@@ -86,7 +86,7 @@
     if (d.trial) h += '<div class="dz-trial"><p class="org-lab">Key trial</p><p class="dz-trialn"><b>' + esc(d.trial[0]) + '</b> <span>' + esc(d.trial[1]) + '</span></p><p>' + esc(d.trial[2]) + '</p></div>';
     var links = d.site.map(function (l) { return '<a class="sp-chip" href="' + esc(url(l[1])) + '"' + (ext(l[1]) ? ' target="_blank" rel="noopener"' : '') + '>' + esc(l[0]) + '</a>'; });
     if (links.length) h += '<div class="ab-sec"><h4>On this site</h4><p class="cov-chips">' + links.join('') + '</p></div>';
-    if (d.src.length) h += '<div class="ab-sec"><h4>Guidelines</h4><p class="cov-chips">' + d.src.map(function (l) { return '<a class="sp-chip dz-ext" href="' + esc(l[1]) + '" target="_blank" rel="noopener">' + esc(l[0]) + '</a>'; }).join('') + '</p></div>';
+    if (d.src.length) h += '<div class="ab-sec"><h4>Sources</h4><p class="cov-chips">' + d.src.map(function (l) { return (ext(l[1]) ? '<a class="sp-chip dz-ext" href="' + esc(l[1]) + '" target="_blank" rel="noopener">' : '<a class="sp-chip" href="' + esc(url(l[1])) + '">') + esc(l[0]) + '</a>'; }).join('') + '</p></div>';
     h += '<div class="ie-actions"><button type="button" class="reset" data-copy>Copy for Epic</button></div>';
     return h;
   }
