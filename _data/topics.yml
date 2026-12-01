@@ -67,7 +67,7 @@
     - { name: "Antimicrobials in pregnancy and breastfeeding", url: /pregnancy/, kind: tool }
     - { name: "Treatment duration trials", url: "/trials/#treatment-duration", kind: trials }
     - { name: "WikiGuidelines – urinary tract infection", url: "https://pubmed.ncbi.nlm.nih.gov/39495518/", kind: link }
-    - { name: "NICE antimicrobial guidance", url: "https://www.nice.org.uk/guidance/health-protection/communicable-diseases/antimicrobial-stewardship", kind: link }
+    - { name: "NICE antimicrobial guidance", url: "https://www.nice.org.uk/guidance/ng15", kind: link }
 
 - title: Bone, joint and soft tissue
   items:

@@ -15,6 +15,13 @@
   // Soft hyphen before common drug-name endings so long names (phenoxymethylpenicillin) break cleanly in small boxes
   function shy(n) { return String(n).replace(/([a-z]{5,}?)(penicillin|cillin|mycin|floxacin|cycline|sporin|azole|bactam|penem)/gi, '$1\u00AD$2'); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  // Source tags for a dose line: [[label, url], ...]; no url = practice point or local policy
+  function srcTags(t) {
+    if (!t || !t.length) return '';
+    return ' <span class="src-tags">' + t.map(function (x) {
+      return x[1] ? '<a class="src-tag" href="' + esc(x[1]) + '" target="_blank" rel="noopener">' + esc(x[0]) + '</a>' : '<span class="src-tag pp">' + esc(x[0]) + '</span>';
+    }).join('') + '</span>';
+  }
   function slug(s) { return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
   var ALL = mode === 'abx' ? A.drugs : (A.para || []).filter(function (d) { return (d.kind || 'par') === mode; });
   var CLASSES = [];
@@ -80,7 +87,7 @@
     h += '<div class="ab-head"><div><p class="ir-eyebrow">' + esc(d.cls) + '</p><h3>' + esc(d.name) + '</h3><p class="ab-sub">' + badge(d) + ' <span>' + esc(d.routes) + '</span></p></div>' +
       '<button type="button" class="sp-chip" data-close>Close</button></div>';
     h += '<div class="ab-cols"><div>';
-    h += '<div class="ab-sec"><h4>Usual adult dose</h4><table class="ab-tbl">' + d.dose.map(function (r) { return '<tr><th>' + esc(r[0]) + '</th><td>' + esc(r[1]) + '</td></tr>'; }).join('') +
+    h += '<div class="ab-sec"><h4>Usual adult dose</h4><table class="ab-tbl">' + d.dose.map(function (r) { return '<tr><th>' + esc(r[0]) + '</th><td>' + esc(r[1]) + srcTags(r[2]) + '</td></tr>'; }).join('') +
       '<tr><th>Renal</th><td>' + esc(d.renal) + '</td></tr></table></div>';
     h += '<div class="ab-sec"><h4>Cautions</h4><ul>' + d.cautions.map(function (u) { return '<li>' + esc(u) + '</li>'; }).join('') + '</ul></div>';
     h += '</div><div>';
@@ -100,7 +107,7 @@
       '<button type="button" class="sp-chip" data-close>Close</button></div>';
     if (d.site) h += '<div class="ir-flag low"><b>Site limitation</b> ' + esc(d.site) + '</div>';
     h += '<div class="ab-cols"><div>';
-    h += '<div class="ab-sec"><h4>Usual adult dose</h4><table class="ab-tbl">' + d.dose.map(function (r) { return '<tr><th>' + esc(r[0]) + '</th><td>' + esc(r[1]) + '</td></tr>'; }).join('') +
+    h += '<div class="ab-sec"><h4>Usual adult dose</h4><table class="ab-tbl">' + d.dose.map(function (r) { return '<tr><th>' + esc(r[0]) + '</th><td>' + esc(r[1]) + srcTags(r[2]) + '</td></tr>'; }).join('') +
       '<tr><th>Renal</th><td>' + esc(d.renal) + '</td></tr></table></div>';
     h += '<div class="ab-sec"><h4>Main uses</h4><ul>' + d.uses.map(function (u) { return '<li>' + esc(u) + '</li>'; }).join('') + '</ul></div>';
     h += '<div class="ab-sec"><h4>Cautions</h4><ul>' + d.cautions.map(function (u) { return '<li>' + esc(u) + '</li>'; }).join('') + '</ul></div>';

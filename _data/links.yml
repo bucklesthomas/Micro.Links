@@ -143,8 +143,8 @@
       url: "https://www.journalofinfection.com/action/showPdf?pii=S0163-4453%2816%2900024-4"
       note: Journal of Infection (PDF)
       tags: meningitis meningococcal sepsis cns lp csf
-    - name: NICE antimicrobial guidance
-      url: "https://www.nice.org.uk/guidance/health-protection/communicable-diseases/antimicrobial-stewardship"
+    - name: NICE antimicrobial stewardship (NG15)
+      url: "https://www.nice.org.uk/guidance/ng15"
       tags: nice prescribing stewardship
     - name: Pneumonia (NICE NG250)
       url: "https://www.nice.org.uk/guidance/ng250"

@@ -185,7 +185,17 @@
    "dose": [
     [
      "IV",
-     "0.6–1.2 g every 6 hours; 1.2–2.4 g every 4 hours for severe infection (e.g. meningitis, endocarditis, necrotising fasciitis)"
+     "0.6–1.2 g every 6 hours; 1.2–2.4 g every 4 hours for severe infection (e.g. meningitis, endocarditis, necrotising fasciitis)",
+     [
+      [
+       "NICE NG240",
+       "https://www.nice.org.uk/guidance/ng240"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/benzylpenicillin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -227,7 +237,13 @@
    "dose": [
     [
      "Oral",
-     "500 mg every 6 hours; up to 1 g every 6 hours in severe infection"
+     "500 mg every 6 hours; up to 1 g every 6 hours in severe infection",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/phenoxymethylpenicillin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -268,11 +284,27 @@
    "dose": [
     [
      "Oral",
-     "500 mg every 8 hours; 1 g every 8 hours in severe infection or pneumonia"
+     "500 mg every 8 hours; 1 g every 8 hours in severe infection or pneumonia",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/amoxicillin/"
+      ]
+     ]
     ],
     [
      "IV",
-     "500 mg–1 g every 8 hours; up to 2 g every 4 hours for meningitis, listeriosis or enterococcal endocarditis"
+     "500 mg–1 g every 8 hours; up to 2 g every 4 hours for meningitis, listeriosis or enterococcal endocarditis",
+     [
+      [
+       "NICE NG240",
+       "https://www.nice.org.uk/guidance/ng240"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/amoxicillin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -315,11 +347,23 @@
    "dose": [
     [
      "Oral",
-     "500 mg–1 g every 6 hours"
+     "500 mg–1 g every 6 hours",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/flucloxacillin/"
+      ]
+     ]
     ],
     [
      "IV",
-     "1–2 g every 6 hours (2 g for S. aureus bacteraemia, osteomyelitis and endocarditis; 2 g every 4 hours for endocarditis if over 85 kg)"
+     "1–2 g every 6 hours (2 g for S. aureus bacteraemia, osteomyelitis and endocarditis; 2 g every 4 hours for endocarditis if over 85 kg)",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/flucloxacillin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -360,11 +404,23 @@
    "dose": [
     [
      "Oral",
-     "500/125 mg every 8 hours"
+     "500/125 mg every 8 hours",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/co-amoxiclav/"
+      ]
+     ]
     ],
     [
      "IV",
-     "1.2 g every 8 hours"
+     "1.2 g every 8 hours",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/co-amoxiclav/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -406,7 +462,13 @@
    "dose": [
     [
      "IV",
-     "4.5 g every 8 hours; every 6 hours in severe infection or neutropenia. Extended (4-hour) infusions improve target attainment."
+     "4.5 g every 8 hours; every 6 hours in severe infection or neutropenia. Extended (4-hour) infusions improve target attainment.",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/piperacillin-with-tazobactam/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -450,7 +512,13 @@
    "dose": [
     [
      "IV",
-     "Licensed standard dose 2 g every 12 hours; high dose 2 g every 8 hours for critical illness or systemic infection (the EUCAST breakpoints assume the high dose)"
+     "Licensed standard dose 2 g every 12 hours; high dose 2 g every 8 hours for critical illness or systemic infection (the EUCAST breakpoints assume the high dose)",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/temocillin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -488,7 +556,17 @@
    "dose": [
     [
      "Oral",
-     "400 mg first dose, then 200 mg every 8 hours for 3 days (lower UTI in women)"
+     "400 mg first dose, then 200 mg every 8 hours for 3 days (lower UTI in women)",
+     [
+      [
+       "NICE NG109",
+       "https://www.nice.org.uk/guidance/ng109"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/pivmecillinam/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -526,7 +604,13 @@
    "dose": [
     [
      "Oral",
-     "500 mg every 8–12 hours; up to 1–1.5 g every 6–8 hours in severe infection"
+     "500 mg every 8–12 hours; up to 1–1.5 g every 6–8 hours in severe infection",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/cefalexin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -566,11 +650,27 @@
    "dose": [
     [
      "IV",
-     "1–2 g every 8 hours; 2 g every 8 hours for MSSA bacteraemia, endocarditis or bone and joint infection"
+     "1–2 g every 8 hours; 2 g every 8 hours for MSSA bacteraemia, endocarditis or bone and joint infection",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/cefazolin/"
+      ]
+     ]
     ],
     [
      "IV, surgical prophylaxis",
-     "2 g at induction (3 g if ≥ 120 kg); repeat after 4 hours in long operations"
+     "2 g at induction (3 g if ≥ 120 kg); repeat after 4 hours in long operations",
+     [
+      [
+       "NICE NG125",
+       "https://www.nice.org.uk/guidance/ng125"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/cefazolin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -613,11 +713,23 @@
    "dose": [
     [
      "IV",
-     "750 mg–1.5 g every 8 hours"
+     "750 mg–1.5 g every 8 hours",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/cefuroxime/"
+      ]
+     ]
     ],
     [
      "Oral",
-     "250–500 mg every 12 hours (with food)"
+     "250–500 mg every 12 hours (with food)",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/cefuroxime/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -657,11 +769,31 @@
    "dose": [
     [
      "IV",
-     "1–2 g once daily; 2 g every 12 hours for meningitis"
+     "1–2 g once daily; 2 g every 12 hours for meningitis",
+     [
+      [
+       "NICE NG240",
+       "https://www.nice.org.uk/guidance/ng240"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/ceftriaxone/"
+      ]
+     ]
     ],
     [
      "IM",
-     "1 g single dose for gonorrhoea"
+     "1 g single dose for gonorrhoea",
+     [
+      [
+       "BASHH",
+       "https://www.bashh.org/resources/guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/ceftriaxone/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -705,7 +837,17 @@
    "dose": [
     [
      "IV",
-     "1–2 g every 8 hours; up to 2 g every 4–6 hours for meningitis"
+     "1–2 g every 8 hours; up to 2 g every 4–6 hours for meningitis",
+     [
+      [
+       "NICE NG240",
+       "https://www.nice.org.uk/guidance/ng240"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/cefotaxime/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -745,7 +887,13 @@
    "dose": [
     [
      "IV",
-     "1–2 g every 8 hours; 2 g every 8 hours for Pseudomonas or neutropenic sepsis"
+     "1–2 g every 8 hours; 2 g every 8 hours for Pseudomonas or neutropenic sepsis",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/ceftazidime/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -787,7 +935,13 @@
    "dose": [
     [
      "IV",
-     "1–2 g every 8–12 hours; 2 g every 8 hours for severe or pseudomonal infection"
+     "1–2 g every 8–12 hours; 2 g every 8 hours for severe or pseudomonal infection",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/cefepime/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -827,7 +981,13 @@
    "dose": [
     [
      "IV",
-     "600 mg every 12 hours; 600 mg every 8 hours for complicated skin infection with S. aureus (MIC 2–4)"
+     "600 mg every 12 hours; 600 mg every 8 hours for complicated skin infection with S. aureus (MIC 2–4)",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/ceftaroline/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -868,7 +1028,13 @@
    "dose": [
     [
      "IV",
-     "2.5 g every 8 hours, infused over 2 hours"
+     "2.5 g every 8 hours, infused over 2 hours",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/ceftazidime-with-avibactam/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -909,7 +1075,13 @@
    "dose": [
     [
      "IV",
-     "1.5 g every 8 hours; 3 g every 8 hours for hospital-acquired or ventilator-associated pneumonia"
+     "1.5 g every 8 hours; 3 g every 8 hours for hospital-acquired or ventilator-associated pneumonia",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/ceftolozane-with-tazobactam/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -948,7 +1120,13 @@
    "dose": [
     [
      "IV",
-     "2 g every 8 hours, infused over 3 hours (every 6 hours if augmented renal clearance)"
+     "2 g every 8 hours, infused over 3 hours (every 6 hours if augmented renal clearance)",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/cefiderocol/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -988,7 +1166,17 @@
    "dose": [
     [
      "IV",
-     "1 g every 8 hours; 2 g every 8 hours for meningitis, cystic fibrosis or Pseudomonas. Extended (3-hour) infusions in critical illness."
+     "1 g every 8 hours; 2 g every 8 hours for meningitis, cystic fibrosis or Pseudomonas. Extended (3-hour) infusions in critical illness.",
+     [
+      [
+       "NICE NG240",
+       "https://www.nice.org.uk/guidance/ng240"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/meropenem/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1030,7 +1218,13 @@
    "dose": [
     [
      "IV",
-     "1 g once daily"
+     "1 g once daily",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/ertapenem/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1071,7 +1265,13 @@
    "dose": [
     [
      "IV",
-     "1–2 g every 8 hours; 2 g every 6–8 hours for Pseudomonas"
+     "1–2 g every 8 hours; 2 g every 6–8 hours for Pseudomonas",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/aztreonam/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1112,11 +1312,35 @@
    "dose": [
     [
      "IV",
-     "5–7 mg/kg once daily by ideal or adjusted body weight (local nomogram)"
+     "5–7 mg/kg once daily by ideal or adjusted body weight (local nomogram)",
+     [
+      [
+       "Local policy",
+       ""
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/gentamicin/"
+      ]
+     ]
     ],
     [
      "IV, synergy",
-     "1 mg/kg every 12 hours (streptococcal or enterococcal endocarditis, local policy)"
+     "1 mg/kg every 12 hours (streptococcal or enterococcal endocarditis, local policy)",
+     [
+      [
+       "ESC 2023",
+       "https://doi.org/10.1093/eurheartj/ehad193"
+      ],
+      [
+       "Local policy",
+       ""
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/gentamicin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1159,7 +1383,17 @@
    "dose": [
     [
      "IV",
-     "15 mg/kg once daily (max 1.5 g); 25–30 mg/kg in critical illness (local policy)"
+     "15 mg/kg once daily (max 1.5 g); 25–30 mg/kg in critical illness (local policy)",
+     [
+      [
+       "Local policy",
+       ""
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/amikacin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1199,11 +1433,23 @@
    "dose": [
     [
      "IV",
-     "5–7 mg/kg once daily (10 mg/kg in cystic fibrosis, specialist)"
+     "5–7 mg/kg once daily (10 mg/kg in cystic fibrosis, specialist)",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/tobramycin/"
+      ]
+     ]
     ],
     [
      "Inhaled",
-     "300 mg twice daily (cystic fibrosis, bronchiectasis)"
+     "300 mg twice daily (cystic fibrosis, bronchiectasis)",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/tobramycin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1242,7 +1488,17 @@
    "dose": [
     [
      "IV",
-     "Loading dose 25–30 mg/kg (max 2 g), then maintenance by weight and renal function per local nomogram, or continuous infusion"
+     "Loading dose 25–30 mg/kg (max 2 g), then maintenance by weight and renal function per local nomogram, or continuous infusion",
+     [
+      [
+       "Local policy",
+       ""
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/vancomycin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1286,7 +1542,17 @@
    "dose": [
     [
      "Oral",
-     "125 mg every 6 hours for 10 days; 500 mg every 6 hours for life-threatening C. difficile infection"
+     "125 mg every 6 hours for 10 days; 500 mg every 6 hours for life-threatening C. difficile infection",
+     [
+      [
+       "NICE NG199",
+       "https://www.nice.org.uk/guidance/ng199"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/vancomycin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1325,11 +1591,27 @@
    "dose": [
     [
      "IV",
-     "6 mg/kg every 12 hours for 3 doses, then 6 mg/kg once daily"
+     "6 mg/kg every 12 hours for 3 doses, then 6 mg/kg once daily",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/teicoplanin/"
+      ]
+     ]
     ],
     [
      "IV, bone and joint or endocarditis",
-     "12 mg/kg every 12 hours for 3–5 doses, then 12 mg/kg once daily"
+     "12 mg/kg every 12 hours for 3–5 doses, then 12 mg/kg once daily",
+     [
+      [
+       "ESC 2023",
+       "https://doi.org/10.1093/eurheartj/ehad193"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/teicoplanin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1370,7 +1652,17 @@
    "dose": [
     [
      "IV",
-     "4 mg/kg once daily (skin); 6 mg/kg once daily (bacteraemia, endocarditis); 8–12 mg/kg used for severe infection and enterococci (specialist)"
+     "4 mg/kg once daily (skin); 6 mg/kg once daily (bacteraemia, endocarditis); 8–12 mg/kg used for severe infection and enterococci (specialist)",
+     [
+      [
+       "ESC 2023",
+       "https://doi.org/10.1093/eurheartj/ehad193"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/daptomycin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1410,7 +1702,13 @@
    "dose": [
     [
      "Oral or IV",
-     "600 mg every 12 hours"
+     "600 mg every 12 hours",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/linezolid/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1452,11 +1750,23 @@
    "dose": [
     [
      "Oral",
-     "250–500 mg every 12 hours"
+     "250–500 mg every 12 hours",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/clarithromycin/"
+      ]
+     ]
     ],
     [
      "IV",
-     "500 mg every 12 hours"
+     "500 mg every 12 hours",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/clarithromycin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1498,11 +1808,27 @@
    "dose": [
     [
      "Oral",
-     "500 mg once daily for 3 days (respiratory); 250 mg three times a week for prophylaxis in bronchiectasis or COPD"
+     "500 mg once daily for 3 days (respiratory); 250 mg three times a week for prophylaxis in bronchiectasis or COPD",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/azithromycin/"
+      ]
+     ]
     ],
     [
      "Oral, sexual health",
-     "Chlamydia, second line to doxycycline: 1 g, then 500 mg once daily for 2 days; other regimens per BASHH (e.g. Mycoplasma genitalium)"
+     "Chlamydia, second line to doxycycline: 1 g, then 500 mg once daily for 2 days; other regimens per BASHH (e.g. Mycoplasma genitalium)",
+     [
+      [
+       "BASHH",
+       "https://www.bashh.org/resources/guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/azithromycin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1545,11 +1871,23 @@
    "dose": [
     [
      "Oral",
-     "250–500 mg every 6 hours, or 500 mg–1 g every 12 hours"
+     "250–500 mg every 6 hours, or 500 mg–1 g every 12 hours",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/erythromycin/"
+      ]
+     ]
     ],
     [
      "IV",
-     "12.5 mg/kg every 6 hours (rarely used)"
+     "12.5 mg/kg every 6 hours (rarely used)",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/erythromycin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1589,11 +1927,27 @@
    "dose": [
     [
      "Oral",
-     "150–450 mg every 6 hours"
+     "150–450 mg every 6 hours",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/clindamycin/"
+      ]
+     ]
     ],
     [
      "IV",
-     "0.6–2.7 g daily in 2–4 divided doses (licensed); up to 1.2 g every 6 hours (4.8 g daily, the BNF maximum) for severe infection or toxin suppression, per local policy"
+     "0.6–2.7 g daily in 2–4 divided doses (licensed); up to 1.2 g every 6 hours (4.8 g daily, the BNF maximum) for severe infection or toxin suppression, per local policy",
+     [
+      [
+       "Local policy",
+       ""
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/clindamycin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1635,7 +1989,13 @@
    "dose": [
     [
      "Oral",
-     "200 mg on day 1, then 100 mg once daily; 100 mg every 12 hours (or 200 mg daily) in severe infection"
+     "200 mg on day 1, then 100 mg once daily; 100 mg every 12 hours (or 200 mg daily) in severe infection",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/doxycycline/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1677,7 +2037,13 @@
    "dose": [
     [
      "IV",
-     "100 mg loading dose, then 50 mg every 12 hours (higher doses used off-label for resistant organisms, specialist)"
+     "100 mg loading dose, then 50 mg every 12 hours (higher doses used off-label for resistant organisms, specialist)",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/tigecycline/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1718,11 +2084,23 @@
    "dose": [
     [
      "Oral",
-     "500 mg every 12 hours; 750 mg every 12 hours for Pseudomonas, bone or severe infection"
+     "500 mg every 12 hours; 750 mg every 12 hours for Pseudomonas, bone or severe infection",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/ciprofloxacin/"
+      ]
+     ]
     ],
     [
      "IV",
-     "400 mg every 8–12 hours"
+     "400 mg every 8–12 hours",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/ciprofloxacin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1766,7 +2144,13 @@
    "dose": [
     [
      "Oral or IV",
-     "500 mg every 12–24 hours; 750 mg once daily used for some indications"
+     "500 mg every 12–24 hours; 750 mg once daily used for some indications",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/levofloxacin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1808,7 +2192,13 @@
    "dose": [
     [
      "Oral or IV",
-     "400 mg once daily"
+     "400 mg once daily",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/moxifloxacin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1850,7 +2240,17 @@
    "dose": [
     [
      "Oral",
-     "200 mg every 12 hours (3 days for lower UTI in women, 7 days in men); 100 mg at night for prophylaxis"
+     "200 mg every 12 hours (3 days for lower UTI in women, 7 days in men); 100 mg at night for prophylaxis",
+     [
+      [
+       "NICE NG109",
+       "https://www.nice.org.uk/guidance/ng109"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/trimethoprim/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1892,11 +2292,23 @@
    "dose": [
     [
      "Oral or IV",
-     "960 mg every 12 hours"
+     "960 mg every 12 hours",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/co-trimoxazole/"
+      ]
+     ]
     ],
     [
      "Oral or IV, high dose",
-     "PJP treatment: 120 mg/kg daily in 2–4 divided doses; Stenotrophomonas and Nocardia: high doses (specialist)"
+     "PJP treatment: 120 mg/kg daily in 2–4 divided doses; Stenotrophomonas and Nocardia: high doses (specialist)",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/co-trimoxazole/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1940,7 +2352,17 @@
    "dose": [
     [
      "Oral",
-     "100 mg modified-release every 12 hours (3 days for lower UTI in women, 7 days in men); 50–100 mg at night for prophylaxis"
+     "100 mg modified-release every 12 hours (3 days for lower UTI in women, 7 days in men); 50–100 mg at night for prophylaxis",
+     [
+      [
+       "NICE NG109",
+       "https://www.nice.org.uk/guidance/ng109"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/nitrofurantoin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -1981,11 +2403,27 @@
    "dose": [
     [
      "Oral",
-     "3 g single dose (women); men: 3 g, repeated after 72 hours (off-label)"
+     "3 g single dose (women); men: 3 g, repeated after 72 hours (off-label)",
+     [
+      [
+       "NICE NG109",
+       "https://www.nice.org.uk/guidance/ng109"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/fosfomycin/"
+      ]
+     ]
     ],
     [
      "IV (Reserve)",
-     "12–24 g daily in 2–3 divided doses with other agents (specialist)"
+     "12–24 g daily in 2–3 divided doses with other agents (specialist)",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/fosfomycin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -2025,11 +2463,23 @@
    "dose": [
     [
      "Oral",
-     "400 mg every 8 hours (500 mg every 8 hours for brain abscess)"
+     "400 mg every 8 hours (500 mg every 8 hours for brain abscess)",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/metronidazole/"
+      ]
+     ]
     ],
     [
      "IV",
-     "500 mg every 8 hours"
+     "500 mg every 8 hours",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/metronidazole/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -2071,11 +2521,23 @@
    "dose": [
     [
      "IV",
-     "9 million units loading dose, then 4.5 million units every 12 hours (adjust to renal function)"
+     "9 million units loading dose, then 4.5 million units every 12 hours (adjust to renal function)",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/colistin/"
+      ]
+     ]
     ],
     [
      "Nebulised",
-     "1–2 million units every 12 hours (cystic fibrosis, bronchiectasis)"
+     "1–2 million units every 12 hours (cystic fibrosis, bronchiectasis)",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/colistin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -2115,15 +2577,41 @@
    "dose": [
     [
      "Oral or IV",
-     "Tuberculosis: 450 mg (under 50 kg) or 600 mg (50 kg or over) once daily, 30–60 minutes before food, in a standard regimen"
+     "Tuberculosis: 450 mg (under 50 kg) or 600 mg (50 kg or over) once daily, 30–60 minutes before food, in a standard regimen",
+     [
+      [
+       "NICE NG33",
+       "https://www.nice.org.uk/guidance/ng33"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/rifampicin/"
+      ]
+     ]
     ],
     [
      "Oral or IV",
-     "Staphylococcal infection: 450–600 mg once daily or 300–450 mg every 12 hours, always with another agent"
+     "Staphylococcal infection: 450–600 mg once daily or 300–450 mg every 12 hours, always with another agent",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/rifampicin/"
+      ]
+     ]
     ],
     [
      "Oral",
-     "Meningococcal prophylaxis: 600 mg every 12 hours for 2 days"
+     "Meningococcal prophylaxis: 600 mg every 12 hours for 2 days",
+     [
+      [
+       "UKHSA meningococcal",
+       "https://www.gov.uk/government/publications/meningococcal-disease-guidance-on-public-health-management"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/rifampicin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -2165,7 +2653,13 @@
    "dose": [
     [
      "Oral",
-     "Sodium fusidate 500 mg every 8 hours, with another agent for systemic infection"
+     "Sodium fusidate 500 mg every 8 hours, with another agent for systemic infection",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/sodium-fusidate/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -2205,7 +2699,17 @@
    "dose": [
     [
      "IV",
-     "12.5 mg/kg every 6 hours; up to 25 mg/kg every 6 hours in severe infection (meningitis, specialist)"
+     "12.5 mg/kg every 6 hours; up to 25 mg/kg every 6 hours in severe infection (meningitis, specialist)",
+     [
+      [
+       "NICE NG240",
+       "https://www.nice.org.uk/guidance/ng240"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/chloramphenicol/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -2244,7 +2748,17 @@
    "dose": [
     [
      "Oral",
-     "200 mg every 12 hours for 10 days (or extended pulsed regimen)"
+     "200 mg every 12 hours for 10 days (or extended pulsed regimen)",
+     [
+      [
+       "NICE NG199",
+       "https://www.nice.org.uk/guidance/ng199"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/fidaxomicin/"
+      ]
+     ]
     ]
    ],
    "uses": [
@@ -2282,19 +2796,59 @@
    "dose": [
     [
      "Candidaemia (susceptible, step-down)",
-     "800 mg (12 mg/kg) loading dose, then 400 mg (6 mg/kg) once daily"
+     "800 mg (12 mg/kg) loading dose, then 400 mg (6 mg/kg) once daily",
+     [
+      [
+       "ECMM 2025",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=global+guideline+diagnosis+management+candidiasis+ECMM+ISHAM+ASM+2025"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/fluconazole/"
+      ]
+     ]
     ],
     [
      "Cryptococcal meningitis consolidation",
-     "800 mg once daily for 8 weeks, then 200 mg maintenance in HIV"
+     "800 mg once daily for 8 weeks, then 200 mg maintenance in HIV",
+     [
+      [
+       "ECMM 2024",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=global+guideline+diagnosis+management+cryptococcosis+ECMM+ISHAM+ASM+2024"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/fluconazole/"
+      ]
+     ]
     ],
     [
      "Oesophageal candidiasis",
-     "200–400 mg once daily for 14–21 days"
+     "200–400 mg once daily for 14–21 days",
+     [
+      [
+       "ECMM 2025",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=global+guideline+diagnosis+management+candidiasis+ECMM+ISHAM+ASM+2025"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/fluconazole/"
+      ]
+     ]
     ],
     [
      "Vulvovaginal candidiasis",
-     "150 mg single dose"
+     "150 mg single dose",
+     [
+      [
+       "CKS candida",
+       "https://cks.nice.org.uk/topics/candida-female-genital/"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/fluconazole/"
+      ]
+     ]
     ]
    ],
    "renal": "After the loading dose: creatinine clearance 50 mL/min or less, give 50% of the usual dose.",
@@ -2347,7 +2901,21 @@
    "dose": [
     [
      "Aspergillosis or mucormycosis",
-     "200 mg every 8 hours for 6 doses (48 hours), then 200 mg once daily"
+     "200 mg every 8 hours for 6 doses (48 hours), then 200 mg once daily",
+     [
+      [
+       "ESCMID 2018",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=Ullmann+diagnosis+management+Aspergillus+diseases+ESCMID+ECMM+ERS+guideline"
+      ],
+      [
+       "ECMM 2019",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=Cornely+global+guideline+diagnosis+management+mucormycosis+2019"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/isavuconazole/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment (IV form has no cyclodextrin).",
@@ -2396,11 +2964,27 @@
    "dose": [
     [
      "Aspergillosis (chronic) or endemic mycoses",
-     "200 mg twice daily (capsules with food; liquid on an empty stomach)"
+     "200 mg twice daily (capsules with food; liquid on an empty stomach)",
+     [
+      [
+       "ESCMID 2018",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=Ullmann+diagnosis+management+Aspergillus+diseases+ESCMID+ECMM+ERS+guideline"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/itraconazole/"
+      ]
+     ]
     ],
     [
      "Prophylaxis",
-     "200 mg twice daily (liquid)"
+     "200 mg twice daily (liquid)",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/itraconazole/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment (oral).",
@@ -2449,7 +3033,17 @@
    "dose": [
     [
      "Prophylaxis or treatment",
-     "300 mg (tablets or IV) every 12 hours on day 1, then 300 mg once daily"
+     "300 mg (tablets or IV) every 12 hours on day 1, then 300 mg once daily",
+     [
+      [
+       "ESCMID 2018",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=Ullmann+diagnosis+management+Aspergillus+diseases+ESCMID+ECMM+ERS+guideline"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/posaconazole/"
+      ]
+     ]
     ]
    ],
    "renal": "Tablets: no adjustment. IV: avoid if creatinine clearance is under 50 mL/min unless the benefit justifies it (cyclodextrin).",
@@ -2502,11 +3096,31 @@
    "dose": [
     [
      "IV",
-     "6 mg/kg every 12 hours for 2 doses, then 4 mg/kg every 12 hours"
+     "6 mg/kg every 12 hours for 2 doses, then 4 mg/kg every 12 hours",
+     [
+      [
+       "ESCMID 2018",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=Ullmann+diagnosis+management+Aspergillus+diseases+ESCMID+ECMM+ERS+guideline"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/voriconazole/"
+      ]
+     ]
     ],
     [
      "Oral (40 kg or more)",
-     "400 mg every 12 hours for 2 doses, then 200–300 mg (3–4 mg/kg) every 12 hours"
+     "400 mg every 12 hours for 2 doses, then 200–300 mg (3–4 mg/kg) every 12 hours",
+     [
+      [
+       "ESCMID 2018",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=Ullmann+diagnosis+management+Aspergillus+diseases+ESCMID+ECMM+ERS+guideline"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/voriconazole/"
+      ]
+     ]
     ]
    ],
    "renal": "Oral: no adjustment. IV: cyclodextrin vehicle accumulates if creatinine clearance is under 50 mL/min; switch to oral if possible.",
@@ -2555,7 +3169,17 @@
    "dose": [
     [
      "Candidaemia",
-     "200 mg on day 1, then 100 mg once daily"
+     "200 mg on day 1, then 100 mg once daily",
+     [
+      [
+       "ECMM 2025",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=global+guideline+diagnosis+management+candidiasis+ECMM+ISHAM+ASM+2025"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/anidulafungin/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -2595,7 +3219,17 @@
    "dose": [
     [
      "Candidaemia or empirical antifungal",
-     "70 mg on day 1, then 50 mg once daily (70 mg daily if over 80 kg)"
+     "70 mg on day 1, then 50 mg once daily (70 mg daily if over 80 kg)",
+     [
+      [
+       "ECMM 2025",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=global+guideline+diagnosis+management+candidiasis+ECMM+ISHAM+ASM+2025"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/caspofungin/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment. Moderate hepatic impairment: 35 mg daily after the loading dose.",
@@ -2639,15 +3273,41 @@
    "dose": [
     [
      "Candidaemia",
-     "100 mg once daily (200 mg if poor response)"
+     "100 mg once daily (200 mg if poor response)",
+     [
+      [
+       "ECMM 2025",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=global+guideline+diagnosis+management+candidiasis+ECMM+ISHAM+ASM+2025"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/micafungin/"
+      ]
+     ]
     ],
     [
      "Oesophageal candidiasis",
-     "150 mg once daily"
+     "150 mg once daily",
+     [
+      [
+       "ECMM 2025",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=global+guideline+diagnosis+management+candidiasis+ECMM+ISHAM+ASM+2025"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/micafungin/"
+      ]
+     ]
     ],
     [
      "Prophylaxis",
-     "50 mg once daily"
+     "50 mg once daily",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/micafungin/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -2686,7 +3346,17 @@
    "dose": [
     [
      "Candidaemia",
-     "400 mg in week 1, then 200 mg once weekly"
+     "400 mg in week 1, then 200 mg once weekly",
+     [
+      [
+       "ECMM 2025",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=global+guideline+diagnosis+management+candidiasis+ECMM+ISHAM+ASM+2025"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/rezafungin/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -2726,19 +3396,67 @@
    "dose": [
     [
      "Most invasive fungal infections",
-     "3 mg/kg once daily"
+     "3 mg/kg once daily",
+     [
+      [
+       "ESCMID 2018",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=Ullmann+diagnosis+management+Aspergillus+diseases+ESCMID+ECMM+ERS+guideline"
+      ],
+      [
+       "ECMM 2025",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=global+guideline+diagnosis+management+candidiasis+ECMM+ISHAM+ASM+2025"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/amphotericin-b/"
+      ]
+     ]
     ],
     [
      "Mucormycosis",
-     "5–10 mg/kg once daily"
+     "5–10 mg/kg once daily",
+     [
+      [
+       "ECMM 2019",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=Cornely+global+guideline+diagnosis+management+mucormycosis+2019"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/amphotericin-b/"
+      ]
+     ]
     ],
     [
      "Cryptococcal meningitis induction",
-     "3–4 mg/kg daily with flucytosine, or a single 10 mg/kg dose with flucytosine and fluconazole (AMBITION)"
+     "3–4 mg/kg daily with flucytosine, or a single 10 mg/kg dose with flucytosine and fluconazole (AMBITION)",
+     [
+      [
+       "ECMM 2024",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=global+guideline+diagnosis+management+cryptococcosis+ECMM+ISHAM+ASM+2024"
+      ],
+      [
+       "WHO 2022",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=WHO+guidelines+diagnosing+preventing+managing+cryptococcal+disease+2022"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/amphotericin-b/"
+      ]
+     ]
     ],
     [
      "Visceral leishmaniasis",
-     "Specialist regimen"
+     "Specialist regimen",
+     [
+      [
+       "UK leishmaniasis",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=Leishmaniasis+UK+treatment+guideline+liposomal+amphotericin+visceral+imported"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/amphotericin-b/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment, but nephrotoxic: monitor creatinine, potassium and magnesium daily.",
@@ -2799,11 +3517,31 @@
    "dose": [
     [
      "Cryptococcal meningitis (with amphotericin)",
-     "25 mg/kg every 6 hours (100 mg/kg/day) for 2 weeks"
+     "25 mg/kg every 6 hours (100 mg/kg/day) for 2 weeks",
+     [
+      [
+       "ECMM 2024",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=global+guideline+diagnosis+management+cryptococcosis+ECMM+ISHAM+ASM+2024"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/flucytosine/"
+      ]
+     ]
     ],
     [
      "Candida (selected: urinary, CNS, endocarditis)",
-     "Specialist, with another agent"
+     "Specialist, with another agent",
+     [
+      [
+       "ECMM 2025",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=global+guideline+diagnosis+management+candidiasis+ECMM+ISHAM+ASM+2025"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/flucytosine/"
+      ]
+     ]
     ]
    ],
    "renal": "Reduce by renal function (lengthen the interval) and use levels.",
@@ -2852,11 +3590,31 @@
    "dose": [
     [
      "Dermatophyte nail infection",
-     "250 mg once daily: 6 weeks to 3 months for fingernails, 3–6 months for toenails"
+     "250 mg once daily: 6 weeks to 3 months for fingernails, 3–6 months for toenails",
+     [
+      [
+       "CKS nail infection",
+       "https://cks.nice.org.uk/topics/fungal-nail-infection/"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/terbinafine/"
+      ]
+     ]
     ],
     [
      "Tinea capitis, corporis (oral)",
-     "250 mg once daily for 2–4 weeks"
+     "250 mg once daily for 2–4 weeks",
+     [
+      [
+       "CKS tinea",
+       "https://cks.nice.org.uk/topics/fungal-skin-infection-body-groin/"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/terbinafine/"
+      ]
+     ]
     ]
    ],
    "renal": "Avoid oral use if creatinine clearance is under 50 mL/min (SmPC) unless the benefit justifies it.",
@@ -2892,27 +3650,63 @@
    "dose": [
     [
      "Ascaris, threadworm",
-     "400 mg single dose (threadworm: repeat at 2 weeks)"
+     "400 mg single dose (threadworm: repeat at 2 weeks)",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ],
     [
      "Hookworm, cutaneous larva migrans",
-     "400 mg once daily for 3 days"
+     "400 mg once daily for 3 days",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ],
     [
      "Toxocara (visceral)",
-     "400 mg twice daily for 5 days"
+     "400 mg twice daily for 5 days",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ],
     [
      "Trichinella",
-     "400 mg once daily for 3 days (mild) to 14 days (severe)"
+     "400 mg once daily for 3 days (mild) to 14 days (severe)",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ],
     [
      "Neurocysticercosis",
-     "15 mg/kg/day in 2 doses (max 1200 mg/day) for 10–14 days, specialist"
+     "15 mg/kg/day in 2 doses (max 1200 mg/day) for 10–14 days, specialist",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ],
     [
      "Empirical (eosinophilia)",
-     "400 mg single dose with ivermectin 200 micrograms/kg"
+     "400 mg single dose with ivermectin 200 micrograms/kg",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -2980,11 +3774,23 @@
    "dose": [
     [
      "Lymphatic filariasis",
-     "6 mg/kg/day in 3 divided doses for 14 days, with doxycycline 200 mg daily for 6 weeks (specialist)"
+     "6 mg/kg/day in 3 divided doses for 14 days, with doxycycline 200 mg daily for 6 weeks (specialist)",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ],
     [
      "Loa loa",
-     "Specialist only: regimen depends on microfilarial load"
+     "Specialist only: regimen depends on microfilarial load",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ]
    ],
    "renal": "Reduce the dose in renal impairment (renally excreted).",
@@ -3028,19 +3834,43 @@
    "dose": [
     [
      "Strongyloides",
-     "200 micrograms/kg single dose, rounded to the nearest 3 mg tablet; immunocompromised: days 1, 2, 15 and 16"
+     "200 micrograms/kg single dose, rounded to the nearest 3 mg tablet; immunocompromised: days 1, 2, 15 and 16",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ],
     [
      "Scabies (crusted or outbreaks)",
-     "200 micrograms/kg, repeated after 7–14 days, with topical treatment (specialist advice)"
+     "200 micrograms/kg, repeated after 7–14 days, with topical treatment (specialist advice)",
+     [
+      [
+       "CKS scabies",
+       "https://cks.nice.org.uk/topics/scabies/"
+      ]
+     ]
     ],
     [
      "Cutaneous larva migrans, Gnathostoma",
-     "200 micrograms/kg once daily for 1–2 days"
+     "200 micrograms/kg once daily for 1–2 days",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ],
     [
      "Trichuris",
-     "200 micrograms/kg daily for 3 days with mebendazole"
+     "200 micrograms/kg daily for 3 days with mebendazole",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -3101,15 +3931,45 @@
    "dose": [
     [
      "Threadworm",
-     "100 mg single dose for the household; repeat after 2 weeks if infection persists"
+     "100 mg single dose for the household; repeat after 2 weeks if infection persists",
+     [
+      [
+       "CKS threadworm",
+       "https://cks.nice.org.uk/topics/threadworm/"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/mebendazole/"
+      ]
+     ]
     ],
     [
      "Ascaris",
-     "500 mg single dose"
+     "500 mg single dose",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/mebendazole/"
+      ]
+     ]
     ],
     [
      "Trichuris",
-     "100 mg twice daily for 3 days with ivermectin"
+     "100 mg twice daily for 3 days with ivermectin",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/mebendazole/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -3156,11 +4016,23 @@
    "dose": [
     [
      "Taenia (species unknown)",
-     "2 g single dose"
+     "2 g single dose",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ],
     [
      "Hymenolepis",
-     "2 g once daily for 7 days"
+     "2 g once daily for 7 days",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -3198,23 +4070,53 @@
    "dose": [
     [
      "Schistosoma (African)",
-     "40 mg/kg single dose; acute disease: repeat at 8 weeks"
+     "40 mg/kg single dose; acute disease: repeat at 8 weeks",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ],
     [
      "Schistosoma (Asian)",
-     "60 mg/kg in 2 divided doses"
+     "60 mg/kg in 2 divided doses",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ],
     [
      "Taenia (intestinal)",
-     "10 mg/kg single dose (neurocysticercosis excluded)"
+     "10 mg/kg single dose (neurocysticercosis excluded)",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ],
     [
      "Liver and lung flukes",
-     "25 mg/kg 3 times daily for 2–3 days (Clonorchis, Opisthorchis, Paragonimus)"
+     "25 mg/kg 3 times daily for 2–3 days (Clonorchis, Opisthorchis, Paragonimus)",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ],
     [
      "Neurocysticercosis",
-     "50 mg/kg/day in 3 doses with albendazole, specialist"
+     "50 mg/kg/day in 3 doses with albendazole, specialist",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -3263,11 +4165,23 @@
    "dose": [
     [
      "Fasciola",
-     "10 mg/kg once daily for 2 days"
+     "10 mg/kg once daily for 2 days",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ],
     [
      "Paragonimus",
-     "10 mg/kg twice, 12 hours apart"
+     "10 mg/kg twice, 12 hours apart",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -3307,7 +4221,13 @@
    "dose": [
     [
      "Cryptosporidium, Giardia",
-     "500 mg twice daily for 3 days (longer if immunocompromised, specialist)"
+     "500 mg twice daily for 3 days (longer if immunocompromised, specialist)",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -3349,7 +4269,13 @@
    "dose": [
     [
      "Luminal amoebiasis",
-     "25–35 mg/kg/day in 3 doses for 7 days, after metronidazole or tinidazole"
+     "25–35 mg/kg/day in 3 doses for 7 days, after metronidazole or tinidazole",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ]
    ],
    "renal": "Negligible absorption; caution with ulcerated bowel in renal impairment.",
@@ -3383,7 +4309,17 @@
    "dose": [
     [
      "Cerebral toxoplasmosis",
-     "200 mg loading dose, then 50 mg daily (< 60 kg) or 75 mg daily (≥ 60 kg), with sulfadiazine and folinic acid, for 6 weeks (BHIVA)"
+     "200 mg loading dose, then 50 mg daily (< 60 kg) or 75 mg daily (≥ 60 kg), with sulfadiazine and folinic acid, for 6 weeks (BHIVA)",
+     [
+      [
+       "BHIVA OI",
+       "https://www.bhiva.org/guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/pyrimethamine/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment; caution in hepatic impairment.",
@@ -3422,11 +4358,23 @@
    "dose": [
     [
      "Giardia",
-     "2 g single dose"
+     "2 g single dose",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ],
     [
      "Amoebiasis",
-     "2 g once daily for 3 days (longer for liver abscess), then a luminal agent"
+     "2 g once daily for 3 days (longer for liver abscess), then a luminal agent",
+     [
+      [
+       "BIA 2024",
+       "https://doi.org/10.1016/j.jinf.2024.106328"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -3464,7 +4412,17 @@
    "dose": [
     [
      "Uncomplicated malaria",
-     "4 tablets, then 4 tablets at 8, 24, 36, 48 and 60 hours (weight > 35 kg), with fatty food"
+     "4 tablets, then 4 tablets at 8, 24, 36, 48 and 60 hours (weight > 35 kg), with fatty food",
+     [
+      [
+       "UK malaria 2016",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=Lalloo+UK+malaria+treatment+guidelines+2016+J+Infect"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/artemether-with-lumefantrine/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -3507,7 +4465,13 @@
    "dose": [
     [
      "Severe malaria",
-     "2.4 mg/kg IV at 0, 12 and 24 hours, then once daily until able to take oral treatment (then a full oral course)"
+     "2.4 mg/kg IV at 0, 12 and 24 hours, then once daily until able to take oral treatment (then a full oral course)",
+     [
+      [
+       "UK malaria 2016",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=Lalloo+UK+malaria+treatment+guidelines+2016+J+Infect"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -3546,7 +4510,17 @@
    "dose": [
     [
      "Uncomplicated malaria",
-     "4 standard tablets once daily for 3 days, with food"
+     "4 standard tablets once daily for 3 days, with food",
+     [
+      [
+       "UK malaria 2016",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=Lalloo+UK+malaria+treatment+guidelines+2016+J+Infect"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/atovaquone-with-proguanil-hydrochloride/"
+      ]
+     ]
     ]
    ],
    "renal": "Avoid in severe renal impairment (creatinine clearance < 30 mL/min) unless no alternative.",
@@ -3585,7 +4559,17 @@
    "dose": [
     [
      "Chloroquine-sensitive non-falciparum malaria",
-     "620 mg base, then 310 mg base 6–8 hours later, then 310 mg base on days 2 and 3"
+     "620 mg base, then 310 mg base 6–8 hours later, then 310 mg base on days 2 and 3",
+     [
+      [
+       "UK malaria 2016",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=Lalloo+UK+malaria+treatment+guidelines+2016+J+Infect"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/chloroquine/"
+      ]
+     ]
     ]
    ],
    "renal": "Reduce the dose in severe renal impairment.",
@@ -3624,15 +4608,33 @@
    "dose": [
     [
      "P. vivax relapse prevention",
-     "30 mg (0.5 mg/kg) once daily for 14 days if G6PD normal"
+     "30 mg (0.5 mg/kg) once daily for 14 days if G6PD normal",
+     [
+      [
+       "UK malaria 2016",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=Lalloo+UK+malaria+treatment+guidelines+2016+J+Infect"
+      ]
+     ]
     ],
     [
      "P. ovale relapse prevention",
-     "15 mg (0.25 mg/kg) once daily for 14 days if G6PD normal"
+     "15 mg (0.25 mg/kg) once daily for 14 days if G6PD normal",
+     [
+      [
+       "UK malaria 2016",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=Lalloo+UK+malaria+treatment+guidelines+2016+J+Infect"
+      ]
+     ]
     ],
     [
      "Mild G6PD deficiency",
-     "0.75 mg/kg (45 mg) once weekly for 8 weeks, specialist"
+     "0.75 mg/kg (45 mg) once weekly for 8 weeks, specialist",
+     [
+      [
+       "UK malaria 2016",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=Lalloo+UK+malaria+treatment+guidelines+2016+J+Infect"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -3671,11 +4673,31 @@
    "dose": [
     [
      "IV (if artesunate unavailable)",
-     "20 mg/kg loading dose over 4 hours, then 10 mg/kg over 4 hours every 8 hours (no loading dose if quinine or mefloquine in the last 12 hours)"
+     "20 mg/kg loading dose over 4 hours, then 10 mg/kg over 4 hours every 8 hours (no loading dose if quinine or mefloquine in the last 12 hours)",
+     [
+      [
+       "UK malaria 2016",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=Lalloo+UK+malaria+treatment+guidelines+2016+J+Infect"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/quinine-sulfate/"
+      ]
+     ]
     ],
     [
      "Oral",
-     "600 mg every 8 hours to complete 5–7 days, with doxycycline 200 mg daily or clindamycin 450 mg every 8 hours"
+     "600 mg every 8 hours to complete 5–7 days, with doxycycline 200 mg daily or clindamycin 450 mg every 8 hours",
+     [
+      [
+       "UK malaria 2016",
+       "https://pubmed.ncbi.nlm.nih.gov/?term=Lalloo+UK+malaria+treatment+guidelines+2016+J+Infect"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/quinine-sulfate/"
+      ]
+     ]
     ]
    ],
    "renal": "Reduce the maintenance dose (every 12 hours) if IV beyond 48 hours or in renal failure.",
@@ -3715,7 +4737,17 @@
    "dose": [
     [
      "Head lice",
-     "4% lotion to dry hair, leave on as per product (usually 8 hours or overnight), repeat after 7 days"
+     "4% lotion to dry hair, leave on as per product (usually 8 hours or overnight), repeat after 7 days",
+     [
+      [
+       "CKS head lice",
+       "https://cks.nice.org.uk/topics/head-lice/"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/dimeticone/"
+      ]
+     ]
     ]
    ],
    "renal": "Not applicable.",
@@ -3748,7 +4780,17 @@
    "dose": [
     [
      "Scabies",
-     "5% cream to the whole body (including scalp and face in older people and children), wash off after 8–12 hours, repeat after 7 days"
+     "5% cream to the whole body (including scalp and face in older people and children), wash off after 8–12 hours, repeat after 7 days",
+     [
+      [
+       "CKS scabies",
+       "https://cks.nice.org.uk/topics/scabies/"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/permethrin/"
+      ]
+     ]
     ]
    ],
    "renal": "Not applicable.",
@@ -3782,23 +4824,73 @@
    "dose": [
     [
      "IV, HSV encephalitis or severe VZV",
-     "10 mg/kg every 8 hours (ideal body weight if obese); encephalitis 14 days, 21 if immunocompromised"
+     "10 mg/kg every 8 hours (ideal body weight if obese); encephalitis 14 days, 21 if immunocompromised",
+     [
+      [
+       "UK encephalitis 2026",
+       "https://www.encephalitis.info/wp-content/uploads/2026/11/Management-of-suspected-infectious-and-autoimmune-encephalitis-in-adults_United-Kingdom_2026.pdf"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/aciclovir/"
+      ]
+     ]
     ],
     [
      "IV, other HSV",
-     "5 mg/kg every 8 hours"
+     "5 mg/kg every 8 hours",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/aciclovir/"
+      ]
+     ]
     ],
     [
      "Oral, shingles or adult chickenpox",
-     "800 mg 5 times daily for 7 days"
+     "800 mg 5 times daily for 7 days",
+     [
+      [
+       "CKS shingles",
+       "https://cks.nice.org.uk/topics/shingles/"
+      ],
+      [
+       "CKS chickenpox",
+       "https://cks.nice.org.uk/topics/chickenpox/"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/aciclovir/"
+      ]
+     ]
     ],
     [
      "Oral, first genital herpes",
-     "400 mg 3 times daily for 5 days"
+     "400 mg 3 times daily for 5 days",
+     [
+      [
+       "CKS genital herpes",
+       "https://cks.nice.org.uk/topics/herpes-simplex-genital/"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/aciclovir/"
+      ]
+     ]
     ],
     [
      "Oral, VZV post-exposure",
-     "800 mg 4 times daily from day 7 to 14 after exposure"
+     "800 mg 4 times daily from day 7 to 14 after exposure",
+     [
+      [
+       "UKHSA VZV exposure",
+       "https://www.gov.uk/government/publications/post-exposure-prophylaxis-for-chickenpox-and-shingles"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/aciclovir/"
+      ]
+     ]
     ]
    ],
    "renal": "IV: creatinine clearance 25–50 mL/min, usual dose every 12 hours; 10–25, every 24 hours; under 10, half the dose every 24 hours. Oral (shingles dose): 10–25, 800 mg 3 times daily; under 10, 800 mg twice daily.",
@@ -3847,7 +4939,13 @@
    "dose": [
     [
      "Resistant CMV, adenovirus (specialist)",
-     "5 mg/kg once weekly for 2 weeks, then every 2 weeks, with probenecid and IV fluids"
+     "5 mg/kg once weekly for 2 weeks, then every 2 weeks, with probenecid and IV fluids",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/cidofovir/"
+      ]
+     ]
     ]
    ],
    "renal": "Contraindicated if creatinine clearance is 55 mL/min or less or proteinuria is 2+ or more.",
@@ -3886,7 +4984,13 @@
    "dose": [
     [
      "CMV (ganciclovir-resistant) or aciclovir-resistant HSV",
-     "Induction 90 mg/kg every 12 hours (or 60 mg/kg every 8 hours) for 2–3 weeks, with IV fluids (specialist)"
+     "Induction 90 mg/kg every 12 hours (or 60 mg/kg every 8 hours) for 2–3 weeks, with IV fluids (specialist)",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/foscarnet/"
+      ]
+     ]
     ]
    ],
    "renal": "Reduce by creatinine clearance per kg, using the SmPC table; avoid if possible in severe impairment.",
@@ -3926,11 +5030,23 @@
    "dose": [
     [
      "CMV disease, induction",
-     "5 mg/kg every 12 hours for 14–21 days (infuse over 1 hour)"
+     "5 mg/kg every 12 hours for 14–21 days (infuse over 1 hour)",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/ganciclovir/"
+      ]
+     ]
     ],
     [
      "Maintenance or prophylaxis",
-     "5 mg/kg once daily"
+     "5 mg/kg once daily",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/ganciclovir/"
+      ]
+     ]
     ]
    ],
    "renal": "Induction: creatinine clearance 50–69 mL/min, 2.5 mg/kg every 12 hours; 25–49, 2.5 mg/kg every 24 hours; 10–24, 1.25 mg/kg every 24 hours; under 10 (haemodialysis), 1.25 mg/kg 3 times a week after dialysis.",
@@ -3975,7 +5091,17 @@
    "dose": [
     [
      "CMV prophylaxis after stem cell or kidney transplant",
-     "480 mg once daily (240 mg with ciclosporin), usually to day 100 (up to 200)"
+     "480 mg once daily (240 mg with ciclosporin), usually to day 100 (up to 200)",
+     [
+      [
+       "NICE TA591",
+       "https://www.nice.org.uk/guidance/ta591"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/letermovir/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment above creatinine clearance 10 mL/min.",
@@ -4010,7 +5136,17 @@
    "dose": [
     [
      "Refractory or resistant CMV after transplant",
-     "400 mg twice daily for 8 weeks (specialist)"
+     "400 mg twice daily for 8 weeks (specialist)",
+     [
+      [
+       "NICE TA860",
+       "https://www.nice.org.uk/guidance/ta860"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/maribavir/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -4046,19 +5182,59 @@
    "dose": [
     [
      "Shingles",
-     "1 g 3 times daily for 7 days"
+     "1 g 3 times daily for 7 days",
+     [
+      [
+       "CKS shingles",
+       "https://cks.nice.org.uk/topics/shingles/"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/valaciclovir/"
+      ]
+     ]
     ],
     [
      "First genital herpes",
-     "500 mg twice daily for 5 days"
+     "500 mg twice daily for 5 days",
+     [
+      [
+       "CKS genital herpes",
+       "https://cks.nice.org.uk/topics/herpes-simplex-genital/"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/valaciclovir/"
+      ]
+     ]
     ],
     [
      "VZV post-exposure",
-     "1 g 3 times daily from day 7 to 14 after exposure"
+     "1 g 3 times daily from day 7 to 14 after exposure",
+     [
+      [
+       "UKHSA VZV exposure",
+       "https://www.gov.uk/government/publications/post-exposure-prophylaxis-for-chickenpox-and-shingles"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/valaciclovir/"
+      ]
+     ]
     ],
     [
      "Suppression of genital herpes",
-     "500 mg once daily"
+     "500 mg once daily",
+     [
+      [
+       "CKS genital herpes",
+       "https://cks.nice.org.uk/topics/herpes-simplex-genital/"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/valaciclovir/"
+      ]
+     ]
     ]
    ],
    "renal": "Shingles dose: creatinine clearance 30–49 mL/min, 1 g twice daily; 10–29, 1 g once daily; under 10, 500 mg once daily.",
@@ -4102,11 +5278,23 @@
    "dose": [
     [
      "CMV induction",
-     "900 mg twice daily with food for 21 days"
+     "900 mg twice daily with food for 21 days",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/valganciclovir/"
+      ]
+     ]
     ],
     [
      "Maintenance or prophylaxis",
-     "900 mg once daily with food"
+     "900 mg once daily with food",
+     [
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/valganciclovir/"
+      ]
+     ]
     ]
    ],
    "renal": "Induction: creatinine clearance 40–59 mL/min, 450 mg twice daily; 25–39, 450 mg once daily; 10–24, 450 mg every 2 days; under 10, use ganciclovir.",
@@ -4146,7 +5334,17 @@
    "dose": [
     [
      "COVID-19, high risk, within 5 days of symptoms",
-     "300 mg/100 mg twice daily for 5 days"
+     "300 mg/100 mg twice daily for 5 days",
+     [
+      [
+       "NICE TA878",
+       "https://www.nice.org.uk/guidance/ta878"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/nirmatrelvir-with-ritonavir/"
+      ]
+     ]
     ]
    ],
    "renal": "eGFR 30–60: 150 mg/100 mg twice daily. Under 30: follow the current SmPC and specialist advice.",
@@ -4181,11 +5379,39 @@
    "dose": [
     [
      "Treatment",
-     "75 mg twice daily for 5 days (10 days if severely immunocompromised)"
+     "75 mg twice daily for 5 days (10 days if severely immunocompromised)",
+     [
+      [
+       "UKHSA influenza",
+       "https://www.gov.uk/government/publications/influenza-treatment-and-prophylaxis-using-anti-viral-agents"
+      ],
+      [
+       "NICE TA168",
+       "https://www.nice.org.uk/guidance/ta168"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/oseltamivir/"
+      ]
+     ]
     ],
     [
      "Prophylaxis",
-     "75 mg once daily for 10 days"
+     "75 mg once daily for 10 days",
+     [
+      [
+       "UKHSA influenza",
+       "https://www.gov.uk/government/publications/influenza-treatment-and-prophylaxis-using-anti-viral-agents"
+      ],
+      [
+       "NICE TA158",
+       "https://www.nice.org.uk/guidance/ta158"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/oseltamivir/"
+      ]
+     ]
     ]
    ],
    "renal": "UKHSA: creatinine clearance 31–60 mL/min, 30 mg twice daily (prophylaxis 30 mg once daily); 11–30, 30 mg once daily (prophylaxis 30 mg every 48 hours); 10 or under or dialysis, see UKHSA guidance.",
@@ -4220,7 +5446,17 @@
    "dose": [
     [
      "COVID-19",
-     "200 mg on day 1, then 100 mg once daily: 3 days for high-risk outpatients, up to 5 days in hospital"
+     "200 mg on day 1, then 100 mg once daily: 3 days for high-risk outpatients, up to 5 days in hospital",
+     [
+      [
+       "NICE TA971",
+       "https://www.nice.org.uk/guidance/ta971"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/remdesivir/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment in the current SmPC.",
@@ -4255,11 +5491,39 @@
    "dose": [
     [
      "Inhaled",
-     "10 mg (2 inhalations) twice daily for 5 days"
+     "10 mg (2 inhalations) twice daily for 5 days",
+     [
+      [
+       "UKHSA influenza",
+       "https://www.gov.uk/government/publications/influenza-treatment-and-prophylaxis-using-anti-viral-agents"
+      ],
+      [
+       "NICE TA168",
+       "https://www.nice.org.uk/guidance/ta168"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/zanamivir/"
+      ]
+     ]
     ],
     [
      "IV (severe illness, oseltamivir resistance or not absorbing)",
-     "600 mg twice daily (specialist)"
+     "600 mg twice daily (specialist)",
+     [
+      [
+       "UKHSA influenza",
+       "https://www.gov.uk/government/publications/influenza-treatment-and-prophylaxis-using-anti-viral-agents"
+      ],
+      [
+       "NICE TA168",
+       "https://www.nice.org.uk/guidance/ta168"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/zanamivir/"
+      ]
+     ]
     ]
    ],
    "renal": "Inhaled: no adjustment. IV: reduce by creatinine clearance per SmPC.",
@@ -4293,7 +5557,17 @@
    "dose": [
     [
      "Chronic hepatitis B",
-     "0.5 mg once daily on an empty stomach (1 mg if lamivudine-refractory or decompensated, specialist)"
+     "0.5 mg once daily on an empty stomach (1 mg if lamivudine-refractory or decompensated, specialist)",
+     [
+      [
+       "NICE CG165",
+       "https://www.nice.org.uk/guidance/cg165"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/entecavir/"
+      ]
+     ]
     ]
    ],
    "renal": "Reduce the dose or interval below creatinine clearance 50 mL/min (SmPC table).",
@@ -4333,7 +5607,17 @@
    "dose": [
     [
      "Chronic hepatitis C (all genotypes), treatment-naive",
-     "3 tablets (300 mg/120 mg) once daily with food for 8 weeks"
+     "3 tablets (300 mg/120 mg) once daily with food for 8 weeks",
+     [
+      [
+       "NICE TA499",
+       "https://www.nice.org.uk/guidance/ta499"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/glecaprevir-with-pibrentasvir/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -4374,7 +5658,17 @@
    "dose": [
     [
      "Chronic hepatitis C (all genotypes)",
-     "400 mg/100 mg once daily for 12 weeks"
+     "400 mg/100 mg once daily for 12 weeks",
+     [
+      [
+       "NICE TA430",
+       "https://www.nice.org.uk/guidance/ta430"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/sofosbuvir-with-velpatasvir/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -4415,7 +5709,17 @@
    "dose": [
     [
      "HIV",
-     "600 mg once daily (or 300 mg twice daily)"
+     "600 mg once daily (or 300 mg twice daily)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/abacavir/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -4451,7 +5755,17 @@
    "dose": [
     [
      "HIV (usually in a combination tablet)",
-     "200 mg once daily"
+     "200 mg once daily",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/emtricitabine/"
+      ]
+     ]
     ]
    ],
    "renal": "Creatinine clearance 30–49 mL/min, 200 mg every 48 hours; 15–29, every 72 hours; under 15, every 96 hours (capsules).",
@@ -4490,11 +5804,31 @@
    "dose": [
     [
      "HIV",
-     "300 mg once daily (or 150 mg twice daily)"
+     "300 mg once daily (or 150 mg twice daily)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/lamivudine/"
+      ]
+     ]
     ],
     [
      "Hepatitis B (not first choice)",
-     "100 mg once daily"
+     "100 mg once daily",
+     [
+      [
+       "NICE CG165",
+       "https://www.nice.org.uk/guidance/cg165"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/lamivudine/"
+      ]
+     ]
     ]
    ],
    "renal": "Reduce the dose below creatinine clearance 50 mL/min (SmPC table; oral solution for small doses).",
@@ -4533,11 +5867,31 @@
    "dose": [
     [
      "HIV (in combination tablets)",
-     "10 mg with a booster, 25 mg without"
+     "10 mg with a booster, 25 mg without",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/tenofovir-alafenamide/"
+      ]
+     ]
     ],
     [
      "Chronic hepatitis B (Vemlidy)",
-     "25 mg once daily with food"
+     "25 mg once daily with food",
+     [
+      [
+       "NICE CG165",
+       "https://www.nice.org.uk/guidance/cg165"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/tenofovir-alafenamide/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment if creatinine clearance is 15 mL/min or more (and in haemodialysis for some products: check the SmPC).",
@@ -4577,15 +5931,45 @@
    "dose": [
     [
      "HIV treatment (usually in a combination tablet)",
-     "245 mg once daily with food"
+     "245 mg once daily with food",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/tenofovir-disoproxil/"
+      ]
+     ]
     ],
     [
      "Chronic hepatitis B",
-     "245 mg once daily with food"
+     "245 mg once daily with food",
+     [
+      [
+       "NICE CG165",
+       "https://www.nice.org.uk/guidance/cg165"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/tenofovir-disoproxil/"
+      ]
+     ]
     ],
     [
      "HIV PEP",
-     "With emtricitabine (Truvada) 245 mg/200 mg once daily, plus raltegravir 1200 mg once daily, for 28 days"
+     "With emtricitabine (Truvada) 245 mg/200 mg once daily, plus raltegravir 1200 mg once daily, for 28 days",
+     [
+      [
+       "BHIVA",
+       "https://www.bhiva.org/guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/tenofovir-disoproxil/"
+      ]
+     ]
     ]
    ],
    "renal": "Hepatitis B: creatinine clearance 30–49 mL/min, every 48 hours; avoid below 30 if possible (or tenofovir alafenamide). Monitor renal function and phosphate.",
@@ -4634,15 +6018,45 @@
    "dose": [
     [
      "IV in labour (if viral load not suppressed)",
-     "2 mg/kg over 1 hour, then 1 mg/kg/hour until the cord is clamped"
+     "2 mg/kg over 1 hour, then 1 mg/kg/hour until the cord is clamped",
+     [
+      [
+       "BHIVA",
+       "https://www.bhiva.org/guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/zidovudine/"
+      ]
+     ]
     ],
     [
      "Infant post-exposure prophylaxis",
-     "Per BHIVA pregnancy guidelines"
+     "Per BHIVA pregnancy guidelines",
+     [
+      [
+       "BHIVA",
+       "https://www.bhiva.org/guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/zidovudine/"
+      ]
+     ]
     ],
     [
      "Oral (rarely used)",
-     "250–300 mg twice daily"
+     "250–300 mg twice daily",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/zidovudine/"
+      ]
+     ]
     ]
    ],
    "renal": "Reduce in severe renal impairment.",
@@ -4678,7 +6092,17 @@
    "dose": [
     [
      "HIV",
-     "100 mg once daily (100 mg twice daily with rifabutin)"
+     "100 mg once daily (100 mg twice daily with rifabutin)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/doravirine/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -4713,7 +6137,17 @@
    "dose": [
     [
      "HIV",
-     "600 mg once daily at bedtime on an empty stomach (400 mg is also effective)"
+     "600 mg once daily at bedtime on an empty stomach (400 mg is also effective)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/efavirenz/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -4750,7 +6184,17 @@
    "dose": [
     [
      "HIV (resistant virus)",
-     "200 mg twice daily after food"
+     "200 mg twice daily after food",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/etravirine/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -4785,7 +6229,17 @@
    "dose": [
     [
      "HIV (rarely started now)",
-     "200 mg once daily for 14 days, then 200 mg twice daily or 400 mg prolonged-release once daily"
+     "200 mg once daily for 14 days, then 200 mg twice daily or 400 mg prolonged-release once daily",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/nevirapine/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -4820,11 +6274,31 @@
    "dose": [
     [
      "HIV",
-     "25 mg once daily with a meal"
+     "25 mg once daily with a meal",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/rilpivirine/"
+      ]
+     ]
     ],
     [
      "Long-acting (with cabotegravir)",
-     "900 mg IM every 2 months (or 600 mg monthly): see Cabotegravir with rilpivirine"
+     "900 mg IM every 2 months (or 600 mg monthly): see Cabotegravir with rilpivirine",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/rilpivirine/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -4860,7 +6334,17 @@
    "dose": [
     [
      "HIV",
-     "Only available in Biktarvy: 1 tablet once daily"
+     "Only available in Biktarvy: 1 tablet once daily",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/bictegravir/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment above creatinine clearance 30 mL/min (Biktarvy).",
@@ -4896,11 +6380,35 @@
    "dose": [
     [
      "HIV treatment (with rilpivirine)",
-     "600 mg IM at months 1 and 2, then every 2 months (or 400 mg monthly after a 600 mg start), optional oral lead-in 30 mg daily"
+     "600 mg IM at months 1 and 2, then every 2 months (or 400 mg monthly after a 600 mg start), optional oral lead-in 30 mg daily",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/cabotegravir/"
+      ]
+     ]
     ],
     [
      "PrEP (Apretude)",
-     "600 mg IM at months 1 and 2, then every 2 months (NICE TA1106: for people who cannot have oral PrEP)"
+     "600 mg IM at months 1 and 2, then every 2 months (NICE TA1106: for people who cannot have oral PrEP)",
+     [
+      [
+       "NICE TA1106",
+       "https://www.nice.org.uk/guidance/ta1106"
+      ],
+      [
+       "BHIVA",
+       "https://www.bhiva.org/guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/cabotegravir/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -4937,11 +6445,31 @@
    "dose": [
     [
      "HIV",
-     "50 mg once daily"
+     "50 mg once daily",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/dolutegravir/"
+      ]
+     ]
     ],
     [
      "With rifampicin, efavirenz or INSTI resistance",
-     "50 mg twice daily"
+     "50 mg twice daily",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/dolutegravir/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -4983,15 +6511,45 @@
    "dose": [
     [
      "HIV treatment",
-     "400 mg twice daily, or 1200 mg (2 × 600 mg) once daily"
+     "400 mg twice daily, or 1200 mg (2 × 600 mg) once daily",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/raltegravir/"
+      ]
+     ]
     ],
     [
      "HIV PEP (with Truvada)",
-     "1200 mg once daily for 28 days; in pregnancy 400 mg twice daily"
+     "1200 mg once daily for 28 days; in pregnancy 400 mg twice daily",
+     [
+      [
+       "BHIVA",
+       "https://www.bhiva.org/guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/raltegravir/"
+      ]
+     ]
     ],
     [
      "With rifampicin",
-     "400 mg twice daily is not enough: use 800 mg twice daily (specialist)"
+     "400 mg twice daily is not enough: use 800 mg twice daily (specialist)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/raltegravir/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -5031,7 +6589,17 @@
    "dose": [
     [
      "HIV",
-     "300 mg once daily with ritonavir 100 mg or cobicistat 150 mg, with food"
+     "300 mg once daily with ritonavir 100 mg or cobicistat 150 mg, with food",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/atazanavir/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment (avoid in haemodialysis if treatment-experienced).",
@@ -5067,7 +6635,17 @@
    "dose": [
     [
      "Booster",
-     "150 mg once daily, only in Genvoya, Symtuza, Rezolsta and Evotaz (or with atazanavir or darunavir)"
+     "150 mg once daily, only in Genvoya, Symtuza, Rezolsta and Evotaz (or with atazanavir or darunavir)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/cobicistat/"
+      ]
+     ]
     ]
    ],
    "renal": "Raises serum creatinine by about 10–15 µmol/L by blocking tubular secretion, without changing true GFR.",
@@ -5102,11 +6680,31 @@
    "dose": [
     [
      "HIV (no PI resistance)",
-     "800 mg once daily with ritonavir 100 mg or cobicistat 150 mg, with food"
+     "800 mg once daily with ritonavir 100 mg or cobicistat 150 mg, with food",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/darunavir/"
+      ]
+     ]
     ],
     [
      "HIV (PI resistance)",
-     "600 mg twice daily with ritonavir 100 mg twice daily"
+     "600 mg twice daily with ritonavir 100 mg twice daily",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/darunavir/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -5142,7 +6740,17 @@
    "dose": [
     [
      "HIV (rarely used now)",
-     "400 mg/100 mg twice daily"
+     "400 mg/100 mg twice daily",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/lopinavir-with-ritonavir/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -5177,11 +6785,31 @@
    "dose": [
     [
      "Booster",
-     "100 mg once or twice daily with the protease inhibitor"
+     "100 mg once or twice daily with the protease inhibitor",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/ritonavir/"
+      ]
+     ]
     ],
     [
      "COVID-19",
-     "Only as part of nirmatrelvir–ritonavir"
+     "Only as part of nirmatrelvir–ritonavir",
+     [
+      [
+       "NICE TA878",
+       "https://www.nice.org.uk/guidance/ta878"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/ritonavir/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -5217,7 +6845,17 @@
    "dose": [
     [
      "Multidrug-resistant HIV (rarely used)",
-     "90 mg subcutaneously twice daily"
+     "90 mg subcutaneously twice daily",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/enfuvirtide/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -5252,7 +6890,17 @@
    "dose": [
     [
      "Multidrug-resistant HIV",
-     "600 mg prolonged-release twice daily"
+     "600 mg prolonged-release twice daily",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/fostemsavir/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -5288,7 +6936,17 @@
    "dose": [
     [
      "Multidrug-resistant HIV (BHIVA 2025 option)",
-     "Oral loading over days 1, 2 and 8, then 927 mg subcutaneously every 6 months, with an optimised background regimen (specialist)"
+     "Oral loading over days 1, 2 and 8, then 927 mg subcutaneously every 6 months, with an optimised background regimen (specialist)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/lenacapavir/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -5324,7 +6982,17 @@
    "dose": [
     [
      "CCR5-tropic HIV only",
-     "300 mg twice daily (150 mg with strong CYP3A4 inhibitors, 600 mg with inducers)"
+     "300 mg twice daily (150 mg with strong CYP3A4 inhibitors, 600 mg with inducers)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/maraviroc/"
+      ]
+     ]
     ]
    ],
    "renal": "Caution in renal impairment with CYP3A4 inhibitors.",
@@ -5359,7 +7027,17 @@
    "dose": [
     [
      "HIV (legacy regimen)",
-     "1 tablet once daily at bedtime on an empty stomach (efavirenz 600 mg, emtricitabine 200 mg, tenofovir disoproxil 245 mg)"
+     "1 tablet once daily at bedtime on an empty stomach (efavirenz 600 mg, emtricitabine 200 mg, tenofovir disoproxil 245 mg)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/efavirenz-with-emtricitabine-and-tenofovir-disoproxil/"
+      ]
+     ]
     ]
    ],
    "renal": "Not recommended below creatinine clearance 50 mL/min.",
@@ -5397,7 +7075,17 @@
    "dose": [
     [
      "HIV (BHIVA preferred first line)",
-     "1 tablet once daily (bictegravir 50 mg, emtricitabine 200 mg, tenofovir alafenamide 25 mg)"
+     "1 tablet once daily (bictegravir 50 mg, emtricitabine 200 mg, tenofovir alafenamide 25 mg)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/bictegravir-with-emtricitabine-and-tenofovir-alafenamide/"
+      ]
+     ]
     ]
    ],
    "renal": "Not recommended below creatinine clearance 30 mL/min unless on haemodialysis (SmPC).",
@@ -5436,7 +7124,17 @@
    "dose": [
     [
      "HIV, suppressed on oral treatment",
-     "Cabotegravir 600 mg plus rilpivirine 900 mg as separate gluteal IM injections at months 1 and 2, then every 2 months (or monthly 400 mg plus 600 mg)"
+     "Cabotegravir 600 mg plus rilpivirine 900 mg as separate gluteal IM injections at months 1 and 2, then every 2 months (or monthly 400 mg plus 600 mg)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/cabotegravir/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -5472,7 +7170,17 @@
    "dose": [
     [
      "HIV",
-     "1 tablet once daily (doravirine 100 mg, lamivudine 300 mg, tenofovir disoproxil 245 mg)"
+     "1 tablet once daily (doravirine 100 mg, lamivudine 300 mg, tenofovir disoproxil 245 mg)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/doravirine-with-lamivudine-and-tenofovir-disoproxil/"
+      ]
+     ]
     ]
    ],
    "renal": "Not recommended below creatinine clearance 50 mL/min.",
@@ -5510,7 +7218,17 @@
    "dose": [
     [
      "NRTI backbone",
-     "1 tablet once daily (emtricitabine 200 mg with tenofovir alafenamide 10 mg if boosted, or 25 mg unboosted)"
+     "1 tablet once daily (emtricitabine 200 mg with tenofovir alafenamide 10 mg if boosted, or 25 mg unboosted)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/emtricitabine-with-tenofovir-alafenamide/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment if creatinine clearance is 30 mL/min or more.",
@@ -5548,7 +7266,17 @@
    "dose": [
     [
      "HIV (BHIVA preferred first line, any CD4 count, since 2025)",
-     "1 tablet once daily (dolutegravir 50 mg, lamivudine 300 mg)"
+     "1 tablet once daily (dolutegravir 50 mg, lamivudine 300 mg)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/dolutegravir-with-lamivudine/"
+      ]
+     ]
     ]
    ],
    "renal": "Not recommended below creatinine clearance 30 mL/min (SmPC).",
@@ -5583,7 +7311,17 @@
    "dose": [
     [
      "HIV",
-     "1 tablet once daily with a meal (emtricitabine 200 mg, rilpivirine 25 mg, tenofovir disoproxil 245 mg)"
+     "1 tablet once daily with a meal (emtricitabine 200 mg, rilpivirine 25 mg, tenofovir disoproxil 245 mg)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/emtricitabine-with-rilpivirine-and-tenofovir-disoproxil/"
+      ]
+     ]
     ]
    ],
    "renal": "Not recommended below creatinine clearance 50 mL/min.",
@@ -5621,7 +7359,17 @@
    "dose": [
     [
      "HIV (with an NRTI backbone)",
-     "1 tablet once daily with food (atazanavir 300 mg, cobicistat 150 mg)"
+     "1 tablet once daily with food (atazanavir 300 mg, cobicistat 150 mg)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/atazanavir-with-cobicistat/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -5656,7 +7404,17 @@
    "dose": [
     [
      "HIV",
-     "1 tablet once daily with food (elvitegravir 150 mg, cobicistat 150 mg, emtricitabine 200 mg, tenofovir alafenamide 10 mg)"
+     "1 tablet once daily with food (elvitegravir 150 mg, cobicistat 150 mg, emtricitabine 200 mg, tenofovir alafenamide 10 mg)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/elvitegravir-with-cobicistat-emtricitabine-and-tenofovir-alafenamide/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment if creatinine clearance is 30 mL/min or more.",
@@ -5695,7 +7453,17 @@
    "dose": [
     [
      "HIV (switch in people already suppressed)",
-     "1 tablet once daily with a meal (dolutegravir 50 mg, rilpivirine 25 mg)"
+     "1 tablet once daily with a meal (dolutegravir 50 mg, rilpivirine 25 mg)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/dolutegravir-with-rilpivirine/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -5730,7 +7498,17 @@
    "dose": [
     [
      "NRTI backbone (rarely started now)",
-     "1 tablet once daily (abacavir 600 mg, lamivudine 300 mg)"
+     "1 tablet once daily (abacavir 600 mg, lamivudine 300 mg)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/abacavir-with-lamivudine/"
+      ]
+     ]
     ]
    ],
    "renal": "Not recommended below creatinine clearance 30 mL/min.",
@@ -5765,7 +7543,17 @@
    "dose": [
     [
      "HIV",
-     "1 tablet once daily with a meal (emtricitabine 200 mg, rilpivirine 25 mg, tenofovir alafenamide 25 mg)"
+     "1 tablet once daily with a meal (emtricitabine 200 mg, rilpivirine 25 mg, tenofovir alafenamide 25 mg)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/emtricitabine-with-rilpivirine-and-tenofovir-alafenamide/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment if creatinine clearance is 30 mL/min or more.",
@@ -5804,7 +7592,17 @@
    "dose": [
     [
      "HIV (with an NRTI backbone)",
-     "1 tablet once daily with food (darunavir 800 mg, cobicistat 150 mg)"
+     "1 tablet once daily with food (darunavir 800 mg, cobicistat 150 mg)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/darunavir-with-cobicistat/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment.",
@@ -5838,7 +7636,17 @@
    "dose": [
     [
      "HIV",
-     "1 tablet once daily with food (darunavir 800 mg, cobicistat 150 mg, emtricitabine 200 mg, tenofovir alafenamide 10 mg)"
+     "1 tablet once daily with food (darunavir 800 mg, cobicistat 150 mg, emtricitabine 200 mg, tenofovir alafenamide 10 mg)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/darunavir-with-cobicistat-emtricitabine-and-tenofovir-alafenamide/"
+      ]
+     ]
     ]
    ],
    "renal": "No adjustment if creatinine clearance is 30 mL/min or more.",
@@ -5877,7 +7685,17 @@
    "dose": [
     [
      "HIV (BHIVA 2025: switch away from abacavir where appropriate)",
-     "1 tablet once daily (dolutegravir 50 mg, abacavir 600 mg, lamivudine 300 mg)"
+     "1 tablet once daily (dolutegravir 50 mg, abacavir 600 mg, lamivudine 300 mg)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/abacavir-with-dolutegravir-and-lamivudine/"
+      ]
+     ]
     ]
    ],
    "renal": "Not recommended below creatinine clearance 30 mL/min (SmPC).",
@@ -5912,15 +7730,45 @@
    "dose": [
     [
      "NRTI backbone",
-     "1 tablet once daily (emtricitabine 200 mg, tenofovir disoproxil 245 mg)"
+     "1 tablet once daily (emtricitabine 200 mg, tenofovir disoproxil 245 mg)",
+     [
+      [
+       "BHIVA 2025",
+       "https://bhiva.org/hiv-1-treatment-guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/emtricitabine-with-tenofovir-disoproxil/"
+      ]
+     ]
     ],
     [
      "PrEP (BASHH/BHIVA 2025)",
-     "1 tablet daily, or event-based for anyone: 2:1:1 (2 tablets 2–24 hours before sex, then 1 at 24 and 48 hours) or 2:7; a double first dose protects after about 2 hours"
+     "1 tablet daily, or event-based for anyone: 2:1:1 (2 tablets 2–24 hours before sex, then 1 at 24 and 48 hours) or 2:7; a double first dose protects after about 2 hours",
+     [
+      [
+       "BHIVA",
+       "https://www.bhiva.org/guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/emtricitabine-with-tenofovir-disoproxil/"
+      ]
+     ]
     ],
     [
      "PEP",
-     "1 tablet daily with raltegravir 1200 mg daily for 28 days"
+     "1 tablet daily with raltegravir 1200 mg daily for 28 days",
+     [
+      [
+       "BHIVA",
+       "https://www.bhiva.org/guidelines"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/emtricitabine-with-tenofovir-disoproxil/"
+      ]
+     ]
     ]
    ],
    "renal": "Creatinine clearance 30–49 mL/min: every 48 hours (treatment only); not recommended below 30. PrEP: not if under 60.",
@@ -5964,7 +7812,17 @@
    "dose": [
     [
      "Mpox (severe or high risk, via national guidance)",
-     "600 mg twice daily with food for 14 days (40–120 kg; 600 mg 3 times daily if 120 kg or more)"
+     "600 mg twice daily with food for 14 days (40–120 kg; 600 mg 3 times daily if 120 kg or more)",
+     [
+      [
+       "UKHSA mpox",
+       "https://www.gov.uk/government/collections/monkeypox-guidance"
+      ],
+      [
+       "BNF",
+       "https://bnf.nice.org.uk/drugs/tecovirimat/"
+      ]
+     ]
     ]
    ],
    "renal": "Oral: no adjustment. IV: avoid in severe renal impairment.",

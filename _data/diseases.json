@@ -490,8 +490,8 @@
    ],
    "src": [
     [
-     "UKHSA invasive group A streptococcal infection guidelines 2023",
-     "https://www.gov.uk/government/publications/invasive-group-a-streptococcal-disease-managing-close-contacts-in-community-settings"
+     "UKHSA iGAS contact guidelines 2023",
+     "https://www.gov.uk/government/publications/invasive-group-a-streptococcal-disease-managing-community-contacts"
     ],
     [
      "IDSA skin and soft tissue guideline 2014",
@@ -1491,7 +1491,7 @@
     ],
     [
      "UKHSA hepatitis E guidance",
-     "https://www.gov.uk/government/collections/hepatitis-e-guidance-data-and-analysis"
+     "https://www.gov.uk/government/collections/hepatitis-e"
     ]
    ],
    "site": []
@@ -2418,7 +2418,7 @@
    "src": [
     [
      "UKHSA mpox guidance",
-     "https://www.gov.uk/government/collections/mpox-guidance"
+     "https://www.gov.uk/government/collections/monkeypox-guidance"
     ],
     [
      "Notifiable diseases (UKHSA)",
