@@ -1,0 +1,9 @@
+name: tmp bnf check
+on: push
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          while read u; do c=$(curl -s -o /dev/null -w '%{http_code}' -L -A "Mozilla/5.0 (X11; Linux x86_64) Chrome/124 Safari/537.36" "$u"); echo "CODE $c $u"; sleep 0.3; done < urls.txt
