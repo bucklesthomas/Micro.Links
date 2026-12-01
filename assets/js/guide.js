@@ -106,11 +106,30 @@
     }).join('') + '</div>';
   }
 
+  // Per-line source tags. A guide may set S: { key: [label, url] }, T: [[regex, 'key key'], ...] and def: 'key'.
+  // Every rule whose regex matches the line adds its keys; lines no rule matches get def. Keys with no url show as plain tags.
+  // A rule with a third element 'title' matches the result's title instead, so a whole result can share a source.
+  function srcTags(G, text, r) {
+    if (!G.S) return '';
+    var k = [];
+    (G.T || []).forEach(function (t) { var on = t[2] === 'title' ? (r && r.title) || '' : text; if (new RegExp(t[0], 'i').test(on)) t[1].split(' ').forEach(function (x) { if (k.indexOf(x) < 0) k.push(x); }); });
+    if (!k.length && G.def) k = G.def.split(' ');
+    k = k.filter(function (x) { return G.S[x]; });
+    if (!k.length) return '';
+    return ' <span class="src-tags">' + k.map(function (x) {
+      var s = G.S[x];
+      if (!s[1]) return '<span class="src-tag pp">' + esc(s[0]) + '</span>';
+      var u = String(s[1]);
+      if (u.charAt(0) === '/') return '<a class="src-tag" href="' + esc(hashMode ? '#' + u.replace(/^\/|\/$/g, '').split('/')[0] : sbase + u) + '">' + esc(s[0]) + '</a>';
+      return '<a class="src-tag" href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(s[0]) + '</a>';
+    }).join('') + '</span>';
+  }
+
   function renderResult(r, G) {
     var ref = G.ref;
     var h = '<section class="ie-result" aria-live="polite"' + (r.tone ? ' data-tone="' + r.tone + '"' : '') + '>' +
             '<p class="ie-eyebrow">' + esc(r.eyebrow || G.eyebrow || 'Suggested management') + '</p><h2>' + esc(r.title) + '</h2>';
-    if (r.summary) h += '<p class="ie-summary">' + esc(r.summary) + '</p>';
+    if (r.summary) h += '<p class="ie-summary">' + esc(r.summary) + srcTags(G, r.summary, r) + '</p>';
     h += linkRow(r.links);
     if (r.verify) h += '<p class="ie-verify">' + esc(r.verify) + '</p>';
     (r.regimens || []).forEach(function (g, gi) {
@@ -120,15 +139,15 @@
                  (g.tag ? '<span class="ie-cls">' + esc(g.tag) + '</span>' : '');
       h += '<div class="ie-regimen"><p class="ie-rname">' + head + '</p><ul>';
       g.items.forEach(function (it) {
-        h += '<li><span class="ie-drug">' + drugLink(it.drug, it.dose) + '</span><span class="ie-dose">' + esc(it.dose) + '</span>' +
+        h += '<li><span class="ie-drug">' + drugLink(it.drug, it.dose) + '</span><span class="ie-dose">' + esc(it.dose) + srcTags(G, it.drug + ' ' + it.dose, r) + '</span>' +
              (it.dur ? '<span class="ie-dur">' + esc(it.dur) + '</span>' : '') + '</li>';
       });
       h += '</ul></div>';
     });
     if (r.notes && r.notes.length) {
-      h += '<h3 class="ie-nhead">Notes</h3><ul class="ie-notes">' + r.notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul>';
+      h += '<h3 class="ie-nhead">Notes</h3><ul class="ie-notes">' + r.notes.map(function (n) { return '<li>' + esc(n) + srcTags(G, n, r) + '</li>'; }).join('') + '</ul>';
     }
-    if (ref) h += '<p class="ie-ref">' + esc(ref) + '</p>';
+    if (ref) h += '<p class="ie-ref">' + esc(ref) + (G.S ? ' Tags on each line show its source; tap one to open it.' : '') + '</p>';
     return h + '</section>';
   }
 

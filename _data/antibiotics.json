@@ -1032,7 +1032,7 @@
      [
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/ceftazidime-with-avibactam/"
+       "https://bnf.nice.org.uk/search/?q=Ceftazidime+avibactam"
       ]
      ]
     ]
@@ -1079,7 +1079,7 @@
      [
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/ceftolozane-with-tazobactam/"
+       "https://bnf.nice.org.uk/search/?q=Ceftolozane+tazobactam"
       ]
      ]
     ]
@@ -2657,7 +2657,7 @@
      [
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/sodium-fusidate/"
+       "https://bnf.nice.org.uk/search/?q=sodium+fusidate"
       ]
      ]
     ]
@@ -3354,7 +3354,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/rezafungin/"
+       "https://bnf.nice.org.uk/search/?q=Rezafungin"
       ]
      ]
     ]
@@ -3408,7 +3408,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/amphotericin-b/"
+       "https://bnf.nice.org.uk/search/?q=amphotericin"
       ]
      ]
     ],
@@ -3422,7 +3422,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/amphotericin-b/"
+       "https://bnf.nice.org.uk/search/?q=amphotericin"
       ]
      ]
     ],
@@ -3440,7 +3440,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/amphotericin-b/"
+       "https://bnf.nice.org.uk/search/?q=amphotericin"
       ]
      ]
     ],
@@ -3454,7 +3454,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/amphotericin-b/"
+       "https://bnf.nice.org.uk/search/?q=amphotericin"
       ]
      ]
     ]
@@ -4420,7 +4420,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/artemether-with-lumefantrine/"
+       "https://bnf.nice.org.uk/search/?q=Artemether+lumefantrine"
       ]
      ]
     ]
@@ -4518,7 +4518,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/atovaquone-with-proguanil-hydrochloride/"
+       "https://bnf.nice.org.uk/search/?q=Atovaquone+proguanil"
       ]
      ]
     ]
@@ -4681,7 +4681,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/quinine-sulfate/"
+       "https://bnf.nice.org.uk/search/?q=Quinine"
       ]
      ]
     ],
@@ -4695,7 +4695,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/quinine-sulfate/"
+       "https://bnf.nice.org.uk/search/?q=Quinine"
       ]
      ]
     ]
@@ -5144,7 +5144,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/maribavir/"
+       "https://bnf.nice.org.uk/search/?q=Maribavir"
       ]
      ]
     ]
@@ -5342,7 +5342,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/nirmatrelvir-with-ritonavir/"
+       "https://bnf.nice.org.uk/search/?q=Nirmatrelvir+ritonavir"
       ]
      ]
     ]
@@ -5615,7 +5615,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/glecaprevir-with-pibrentasvir/"
+       "https://bnf.nice.org.uk/search/?q=Glecaprevir+pibrentasvir"
       ]
      ]
     ]
@@ -5666,7 +5666,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/sofosbuvir-with-velpatasvir/"
+       "https://bnf.nice.org.uk/search/?q=Sofosbuvir+velpatasvir"
       ]
      ]
     ]
@@ -5875,7 +5875,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/tenofovir-alafenamide/"
+       "https://bnf.nice.org.uk/search/?q=Tenofovir+alafenamide"
       ]
      ]
     ],
@@ -5889,7 +5889,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/tenofovir-alafenamide/"
+       "https://bnf.nice.org.uk/search/?q=Tenofovir+alafenamide"
       ]
      ]
     ]
@@ -6643,7 +6643,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/cobicistat/"
+       "https://bnf.nice.org.uk/search/?q=Cobicistat"
       ]
      ]
     ]
@@ -6748,7 +6748,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/lopinavir-with-ritonavir/"
+       "https://bnf.nice.org.uk/search/?q=Lopinavir+ritonavir"
       ]
      ]
     ]
@@ -6898,7 +6898,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/fostemsavir/"
+       "https://bnf.nice.org.uk/search/?q=Fostemsavir"
       ]
      ]
     ]
@@ -6944,7 +6944,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/lenacapavir/"
+       "https://bnf.nice.org.uk/search/?q=Lenacapavir"
       ]
      ]
     ]
@@ -7035,7 +7035,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/efavirenz-with-emtricitabine-and-tenofovir-disoproxil/"
+       "https://bnf.nice.org.uk/search/?q=Atripla"
       ]
      ]
     ]
@@ -7083,7 +7083,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/bictegravir-with-emtricitabine-and-tenofovir-alafenamide/"
+       "https://bnf.nice.org.uk/search/?q=Biktarvy"
       ]
      ]
     ]
@@ -7132,7 +7132,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/cabotegravir/"
+       "https://bnf.nice.org.uk/search/?q=cabotegravir"
       ]
      ]
     ]
@@ -7178,7 +7178,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/doravirine-with-lamivudine-and-tenofovir-disoproxil/"
+       "https://bnf.nice.org.uk/search/?q=Delstrigo"
       ]
      ]
     ]
@@ -7226,7 +7226,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/emtricitabine-with-tenofovir-alafenamide/"
+       "https://bnf.nice.org.uk/search/?q=Descovy"
       ]
      ]
     ]
@@ -7274,7 +7274,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/dolutegravir-with-lamivudine/"
+       "https://bnf.nice.org.uk/search/?q=Dovato"
       ]
      ]
     ]
@@ -7319,7 +7319,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/emtricitabine-with-rilpivirine-and-tenofovir-disoproxil/"
+       "https://bnf.nice.org.uk/search/?q=Eviplera"
       ]
      ]
     ]
@@ -7367,7 +7367,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/atazanavir-with-cobicistat/"
+       "https://bnf.nice.org.uk/search/?q=Evotaz"
       ]
      ]
     ]
@@ -7412,7 +7412,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/elvitegravir-with-cobicistat-emtricitabine-and-tenofovir-alafenamide/"
+       "https://bnf.nice.org.uk/search/?q=Genvoya"
       ]
      ]
     ]
@@ -7461,7 +7461,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/dolutegravir-with-rilpivirine/"
+       "https://bnf.nice.org.uk/search/?q=Juluca"
       ]
      ]
     ]
@@ -7506,7 +7506,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/abacavir-with-lamivudine/"
+       "https://bnf.nice.org.uk/search/?q=Kivexa"
       ]
      ]
     ]
@@ -7551,7 +7551,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/emtricitabine-with-rilpivirine-and-tenofovir-alafenamide/"
+       "https://bnf.nice.org.uk/search/?q=Odefsey"
       ]
      ]
     ]
@@ -7600,7 +7600,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/darunavir-with-cobicistat/"
+       "https://bnf.nice.org.uk/search/?q=Rezolsta"
       ]
      ]
     ]
@@ -7644,7 +7644,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/darunavir-with-cobicistat-emtricitabine-and-tenofovir-alafenamide/"
+       "https://bnf.nice.org.uk/search/?q=Symtuza"
       ]
      ]
     ]
@@ -7693,7 +7693,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/abacavir-with-dolutegravir-and-lamivudine/"
+       "https://bnf.nice.org.uk/search/?q=Triumeq"
       ]
      ]
     ]
@@ -7738,7 +7738,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/emtricitabine-with-tenofovir-disoproxil/"
+       "https://bnf.nice.org.uk/search/?q=Truvada"
       ]
      ]
     ],
@@ -7752,7 +7752,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/emtricitabine-with-tenofovir-disoproxil/"
+       "https://bnf.nice.org.uk/search/?q=Truvada"
       ]
      ]
     ],
@@ -7766,7 +7766,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/emtricitabine-with-tenofovir-disoproxil/"
+       "https://bnf.nice.org.uk/search/?q=Truvada"
       ]
      ]
     ]
@@ -7820,7 +7820,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/tecovirimat/"
+       "https://bnf.nice.org.uk/search/?q=Tecovirimat"
       ]
      ]
     ]
