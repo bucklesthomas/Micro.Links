@@ -50,6 +50,16 @@
     "S. aureus: commonest cause of native-valve endocarditis, osteomyelitis and septic arthritis; flucloxacillin beats vancomycin for MSSA.",
     "PVL strains: necrotising pneumonia and recurrent boils in the young and previously well.",
     "TSST-1: toxic shock with sterile blood cultures; toxin, not bacteraemia, drives the illness."
+   ],
+   "src": [
+    [
+     "IDSA/ESCMID 2026 SAB consensus",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=IDSA+ESCMID+2026+consensus+management+Staphylococcus+aureus+bacteraemia"
+    ],
+    [
+     "S. aureus bacteraemia guide (this site)",
+     "/sab/"
+    ]
    ]
   },
   {
@@ -92,6 +102,20 @@
    "pearls": [
     "MRSA: mecA/mecC encode PBP2a; screen with the cefoxitin disc, not methicillin.",
     "PVL strains: necrotising pneumonia and recurrent boils in the young and previously well."
+   ],
+   "src": [
+    [
+     "IDSA/ESCMID 2026 SAB consensus",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=IDSA+ESCMID+2026+consensus+management+Staphylococcus+aureus+bacteraemia"
+    ],
+    [
+     "HIS/IPS/BSAC MRSA guidelines 2021",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Coia+joint+healthcare+infection+society+infection+prevention+society+guidelines+prevention+control+MRSA+2021"
+    ],
+    [
+     "S. aureus bacteraemia guide (this site)",
+     "/sab/"
+    ]
    ]
   },
   {
@@ -122,6 +146,16 @@
    "pearls": [
     "S. epidermidis: biofilm on lines and prostheses; needs repeat isolates of the same strain to be believed.",
     "S. saprophyticus: uncomplicated cystitis in sexually active young women."
+   ],
+   "src": [
+    [
+     "IDSA catheter infection guideline 2009",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Mermel+clinical+practice+guidelines+diagnosis+management+intravascular+catheter-related+infection+2009"
+    ],
+    [
+     "Blood culture triage (this site)",
+     "/blood-culture-triage/"
+    ]
    ]
   },
   {
@@ -154,6 +188,16 @@
    "id": "staphylococcus-lugdunensis",
    "pearls": [
     "S. lugdunensis: treat like S. aureus; destroys native valves despite being coagulase-negative."
+   ],
+   "src": [
+    [
+     "IDSA/ESCMID 2026 SAB consensus",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=IDSA+ESCMID+2026+consensus+management+Staphylococcus+aureus+bacteraemia"
+    ],
+    [
+     "Blood culture triage (this site)",
+     "/blood-culture-triage/"
+    ]
    ]
   },
   {
@@ -196,6 +240,20 @@
    "pearls": [
     "S. pyogenes: never penicillin-resistant; add clindamycin for toxin suppression in necrotising fasciitis and STSS.",
     "ARF and PSGN: immune sequelae diagnosed retrospectively on ASOT and anti-DNase B."
+   ],
+   "src": [
+    [
+     "UKHSA iGAS contact guidelines 2023",
+     "https://www.gov.uk/government/publications/invasive-group-a-streptococcal-disease-managing-community-contacts"
+    ],
+    [
+     "IDSA skin and soft tissue guideline 2014",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Stevens+practice+guidelines+diagnosis+management+skin+soft+tissue+infections+2014+IDSA"
+    ],
+    [
+     "Blood culture triage (this site)",
+     "/blood-culture-triage/"
+    ]
    ]
   },
   {
@@ -224,6 +282,20 @@
    "id": "streptococcus-agalactiae-group-b",
    "pearls": [
     "S. agalactiae: neonatal sepsis and meningitis; intrapartum benzylpenicillin for carriers."
+   ],
+   "src": [
+    [
+     "NICE NG240 meningitis",
+     "https://www.nice.org.uk/guidance/ng240"
+    ],
+    [
+     "BNF",
+     "https://bnf.nice.org.uk/"
+    ],
+    [
+     "Blood culture triage (this site)",
+     "/blood-culture-triage/"
+    ]
    ]
   },
   {
@@ -257,6 +329,16 @@
    "id": "streptococcus-pneumoniae",
    "pearls": [
     "S. pneumoniae: commonest CAP and adult bacterial meningitis; asplenia and myeloma are the headline risks."
+   ],
+   "src": [
+    [
+     "NICE NG250 pneumonia",
+     "https://www.nice.org.uk/guidance/ng250"
+    ],
+    [
+     "NICE NG240 meningitis",
+     "https://www.nice.org.uk/guidance/ng240"
+    ]
    ]
   },
   {
@@ -290,6 +372,16 @@
    "id": "viridans-group-streptococci",
    "pearls": [
     "Viridans group: subacute endocarditis after dental work; S. mutans causes caries."
+   ],
+   "src": [
+    [
+     "ESC 2023 endocarditis",
+     "https://doi.org/10.1093/eurheartj/ehad193"
+    ],
+    [
+     "Endocarditis guide (this site)",
+     "/endocarditis/"
+    ]
    ]
   },
   {
@@ -318,6 +410,16 @@
    "id": "streptococcus-anginosus-group",
    "pearls": [
     "S. anginosus group: think abscess: liver, brain and thorax."
+   ],
+   "src": [
+    [
+     "ESC 2023 endocarditis",
+     "https://doi.org/10.1093/eurheartj/ehad193"
+    ],
+    [
+     "Blood culture triage (this site)",
+     "/blood-culture-triage/"
+    ]
    ]
   },
   {
@@ -348,6 +450,16 @@
    "pearls": [
     "E. faecalis: endocarditis needs synergy: ampicillin + gentamicin, or ampicillin + ceftriaxone if high-level aminoglycoside resistance.",
     "All enterococci: intrinsically resistant to cephalosporins, so they emerge under cephalosporin pressure."
+   ],
+   "src": [
+    [
+     "ESC 2023 endocarditis",
+     "https://doi.org/10.1093/eurheartj/ehad193"
+    ],
+    [
+     "Endocarditis guide (this site)",
+     "/endocarditis/"
+    ]
    ]
   },
   {
@@ -382,6 +494,16 @@
    "pearls": [
     "E. faecium: most VRE; vanA also resists teicoplanin, vanB does not.",
     "All enterococci: intrinsically resistant to cephalosporins, so they emerge under cephalosporin pressure."
+   ],
+   "src": [
+    [
+     "ESC 2023 endocarditis",
+     "https://doi.org/10.1093/eurheartj/ehad193"
+    ],
+    [
+     "Blood culture triage (this site)",
+     "/blood-culture-triage/"
+    ]
    ]
   },
   {
@@ -411,6 +533,12 @@
    "id": "listeria-monocytogenes",
    "pearls": [
     "Listeria monocytogenes: cephalosporin-resistant, which is why amoxicillin is added at the extremes of age; grows at 4 °C."
+   ],
+   "src": [
+    [
+     "NICE NG240 meningitis",
+     "https://www.nice.org.uk/guidance/ng240"
+    ]
    ]
   },
   {
@@ -444,6 +572,12 @@
    "id": "clostridioides-difficile",
    "pearls": [
     "C. difficile: oral vancomycin or fidaxomicin; faecal transplant for multiple recurrences."
+   ],
+   "src": [
+    [
+     "NICE NG199 C. difficile",
+     "https://www.nice.org.uk/guidance/ng199"
+    ]
    ]
   },
   {
@@ -475,6 +609,16 @@
     "C. tetani: tetanospasmin blocks inhibitory neurotransmission; immunoglobulin, metronidazole, wound care.",
     "C. septicum: bacteraemia means hunt for colonic carcinoma or neutropenia.",
     "C. botulinum: descending flaccid paralysis with intact sensation; antitoxin early."
+   ],
+   "src": [
+    [
+     "IDSA skin and soft tissue guideline 2014",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Stevens+practice+guidelines+diagnosis+management+skin+soft+tissue+infections+2014+IDSA"
+    ],
+    [
+     "Blood culture triage (this site)",
+     "/blood-culture-triage/"
+    ]
    ]
   },
   {
@@ -509,6 +653,16 @@
    "pearls": [
     "E. coli: commonest cause of UTI and Gram-negative bacteraemia; ST131 carries CTX-M-15.",
     "STEC O157: never give antibiotics: they increase the risk of haemolytic uraemic syndrome."
+   ],
+   "src": [
+    [
+     "IDSA 2024 AMR Gram-negative guidance",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+    ],
+    [
+     "Gram-negative bacteraemia guide (this site)",
+     "/gram-negative-bacteraemia/"
+    ]
    ]
   },
   {
@@ -534,6 +688,16 @@
    "id": "klebsiella-pneumoniae",
    "pearls": [
     "Klebsiella pneumoniae: currant-jelly sputum and alcoholic pneumonia; the main host of KPC and OXA-48."
+   ],
+   "src": [
+    [
+     "IDSA 2024 AMR Gram-negative guidance",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+    ],
+    [
+     "Gram-negative bacteraemia guide (this site)",
+     "/gram-negative-bacteraemia/"
+    ]
    ]
   },
   {
@@ -558,6 +722,16 @@
    "id": "enterobacter-cloacae-complex",
    "pearls": [
     "ESCPPM group: inducible AmpC, so cephalosporin resistance emerges on treatment."
+   ],
+   "src": [
+    [
+     "IDSA 2024 AMR Gram-negative guidance",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+    ],
+    [
+     "EUCAST expected phenotypes",
+     "https://www.eucast.org/expert_rules_and_expected_phenotypes"
+    ]
    ]
   },
   {
@@ -581,6 +755,16 @@
    "id": "klebsiella-aerogenes",
    "pearls": [
     "ESCPPM group: inducible AmpC, so cephalosporin resistance emerges on treatment."
+   ],
+   "src": [
+    [
+     "IDSA 2024 AMR Gram-negative guidance",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+    ],
+    [
+     "EUCAST expected phenotypes",
+     "https://www.eucast.org/expert_rules_and_expected_phenotypes"
+    ]
    ]
   },
   {
@@ -604,6 +788,16 @@
    "id": "citrobacter-freundii",
    "pearls": [
     "ESCPPM group: inducible AmpC, so cephalosporin resistance emerges on treatment."
+   ],
+   "src": [
+    [
+     "IDSA 2024 AMR Gram-negative guidance",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+    ],
+    [
+     "EUCAST expected phenotypes",
+     "https://www.eucast.org/expert_rules_and_expected_phenotypes"
+    ]
    ]
   },
   {
@@ -628,6 +822,16 @@
    "id": "serratia-marcescens",
    "pearls": [
     "ESCPPM group: inducible AmpC, so cephalosporin resistance emerges on treatment."
+   ],
+   "src": [
+    [
+     "IDSA 2024 AMR Gram-negative guidance",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+    ],
+    [
+     "EUCAST expected phenotypes",
+     "https://www.eucast.org/expert_rules_and_expected_phenotypes"
+    ]
    ]
   },
   {
@@ -652,6 +856,16 @@
    "id": "proteus-mirabilis",
    "pearls": [
     "Proteus mirabilis: urease splits urea to form struvite stones; intrinsically nitrofurantoin-resistant."
+   ],
+   "src": [
+    [
+     "EUCAST expected phenotypes",
+     "https://www.eucast.org/expert_rules_and_expected_phenotypes"
+    ],
+    [
+     "Gram-negative bacteraemia guide (this site)",
+     "/gram-negative-bacteraemia/"
+    ]
    ]
   },
   {
@@ -676,6 +890,16 @@
    "id": "morganella-and-providencia",
    "pearls": [
     "ESCPPM group: inducible AmpC, so cephalosporin resistance emerges on treatment."
+   ],
+   "src": [
+    [
+     "IDSA 2024 AMR Gram-negative guidance",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+    ],
+    [
+     "EUCAST expected phenotypes",
+     "https://www.eucast.org/expert_rules_and_expected_phenotypes"
+    ]
    ]
   },
   {
@@ -709,6 +933,16 @@
    "id": "salmonella-non-typhoidal",
    "pearls": [
     "Non-typhoidal Salmonella: treat only the invasive, immunosuppressed or extremes of age; osteomyelitis in sickle cell."
+   ],
+   "src": [
+    [
+     "UKHSA Salmonella guidance",
+     "https://www.gov.uk/government/collections/salmonella-guidance-data-and-analysis"
+    ],
+    [
+     "NICE CKS gastroenteritis",
+     "https://cks.nice.org.uk/topics/gastroenteritis/"
+    ]
    ]
   },
   {
@@ -746,6 +980,12 @@
    "id": "salmonella-typhi-and-paratyphi",
    "pearls": [
     "Salmonella Typhi: bacteraemic enteric fever with rose spots; blood and bone marrow beat stool culture."
+   ],
+   "src": [
+    [
+     "UKHSA typhoid and paratyphoid guidance",
+     "https://www.gov.uk/government/collections/typhoid-and-paratyphoid-guidance-data-and-analysis"
+    ]
    ]
   },
   {
@@ -771,6 +1011,16 @@
    "id": "pseudomonas-aeruginosa",
    "pearls": [
     "Pseudomonas aeruginosa: burns, VAP, febrile neutropenia, ecthyma gangrenosum; mucoid in cystic fibrosis."
+   ],
+   "src": [
+    [
+     "IDSA 2024 AMR Gram-negative guidance",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+    ],
+    [
+     "Gram-negative bacteraemia guide (this site)",
+     "/gram-negative-bacteraemia/"
+    ]
    ]
   },
   {
@@ -796,6 +1046,16 @@
    "id": "acinetobacter-baumannii",
    "pearls": [
     "Acinetobacter baumannii: ICU and war-wound outbreaks; survives on dry surfaces for weeks."
+   ],
+   "src": [
+    [
+     "IDSA 2024 AMR Gram-negative guidance",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+    ],
+    [
+     "Gram-negative bacteraemia guide (this site)",
+     "/gram-negative-bacteraemia/"
+    ]
    ]
   },
   {
@@ -820,6 +1080,16 @@
    "id": "stenotrophomonas-maltophilia",
    "pearls": [
     "Stenotrophomonas maltophilia: emerges under carbapenem pressure; co-trimoxazole is the drug of choice."
+   ],
+   "src": [
+    [
+     "IDSA 2024 AMR Gram-negative guidance",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+    ],
+    [
+     "Gram-negative bacteraemia guide (this site)",
+     "/gram-negative-bacteraemia/"
+    ]
    ]
   },
   {
@@ -839,6 +1109,16 @@
    "id": "burkholderia-cepacia-complex",
    "pearls": [
     "Burkholderia cepacia: accelerated CF decline and a contraindication to transplant in some centres."
+   ],
+   "src": [
+    [
+     "IDSA 2024 AMR Gram-negative guidance",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+    ],
+    [
+     "EUCAST expected phenotypes",
+     "https://www.eucast.org/expert_rules_and_expected_phenotypes"
+    ]
    ]
   },
   {
@@ -868,6 +1148,16 @@
    "id": "haemophilus-influenzae",
    "pearls": [
     "Haemophilus influenzae: Hib vaccine abolished epiglottitis; non-typeable strains cause COPD exacerbations."
+   ],
+   "src": [
+    [
+     "NICE NG250 pneumonia",
+     "https://www.nice.org.uk/guidance/ng250"
+    ],
+    [
+     "NICE NG240 meningitis",
+     "https://www.nice.org.uk/guidance/ng240"
+    ]
    ]
   },
   {
@@ -887,6 +1177,12 @@
    "id": "moraxella-catarrhalis",
    "pearls": [
     "Moraxella catarrhalis: almost always β-lactamase-producing; co-amoxiclav or a macrolide."
+   ],
+   "src": [
+    [
+     "NICE NG250 pneumonia",
+     "https://www.nice.org.uk/guidance/ng250"
+    ]
    ]
   },
   {
@@ -928,6 +1224,16 @@
    "id": "neisseria-meningitidis",
    "pearls": [
     "Neisseria meningitidis: terminal complement deficiency and asplenia predispose; ciprofloxacin for contacts."
+   ],
+   "src": [
+    [
+     "NICE NG240 meningitis",
+     "https://www.nice.org.uk/guidance/ng240"
+    ],
+    [
+     "UKHSA meningococcal guidance",
+     "https://www.gov.uk/government/publications/meningococcal-disease-guidance-on-public-health-management"
+    ]
    ]
   },
   {
@@ -948,6 +1254,12 @@
    "id": "neisseria-gonorrhoeae",
    "pearls": [
     "N. gonorrhoeae: NAAT to diagnose but always culture for susceptibility; ceftriaxone monotherapy now standard."
+   ],
+   "src": [
+    [
+     "BASHH guidelines",
+     "https://www.bashh.org/resources/guidelines"
+    ]
    ]
   },
   {
@@ -976,6 +1288,12 @@
    "id": "campylobacter",
    "pearls": [
     "Campylobacter jejuni: commonest UK bacterial gastroenteritis; precedes Guillain–Barré syndrome."
+   ],
+   "src": [
+    [
+     "NICE CKS gastroenteritis",
+     "https://cks.nice.org.uk/topics/gastroenteritis/"
+    ]
    ]
   },
   {
@@ -1000,6 +1318,16 @@
    "id": "bacteroides-fragilis-group",
    "pearls": [
     "Bacteroides fragilis: bile-resistant, intra-abdominal abscess; metronidazole, β-lactamase-producing."
+   ],
+   "src": [
+    [
+     "IDSA intra-abdominal infection guideline 2010",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Solomkin+diagnosis+management+complicated+intra-abdominal+infection+adults+children+2010+IDSA"
+    ],
+    [
+     "EUCAST expected phenotypes",
+     "https://www.eucast.org/expert_rules_and_expected_phenotypes"
+    ]
    ]
   },
   {
@@ -1025,6 +1353,16 @@
    "id": "legionella-pneumophila",
    "pearls": [
     "Legionella pneumophila: water systems, hyponatraemia and deranged LFTs; urinary antigen misses non-serogroup-1."
+   ],
+   "src": [
+    [
+     "NICE NG250 pneumonia",
+     "https://www.nice.org.uk/guidance/ng250"
+    ],
+    [
+     "UKHSA Legionnaires disease guidance",
+     "https://www.gov.uk/government/collections/legionnaires-disease-guidance-data-and-analysis"
+    ]
    ]
   },
   {
@@ -1048,7 +1386,13 @@
     ]
    ],
    "id": "mycoplasma-pneumoniae",
-   "pearls": []
+   "pearls": [],
+   "src": [
+    [
+     "NICE NG250 pneumonia",
+     "https://www.nice.org.uk/guidance/ng250"
+    ]
+   ]
   },
   {
    "n": "Candida albicans",
@@ -1074,7 +1418,13 @@
     ]
    ],
    "id": "candida-albicans",
-   "pearls": []
+   "pearls": [],
+   "src": [
+    [
+     "ECMM/ISHAM/ASM candidiasis 2025",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=global+guideline+diagnosis+management+candidiasis+ECMM+ISHAM+ASM+2025"
+    ]
+   ]
   },
   {
    "n": "Nakaseomyces glabratus (Candida glabrata)",
@@ -1099,7 +1449,13 @@
     ]
    ],
    "id": "nakaseomyces-glabratus-candida-glabrata",
-   "pearls": []
+   "pearls": [],
+   "src": [
+    [
+     "ECMM/ISHAM/ASM candidiasis 2025",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=global+guideline+diagnosis+management+candidiasis+ECMM+ISHAM+ASM+2025"
+    ]
+   ]
   },
   {
    "n": "Candidozyma auris (Candida auris)",
@@ -1129,7 +1485,17 @@
     ]
    ],
    "id": "candidozyma-auris-candida-auris",
-   "pearls": []
+   "pearls": [],
+   "src": [
+    [
+     "ECMM/ISHAM/ASM candidiasis 2025",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=global+guideline+diagnosis+management+candidiasis+ECMM+ISHAM+ASM+2025"
+    ],
+    [
+     "UKHSA C. auris guidance",
+     "https://www.gov.uk/government/publications/candida-auris-laboratory-investigation-management-and-infection-prevention-and-control"
+    ]
+   ]
   },
   {
    "n": "Aspergillus fumigatus",
@@ -1159,7 +1525,13 @@
     ]
    ],
    "id": "aspergillus-fumigatus",
-   "pearls": []
+   "pearls": [],
+   "src": [
+    [
+     "ESCMID-ECMM-ERS Aspergillus 2018",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Ullmann+diagnosis+management+Aspergillus+diseases+ESCMID+ECMM+ERS+guideline"
+    ]
+   ]
   },
   {
    "n": "Cryptococcus neoformans",
@@ -1189,7 +1561,13 @@
     ]
    ],
    "id": "cryptococcus-neoformans",
-   "pearls": []
+   "pearls": [],
+   "src": [
+    [
+     "ECMM/ISHAM/ASM cryptococcosis 2024",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=global+guideline+diagnosis+management+cryptococcosis+ECMM+ISHAM+ASM+2024"
+    ]
+   ]
   },
   {
    "n": "Herpes simplex virus (HSV-1 and HSV-2)",
@@ -1231,7 +1609,17 @@
    "id": "herpes-simplex-virus-hsv-1-and-hsv-2",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "UK encephalitis guideline 2026",
+     "https://www.encephalitis.info/wp-content/uploads/2026/11/Management-of-suspected-infectious-and-autoimmune-encephalitis-in-adults_United-Kingdom_2026.pdf"
+    ],
+    [
+     "BASHH guidelines",
+     "https://www.bashh.org/resources/guidelines"
+    ]
+   ]
   },
   {
    "n": "Varicella zoster virus (VZV)",
@@ -1279,7 +1667,21 @@
    "id": "varicella-zoster-virus-vzv",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "NICE CKS shingles",
+     "https://cks.nice.org.uk/topics/shingles/"
+    ],
+    [
+     "UKHSA varicella post-exposure guidance",
+     "https://www.gov.uk/government/publications/post-exposure-prophylaxis-for-chickenpox-and-shingles"
+    ],
+    [
+     "UK encephalitis guideline 2026",
+     "https://www.encephalitis.info/wp-content/uploads/2026/11/Management-of-suspected-infectious-and-autoimmune-encephalitis-in-adults_United-Kingdom_2026.pdf"
+    ]
+   ]
   },
   {
    "n": "Cytomegalovirus (CMV)",
@@ -1335,7 +1737,17 @@
    "id": "cytomegalovirus-cmv",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "ECIL-7 CMV guidelines",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Ljungman+guidelines+management+cytomegalovirus+infection+haematological+malignancy+stem+cell+transplantation+ECIL-7"
+    ],
+    [
+     "BHIVA opportunistic infection guidelines",
+     "https://www.bhiva.org/guidelines"
+    ]
+   ]
   },
   {
    "n": "Epstein–Barr virus (EBV)",
@@ -1359,7 +1771,13 @@
    "id": "epstein-barr-virus-ebv",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "NICE CKS glandular fever",
+     "https://cks.nice.org.uk/topics/glandular-fever-infectious-mononucleosis/"
+    ]
+   ]
   },
   {
    "n": "Human herpesvirus 6 (HHV-6)",
@@ -1387,7 +1805,13 @@
    "id": "human-herpesvirus-6-hhv-6",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "ECIL-7 HHV-6 guidelines",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Ward+ECIL-7+HHV-6+guidelines+haematological+malignancy+stem+cell+transplantation"
+    ]
+   ]
   },
   {
    "n": "Human herpesvirus 8 (HHV-8)",
@@ -1409,7 +1833,13 @@
    "id": "human-herpesvirus-8-hhv-8",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "BHIVA Kaposi sarcoma guidelines",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=BHIVA+guidelines+HIV-associated+malignancies+Kaposi+sarcoma"
+    ]
+   ]
   },
   {
    "n": "HIV",
@@ -1464,7 +1894,13 @@
    "id": "hiv",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "BHIVA treatment guidelines 2025",
+     "https://bhiva.org/hiv-1-treatment-guidelines"
+    ]
+   ]
   },
   {
    "n": "Hepatitis B virus (HBV)",
@@ -1504,7 +1940,13 @@
    "id": "hepatitis-b-virus-hbv",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "NICE CG165 hepatitis B",
+     "https://www.nice.org.uk/guidance/cg165"
+    ]
+   ]
   },
   {
    "n": "Hepatitis C virus (HCV)",
@@ -1540,7 +1982,13 @@
    "id": "hepatitis-c-virus-hcv",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "NICE TA430 sofosbuvir–velpatasvir",
+     "https://www.nice.org.uk/guidance/ta430"
+    ]
+   ]
   },
   {
    "n": "HTLV-1",
@@ -1576,7 +2024,13 @@
    "id": "htlv-1",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "HTLV-1 management review",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Taylor+HTLV-1+clinical+management+guideline+UK"
+    ]
+   ]
   },
   {
    "n": "Hepatitis D virus (HDV)",
@@ -1599,7 +2053,13 @@
    "id": "hepatitis-d-virus-hdv",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "EASL hepatitis D guideline 2023",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=EASL+clinical+practice+guidelines+hepatitis+delta+virus+2023"
+    ]
+   ]
   },
   {
    "n": "Influenza",
@@ -1631,7 +2091,13 @@
    "id": "influenza",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "UKHSA influenza antiviral guidance",
+     "https://www.gov.uk/government/publications/influenza-treatment-and-prophylaxis-using-anti-viral-agents"
+    ]
+   ]
   },
   {
    "n": "SARS-CoV-2 (COVID-19)",
@@ -1662,7 +2128,13 @@
    "id": "sars-cov-2-covid-19",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "NICE NG191 COVID-19",
+     "https://www.nice.org.uk/guidance/ng191"
+    ]
+   ]
   },
   {
    "n": "Respiratory syncytial virus (RSV)",
@@ -1685,7 +2157,13 @@
    "id": "respiratory-syncytial-virus-rsv",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "Green Book chapter 27a (RSV)",
+     "https://www.gov.uk/government/publications/respiratory-syncytial-virus-the-green-book-chapter-27a"
+    ]
+   ]
   },
   {
    "n": "Adenovirus",
@@ -1713,7 +2191,13 @@
    "id": "adenovirus",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "ECIL-4 adenovirus guidelines",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Matthes-Martin+ECIL-4+guidelines+adenovirus+infection+leukemia+stem+cell+transplantation"
+    ]
+   ]
   },
   {
    "n": "Human metapneumovirus and parainfluenza",
@@ -1735,7 +2219,13 @@
    "id": "human-metapneumovirus-and-parainfluenza",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "Human metapneumovirus review",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=human+metapneumovirus+review+clinical+adults"
+    ]
+   ]
   },
   {
    "n": "Norovirus",
@@ -1767,7 +2257,13 @@
    "id": "norovirus",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "UKHSA norovirus guidance",
+     "https://www.gov.uk/government/collections/norovirus-guidance-data-and-analysis"
+    ]
+   ]
   },
   {
    "n": "Rotavirus",
@@ -1789,7 +2285,13 @@
    "id": "rotavirus",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "Green Book chapter 27b (rotavirus)",
+     "https://www.gov.uk/government/publications/rotavirus-the-green-book-chapter-27b"
+    ]
+   ]
   },
   {
    "n": "Hepatitis A virus (HAV)",
@@ -1820,7 +2322,13 @@
    "id": "hepatitis-a-virus-hav",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "Green Book chapter 17",
+     "https://www.gov.uk/government/publications/hepatitis-a-the-green-book-chapter-17"
+    ]
+   ]
   },
   {
    "n": "Hepatitis E virus (HEV)",
@@ -1844,7 +2352,17 @@
    "id": "hepatitis-e-virus-hev",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "UKHSA hepatitis E guidance",
+     "https://www.gov.uk/government/collections/hepatitis-e"
+    ],
+    [
+     "EASL hepatitis E guideline 2018",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=EASL+clinical+practice+guidelines+hepatitis+E+virus+infection+2018"
+    ]
+   ]
   },
   {
    "n": "Measles virus",
@@ -1880,7 +2398,13 @@
    "id": "measles-virus",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "Green Book chapter 21",
+     "https://www.gov.uk/government/publications/measles-the-green-book-chapter-21"
+    ]
+   ]
   },
   {
    "n": "Rubella virus",
@@ -1903,7 +2427,17 @@
    "id": "rubella-virus",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "Green Book chapter 28",
+     "https://www.gov.uk/government/publications/rubella-the-green-book-chapter-28"
+    ],
+    [
+     "UKHSA viral rash in pregnancy",
+     "https://www.gov.uk/government/publications/viral-rash-in-pregnancy"
+    ]
+   ]
   },
   {
    "n": "Parvovirus B19",
@@ -1927,7 +2461,13 @@
    "id": "parvovirus-b19",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "UKHSA viral rash in pregnancy",
+     "https://www.gov.uk/government/publications/viral-rash-in-pregnancy"
+    ]
+   ]
   },
   {
    "n": "Mumps virus",
@@ -1949,7 +2489,13 @@
    "id": "mumps-virus",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "Green Book chapter 23",
+     "https://www.gov.uk/government/publications/mumps-the-green-book-chapter-23"
+    ]
+   ]
   },
   {
    "n": "Enteroviruses",
@@ -1972,7 +2518,13 @@
    "id": "enteroviruses",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "NICE NG240 meningitis",
+     "https://www.nice.org.uk/guidance/ng240"
+    ]
+   ]
   },
   {
    "n": "Dengue virus",
@@ -2000,7 +2552,17 @@
    "id": "dengue-virus",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "WHO arboviral guidelines 2025",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=WHO+guidelines+clinical+management+arboviral+diseases+dengue+chikungunya+Zika+yellow+fever+2025"
+    ],
+    [
+     "TravelHealthPro",
+     "https://travelhealthpro.org.uk/"
+    ]
+   ]
   },
   {
    "n": "Chikungunya and Zika viruses",
@@ -2031,7 +2593,17 @@
    "id": "chikungunya-and-zika-viruses",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "WHO arboviral guidelines 2025",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=WHO+guidelines+clinical+management+arboviral+diseases+dengue+chikungunya+Zika+yellow+fever+2025"
+    ],
+    [
+     "TravelHealthPro",
+     "https://travelhealthpro.org.uk/"
+    ]
+   ]
   },
   {
    "n": "Rabies virus",
@@ -2058,7 +2630,13 @@
    "id": "rabies-virus",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "UKHSA rabies post-exposure guidelines",
+     "https://www.gov.uk/government/publications/rabies-post-exposure-prophylaxis-management-guidelines"
+    ]
+   ]
   },
   {
    "n": "Mpox virus",
@@ -2085,7 +2663,13 @@
    "id": "mpox-virus",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "UKHSA mpox guidance",
+     "https://www.gov.uk/government/collections/monkeypox-guidance"
+    ]
+   ]
   },
   {
    "n": "Viral haemorrhagic fever viruses",
@@ -2116,7 +2700,13 @@
    "id": "viral-haemorrhagic-fever-viruses",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "UKHSA HCID guidance",
+     "https://www.gov.uk/guidance/high-consequence-infectious-diseases-hcid"
+    ]
+   ]
   },
   {
    "n": "JC virus",
@@ -2143,7 +2733,13 @@
    "id": "jc-virus",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "BHIVA CNS opportunistic infection guidelines",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=BHIVA+guidelines+management+opportunistic+infection+HIV+2011+central+nervous+system"
+    ]
+   ]
   },
   {
    "n": "Tick-borne and West Nile encephalitis viruses",
@@ -2170,7 +2766,17 @@
    "id": "tick-borne-and-west-nile-encephalitis-viruses",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "Tick-borne encephalitis review",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=tick-borne+encephalitis+review+clinical+management+Europe"
+    ],
+    [
+     "TravelHealthPro",
+     "https://travelhealthpro.org.uk/"
+    ]
+   ]
   },
   {
    "n": "Plasmodium falciparum",
@@ -2213,7 +2819,17 @@
    "id": "plasmodium-falciparum",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "UK malaria treatment guidelines 2016",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Lalloo+UK+malaria+treatment+guidelines+2016+J+Infect"
+    ],
+    [
+     "Malaria guide (this site)",
+     "/malaria/"
+    ]
+   ]
   },
   {
    "n": "Plasmodium vivax and P. ovale",
@@ -2253,7 +2869,17 @@
    "id": "plasmodium-vivax-and-p-ovale",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "UK malaria treatment guidelines 2016",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Lalloo+UK+malaria+treatment+guidelines+2016+J+Infect"
+    ],
+    [
+     "Malaria guide (this site)",
+     "/malaria/"
+    ]
+   ]
   },
   {
    "n": "Toxoplasma gondii",
@@ -2289,7 +2915,17 @@
    "id": "toxoplasma-gondii",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "BHIVA CNS opportunistic infection guidelines",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=BHIVA+guidelines+management+opportunistic+infection+HIV+2011+central+nervous+system"
+    ],
+    [
+     "BHIVA opportunistic infection guidelines",
+     "https://www.bhiva.org/guidelines"
+    ]
+   ]
   },
   {
    "n": "Giardia duodenalis",
@@ -2329,7 +2965,13 @@
    "id": "giardia-duodenalis",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "NICE CKS gastroenteritis",
+     "https://cks.nice.org.uk/topics/gastroenteritis/"
+    ]
+   ]
   },
   {
    "n": "Cryptosporidium",
@@ -2365,7 +3007,13 @@
    "id": "cryptosporidium",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "UKHSA Cryptosporidium guidance",
+     "https://www.gov.uk/government/collections/cryptosporidium-guidance-data-and-analysis"
+    ]
+   ]
   },
   {
    "n": "Entamoeba histolytica",
@@ -2397,7 +3045,13 @@
    "id": "entamoeba-histolytica",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "Amoebiasis review",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Haque+amebiasis+review+N+Engl+J+Med+2003"
+    ]
+   ]
   },
   {
    "n": "Cyclospora cayetanensis",
@@ -2420,7 +3074,13 @@
    "id": "cyclospora-cayetanensis",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "Cyclospora review",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Cyclospora+cayetanensis+review+clinical+treatment+trimethoprim-sulfamethoxazole"
+    ]
+   ]
   },
   {
    "n": "Cystoisospora belli",
@@ -2446,7 +3106,13 @@
    "id": "cystoisospora-belli",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "BIA eosinophilia guidelines 2024",
+     "https://doi.org/10.1016/j.jinf.2024.106328"
+    ]
+   ]
   },
   {
    "n": "Trichomonas vaginalis",
@@ -2464,7 +3130,13 @@
    "id": "trichomonas-vaginalis",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "BASHH Trichomonas guideline 2021",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=2021+United+Kingdom+national+guideline+management+Trichomonas+vaginalis"
+    ]
+   ]
   },
   {
    "n": "Blastocystis",
@@ -2487,7 +3159,13 @@
    "id": "blastocystis",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "Blastocystis review",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Blastocystis+clinical+significance+review"
+    ]
+   ]
   },
   {
    "n": "Acanthamoeba",
@@ -2505,7 +3183,13 @@
    "id": "acanthamoeba",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "Acanthamoeba keratitis review",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Acanthamoeba+keratitis+review+treatment+biguanide"
+    ]
+   ]
   },
   {
    "n": "Leishmania",
@@ -2528,7 +3212,13 @@
    "id": "leishmania",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "Leishmaniasis treatment guidance",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=leishmaniasis+treatment+guidelines+visceral+cutaneous+review"
+    ]
+   ]
   },
   {
    "n": "Trypanosoma cruzi",
@@ -2551,7 +3241,13 @@
    "id": "trypanosoma-cruzi",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "WHO trypanosomiasis guidelines",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=WHO+guidelines+treatment+human+African+trypanosomiasis+Chagas"
+    ]
+   ]
   },
   {
    "n": "Trypanosoma brucei",
@@ -2573,7 +3269,13 @@
    "id": "trypanosoma-brucei",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "WHO trypanosomiasis guidelines",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=WHO+guidelines+treatment+human+African+trypanosomiasis+Chagas"
+    ]
+   ]
   },
   {
    "n": "Strongyloides stercoralis",
@@ -2616,7 +3318,13 @@
    "id": "strongyloides-stercoralis",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "BIA eosinophilia guidelines 2024",
+     "https://doi.org/10.1016/j.jinf.2024.106328"
+    ]
+   ]
   },
   {
    "n": "Schistosoma",
@@ -2654,7 +3362,13 @@
    "id": "schistosoma",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "BIA eosinophilia guidelines 2024",
+     "https://doi.org/10.1016/j.jinf.2024.106328"
+    ]
+   ]
   },
   {
    "n": "Enterobius vermicularis",
@@ -2677,7 +3391,13 @@
    "id": "enterobius-vermicularis",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "NICE CKS threadworm",
+     "https://cks.nice.org.uk/topics/threadworm/"
+    ]
+   ]
   },
   {
    "n": "Ascaris lumbricoides",
@@ -2712,7 +3432,13 @@
    "id": "ascaris-lumbricoides",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "BIA eosinophilia guidelines 2024",
+     "https://doi.org/10.1016/j.jinf.2024.106328"
+    ]
+   ]
   },
   {
    "n": "Hookworm",
@@ -2739,7 +3465,13 @@
    "id": "hookworm",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "BIA eosinophilia guidelines 2024",
+     "https://doi.org/10.1016/j.jinf.2024.106328"
+    ]
+   ]
   },
   {
    "n": "Trichuris trichiura",
@@ -2769,7 +3501,13 @@
    "id": "trichuris-trichiura",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "BIA eosinophilia guidelines 2024",
+     "https://doi.org/10.1016/j.jinf.2024.106328"
+    ]
+   ]
   },
   {
    "n": "Cutaneous larva migrans",
@@ -2796,7 +3534,13 @@
    "id": "cutaneous-larva-migrans",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "BIA eosinophilia guidelines 2024",
+     "https://doi.org/10.1016/j.jinf.2024.106328"
+    ]
+   ]
   },
   {
    "n": "Toxocara",
@@ -2823,7 +3567,13 @@
    "id": "toxocara",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "BIA eosinophilia guidelines 2024",
+     "https://doi.org/10.1016/j.jinf.2024.106328"
+    ]
+   ]
   },
   {
    "n": "Taenia solium",
@@ -2860,7 +3610,17 @@
    "id": "taenia-solium",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "IDSA/ASTMH neurocysticercosis 2017",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=White+diagnosis+treatment+neurocysticercosis+IDSA+ASTMH+2017"
+    ],
+    [
+     "BIA eosinophilia guidelines 2024",
+     "https://doi.org/10.1016/j.jinf.2024.106328"
+    ]
+   ]
   },
   {
    "n": "Taenia saginata",
@@ -2886,7 +3646,13 @@
    "id": "taenia-saginata",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "BIA eosinophilia guidelines 2024",
+     "https://doi.org/10.1016/j.jinf.2024.106328"
+    ]
+   ]
   },
   {
    "n": "Echinococcus granulosus",
@@ -2913,7 +3679,13 @@
    "id": "echinococcus-granulosus",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "WHO-IWGE echinococcosis consensus",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Brunetti+expert+consensus+diagnosis+treatment+cystic+alveolar+echinococcosis+WHO-IWGE"
+    ]
+   ]
   },
   {
    "n": "Fasciola hepatica",
@@ -2940,7 +3712,13 @@
    "id": "fasciola-hepatica",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "BIA eosinophilia guidelines 2024",
+     "https://doi.org/10.1016/j.jinf.2024.106328"
+    ]
+   ]
   },
   {
    "n": "Loa loa",
@@ -2973,7 +3751,13 @@
    "id": "loa-loa",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "BIA eosinophilia guidelines 2024",
+     "https://doi.org/10.1016/j.jinf.2024.106328"
+    ]
+   ]
   },
   {
    "n": "Wuchereria bancrofti",
@@ -3000,7 +3784,13 @@
    "id": "wuchereria-bancrofti",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "BIA eosinophilia guidelines 2024",
+     "https://doi.org/10.1016/j.jinf.2024.106328"
+    ]
+   ]
   },
   {
    "n": "Trichinella",
@@ -3027,7 +3817,13 @@
    "id": "trichinella",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "BIA eosinophilia guidelines 2024",
+     "https://doi.org/10.1016/j.jinf.2024.106328"
+    ]
+   ]
   },
   {
    "n": "Sarcoptes scabiei",
@@ -3058,7 +3854,13 @@
    "id": "sarcoptes-scabiei",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "NICE CKS scabies",
+     "https://cks.nice.org.uk/topics/scabies/"
+    ]
+   ]
   },
   {
    "n": "Pediculus humanus capitis",
@@ -3080,7 +3882,13 @@
    "id": "pediculus-humanus-capitis",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "NICE CKS head lice",
+     "https://cks.nice.org.uk/topics/head-lice/"
+    ]
+   ]
   },
   {
    "n": "Pediculus humanus corporis",
@@ -3098,7 +3906,13 @@
    "id": "pediculus-humanus-corporis",
    "ir": "",
    "cov": "",
-   "bp": ""
+   "bp": "",
+   "src": [
+    [
+     "Body lice review",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=body+lice+Pediculus+humanus+corporis+review+treatment"
+    ]
+   ]
   }
  ],
  "pearls": {

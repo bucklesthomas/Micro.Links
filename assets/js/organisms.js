@@ -78,6 +78,9 @@
     if (o.bp) links.push('<a class="sp-chip" href="' + esc(bpHref) + '#bp-' + slug(o.bp) + '">EUCAST breakpoints</a>');
     if (o.cov) links.push('<a class="sp-chip" href="' + esc(covHref || (hashMode ? '#coverage' : '')) + '">Coverage checker</a>');
     if (links.length) h += '<div class="ab-sec"><h4>Related</h4><p class="cov-chips">' + links.join('') + '</p></div>';
+    if (o.src && o.src.length) h += '<div class="ab-sec"><h4>Sources</h4><p class="cov-chips">' + o.src.map(function (l) {
+      return /^https?:/.test(l[1]) ? '<a class="sp-chip dz-ext" href="' + esc(l[1]) + '" target="_blank" rel="noopener">' + esc(l[0]) + '</a>' : '<a class="sp-chip" href="' + esc(url(l[1])) + '">' + esc(l[0]) + '</a>';
+    }).join('') + '</p></div>';
     return h;
   }
 
