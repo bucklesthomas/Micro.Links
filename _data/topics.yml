@@ -74,6 +74,7 @@
 
 - title: Bone, joint and soft tissue
   items:
+    - { name: "Animal and human bites (NICE NG184)", url: /zoonoses/, kind: guide }
     - { name: "Bone and joint infection pathways", url: /bone-joint/, kind: guide }
     - { name: "S. aureus bacteraemia (bone, joint and implant foci)", url: /sab/, kind: guide }
     - { name: "LRINEC", url: "/scores/#lrinec", kind: score }
@@ -84,6 +85,7 @@
 
 - title: Fungal infection
   items:
+    - { name: "Endemic fungi and mucormycosis", url: /endemic-fungi/, kind: guide }
     - { name: "Candidaemia treatment", url: /candidaemia/, kind: guide }
     - { name: "Invasive aspergillosis treatment", url: /aspergillosis/, kind: guide }
     - { name: "Cryptococcal disease treatment", url: /cryptococcus/, kind: guide }
@@ -97,6 +99,7 @@
 
 - title: HIV, TB and sexual health
   items:
+    - { name: "Infection in pregnancy (herpes, screening)", url: /pregnancy-infections/, kind: guide }
     - { name: "Non-tuberculous mycobacteria (NTM)", url: /ntm/, kind: guide }
     - { name: "HIV treatment step by step", url: /hiv-art/, kind: guide }
     - { name: "HIV opportunistic infections", url: /hiv-oi/, kind: guide }
@@ -113,6 +116,8 @@
 
 - title: Travel and tropical infection
   items:
+    - { name: "Endemic fungi in travellers", url: /endemic-fungi/, kind: guide }
+    - { name: "Zoonoses and animal exposure", url: /zoonoses/, kind: guide }
     - { name: "Tick-borne infections in travellers", url: /lyme-tick-borne/, kind: guide }
     - { name: "Returned traveller with fever", url: /returned-traveller/, kind: guide }
     - { name: "Malaria treatment", url: /malaria/, kind: guide }
@@ -144,6 +149,7 @@
 
 - title: Antimicrobials and resistance
   items:
+    - { name: "Infection in pregnancy", url: /pregnancy-infections/, kind: guide }
     - { name: "Antibiotics (UK-AWaRe, dosing, PK/PD)", url: /antibiotics/, kind: tool }
     - { name: "Antibiotic mechanisms of action", url: /mechanisms/, kind: tool }
     - { name: "Antibiotic structures", url: /structures/, kind: tool }
@@ -165,6 +171,7 @@
 
 - title: Infection control and public health
   items:
+    - { name: "Zoonoses and animal exposure", url: /zoonoses/, kind: guide }
     - { name: "Notifiable diseases", url: /notifiable-diseases/, kind: guide }
     - { name: "Infectious period calculator", url: /infectious-period/, kind: tool }
     - { name: "Isolation and precautions", url: /isolation/, kind: tool }

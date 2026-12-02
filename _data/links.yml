@@ -128,6 +128,10 @@
     - name: IDSA practice guidelines
       url: "https://www.idsociety.org/practice-guideline/practice-guidelines/"
       tags: us guidelines
+    - name: Infection in pregnancy
+      url: "/pregnancy-infections/"
+      note: "GBS, CMV, toxoplasmosis, listeria, rash and chickenpox, herpes, UTI and antenatal screening"
+      tags: pregnancy pregnant antenatal gbs group b strep cmv congenital toxoplasmosis listeria chickenpox varicella parvovirus rubella measles herpes bacteriuria rcog
     - name: Lyme disease (NICE NG95)
       url: "https://www.nice.org.uk/guidance/ng95"
       tags: lyme borrelia tick erythema migrans
@@ -175,6 +179,10 @@
       note: WikiGuidelines Group consensus statement (children and adults), JAMA Netw Open 2024
       tags: wikiguidelines wiki consensus uti urinary tract infection cystitis pyelonephritis
 
+    - name: Zoonoses and animal exposure
+      url: "/zoonoses/"
+      note: "Infections by animal exposure, bite prophylaxis (NICE NG184), Q fever, leptospirosis, psittacosis, brucellosis"
+      tags: zoonosis zoonoses animal bite dog cat farm sheep pig bird parrot fish rat q fever coxiella leptospirosis weil psittacosis brucella capnocytophaga pasteurella bartonella cat scratch orf
 - category: Microbiology & lab
   links:
     - name: Bacterial family map
@@ -388,6 +396,10 @@
       url: "/cryptococcus/"
       note: Meningitis, CrAg, pulmonary (ECMM/ISHAM/ASM 2024)
       tags: cryptococcus cryptococcal meningitis crag ambition amphotericin flucytosine fluconazole hiv guide
+    - name: Endemic fungi and mucormycosis
+      url: "/endemic-fungi/"
+      note: "Histoplasma, Coccidioides, Blastomyces, Talaromyces and others in travellers; mucormycosis"
+      tags: endemic mycoses dimorphic histoplasmosis coccidioidomycosis blastomycosis talaromycosis penicillium marneffei paracoccidioidomycosis sporotrichosis emergomycosis mucormycosis mucor rhizopus
     - name: Fungal markers interpretation
       url: "/fungal-markers/"
       note: Galactomannan, beta-D-glucan, PCR, CrAg and more, with cut-offs and pitfalls
