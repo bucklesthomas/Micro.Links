@@ -131,6 +131,10 @@
     - name: Lyme disease (NICE NG95)
       url: "https://www.nice.org.uk/guidance/ng95"
       tags: lyme borrelia tick erythema migrans
+    - name: Lyme disease and tick-borne infections
+      url: "/lyme-tick-borne/"
+      note: "Lyme testing and treatment by presentation (NICE NG95), tick-borne encephalitis in the UK, travellers"
+      tags: lyme borrelia borreliosis tick bite erythema migrans tbe tick-borne encephalitis rickettsia african tick bite fever babesiosis cchf doxycycline
     - name: Malaria (UK 2016)
       url: "https://www.journalofinfection.com/action/showPdf?pii=S0163-4453%2816%2900047-5"
       note: Journal of Infection (PDF)
@@ -146,10 +150,18 @@
     - name: NICE antimicrobial stewardship (NG15)
       url: "https://www.nice.org.uk/guidance/ng15"
       tags: nice prescribing stewardship
+    - name: Non-tuberculous mycobacteria (NTM)
+      url: "/ntm/"
+      note: "When an isolate means disease; MAC, M. abscessus, kansasii and xenopi regimens and monitoring (BTS 2017)"
+      tags: ntm mac mycobacterium avium abscessus kansasii xenopi malmoense atypical mycobacteria arikayce amikacin bronchiectasis
     - name: Pneumonia (NICE NG250)
       url: "https://www.nice.org.uk/guidance/ng250"
       note: Community- and hospital-acquired pneumonia (2025)
       tags: pneumonia cap hap nice ng250 curb65 corticosteroid duration
+    - name: Transplant and haematology prophylaxis
+      url: "/transplant-prophylaxis/"
+      note: "PJP, CMV, HSV/VZV, antifungal, fluoroquinolone and HBV prophylaxis after transplant, chemotherapy or CAR-T"
+      tags: prophylaxis transplant stem cell hsct bone marrow solid organ kidney liver haematology leukaemia car-t letermovir valganciclovir posaconazole co-trimoxazole pjp aciclovir cmv
     - name: WikiGuidelines – infective endocarditis
       url: "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2807791"
       note: WikiGuidelines Group consensus statement, JAMA Netw Open 2023
@@ -226,6 +238,10 @@
       url: "/isolation/"
       note: Room, precautions, RPE and duration by infection (NIPCM)
       tags: isolation side room single room precautions contact droplet airborne negative pressure ffp3 frsm rpe ipc infection control cohort norovirus c diff cpe mrsa tb measles chickenpox
+    - name: Notifiable diseases
+      url: "/notifiable-diseases/"
+      note: "England list with urgency, how to report, and the April 2025 additions"
+      tags: notifiable notification notify report ukhsa health protection team hpt noids urgent public health
     - name: Notifiable diseases (UKHSA)
       url: "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
       tags: notify report hpt
@@ -395,6 +411,10 @@
       url: "https://www.bhiva.org/guidelines"
       note: British HIV Association treatment, pregnancy, PEP and PrEP guidelines
       tags: bhiva hiv guidelines art pregnancy pep prep
+    - name: Hepatitis B and C management
+      url: "/hepatitis-b-c/"
+      note: "Who to refer and treat, drug choice, pregnancy, coinfection and HCC surveillance (NICE CG165, EASL 2025)"
+      tags: hepatitis b c hbv hcv tenofovir entecavir daa sofosbuvir velpatasvir glecaprevir pibrentasvir hbsag liver cirrhosis hcc pregnancy reactivation
     - name: Hepatitis drug interactions (Liverpool)
       url: "https://www.hep-druginteractions.org/checker"
       note: Interaction checker for hepatitis B and C antivirals

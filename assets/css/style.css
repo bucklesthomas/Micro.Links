@@ -2250,3 +2250,10 @@ a.hv-drug { font-weight: 600; }
 .src-tag { display: inline-block; padding: 1px 7px; border: 1px solid var(--line); border-radius: 999px; font-family: var(--sans); font-size: 11px; font-weight: 600; line-height: 1.5; color: var(--accent-ink); background: var(--surface); text-decoration: none; white-space: nowrap; }
 a.src-tag:hover { border-color: var(--accent); }
 .src-tag.pp { color: var(--muted); font-weight: 500; }
+
+/* Sourced reference pages (transplant prophylaxis, hepatitis, Lyme, notifiable, NTM) */
+.tbl-wrap { overflow-x: auto; margin: 8px 0 14px; }
+.nt-tbl td { vertical-align: top; }
+.nt-tbl td:first-child { font-weight: 600; }
+.nt-p { font-size: 14px; margin: 6px 0 12px; }
+.nt-cmp td { vertical-align: top; width: 50%; }

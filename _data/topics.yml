@@ -29,6 +29,7 @@
 
 - title: CNS infection
   items:
+    - { name: "Lyme disease and tick-borne encephalitis", url: /lyme-tick-borne/, kind: guide }
     - { name: "Meningitis and encephalitis", url: /meningitis-encephalitis/, kind: guide }
     - { name: "Cryptococcal disease treatment", url: /cryptococcus/, kind: guide }
     - { name: "Contact prophylaxis (meningococcal, Hib)", url: /contact-prophylaxis/, kind: guide }
@@ -40,6 +41,7 @@
 
 - title: Respiratory infection
   items:
+    - { name: "Non-tuberculous mycobacteria (NTM)", url: /ntm/, kind: guide }
     - { name: "CURB-65", url: "/scores/#curb65", kind: score }
     - { name: "Tuberculosis", url: /tb/, kind: guide }
     - { name: "Invasive aspergillosis treatment", url: /aspergillosis/, kind: guide }
@@ -51,6 +53,7 @@
 
 - title: Gastrointestinal and liver
   items:
+    - { name: "Hepatitis B and C management", url: /hepatitis-b-c/, kind: guide }
     - { name: "C. difficile treatment", url: /cdiff/, kind: guide }
     - { name: "Spontaneous bacterial peritonitis", url: /sbp/, kind: guide }
     - { name: "Viral serology interpreter (hepatitis A, B, C, E)", url: /viral-serology/, kind: tool }
@@ -94,6 +97,7 @@
 
 - title: HIV, TB and sexual health
   items:
+    - { name: "Non-tuberculous mycobacteria (NTM)", url: /ntm/, kind: guide }
     - { name: "HIV treatment step by step", url: /hiv-art/, kind: guide }
     - { name: "HIV opportunistic infections", url: /hiv-oi/, kind: guide }
     - { name: "Antivirals including HIV antiretrovirals", url: /antivirals/, kind: tool }
@@ -109,6 +113,7 @@
 
 - title: Travel and tropical infection
   items:
+    - { name: "Tick-borne infections in travellers", url: /lyme-tick-borne/, kind: guide }
     - { name: "Returned traveller with fever", url: /returned-traveller/, kind: guide }
     - { name: "Malaria treatment", url: /malaria/, kind: guide }
     - { name: "Eosinophilia in travellers and migrants", url: /eosinophilia/, kind: guide }
@@ -124,6 +129,8 @@
 
 - title: Immunocompromised host
   items:
+    - { name: "Transplant and haematology prophylaxis", url: /transplant-prophylaxis/, kind: guide }
+    - { name: "Hepatitis B reactivation prophylaxis", url: /hepatitis-b-c/, kind: guide }
     - { name: "Neutropenic sepsis", url: /neutropenic-sepsis/, kind: guide }
     - { name: "HIV opportunistic infections", url: /hiv-oi/, kind: guide }
     - { name: "Invasive aspergillosis treatment", url: /aspergillosis/, kind: guide }
@@ -158,6 +165,7 @@
 
 - title: Infection control and public health
   items:
+    - { name: "Notifiable diseases", url: /notifiable-diseases/, kind: guide }
     - { name: "Infectious period calculator", url: /infectious-period/, kind: tool }
     - { name: "Isolation and precautions", url: /isolation/, kind: tool }
     - { name: "Exclusion and clearance", url: /exclusion/, kind: guide }
