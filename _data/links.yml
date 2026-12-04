@@ -341,6 +341,10 @@
       url: "/blood-culture-triage/"
       note: Contaminant or real, and next steps, from the Gram stain
       tags: blood culture positive gram stain contaminant cons coagulase negative corynebacterium bacillus cutibacterium diphtheroids sab staph aureus bacteraemia
+    - name: Pyrexia of unknown origin (PUO)
+      url: "/puo/"
+      note: Staged workup, clues, PET-CT, no empirical treatment, when nothing is found
+      tags: puo fuo pyrexia fever of unknown origin prolonged fever unexplained fever night sweats weight loss pet-ct fdg giant cell arteritis gca still's disease ferritin hlh lymphoma tb endocarditis q fever brucella drug fever factitious
     - name: Rabies post-exposure advice
       url: "/rabies/"
       note: UKHSA composite risk, vaccine and HRIG

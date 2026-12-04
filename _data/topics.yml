@@ -10,6 +10,7 @@
     - { name: "S. aureus bacteraemia", url: /sab/, kind: guide }
     - { name: "Gram-negative bacteraemia", url: /gram-negative-bacteraemia/, kind: guide }
     - { name: "Neutropenic sepsis", url: /neutropenic-sepsis/, kind: guide }
+    - { name: "Pyrexia of unknown origin (PUO)", url: /puo/, kind: guide }
     - { name: "qSOFA", url: "/scores/#qsofa", kind: score }
     - { name: "IV-to-oral switch and durations", url: /iv-oral-durations/, kind: tool }
     - { name: "Vancomycin AUC calculator", url: /vancomycin-auc/, kind: tool }
@@ -120,6 +121,7 @@
     - { name: "Zoonoses and animal exposure", url: /zoonoses/, kind: guide }
     - { name: "Tick-borne infections in travellers", url: /lyme-tick-borne/, kind: guide }
     - { name: "Returned traveller with fever", url: /returned-traveller/, kind: guide }
+    - { name: "Pyrexia of unknown origin (PUO)", url: /puo/, kind: guide }
     - { name: "Malaria treatment", url: /malaria/, kind: guide }
     - { name: "Eosinophilia in travellers and migrants", url: /eosinophilia/, kind: guide }
     - { name: "Antiparasitics", url: /antiparasitics/, kind: tool }
