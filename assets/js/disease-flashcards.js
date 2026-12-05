@@ -1,16 +1,12 @@
-/* CICE revision flashcards: curated decks (cards-data.js) plus decks generated from the site's own data. Progress is kept in this browser only. */
+/* Disease flashcards: one deck per disease lookup group, built from the disease lookup data (_data/diseases.json).
+   Several cards per disease: key point, cause, presentation, tests, treatment, alternatives, duration, infection control, pearl, trial.
+   Cards carry a stable key so progress survives data edits. Progress is kept in this browser only. */
 (function () {
   var host = document.getElementById('fc');
-  if (!host || !window.CARD_DECKS) return;
-  var decks = window.CARD_DECKS.slice();
-  var IR = window.IR_DATA, ORG = window.ORG_DATA, ABX = window.ABX_DATA;
-  if (IR) decks.push({ id: 'gen-ir', name: 'Intrinsic resistance (generated)', gen: true, cards: [].concat.apply([], IR.groups.map(function (g) { return g[1].filter(function (o) { return o[1].length; }).map(function (o) { return ['Which antibiotics is ' + o[0] + ' intrinsically resistant to (EUCAST)?', o[1].join(', ') + (IR.notes && IR.notes[o[0]] ? '. ' + IR.notes[o[0]] : '')]; }); })) });
-  if (ORG) decks.push({ id: 'gen-org', name: 'Organisms: first-line treatment (generated)', gen: true, cards: ORG.orgs.map(function (o) { return ['First-line treatment for ' + o.n + '?', o.tx + (o.alt ? ' ' + o.alt : '')]; }) });
-  if (ABX) decks.push({ id: 'gen-abx', name: 'Antibiotic PK/PD and AWaRe (generated)', gen: true, cards: ABX.drugs.map(function (d) { return [d.name + ': UK-AWaRe category, PK/PD index and target?', (d.aware === 'Not listed' ? 'Not in UK-AWaRe' : d.aware) + '. ' + d.pkpd.idx + ': ' + d.pkpd.target + '. Half-life ' + d.pk.t12 + '.']; }) });
-  /* Disease lookup decks: one deck per disease group, several cards per disease (key point, cause, presentation, tests, treatment,
-     alternatives, duration, infection control, pearl, trial). Cards carry a stable key (third item) so progress survives data edits. */
+  if (!host) return;
+  var decks = [];
   function dzDecks() {
-    var DZ = window.DZ_DATA; if (!DZ || !DZ.dz || decks.some(function (d) { return d.dz; })) return false;
+    var DZ = window.DZ_DATA; if (!DZ || !DZ.dz || decks.length) return false;
     function j(a) { return (Array.isArray(a) ? a : [a]).filter(Boolean).join('. ').replace(/\.\./g, '.'); }
     DZ.groups.forEach(function (g, gi) {
       var cards = [];
@@ -27,17 +23,17 @@
         if (z.pearl) cards.push([n + ': clinical pearl?', z.pearl, k + 'pearl']);
         if (z.trial && z.trial.length >= 3) cards.push([n + ': which trial, and what did it show?', z.trial[0] + ' (' + z.trial[1] + '): ' + z.trial[2], k + 'trial']);
       });
-      if (cards.length) decks.push({ id: 'dz-' + gi, name: g, gen: true, dz: true, cards: cards });
+      if (cards.length) decks.push({ id: 'dz-' + gi, name: g, cards: cards });
     });
+    st.sel = decks.map(function (d) { return d.id; });
     return true;
   }
-  if (!dzDecks()) document.addEventListener('DOMContentLoaded', function () { if (dzDecks()) { rebuild(false); draw(); } });
 
-  var KEY = 'mc-cards-known', known = {};
+  var KEY = 'mc-dzcards-known', known = {};
   try { known = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { known = {}; }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(known)); } catch (e) {} }
   function cid(d, i) { var c = d.cards[i]; return d.id + ':' + (c && c[2] ? c[2] : i); }
-  var st = { sel: ['bact'], order: [], pos: 0, flipped: false, unknownOnly: false };
+  var st = { sel: [], order: [], pos: 0, flipped: false, unknownOnly: false };
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function pool() {
     var out = [];
@@ -48,14 +44,12 @@
   function rebuild(doShuffle) { st.order = pool(); if (doShuffle) shuffle(st.order); st.pos = 0; st.flipped = false; }
   function deckStats(d) { var k = 0; d.cards.forEach(function (_, i) { if (known[cid(d, i)]) k++; }); return k; }
   function draw() {
-    var h = '<div class="fc-decks"><p class="ir-grp">Curated decks</p><div class="cov-chips">';
+    var h = '<div class="fc-decks"><p class="ir-grp">Disease groups</p><div class="cov-chips">';
     decks.forEach(function (d, n) {
-      if (d.gen && !decks[n - 1].gen) h += '</div><p class="ir-grp">Generated from the site’s data</p><div class="cov-chips">';
-      if (d.dz && !decks[n - 1].dz) h += '</div><p class="ir-grp">Disease lookup: one deck per group</p><div class="cov-chips">';
       var on = st.sel.indexOf(d.id) !== -1;
       h += '<button type="button" class="sp-chip' + (on ? ' on' : '') + '" data-deck="' + d.id + '" aria-pressed="' + on + '">' + esc(d.name) + ' <span class="fc-count">' + deckStats(d) + '/' + d.cards.length + '</span></button>';
     });
-    h += '</div><div class="cov-chips fc-opts"><button type="button" class="sp-chip" data-all>All decks</button><button type="button" class="sp-chip" data-alldz>All disease decks</button><button type="button" class="sp-chip" data-shuffle>Shuffle</button><button type="button" class="sp-chip' + (st.unknownOnly ? ' on' : '') + '" data-unknown aria-pressed="' + st.unknownOnly + '">Not yet known only</button><button type="button" class="sp-chip" data-reset>Reset progress</button></div></div>';
+    h += '</div><div class="cov-chips fc-opts"><button type="button" class="sp-chip" data-all>All groups</button><button type="button" class="sp-chip" data-shuffle>Shuffle</button><button type="button" class="sp-chip' + (st.unknownOnly ? ' on' : '') + '" data-unknown aria-pressed="' + st.unknownOnly + '">Not yet known only</button><button type="button" class="sp-chip" data-reset>Reset progress</button></div></div>';
     if (!st.order.length) { host.innerHTML = h + '<p class="ir-empty">' + (st.sel.length ? 'All cards in these decks are marked as known. Turn off “Not yet known only” or reset progress.' : 'Choose a deck.') + '</p>'; return; }
     var cur = st.order[st.pos], k = known[cid(cur.d, cur.i)];
     h += '<div class="fc-meta"><span>' + (st.pos + 1) + ' of ' + st.order.length + '</span><span>' + esc(cur.d.name) + (k ? ' · <b class="fc-known">known</b>' : '') + '</span></div>';
@@ -73,7 +67,6 @@
     var t = e.target.closest('button'); if (!t) return;
     if (t.hasAttribute('data-deck')) { var id = t.getAttribute('data-deck'), i = st.sel.indexOf(id); if (i === -1) st.sel.push(id); else st.sel.splice(i, 1); rebuild(false); draw(); }
     else if (t.hasAttribute('data-all')) { st.sel = st.sel.length === decks.length ? [] : decks.map(function (d) { return d.id; }); rebuild(true); draw(); }
-    else if (t.hasAttribute('data-alldz')) { var dz = decks.filter(function (d) { return d.dz; }).map(function (d) { return d.id; }), allOn = dz.every(function (id) { return st.sel.indexOf(id) !== -1; }); st.sel = allOn && st.sel.length === dz.length ? [] : dz.slice(); rebuild(true); draw(); }
     else if (t.hasAttribute('data-shuffle')) { rebuild(true); draw(); }
     else if (t.hasAttribute('data-unknown')) { st.unknownOnly = !st.unknownOnly; rebuild(false); draw(); }
     else if (t.hasAttribute('data-reset')) { decks.forEach(function (d) { if (st.sel.indexOf(d.id) !== -1) d.cards.forEach(function (_, i) { delete known[cid(d, i)]; }); }); save(); rebuild(false); draw(); }
@@ -93,5 +86,6 @@
     if (e.key === 'ArrowRight') { move(1); e.preventDefault(); }
     else if (e.key === 'ArrowLeft') { move(-1); e.preventDefault(); }
   });
-  rebuild(false); draw();
+  if (dzDecks()) { rebuild(true); draw(); }
+  else document.addEventListener('DOMContentLoaded', function () { if (dzDecks()) { rebuild(true); draw(); } });
 })();

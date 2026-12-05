@@ -107,6 +107,10 @@
     - name: BIA (British Infection Association)
       url: "https://www.britishinfection.org/"
       tags: guidelines uk
+    - name: Disease flashcards
+      url: "/disease-flashcards/"
+      note: Test yourself on every disease in the disease lookup, group by group
+      tags: flashcards flash cards revision revise quiz test yourself learn diseases exam frcpath cice
     - name: Disease lookup
       url: "/diseases/"
       note: Type any infection for quick guideline-directed diagnosis, treatment, duration and infection control
