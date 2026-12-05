@@ -1,27 +1,17 @@
-/* Disease flashcards: one deck per disease lookup group, built from the disease lookup data (_data/diseases.json).
-   Several cards per disease: key point, cause, presentation, tests, treatment, alternatives, duration, infection control, pearl, trial.
-   Cards carry a stable key so progress survives data edits. Progress is kept in this browser only. */
+/* Disease flashcards: one deck per disease lookup group. 1-3 high-yield cards per disease from disease-cards.js (DZ_CARDS),
+   falling back to the lookup's key point for any disease without its own cards. Progress is kept in this browser only. */
 (function () {
   var host = document.getElementById('fc');
   if (!host) return;
   var decks = [];
   function dzDecks() {
-    var DZ = window.DZ_DATA; if (!DZ || !DZ.dz || decks.length) return false;
-    function j(a) { return (Array.isArray(a) ? a : [a]).filter(Boolean).join('. ').replace(/\.\./g, '.'); }
+    var DZ = window.DZ_DATA, C = window.DZ_CARDS || {}; if (!DZ || !DZ.dz || decks.length) return false;
     DZ.groups.forEach(function (g, gi) {
       var cards = [];
       DZ.dz.filter(function (z) { return z.g === g; }).forEach(function (z) {
-        var n = z.n, k = z.id + '-';
-        if (z.s) cards.push([n + ': what is the key point?', z.s, k + 's']);
-        if (z.cause) cards.push([n + ': what causes it, and who gets it?', z.cause, k + 'cause']);
-        if (z.clin) cards.push([n + ': how does it present?', z.clin, k + 'clin']);
-        if (z.dx && z.dx.length) cards.push([n + ': how is it diagnosed?', j(z.dx), k + 'dx']);
-        if (z.rx) cards.push([n + ': first-line treatment?', z.rx + (z.notes && z.notes.length ? ' Also: ' + j(z.notes) : ''), k + 'rx']);
-        if (z.alt) cards.push([n + ': alternatives (for example in penicillin allergy)?', z.alt, k + 'alt']);
-        if (z.dur) cards.push([n + ': how long to treat?', z.dur, k + 'dur']);
-        if (z.ipc) cards.push([n + ': infection control and public health?', z.ipc, k + 'ipc']);
-        if (z.pearl) cards.push([n + ': clinical pearl?', z.pearl, k + 'pearl']);
-        if (z.trial && z.trial.length >= 3) cards.push([n + ': which trial, and what did it show?', z.trial[0] + ' (' + z.trial[1] + '): ' + z.trial[2], k + 'trial']);
+        var own = C[z.id];
+        if (own && own.length) own.forEach(function (c, i) { cards.push([c[0], c[1], z.id + '-' + i]); });
+        else if (z.s) cards.push([z.n + ': what is the key point?', z.s, z.id + '-s']);
       });
       if (cards.length) decks.push({ id: 'dz-' + gi, name: g, cards: cards });
     });
