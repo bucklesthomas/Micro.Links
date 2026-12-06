@@ -1,2404 +1,1461 @@
-/* Case of the day: [stem, question, options, index of correct option, explanation, [link label, path]].
-   Options are shuffled on display. Facts follow the guides on this site and their sources. */
+/* Case of the day: a country or exposure, symptoms and sometimes a test result; pick the most likely disease.
+   [stem, question, options, index of correct option, explanation, [link label, path]]. Options are shuffled on display.
+   Facts follow the disease lookup entries on this site and their sources. */
 window.CASES_DATA = [
 [
-"A woman 30 weeks pregnant had face-to-face contact with a confirmed measles case 4 days ago. Her measles IgG is negative.",
-"What do you offer?",
-[
-"MMR vaccine now",
-"Human normal immunoglobulin (HNIG)",
-"Oral aciclovir from day 7",
-"Nothing: over 72 hours since exposure"
-],
-1,
-"Susceptible pregnant contacts get HNIG within 6 days of exposure. MMR is a live vaccine and is contraindicated in pregnancy.",
-[
-"Contact prophylaxis",
-"/contact-prophylaxis/"
-]
-],
-[
-"A man with leukaemia on chemotherapy is VZV IgG negative. His grandson came out in a chickenpox rash 3 days ago after a weekend visit.",
-"When should post-exposure prophylaxis start?",
-[
-"Immediately",
-"Day 7 after exposure, for 7 days",
-"Only if he develops a rash",
-"Day 21 after exposure"
-],
-1,
-"UKHSA advises oral aciclovir or valaciclovir from day 7 to day 14 after exposure. IVIG is only for those who cannot take antivirals.",
-[
-"Infectious period calculator",
-"/infectious-period/"
-]
-],
-[
-"A man returned from Lagos 9 days ago with fever. One malaria film and antigen test are negative.",
-"What else must happen now?",
-[
-"Discharge with safety-netting",
-"Repeat malaria tests to 3 sets and complete a VHF risk assessment",
-"Start empirical artesunate",
-"Serology for dengue only"
-],
-1,
-"One negative test does not exclude malaria: repeat over 48 hours. Lassa fever is endemic in Nigeria, so fever within 21 days of return needs the VHF risk assessment.",
-[
-"Returned traveller with fever",
-"/returned-traveller/"
-]
-],
-[
-"A blood culture grows Streptococcus gallolyticus in a 68-year-old man with weight loss.",
-"Which two investigations matter most?",
-[
-"CT head and lumbar puncture",
-"Echocardiography and colonoscopy",
-"Urine culture and renal ultrasound",
-"HIV test and CD4 count"
-],
-1,
-"About 31% of S. gallolyticus bacteraemias are endocarditis (Deas 2025), and it is strongly associated with colorectal neoplasia.",
-[
-"Strep species and endocarditis risk",
-"/strep-ie-risk/"
-]
-],
-[
-"S. mitis/oralis grows in 1 of 2 sets (2 bottles) in a woman with no valve disease or device. She is well.",
-"What echo does the Danish flowchart suggest?",
-[
-"None",
-"TTE",
-"TTE and TOE",
-"TOE only"
-],
-1,
-"S. mitis/oralis is a high-risk species (about 12%). With fewer than 3 positive bottles and no cardiac risk factor, the flowchart suggests TTE.",
-[
-"Strep species and endocarditis risk",
-"/strep-ie-risk/"
-]
-],
-[
-"Uncomplicated MSSA bacteraemia from a peripheral cannula: line removed, repeat cultures negative at 48 hours, normal echo, no prosthetic material.",
-"What is the minimum total duration?",
-[
-"5 days",
-"7 days",
-"14 days",
-"6 weeks"
-],
-2,
-"Uncomplicated S. aureus bacteraemia needs at least 14 days (IDSA/ESCMID 2026), once a deep focus has been looked for.",
-[
-"S. aureus bacteraemia",
-"/sab/"
-]
-],
-[
-"An E. coli bacteraemia from pyelonephritis has responded well; the patient is afebrile on day 4.",
-"What total duration is usually enough?",
-[
-"3 days",
-"7 days",
-"14 days",
-"21 days"
-],
-1,
-"The BALANCE trial showed 7 days non-inferior to 14 days for most bloodstream infections with clinical improvement and source control.",
-[
-"Gram-negative bacteraemia",
-"/gram-negative-bacteraemia/"
-]
-],
-[
-"Candida albicans grows from blood cultures in a patient with a central line.",
-"Which is part of standard management?",
-[
-"Fluconazole for 5 days",
-"Remove the line, echinocandin, repeat cultures, eye and heart assessment",
-"Treat only if a second culture is positive",
-"Keep the line and give amphotericin through it"
-],
-1,
-"Candidaemia is never a contaminant: remove the catheter, start an echinocandin, repeat cultures until negative and look for complications. Treat for 14 days after the first negative culture.",
-[
-"Candidaemia",
-"/candidaemia/"
-]
-],
-[
-"A man planned for rituximab is HBsAg negative and anti-HBc positive.",
-"What should happen?",
-[
-"Nothing: HBsAg is negative",
-"Antiviral prophylaxis (entecavir or tenofovir)",
-"Hepatitis B vaccine only",
-"Stop rituximab permanently"
-],
-1,
-"Anti-CD20 therapy carries a high risk of reactivation in resolved hepatitis B: prophylaxis continues for at least 18 months after the last dose.",
-[
-"Infection screen before immunosuppression",
-"/immunosuppression-screen/"
-]
-],
-[
-"A man without a spleen is bitten by his dog.",
-"Which organism and antibiotic are the concern?",
-[
-"Pasteurella: amoxicillin alone",
-"Capnocytophaga canimorsus: co-amoxiclav",
-"Bartonella: doxycycline",
-"Rabies: vaccine only"
-],
-1,
-"Capnocytophaga can cause overwhelming sepsis in asplenia. Give 5 days of co-amoxiclav (erythromycin if penicillin allergic) and review promptly.",
-[
-"Asplenia and hyposplenism",
-"/asplenia/"
-]
-],
-[
-"A woman returning from Pakistan has blood cultures growing Salmonella Typhi.",
-"What empirical treatment fits until susceptibilities return?",
-[
-"Ciprofloxacin",
-"Ceftriaxone",
-"A carbapenem, often with azithromycin",
-"Amoxicillin"
-],
-2,
-"Extensively drug-resistant typhoid (resistant to fluoroquinolones and third-generation cephalosporins) is established in Pakistan.",
-[
-"Country lookup",
-"/countries/"
-]
-],
-[
-"A patient was an inpatient in a hospital in Athens 3 months ago and is admitted to your ward.",
-"What should happen on admission?",
-[
-"Nothing unless symptomatic",
-"Screen for carbapenemase producers and isolate until negative",
-"MRSA screen only",
-"Start meropenem"
-],
-1,
-"Any hospital stay abroad in the past 12 months triggers CPE screening; Greece has a high prevalence of carbapenemase producers.",
-[
-"Country lookup",
-"/countries/"
-]
-],
-[
-"A man visited a camel farm in Saudi Arabia and develops fever and cough 6 days after return.",
-"How should this be managed?",
-[
-"Routine community-acquired pneumonia pathway",
-"As a possible MERS case: isolate, PPE and follow UKHSA guidance",
-"Test for influenza only",
-"Discharge with oral antibiotics"
-],
-1,
-"Camel contact on the Arabian Peninsula with respiratory illness within 14 days fits the MERS possible case definition; MERS is an HCID.",
-[
-"Country lookup",
-"/countries/"
-]
-],
-[
-"A man with smear-positive, drug-sensitive pulmonary TB started standard treatment and is improving.",
-"When is he conventionally regarded as non-infectious?",
-[
-"After 48 hours",
-"After 2 weeks of effective treatment",
-"After 2 months",
-"Only after culture conversion"
-],
-1,
-"UKHSA guidance: completion of 2 weeks of effective treatment, with a risk assessment before discharge to the community.",
-[
-"Infectious period calculator",
-"/infectious-period/"
-]
-],
-[
-"A student has mumps; her parotid swelling started on Monday.",
-"When can she return to university?",
-[
-"Wednesday",
-"After 5 days from the onset of swelling",
-"After 21 days",
-"When IgM is negative"
-],
-1,
-"Mumps cases are excluded for 5 days after the onset of parotid swelling.",
-[
-"Infectious period calculator",
-"/infectious-period/"
-]
-],
-[
-"A household contact of a man with meningococcal septicaemia is well.",
-"What do you offer?",
-[
-"Nothing unless symptomatic",
-"Single-dose ciprofloxacin",
-"7 days of penicillin",
-"Ceftriaxone for 5 days"
-],
-1,
-"Close contacts from the 7 days before onset get single-dose ciprofloxacin, ideally within 24 hours, and vaccine once the group is known.",
-[
-"Contact prophylaxis",
-"/contact-prophylaxis/"
-]
-],
-[
-"A pregnant woman at 34 weeks lives with someone whose whooping cough started 10 days ago.",
-"What does she need?",
-[
-"Reassurance only",
-"Macrolide chemoprophylaxis (and pertussis vaccine if not given this pregnancy)",
-"IVIG",
-"Ciprofloxacin"
-],
-1,
-"Pregnant women from 32 weeks are a priority group; chemoprophylaxis applies within 21 days of the case’s cough onset.",
-[
-"Contact prophylaxis",
-"/contact-prophylaxis/"
-]
-],
-[
-"A man reports a \"penicillin allergy\" as a rash 20 years ago with no treatment needed.",
-"What does a PEN-FAST score of 1 mean?",
-[
-"High risk: avoid all beta-lactams",
-"Low risk: a direct oral challenge can usually de-label him",
-"Needs skin testing first",
-"Cephalosporins are contraindicated"
-],
-1,
-"PEN-FAST below 3 is low risk (under 5% positive test); a direct oral amoxicillin challenge can usually remove the label.",
-[
-"Penicillin allergy",
-"/penicillin-allergy/"
-]
-],
-[
-"A man with P. falciparum malaria has 3% parasitaemia but is otherwise well and eating.",
-"What treatment?",
-[
-"Oral artemether-lumefantrine",
-"IV artesunate",
-"Oral chloroquine",
-"Primaquine"
-],
-1,
-"Parasitaemia of 2% or more is treated with IV artesunate in UK guidance, followed by a full oral course.",
+"A 34-year-old man visited family in Ghana for 3 weeks without taking antimalarials. Ten days after return he has fever, rigors and headache. Platelets 62.",
+"What is the most likely diagnosis?",
 [
 "Malaria",
-"/malaria/"
-]
+"Dengue",
+"Enteric fever",
+"Influenza"
 ],
-[
-"A woman treated for P. vivax malaria is now well.",
-"What is needed to prevent relapse?",
-[
-"Nothing more",
-"Check G6PD, then primaquine (or tafenoquine)",
-"Repeat artemether-lumefantrine monthly",
-"Doxycycline for 3 months"
-],
-1,
-"Hypnozoites survive blood-stage treatment; radical cure needs primaquine or tafenoquine after G6PD testing.",
+0,
+"Fever after travel to sub-Saharan Africa is falciparum malaria until proven otherwise; thrombocytopenia is common. Send a film and antigen test today, and repeat over 48 hours if negative.",
 [
 "Malaria",
-"/malaria/"
+"/diseases/#dz-malaria"
 ]
 ],
 [
-"A nurse has a needlestick from a patient with HIV on treatment with a viral load under 200 copies/ml.",
-"Is HIV PEP recommended?",
+"A woman returns from Bali with fever, severe retro-orbital headache, myalgia and a blanching red rash 5 days after landing. WCC 2.1, platelets 85, malaria tests negative.",
+"What is the most likely diagnosis?",
 [
-"Yes, always",
-"No: not recommended when the source is suppressed",
-"Only if the needle was hollow",
-"Only for 7 days"
-],
-1,
-"BHIVA does not recommend PEP when the source has a confirmed viral load below 200 copies/ml.",
-[
-"Needlestick and PEP",
-"/needlestick/"
-]
-],
-[
-"An unvaccinated traveller was bitten deeply by a street dog in India 2 days ago.",
-"What does she need?",
-[
-"Tetanus only",
-"Rabies vaccine course and rabies immunoglobulin",
-"Rabies vaccine only if the dog dies",
-"Antibiotics only"
-],
-1,
-"A category 3 exposure (bite) in a high-risk country in an unvaccinated person needs the full vaccine course plus immunoglobulin, via the UKHSA rabies service.",
-[
-"Rabies",
-"/rabies/"
-]
-],
-[
-"Ascitic fluid in a man with cirrhosis has 400 neutrophils per mm³.",
-"What is the diagnosis and key extra treatment?",
-[
-"Secondary peritonitis; surgery",
-"Spontaneous bacterial peritonitis; antibiotics plus albumin",
-"Normal; no treatment",
-"Tuberculous peritonitis; RIPE"
-],
-1,
-"Ascitic neutrophils of 250 per mm³ or more diagnose SBP; albumin on days 1 and 3 reduces kidney injury and mortality.",
-[
-"Spontaneous bacterial peritonitis",
-"/sbp/"
-]
-],
-[
-"A neutropenic patient after chemotherapy has nodules with a halo sign on CT and a positive serum galactomannan.",
-"First-line treatment?",
-[
-"Fluconazole",
-"Voriconazole or isavuconazole",
-"Caspofungin",
-"Itraconazole"
-],
-1,
-"Probable invasive aspergillosis: voriconazole or isavuconazole first line; liposomal amphotericin if azole resistance or intolerance.",
-[
-"Aspergillosis",
-"/aspergillosis/"
-]
-],
-[
-"A man with advanced HIV has cryptococcal meningitis.",
-"Which induction regimen matches the AMBITION trial?",
-[
-"Fluconazole alone",
-"Single dose liposomal amphotericin 10 mg/kg plus flucytosine and fluconazole for 14 days",
-"Two weeks of caspofungin",
-"Voriconazole"
-],
-1,
-"AMBITION-cm showed a single high dose of liposomal amphotericin B with 14 days of flucytosine and fluconazole was non-inferior and less toxic.",
-[
-"Cryptococcal disease",
-"/cryptococcus/"
-]
-],
-[
-"A first episode of C. difficile infection with a white cell count of 18.",
-"First-line treatment (NICE)?",
-[
-"Oral metronidazole",
-"Oral vancomycin 125 mg four times a day for 10 days",
-"IV vancomycin",
-"Faecal transplant"
-],
-1,
-"NICE recommends oral vancomycin first line for a first episode whatever the severity; fidaxomicin if vancomycin fails.",
-[
-"C. difficile",
-"/cdiff/"
-]
-],
-[
-"A febrile neutropenic patient (neutrophils 0.2) is haemodynamically stable.",
-"What and when?",
-[
-"Oral co-amoxiclav within 4 hours",
-"Piperacillin-tazobactam IV within 1 hour",
-"Wait for cultures",
-"Meropenem plus vancomycin for all"
-],
-1,
-"Empirical IV piperacillin-tazobactam within an hour of arrival is the NICE standard for neutropenic sepsis.",
-[
-"Neutropenic sepsis",
-"/neutropenic-sepsis/"
-]
-],
-[
-"Vancomycin levels give an AUC24 of 720 mg·h/L in MRSA bacteraemia.",
-"What should happen?",
-[
-"Nothing: higher is better",
-"Reduce the dose: target 400–600",
-"Add gentamicin",
-"Switch to oral vancomycin"
-],
-1,
-"AUC24 above 600 adds kidney injury risk without benefit; the 2020 consensus target is 400–600 (MIC 1).",
-[
-"Vancomycin AUC calculator",
-"/vancomycin-auc/"
-]
-],
-[
-"A treponemal EIA and TPPA are positive, RPR is 1:32, and there is no history of treatment.",
-"What does this mean?",
-[
-"Old treated syphilis",
-"Untreated syphilis needing treatment and staging",
-"A false positive",
-"Yaws only"
-],
-1,
-"Positive treponemal tests with a high non-treponemal titre and no treatment history mean active infection: stage and treat with benzathine penicillin, and test partners.",
-[
-"Syphilis serology",
-"/syphilis/"
-]
-],
-[
-"A patient is about to start eculizumab.",
-"Which vaccines are essential beforehand?",
-[
-"Pneumococcal only",
-"MenACWY and MenB at least 2 weeks before",
-"BCG",
-"Live zoster vaccine"
-],
-1,
-"Complement inhibitors cause a very high risk of meningococcal disease; vaccinate 2 weeks before or give antibiotic cover.",
-[
-"Infection screen before immunosuppression",
-"/immunosuppression-screen/"
-]
-],
-[
-"Coagulase-negative staphylococci grow in 1 of 2 sets after 52 hours. The patient is well with no line or prosthetic material.",
-"What should you advise?",
-[
-"Likely contaminant: no antibiotics",
-"Start vancomycin for 14 days",
-"Echocardiogram and repeat cultures daily",
-"Remove all lines and treat for 5 days"
+"Dengue",
+"Malaria",
+"Measles",
+"Leptospirosis"
 ],
 0,
-"One positive set of a skin organism flagging late, with no prosthetic material, is most likely contamination. Stop any antibiotics started only for this result.",
+"Fever within 14 days of South or South-East Asia, with headache, myalgia, rash, leucopenia and thrombocytopenia, fits dengue. Check NS1 antigen or PCR early, IgM after day 5.",
 [
-"Blood culture triage",
-"/blood-culture-triage/"
+"Dengue",
+"/diseases/#dz-dengue"
 ]
 ],
 [
-"A central line set flags positive 3 hours before the peripheral set, with the same organism in both.",
-"What does this suggest?",
+"A student returns from Lahore, Pakistan, with 10 days of rising fever, headache, constipation and a dry cough. Pulse 78 at 39.5 °C. Malaria films negative.",
+"What is the most likely diagnosis?",
 [
-"The line is the likely source",
-"Contamination of the peripheral set",
-"An endovascular source such as endocarditis",
-"Nothing: time to positivity is not useful"
+"Enteric fever",
+"Malaria",
+"Dengue",
+"Tuberculosis"
 ],
 0,
-"A differential time to positivity of 2 hours or more (line before peripheral) points to the catheter as the source.",
+"Gradual-onset fever after South Asia, relative bradycardia and few localising signs suggest enteric fever. Take blood cultures before antibiotics; Pakistan has extensively drug-resistant (XDR) typhoid.",
 [
-"Blood culture triage",
-"/blood-culture-triage/"
+"Enteric fever (typhoid and paratyphoid)",
+"/diseases/#dz-typhoid"
 ]
 ],
 [
-"Cutibacterium acnes grows from one blood culture bottle on day 4. The patient has no prosthetic material.",
-"How do you interpret it?",
+"A man fell into a canal during a kayaking trip 10 days ago. He now has fever, severe calf pain, red eyes without discharge, jaundice and an AKI.",
+"What is the most likely diagnosis?",
 [
-"Almost always a contaminant",
-"Treat for endocarditis",
-"Start doxycycline for acne-related sepsis",
-"Repeat cultures and start vancomycin"
+"Leptospirosis",
+"Hepatitis A",
+"Malaria",
+"Q fever"
 ],
 0,
-"C. acnes is slow-growing skin flora and almost always a contaminant, unless there is a prosthetic valve, device, shunt or spinal hardware.",
+"Freshwater exposure plus myalgia, conjunctival suffusion, jaundice and renal failure (Weil’s disease) is leptospirosis. Send blood and urine PCR and serology; treat without waiting.",
 [
-"Blood culture triage",
-"/blood-culture-triage/"
+"Leptospirosis",
+"/diseases/#dz-lepto"
 ]
 ],
 [
-"A 32-week pregnant woman has Gram-positive rods in blood cultures, later identified as Listeria monocytogenes.",
-"Which antibiotic is the backbone of treatment?",
-[
-"Amoxicillin",
-"Ceftriaxone",
-"Cefotaxime",
-"Meropenem alone"
-],
-0,
-"Cephalosporins are inactive against Listeria. Amoxicillin (with an added agent if the CNS is involved) is the treatment; involve obstetrics.",
-[
-"Blood culture triage",
-"/blood-culture-triage/"
-]
-],
-[
-"Clostridium septicum grows in the blood of a 70-year-old with no obvious source.",
-"What investigation is essential?",
-[
-"Colonoscopy",
-"Echocardiogram",
-"Lumbar puncture",
-"Bone marrow biopsy only if anaemic"
-],
-0,
-"C. septicum bacteraemia is strongly associated with colorectal and haematological malignancy.",
-[
-"Blood culture triage",
-"/blood-culture-triage/"
-]
-],
-[
-"The lab phones: Gram-negative diplococci in blood cultures from a febrile, drowsy student.",
-"What is the working diagnosis and treatment?",
-[
-"Meningococcal disease: ceftriaxone and notify",
-"Contaminant: repeat cultures",
-"Gonococcal arthritis: oral doxycycline",
-"E. coli sepsis: gentamicin"
-],
-0,
-"Gram-negative cocci in blood are Neisseria meningitidis until proven otherwise: treat with ceftriaxone and notify the health protection team.",
-[
-"Blood culture triage",
-"/blood-culture-triage/"
-]
-],
-[
-"Enterococcus faecalis grows in blood cultures; the team asks about adding ceftriaxone alone.",
-"Which antibiotic class is not active against enterococci?",
-[
-"Cephalosporins",
-"Penicillins (amoxicillin)",
-"Glycopeptides",
-"Oxazolidinones"
-],
-0,
-"Enterococci are intrinsically resistant to cephalosporins. Ceftriaxone is only used with amoxicillin, for synergy, in E. faecalis endocarditis.",
-[
-"Blood culture triage",
-"/blood-culture-triage/"
-]
-],
-[
-"Corynebacterium striatum grows in 2 of 3 sets from a patient with a prosthetic aortic valve.",
-"How should this be handled?",
-[
-"Significant: vancomycin and echocardiography",
-"Contaminant: no action",
-"Benzylpenicillin alone",
-"Wait for a third set to grow"
-],
-0,
-"Diphtheroids in several sets with a prosthetic valve are significant; C. striatum is often multi-resistant and causes prosthetic valve endocarditis.",
-[
-"Blood culture triage",
-"/blood-culture-triage/"
-]
-],
-[
-"Streptococcus anginosus grows in the blood of a man with fever and right upper quadrant pain.",
-"What is the next priority?",
-[
-"Imaging for an abscess (liver, brain, lung)",
-"Echocardiography only",
-"Treat as a contaminant",
-"Colonoscopy only"
-],
-0,
-"Anginosus group bacteraemia is always significant and usually comes from an abscess: image and arrange source control.",
-[
-"Blood culture triage",
-"/blood-culture-triage/"
-]
-],
-[
-"Yeast is seen in a blood culture bottle from a patient in ICU.",
-"How do you respond?",
-[
-"Never a contaminant: start an echinocandin",
-"Repeat cultures before treating",
-"Fluconazole for 5 days",
-"Treat only if a second set is positive"
-],
-0,
-"Yeast in blood is treated as candidaemia: start an echinocandin, remove the central line and look for complications.",
-[
-"Blood culture triage",
-"/blood-culture-triage/"
-]
-],
-[
-"Bacillus cereus grows in 3 sets from a person who injects drugs and has a PICC line.",
-"Which empirical agent fits?",
-[
-"Vancomycin",
-"Benzylpenicillin",
-"Amoxicillin",
-"Cefalexin"
-],
-0,
-"Repeated Bacillus with a line or injecting drug use is significant; B. cereus produces β-lactamases, so vancomycin is used.",
-[
-"Blood culture triage",
-"/blood-culture-triage/"
-]
-],
-[
-"Pichia kudriavzevii (Candida krusei) grows in blood cultures; the patient has improved on an echinocandin.",
-"Which drug must never be used for this species?",
-[
-"Fluconazole",
-"Voriconazole",
-"Anidulafungin",
-"Liposomal amphotericin B"
-],
-0,
-"P. kudriavzevii is intrinsically resistant to fluconazole. Voriconazole is the oral step-down if susceptible.",
-[
-"Candidaemia",
-"/candidaemia/"
-]
-],
-[
-"A patient with Nakaseomyces glabratus (C. glabrata) candidaemia is ready for oral step-down.",
-"What is the rule for step-down?",
-[
-"Only if susceptible, using high-dose fluconazole (800 mg) or voriconazole",
-"Standard fluconazole 200 mg",
-"Any azole without testing",
-"No step-down is ever possible"
-],
-0,
-"N. glabratus has reduced azole susceptibility: step down only on susceptibility results, using the higher fluconazole dose.",
-[
-"Candidaemia",
-"/candidaemia/"
-]
-],
-[
-"After 5 days of an echinocandin for candidaemia, the team plans oral step-down.",
-"Which of these is NOT one of the step-down criteria?",
-[
-"Normal renal function",
-"Blood cultures cleared",
-"Not neutropenic",
-"Isolate susceptible to the oral azole"
-],
-0,
-"Criteria: stable, cultures cleared, not neutropenic, source controlled, able to take oral treatment, susceptible isolate. Renal function affects the dose, not eligibility.",
-[
-"Candidaemia",
-"/candidaemia/"
-]
-],
-[
-"Candidozyma auris is isolated from a groin screening swab of an asymptomatic patient.",
-"What is the right response?",
-[
-"Isolate with contact precautions and flag the record; do not treat colonisation",
-"Start fluconazole",
-"Start an echinocandin for 14 days",
-"No action needed"
-],
-0,
-"C. auris needs isolation and infection control action. Colonisation is not treated, and most isolates are fluconazole resistant.",
-[
-"Candidaemia",
-"/candidaemia/"
-]
-],
-[
-"A neutropenic patient with candidaemia is improving.",
-"When should fundoscopy be done?",
-[
-"Once the neutrophils recover",
-"Only if visual symptoms develop",
-"Never in neutropenia",
-"Before starting antifungals"
-],
-0,
-"Eye lesions may not be visible during neutropenia, so fundoscopy is done after neutrophil recovery.",
-[
-"Candidaemia",
-"/candidaemia/"
-]
-],
-[
-"Candidaemia treatment has cleared the blood with no deep focus.",
-"How long should treatment continue?",
-[
-"14 days from the first negative blood culture",
-"7 days from the start of treatment",
-"6 weeks",
-"Until the line is removed"
-],
-0,
-"Without deep-seated infection, treat for 14 days from the first of the negative blood cultures.",
-[
-"Candidaemia",
-"/candidaemia/"
-]
-],
-[
-"C. difficile diarrhoea returns 6 weeks after a first episode treated with vancomycin settled.",
-"What is first-line treatment for this relapse?",
-[
-"Fidaxomicin 200 mg twice daily for 10 days",
-"Oral metronidazole",
-"Repeat vancomycin 125 mg for 10 days only",
-"Faecal transplant immediately"
-],
-0,
-"A further episode within 12 weeks of resolution is a relapse: NICE recommends fidaxomicin.",
-[
-"C. difficile",
-"/cdiff/"
-]
-],
-[
-"A man with C. difficile has hypotension, ileus and a dilated colon.",
-"What is the initial specialist regimen?",
-[
-"Oral vancomycin 500 mg four times daily plus IV metronidazole, with urgent surgical review",
-"Fidaxomicin alone",
-"IV vancomycin",
-"Loperamide and fluids"
-],
-0,
-"Life-threatening infection: high-dose oral (or NG) vancomycin with IV metronidazole, critical care and early surgical input.",
-[
-"C. difficile",
-"/cdiff/"
-]
-],
-[
-"A patient with C. difficile asks for something to stop the diarrhoea.",
-"What is the advice on loperamide?",
-[
-"Avoid antimotility medicines",
-"Give loperamide after 48 hours of treatment",
-"Loperamide is safe with vancomycin",
-"Give codeine instead"
-],
-0,
-"Antimotility medicines such as loperamide should not be given in C. difficile infection.",
-[
-"C. difficile",
-"/cdiff/"
-]
-],
-[
-"A woman has her third episode of C. difficile infection.",
-"When should faecal microbiota transplant be considered?",
-[
-"For a recurrence after two or more previous episodes",
-"Only after colectomy",
-"Never in the UK",
-"For any first episode"
-],
-0,
-"NICE: consider FMT for recurrent C. difficile infection after two or more previous episodes.",
-[
-"C. difficile",
-"/cdiff/"
-]
-],
-[
-"Bacterial meningitis is suspected but the LP cannot happen for 2 hours.",
-"What should happen now?",
-[
-"Blood cultures, then antibiotics within 1 hour",
-"Wait for the LP before antibiotics",
-"CT first, then antibiotics after the LP",
-"Give dexamethasone alone"
-],
-0,
-"Antibiotics must not wait for the LP: take blood cultures and treat within 1 hour of arrival.",
-[
-"Meningitis and encephalitis",
-"/meningitis-encephalitis/"
-]
-],
-[
-"Dexamethasone was started with empirical treatment for meningitis.",
-"When should it continue for the full 4 days?",
-[
-"If pneumococcus or H. influenzae type b is found",
-"For all bacterial meningitis",
-"Only for viral meningitis",
-"If Listeria is found"
-],
-0,
-"Continue dexamethasone only for pneumococcal or Hib meningitis; stop it for other organisms.",
-[
-"Meningitis and encephalitis",
-"/meningitis-encephalitis/"
-]
-],
-[
-"Meningococcal meningitis is confirmed by PCR.",
-"Which is correct?",
-[
-"Stop dexamethasone; ceftriaxone for 5 days",
-"Continue dexamethasone for 4 days",
-"Ceftriaxone for 14 days",
-"Switch to oral ciprofloxacin"
-],
-0,
-"NICE: stop dexamethasone once meningococcal disease is confirmed, and treat for 5 days.",
-[
-"Meningitis and encephalitis",
-"/meningitis-encephalitis/"
-]
-],
-[
-"Listeria grows from CSF in a 75-year-old.",
-"How long is the course?",
-[
-"21 days of amoxicillin",
-"5 days of ceftriaxone",
-"10 days of cefotaxime",
-"7 days of amoxicillin"
-],
-0,
-"Listeria meningitis: amoxicillin for 21 days (cephalosporins inactive); dexamethasone may be harmful and is stopped.",
-[
-"Meningitis and encephalitis",
-"/meningitis-encephalitis/"
-]
-],
-[
-"HSV-1 PCR is positive in CSF from a woman with encephalitis.",
-"What is the minimum IV aciclovir course?",
-[
-"14 days (21 if immunocompromised)",
-"5 days then oral valaciclovir",
-"7 days",
-"3 days"
-],
-0,
-"HSV encephalitis needs at least 14 days of IV aciclovir, 21 if immunocompromised; there is no oral step-down in immunocompetent adults.",
-[
-"Meningitis and encephalitis",
-"/meningitis-encephalitis/"
-]
-],
-[
-"A coliform meningitis occurs in an adult with no neurosurgery, head injury or bacteraemia.",
-"Which hidden infection should be considered?",
-[
-"Strongyloides hyperinfection",
-"Toxoplasmosis",
-"Cryptococcus",
+"A man who drinks unpasteurised goat milk on visits to his family farm in Turkey has 6 weeks of drenching sweats, back pain and weight loss. MRI shows lumbar spondylodiscitis.",
+"What is the most likely diagnosis?",
+[
+"Brucellosis",
+"Tuberculosis",
+"Q fever",
 "Lyme disease"
 ],
 0,
-"Gram-negative meningitis without an obvious cause can come from Strongyloides hyperinfection carrying gut bacteria.",
+"Unpasteurised dairy from the Mediterranean or Middle East, undulating fever and spondylitis point to Brucella. Tell the lab: it is a Hazard Group 3 organism and cultures need longer incubation.",
 [
-"Meningitis and encephalitis",
-"/meningitis-encephalitis/"
+"Brucellosis",
+"/diseases/#dz-brucella"
 ]
 ],
 [
-"Tuberculous meningitis is suspected in a man with a 3-week headache and low CSF glucose.",
-"What should happen?",
+"A sheep farmer in Wales has had fever, severe headache and a dry cough for a week after lambing season. LFTs show a hepatitis; chest X-ray shows patchy consolidation.",
+"What is the most likely diagnosis?",
 [
-"Start TB treatment with dexamethasone now, before confirmation",
-"Wait for culture (6 weeks)",
-"Treat as viral meningitis",
-"Give isoniazid alone"
+"Q fever",
+"Legionnaires’ disease",
+"Brucellosis",
+"Leptospirosis"
 ],
 0,
-"Delay worsens outcome: start rifampicin, isoniazid, pyrazinamide and ethambutol with dexamethasone empirically, and send large-volume CSF.",
+"Coxiella burnetii comes from parturient sheep, goats and cattle, often by inhaled dust. Pneumonia with hepatitis after lambing is classic. Diagnose by serology (phase II antibodies).",
 [
-"Meningitis and encephalitis",
-"/meningitis-encephalitis/"
+"Q fever",
+"/diseases/#dz-qfever"
 ]
 ],
 [
-"Penicillin-susceptible pneumococcal meningitis is improving well.",
-"How long does NICE recommend treating?",
+"A walker in the New Forest notices a slowly expanding red ring, now 12 cm across, on her thigh 9 days after a tick bite. She has mild fatigue.",
+"What is the most likely diagnosis?",
 [
-"10 days if recovered",
-"5 days",
-"21 days",
-"6 weeks"
+"Lyme disease",
+"Cellulitis",
+"Shingles",
+"Scabies"
 ],
 0,
-"NICE NG240: stop at 10 days if recovered; take specialist advice if not.",
+"An expanding erythema migrans rash after a tick bite in an endemic area is diagnostic of Lyme disease. Treat clinically with doxycycline; serology is not needed and is often negative this early.",
 [
-"Meningitis and encephalitis",
-"/meningitis-encephalitis/"
+"Lyme disease",
+"/diseases/#dz-lyme"
 ]
 ],
 [
-"A man with HIV and cryptococcal meningitis has an opening pressure of 35 cm CSF with headache.",
-"How is the raised pressure managed?",
-[
-"Daily therapeutic LPs",
-"Mannitol",
-"Acetazolamide",
-"High-dose dexamethasone"
-],
-0,
-"Therapeutic LPs reduce pressure; steroids, mannitol and acetazolamide can be harmful in cryptococcal meningitis.",
-[
-"Cryptococcal disease",
-"/cryptococcus/"
-]
-],
-[
-"A man with HIV is starting treatment for cryptococcal meningitis.",
-"When should antiretroviral therapy start?",
-[
-"4–6 weeks after starting antifungals",
-"Immediately, the same day",
-"After 12 months of fluconazole",
-"Never during maintenance"
-],
-0,
-"Early ART increases mortality in cryptococcal meningitis: start 4–6 weeks after antifungal treatment begins.",
-[
-"Cryptococcal disease",
-"/cryptococcus/"
-]
-],
-[
-"A woman with HIV and a CD4 count of 60 has a positive serum CrAg but no symptoms.",
-"What is the next step?",
-[
-"Lumbar puncture; if no CNS disease, pre-emptive fluconazole",
-"No action",
-"Start ART today and recheck in a year",
-"Amphotericin for 6 weeks"
-],
-0,
-"Asymptomatic antigenaemia needs an LP to exclude meningitis, then pre-emptive fluconazole if the CSF is clear.",
-[
-"Cryptococcal disease",
-"/cryptococcus/"
-]
-],
-[
-"A 4-month-old was in the same room as a measles case yesterday.",
-"What is offered?",
-[
-"HNIG, regardless of the mother’s antibody status",
-"MMR vaccine",
-"Nothing: maternal antibodies protect",
-"Oral aciclovir"
-],
-0,
-"Infants under 6 months exposed to measles get HNIG, ideally within 72 hours and up to 6 days.",
-[
-"Contact prophylaxis",
-"/contact-prophylaxis/"
-]
-],
-[
-"A healthcare worker with no evidence of measles immunity was exposed on a ward.",
-"What is the exclusion advice?",
-[
-"Exclude from day 5 after first exposure to day 21 after the last",
-"No exclusion needed",
-"Exclude for 48 hours",
-"Exclude only if a rash appears"
-],
-0,
-"Unprotected staff are excluded from day 5 to day 21; a positive rapid IgG within 7 days allows return.",
-[
-"Contact prophylaxis",
-"/contact-prophylaxis/"
-]
-],
-[
-"A child has invasive Haemophilus influenzae type b disease. Her household includes a 4-year-old sibling.",
-"What do household contacts need?",
-[
-"Rifampicin prophylaxis for the whole household",
-"Ciprofloxacin for the sibling only",
-"No prophylaxis",
-"Azithromycin for adults only"
-],
-0,
-"Rifampicin is given to the whole household if it includes a child under 10 or anyone immunosuppressed or asplenic.",
-[
-"Contact prophylaxis",
-"/contact-prophylaxis/"
-]
-],
-[
-"A pregnant woman lives with a man diagnosed with meningococcal septicaemia.",
-"Which prophylaxis is suitable?",
-[
-"Ciprofloxacin single dose (ceftriaxone or azithromycin are alternatives)",
-"No prophylaxis in pregnancy",
-"Rifampicin for 4 days only",
-"Penicillin for 10 days"
-],
-0,
-"Ciprofloxacin, ceftriaxone or azithromycin can all be used in pregnancy.",
-[
-"Contact prophylaxis",
-"/contact-prophylaxis/"
-]
-],
-[
-"A university classmate sat next to a student who later developed meningococcal disease.",
-"Does the classmate need prophylaxis?",
-[
-"No: classmates are not close contacts",
-"Yes: ciprofloxacin",
-"Yes: MenB vaccine",
-"Yes: rifampicin for 2 days"
-],
-0,
-"Close contacts are those with prolonged household-type contact in the 7 days before onset; classmates and colleagues are not.",
-[
-"Contact prophylaxis",
-"/contact-prophylaxis/"
-]
-],
-[
-"A single case of serogroup B meningococcal disease is confirmed. Household contacts had ciprofloxacin.",
-"Should contacts get MenB vaccine?",
-[
-"No: MenB vaccine is not given after a single B case",
-"Yes: two doses for all",
-"Yes: for adults only",
-"Yes: MenACWY instead"
-],
-0,
-"MenACWY is offered for serogroups A, C, W and Y; MenB vaccine is not given to contacts after a single case.",
-[
-"Contact prophylaxis",
-"/contact-prophylaxis/"
-]
-],
-[
-"A household contact of invasive group A strep is assessed.",
-"Which contact is high risk and needs antibiotics?",
-[
-"A woman 2 weeks after giving birth",
-"A healthy 40-year-old",
-"A 12-year-old with no illness",
-"A work colleague"
-],
-0,
-"High risk: 75 or over, pregnant from 37 weeks, within 28 days of birth, neonates, or chickenpox with active lesions.",
-[
-"Contact prophylaxis",
-"/contact-prophylaxis/"
-]
-],
-[
-"A pregnant woman had face-to-face contact with chickenpox. She had chickenpox as a child.",
-"Does she need PEP?",
-[
-"No: a history of chickenpox is enough",
-"Yes: aciclovir from day 7",
-"Yes: IVIG",
-"Yes: varicella vaccine"
-],
-0,
-"No PEP is needed with a history of chickenpox, shingles or two vaccine doses.",
-[
-"Contact prophylaxis",
-"/contact-prophylaxis/"
-]
-],
-[
-"A mother develops chickenpox 2 days after delivery.",
-"What does the neonate need?",
-[
-"IV aciclovir plus IV varicella immunoglobulin (Varitect CP)",
-"Nothing unless a rash appears",
-"Oral aciclovir from day 7",
-"MMR"
-],
-0,
-"Neonates whose mother develops chickenpox from 7 days before to 7 days after delivery get IV aciclovir plus Varitect CP.",
-[
-"Contact prophylaxis",
-"/contact-prophylaxis/"
-]
-],
-[
-"A 66-year-old shares a home with a man diagnosed with hepatitis A. Exposure was 5 days ago.",
-"What should he be offered?",
-[
-"Hepatitis A vaccine plus HNIG",
-"Vaccine alone",
-"HNIG alone",
-"Nothing over 60"
-],
-0,
-"Contacts aged 60 or over, or with liver disease or immunosuppression, get vaccine plus HNIG within 14 days.",
-[
-"Contact prophylaxis",
-"/contact-prophylaxis/"
-]
-],
-[
-"An ESBL-producing E. coli grows in blood cultures; the report says susceptible to piperacillin-tazobactam.",
-"What is the preferred treatment?",
-[
-"A carbapenem (meropenem)",
-"Piperacillin-tazobactam",
-"Ceftriaxone",
-"Amoxicillin"
-],
-0,
-"MERINO showed higher mortality with piperacillin-tazobactam: a carbapenem is preferred for ESBL bloodstream infection.",
-[
-"Gram-negative bacteraemia",
-"/gram-negative-bacteraemia/"
-]
-],
-[
-"Enterobacter cloacae grows in blood cultures and is reported ceftriaxone susceptible.",
-"Why avoid ceftriaxone?",
-[
-"AmpC can be derepressed during treatment, causing resistance",
-"It is intrinsically inactive",
-"It causes C. difficile in all patients",
-"It does not reach the blood"
-],
-0,
-"High-risk AmpC producers can become resistant on treatment: use cefepime (MIC 2 mg/L or less) or a carbapenem.",
-[
-"Gram-negative bacteraemia",
-"/gram-negative-bacteraemia/"
-]
-],
-[
-"A KPC-producing Klebsiella pneumoniae bacteraemia is confirmed.",
-"Which is a preferred option (IDSA 2024)?",
-[
-"Ceftazidime-avibactam",
-"Temocillin",
-"Ertapenem",
-"Piperacillin-tazobactam"
-],
-0,
-"Ceftazidime-avibactam, meropenem-vaborbactam or imipenem-relebactam are preferred for KPC producers.",
-[
-"Gram-negative bacteraemia",
-"/gram-negative-bacteraemia/"
-]
-],
-[
-"An NDM-producing E. coli grows in blood cultures.",
-"Which combination is preferred?",
-[
-"Ceftazidime-avibactam plus aztreonam",
-"Meropenem-vaborbactam",
-"Ceftazidime-avibactam alone",
-"Temocillin plus gentamicin"
-],
-0,
-"Metallo-β-lactamases destroy avibactam combinations; aztreonam is stable but needs avibactam to protect it from co-produced ESBL or AmpC.",
-[
-"Gram-negative bacteraemia",
-"/gram-negative-bacteraemia/"
-]
-],
-[
-"An OXA-48-like carbapenemase producer is found in urine and blood.",
-"Which antibiotic is not active against OXA-48 producers?",
-[
-"Temocillin",
-"Ceftazidime-avibactam",
-"Cefiderocol",
-"None of these"
-],
-0,
-"Temocillin is hydrolysed by OXA-48; ceftazidime-avibactam is preferred.",
-[
-"Gram-negative bacteraemia",
-"/gram-negative-bacteraemia/"
-]
-],
-[
-"Stenotrophomonas maltophilia grows from a line in an ICU patient on meropenem.",
-"Why has meropenem failed?",
-[
-"Intrinsic resistance to carbapenems (L1 metallo-β-lactamase)",
-"Dose too low",
-"Poor line penetration",
-"It is a contaminant"
-],
-0,
-"Stenotrophomonas is intrinsically resistant to carbapenems and aminoglycosides; co-trimoxazole-based treatment is used, and the line removed.",
-[
-"Gram-negative bacteraemia",
-"/gram-negative-bacteraemia/"
-]
-],
-[
-"Carbapenem-susceptible Acinetobacter baumannii grows from blood. Ertapenem is suggested to allow once-daily dosing.",
-"Is this appropriate?",
-[
-"No: Acinetobacter is intrinsically resistant to ertapenem",
-"Yes: ertapenem is preferred",
-"Yes, with gentamicin",
-"Only for urinary sources"
-],
-0,
-"Acinetobacter is intrinsically resistant to ertapenem, aztreonam, trimethoprim and tetracycline; use meropenem if susceptible.",
-[
-"Gram-negative bacteraemia",
-"/gram-negative-bacteraemia/"
-]
-],
-[
-"A man has septic shock from a presumed urinary Gram-negative source.",
-"What can be added to the β-lactam while susceptibilities are pending?",
-[
-"A single dose of an aminoglycoside",
-"Vancomycin",
-"Clindamycin",
-"Fluconazole"
-],
-0,
-"A single aminoglycoside dose broadens cover in septic shock while results are awaited.",
-[
-"Gram-negative bacteraemia",
-"/gram-negative-bacteraemia/"
-]
-],
-[
-"Pseudomonas aeruginosa bacteraemia from a urinary source is improving on IV ceftazidime.",
-"Which oral step-down is suitable if susceptible?",
-[
-"Ciprofloxacin 750 mg twice daily",
-"Co-amoxiclav",
-"Cefalexin",
-"Nitrofurantoin"
-],
-0,
-"Ciprofloxacin is the only reliable oral anti-pseudomonal option.",
-[
-"Gram-negative bacteraemia",
-"/gram-negative-bacteraemia/"
-]
-],
-[
-"Serratia marcescens grows in urine; the GP plans nitrofurantoin.",
-"What is the problem?",
-[
-"Serratia is intrinsically resistant to nitrofurantoin (and colistin)",
-"Nitrofurantoin is nephrotoxic",
-"Serratia is always a contaminant",
-"No problem"
-],
-0,
-"Serratia, Morganella and Providencia are intrinsically resistant to colistin and nitrofurantoin.",
-[
-"Gram-negative bacteraemia",
-"/gram-negative-bacteraemia/"
-]
-],
-[
-"E. coli bacteraemia was secondary to acute prostatitis.",
-"What duration is appropriate?",
-[
-"2–4 weeks with a quinolone or co-trimoxazole",
-"7 days with amoxicillin",
-"3 days",
-"6 months"
-],
-0,
-"Prostatitis is a complicated focus needing 2–4 weeks with a well-penetrating agent.",
-[
-"Gram-negative bacteraemia",
-"/gram-negative-bacteraemia/"
-]
-],
-[
-"A man with HIV has PCP with a PaO2 of 8 kPa on air.",
-"What should be added to co-trimoxazole?",
-[
-"Prednisolone, started within 72 hours",
-"Nothing",
-"Caspofungin",
-"Rifampicin"
-],
-0,
-"Corticosteroids reduce mortality in hypoxic PCP when started within 72 hours.",
-[
-"HIV opportunistic infections",
-"/hiv-oi/"
-]
-],
-[
-"A woman with newly diagnosed HIV is on treatment for PCP.",
-"When should ART start?",
-[
-"Within 2 weeks",
-"After 6 months",
-"Only once CD4 is above 200",
-"After co-trimoxazole finishes and a 4-week gap"
-],
-0,
-"BHIVA: start ART within 2 weeks of PCP diagnosis.",
-[
-"HIV opportunistic infections",
-"/hiv-oi/"
-]
-],
-[
-"Cerebral toxoplasmosis treatment has not improved a patient clinically or on MRI after 2–3 weeks.",
-"What should be considered?",
-[
-"Primary CNS lymphoma: CSF EBV PCR and brain biopsy",
-"Doubling the pyrimethamine dose",
-"Stopping all treatment",
-"Adding fluconazole"
-],
-0,
-"Expect improvement within 1–2 weeks clinically and 2–3 weeks on imaging; if not, think lymphoma.",
-[
-"HIV opportunistic infections",
-"/hiv-oi/"
-]
-],
-[
-"A man with HIV (CD4 35) starts treatment for pulmonary TB.",
-"When should ART start?",
-[
-"Within 2 weeks of starting TB treatment",
-"After 8–12 weeks",
-"After TB treatment finishes",
-"Before TB treatment"
-],
-0,
-"With CD4 under 50, BHIVA recommends ART within 2 weeks of TB treatment.",
-[
-"HIV opportunistic infections",
-"/hiv-oi/"
-]
-],
-[
-"A woman with HIV has TB meningitis.",
-"What is the advice on ART timing?",
-[
-"Do not start ART early: it increases severe adverse events and death",
-"Start ART the same day",
-"Start ART within 3 days",
-"ART is never given"
-],
-0,
-"TB meningitis is the exception: early ART is harmful; discuss timing with the HIV team.",
-[
-"HIV opportunistic infections",
-"/hiv-oi/"
-]
-],
-[
-"A man with HIV and CD4 20 has CMV retinitis.",
-"What is the oral induction treatment?",
-[
-"Valganciclovir 900 mg twice daily, with urgent ophthalmology",
-"Aciclovir",
-"Foscarnet only by mouth",
-"No treatment until CD4 recovers"
-],
-0,
-"Valganciclovir induction for 14–21 days (or IV ganciclovir), with intravitreal therapy for sight-threatening lesions.",
-[
-"HIV opportunistic infections",
-"/hiv-oi/"
-]
-],
-[
-"MRI shows white matter lesions without mass effect, and CSF JC virus PCR is positive in a man with advanced HIV.",
-"What is the treatment?",
-[
-"Start effective ART: no specific antiviral works",
-"Cidofovir",
-"Ganciclovir",
-"High-dose steroids"
-],
-0,
-"PML has no specific antiviral treatment; immune recovery with ART is the only effective therapy.",
-[
-"HIV opportunistic infections",
-"/hiv-oi/"
-]
-],
-[
-"Co-trimoxazole, dapsone and primaquine are planned for a patient with PCP.",
-"Which test should be checked (without delaying treatment)?",
-[
-"G6PD",
-"HLA-B*5701",
-"Thiopurine methyltransferase",
-"Vitamin B12"
-],
-0,
-"These drugs can cause haemolysis in G6PD deficiency.",
-[
-"HIV opportunistic infections",
-"/hiv-oi/"
-]
-],
-[
-"Infective endocarditis is suspected in a stable patient not yet on antibiotics.",
-"How should blood cultures be taken?",
-[
-"3 sets, 30 minutes apart, before antibiotics",
-"One set from the line",
-"2 sets 24 hours apart",
-"After the first antibiotic dose"
-],
-0,
-"ESC: 3 sets of blood cultures 30 minutes apart before starting.",
-[
-"Endocarditis therapy",
-"/endocarditis/"
-]
-],
-[
-"A man has penicillin-susceptible viridans streptococcal endocarditis of a native valve, uncomplicated, with normal renal function.",
-"What short course is possible?",
-[
-"2 weeks of a β-lactam plus gentamicin",
-"1 week of amoxicillin",
-"2 weeks of oral amoxicillin alone",
-"None: always 6 weeks"
-],
-0,
-"A 2-week course with gentamicin is only for uncomplicated native valve IE with normal renal function.",
-[
-"Endocarditis therapy",
-"/endocarditis/"
-]
-],
-[
-"MSSA native valve endocarditis is being treated with flucloxacillin.",
-"Should gentamicin be added?",
-[
-"No: more nephrotoxicity with no benefit",
-"Yes, for 2 weeks",
-"Yes, for 6 weeks",
-"Only if the valve is mitral"
-],
-0,
-"ESC 2023 no longer recommends gentamicin for staphylococcal native valve IE.",
-[
-"Endocarditis therapy",
-"/endocarditis/"
-]
-],
-[
-"MSSA prosthetic valve endocarditis has been on flucloxacillin for 4 days and blood cultures are now negative.",
-"What should be added?",
-[
-"Rifampicin (plus gentamicin for the first 2 weeks)",
-"Vancomycin",
-"Clindamycin",
-"Nothing"
-],
-0,
-"Rifampicin is added after 3–5 days once the bacteraemia has cleared, for at least 6 weeks.",
-[
-"Endocarditis therapy",
-"/endocarditis/"
-]
-],
-[
-"E. faecalis endocarditis is high-level aminoglycoside resistant (HLAR).",
-"Which regimen is recommended?",
-[
-"Amoxicillin plus ceftriaxone for 6 weeks",
-"Amoxicillin plus gentamicin",
-"Ceftriaxone alone",
-"Vancomycin alone for 2 weeks"
-],
-0,
-"Amoxicillin plus ceftriaxone works for E. faecalis (not E. faecium) and avoids aminoglycosides.",
-[
-"Endocarditis therapy",
-"/endocarditis/"
-]
-],
-[
-"Culture-negative endocarditis is due to Coxiella burnetii (Q fever).",
-"What is the treatment?",
-[
-"Doxycycline plus hydroxychloroquine for more than 18 months",
-"Ceftriaxone for 4 weeks",
-"Amoxicillin for 6 weeks",
-"Doxycycline for 2 weeks"
-],
-0,
-"Q fever endocarditis needs prolonged doxycycline with hydroxychloroquine (monitor levels).",
-[
-"Endocarditis therapy",
-"/endocarditis/"
-]
-],
-[
-"A patient with streptococcal endocarditis had valve surgery on day 12 of treatment; valve cultures are negative.",
-"From when is the course counted?",
-[
-"From the first day of effective therapy (first negative blood culture)",
-"From the day of surgery",
-"From discharge",
-"From the first positive culture"
-],
-0,
-"Count from the first day of effective therapy; restart a full course only if valve cultures are positive.",
-[
-"Endocarditis therapy",
-"/endocarditis/"
-]
-],
-[
-"A stable patient with left-sided streptococcal endocarditis asks about switching to tablets.",
-"When can oral step-down first be considered (ESC 2023, POET)?",
-[
-"From day 10 of IV therapy if stable and criteria are met",
-"From day 2",
-"Only after 6 weeks of IV",
-"Never for left-sided IE"
-],
-0,
-"From day 10 (and 7 days after surgery), oral two-drug regimens can be considered if stability criteria and TOE allow.",
-[
-"Endocarditis therapy",
-"/endocarditis/"
-]
-],
-[
-"Granulicatella adiacens is the cause of endocarditis.",
-"What is typical of this organism?",
-[
-"Large vegetations: around half need valve replacement",
-"It is always a contaminant",
-"A 2-week course suffices",
-"Cephalosporins are inactive"
-],
-0,
-"Nutritionally variant streptococci cause complicated IE; treat for 6 weeks.",
-[
-"Endocarditis therapy",
-"/endocarditis/"
-]
-],
-[
-"Group B streptococcal prosthetic valve endocarditis is diagnosed.",
-"What does ESC recommend?",
-[
-"Surgery, because mortality is very high",
-"Oral amoxicillin",
-"2 weeks of penicillin",
-"Watchful waiting"
-],
-0,
-"Group B prosthetic valve IE has very high mortality: surgery is recommended.",
-[
-"Endocarditis therapy",
-"/endocarditis/"
-]
-],
-[
-"A HACEK organism causes native valve endocarditis.",
-"What is the standard treatment?",
-[
-"Ceftriaxone 2 g daily for 4 weeks",
-"Amoxicillin for 2 weeks",
-"Vancomycin for 6 weeks",
-"Doxycycline for 18 months"
-],
-0,
-"Ceftriaxone for 4 weeks (6 for prosthetic valves); ciprofloxacin is a less well validated alternative.",
-[
-"Endocarditis therapy",
-"/endocarditis/"
-]
-],
-[
-"A traveller has uncomplicated P. falciparum malaria (0.5% parasitaemia) and is eating.",
-"What is the drug of choice?",
-[
-"Artemether-lumefantrine",
-"Chloroquine",
-"IV artesunate",
-"Primaquine"
-],
-0,
-"Artemether-lumefantrine for 3 days; admit most patients for at least 24 hours.",
-[
+"A group of students swam in Lake Malawi. Five weeks later one has fever, urticaria, dry cough and an eosinophil count of 3.5.",
+"What is the most likely diagnosis?",
+[
+"Schistosomiasis (Katayama syndrome)",
+"Strongyloides",
 "Malaria",
-"/malaria/"
+"Dengue"
+],
+0,
+"Freshwater contact in Africa, then fever, urticaria, cough and eosinophilia 2 to 8 weeks later, is acute schistosomiasis. Serology may take 3 months to turn positive; screen the rest of the group.",
+[
+"Schistosomiasis",
+"/diseases/#dz-schisto"
 ]
 ],
 [
-"The parasite count of a patient on treatment for falciparum malaria rises slightly at 24 hours.",
-"What does this mean?",
+"A man who grew up in rural Jamaica is about to start high-dose prednisolone for vasculitis. He has intermittent itchy, fast-moving linear wheals on his buttocks and an eosinophilia.",
+"What is the most likely diagnosis?",
 [
-"Can be normal in the first 24–36 hours",
-"Definite treatment failure",
-"Artemisinin resistance",
-"Lab error"
+"Strongyloides",
+"Scabies",
+"Schistosomiasis",
+"Lyme disease"
 ],
 0,
-"Parasitaemia can rise in the first 24–36 hours without meaning failure; follow daily films.",
+"Larva currens with eosinophilia in someone from the tropics, decades on, is Strongyloides. Test and treat with ivermectin before steroids to prevent hyperinfection.",
 [
+"Strongyloides",
+"/diseases/#dz-strongyloides"
+]
+],
+[
+"A nurse returns from an Ebola outbreak response in DRC. Eight days later she has fever, myalgia and diarrhoea. Malaria test negative.",
+"What is the most likely diagnosis?",
+[
+"Viral haemorrhagic fever",
 "Malaria",
-"/malaria/"
+"Enteric fever",
+"Norovirus"
+],
+0,
+"Fever within 21 days of care for patients in an Ebola outbreak is a high VHF risk. Isolate, do the VHF risk assessment and call the infection specialist and the Imported Fever Service.",
+[
+"Viral haemorrhagic fever",
+"/diseases/#dz-vhf"
 ]
 ],
 [
-"A woman 9 weeks pregnant has uncomplicated falciparum malaria.",
-"What is the usual treatment?",
+"A backpacker was licked on an open graze by a stray dog in Bangkok 2 weeks ago and had no treatment. She is now well and asking what infection she is at risk of.",
+"What is the most likely diagnosis?",
 [
-"Quinine plus clindamycin, with specialist and obstetric input",
-"Doxycycline",
-"Primaquine",
-"Atovaquone-proguanil alone"
+"Rabies",
+"Pasteurella cellulitis",
+"Tetanus",
+"Leptospirosis"
 ],
 0,
-"Quinine plus clindamycin is usual in the first trimester; doxycycline and primaquine are avoided in pregnancy.",
+"Thailand is a rabies-risk country and a lick on broken skin is a category II–III exposure. She needs urgent post-exposure vaccine and a risk assessment for immunoglobulin via UKHSA.",
 [
-"Malaria",
-"/malaria/"
+"Rabies exposure",
+"/diseases/#dz-rabies"
 ]
 ],
 [
-"A man developed falciparum malaria despite taking atovaquone-proguanil prophylaxis.",
-"Which drug should not be used to treat him?",
+"A woman 28 weeks pregnant has a flu-like illness with fever and back ache a fortnight after eating soft unpasteurised cheese. Blood cultures grow Gram-positive bacilli.",
+"What is the most likely diagnosis?",
 [
-"Atovaquone-proguanil",
-"Artemether-lumefantrine",
-"Quinine plus doxycycline",
-"IV artesunate"
+"Listeriosis",
+"Group B strep",
+"Q fever",
+"Bacterial meningitis"
 ],
 0,
-"Do not treat with the drug taken as prophylaxis.",
+"Gram-positive bacilli in blood in pregnancy, after soft cheese or deli food, is Listeria until shown otherwise. Treat with high-dose amoxicillin (cephalosporins have no activity).",
 [
-"Malaria",
-"/malaria/"
+"Listeriosis",
+"/diseases/#dz-listeria"
 ]
 ],
 [
-"A woman returns from Uganda with falciparum malaria.",
-"Why discuss her with an ID consultant?",
-[
-"Artemisinin partial resistance is spreading in East Africa",
-"Chloroquine is first line there",
-"Uganda has only P. vivax",
-"She needs primaquine for P. falciparum"
-],
-0,
-"UKHSA highlights artemisinin partial resistance in Uganda, Kenya, Tanzania, Rwanda, Ethiopia and Eritrea.",
-[
-"Malaria",
-"/malaria/"
-]
-],
-[
-"A neutropenic patient with a Hickman line and fever is haemodynamically stable.",
-"Which is correct initial management (NICE)?",
-[
-"Piperacillin-tazobactam alone; keep the line",
-"Add vancomycin because of the line",
-"Remove the line immediately",
-"Add gentamicin routinely"
-],
-0,
-"Do not add a glycopeptide or aminoglycoside routinely, or remove the line, without a specific reason.",
-[
-"Neutropenic sepsis",
-"/neutropenic-sepsis/"
-]
-],
-[
-"A neutropenic patient’s fever settled after 3 days of antibiotics; neutrophils are still 0.3.",
-"When should empirical antibiotics stop (NICE)?",
-[
-"Once the sepsis has responded, whatever the neutrophil count",
-"Only when neutrophils exceed 1.0",
-"After 14 days",
-"Never while neutropenic"
-],
-0,
-"NICE: stop empirical antibiotics once the neutropenic sepsis has responded, regardless of neutrophil count.",
-[
-"Neutropenic sepsis",
-"/neutropenic-sepsis/"
-]
-],
-[
-"A patient on posaconazole prophylaxis has persistent neutropenic fever and new lung nodules.",
-"What antifungal approach is advised?",
-[
-"Switch class: liposomal amphotericin B",
-"Change to voriconazole",
-"Add fluconazole",
-"Increase the posaconazole dose only"
-],
-0,
-"Breakthrough on a mould-active azole: switch class and look for Mucorales and resistant moulds.",
-[
-"Neutropenic sepsis",
-"/neutropenic-sepsis/"
-]
-],
-[
-"Mucormycosis is possible in a neutropenic patient.",
-"Which antifungal class does not cover Mucorales?",
-[
-"Echinocandins",
-"Liposomal amphotericin B",
-"Isavuconazole",
-"Posaconazole"
-],
-0,
-"Echinocandins have no activity against Mucorales; use liposomal amphotericin B if a mould is suspected.",
-[
-"Neutropenic sepsis",
-"/neutropenic-sepsis/"
-]
-],
-[
-"A patient says her mother is allergic to penicillin, so she avoids it.",
-"What is the right action?",
-[
-"Not an allergy: penicillins can be given and the label removed",
-"Treat as high risk",
-"Refer for skin testing first",
-"Use cephalosporins only"
-],
-0,
-"A family history does not increase risk; de-label and update the record.",
-[
-"Penicillin allergy",
-"/penicillin-allergy/"
-]
-],
-[
-"A man had urticaria within an hour of amoxicillin.",
-"Which antibiotic should be avoided?",
-[
-"Cefalexin (shares a side chain with amoxicillin)",
-"Ceftriaxone",
-"Meropenem",
-"Aztreonam"
-],
-0,
-"Avoid cephalosporins with the same side chain as the culprit; dissimilar ones and carbapenems can usually be given.",
-[
-"Penicillin allergy",
-"/penicillin-allergy/"
-]
-],
-[
-"A woman had Stevens-Johnson syndrome after flucloxacillin.",
-"What is the advice?",
-[
-"Avoid all β-lactams unless an allergy specialist advises; never rechallenge",
-"A cephalosporin is safe",
-"Oral challenge with amoxicillin",
-"Desensitise"
-],
-0,
-"Drug challenge and desensitisation are contraindicated after SJS/TEN or DRESS.",
-[
-"Penicillin allergy",
-"/penicillin-allergy/"
-]
-],
-[
-"Aztreonam is considered for a patient with a severe penicillin allergy.",
-"Which β-lactam shares a side chain with aztreonam?",
-[
-"Ceftazidime",
-"Amoxicillin",
-"Meropenem",
-"Cefazolin"
-],
-0,
-"Aztreonam has no cross-reactivity with penicillins but shares a side chain with ceftazidime.",
-[
-"Penicillin allergy",
-"/penicillin-allergy/"
-]
-],
-[
-"Low-risk MSSA bacteraemia from a cannula: cultures cleared, afebrile, no deep focus.",
-"When can an oral switch be considered (SABATO)?",
-[
-"After 5–7 days of IV treatment",
-"Day 1",
-"Never: always 14 days IV",
-"After 6 weeks"
-],
-0,
-"SABATO showed early oral switch after 5–7 days IV was non-inferior in carefully selected low-risk SAB.",
-[
-"S. aureus bacteraemia",
-"/sab/"
-]
-],
-[
-"A junior suggests adding rifampicin to flucloxacillin for uncomplicated S. aureus bacteraemia.",
-"What is the evidence?",
-[
-"ARREST: no benefit, more adverse events and interactions",
-"It halves mortality",
-"It is mandatory",
-"It shortens treatment to 7 days"
-],
-0,
-"Rifampicin is not added routinely; it has a role with retained staphylococcal implants.",
-[
-"S. aureus bacteraemia",
-"/sab/"
-]
-],
-[
-"A patient with S. aureus bacteraemia has a pacemaker and a normal TTE.",
-"What next?",
-[
-"TOE",
-"No further imaging",
-"Repeat TTE in 6 weeks",
-"Cardiac MRI only"
-],
-0,
-"TOE after a negative TTE if there is an intracardiac device, valve disease, persistent bacteraemia, emboli or several foci.",
-[
-"S. aureus bacteraemia",
-"/sab/"
-]
-],
-[
-"MRSA bacteraemia persists after 5 days of vancomycin with adequate levels.",
-"What should be considered?",
-[
-"Switch to daptomycin 10 mg/kg and hunt for the source",
-"Add oral rifampicin alone",
-"Continue unchanged",
-"Stop all antibiotics"
-],
-0,
-"Persistent MRSA bacteraemia: consider daptomycin, TOE, whole-body imaging and removal of lines and devices.",
-[
-"S. aureus bacteraemia",
-"/sab/"
-]
-],
-[
-"S. aureus bacteraemia is due to vertebral osteomyelitis without an abscess.",
-"How long is treatment usually?",
-[
-"6 weeks",
-"14 days",
-"7 days",
-"6 months"
-],
-0,
-"Vertebral osteomyelitis or discitis: about 6 weeks, longer with an undrained abscess.",
-[
-"S. aureus bacteraemia",
-"/sab/"
-]
-],
-[
-"A man with cirrhosis, ascites and confusion has an INR of 2.1 and platelets of 45.",
-"Should a diagnostic tap wait for correction?",
-[
-"No: a diagnostic tap is safe without correction",
-"Yes: give FFP first",
-"Yes: give platelets first",
-"Avoid the tap altogether"
-],
-0,
-"Diagnostic paracentesis is safe with a raised INR or low platelets; SBP is often silent.",
-[
-"Spontaneous bacterial peritonitis",
-"/sbp/"
-]
-],
-[
-"After 48 hours of ceftriaxone for SBP, ascitic neutrophils have fallen by only 10%.",
-"What does this suggest?",
-[
-"Treatment failure: think resistance or secondary peritonitis",
-"Normal response",
-"Viral peritonitis",
-"Lab error"
-],
-0,
-"A fall under 25% at 48 hours suggests failure: broaden cover, get a CT and a surgical opinion.",
-[
-"Spontaneous bacterial peritonitis",
-"/sbp/"
-]
-],
-[
-"A man with cirrhosis presents with a variceal bleed and no signs of infection.",
-"Should he get antibiotics?",
-[
-"Yes: prophylaxis (e.g. ceftriaxone) for all",
-"Only if febrile",
-"Only if ascites is present",
-"No"
-],
-0,
-"Prophylactic antibiotics in cirrhosis with GI bleeding reduce infection, rebleeding and death.",
-[
-"Spontaneous bacterial peritonitis",
-"/sbp/"
-]
-],
-[
-"A woman has recovered from her first episode of SBP.",
-"What follows treatment?",
-[
-"Secondary prophylaxis: ciprofloxacin or co-trimoxazole daily",
-"Nothing",
-"Monthly paracentesis",
-"Lifelong IV antibiotics"
-],
-0,
-"Recurrence is common (up to 70% at 1 year): offer long-term prophylaxis and transplant assessment.",
-[
-"Spontaneous bacterial peritonitis",
-"/sbp/"
-]
-],
-[
-"A man with syphilis has blurred vision.",
-"How should he be managed?",
-[
-"Same-day ophthalmology and treat as neurosyphilis (IV benzylpenicillin for 14 days)",
-"Benzathine penicillin single dose",
-"Doxycycline for 14 days",
-"Wait for the RPR"
-],
-0,
-"Eye, ear or neurological involvement at any stage is treated as neurosyphilis.",
-[
-"Syphilis serology",
-"/syphilis/"
-]
-],
-[
-"A patient treated for syphilis years ago asks why her treponemal test is still positive.",
-"What is the explanation?",
-[
-"Treponemal tests stay positive for life; the RPR shows activity",
-"She has active syphilis",
-"Treatment failed",
-"It is a lab error"
-],
-0,
-"Treponemal antibodies persist; use the RPR to judge activity and response.",
-[
-"Syphilis serology",
-"/syphilis/"
-]
-],
-[
-"A partner of someone with early syphilis has a negative screen 2 weeks after exposure.",
-"What should be offered?",
-[
-"Epidemiological treatment (benzathine penicillin single dose)",
-"Reassurance only",
-"Repeat in 12 months",
-"Doxycycline for 28 days"
-],
-0,
-"Serology can be negative in the window period; contacts of early syphilis are treated and retested at 3 months.",
-[
-"Syphilis serology",
-"/syphilis/"
-]
-],
-[
-"After treatment, a man’s RPR rises fourfold from 1:4 to 1:16.",
-"What is most likely?",
-[
-"Reinfection (more common than treatment failure)",
-"Serofast state",
-"False positive",
-"Normal fluctuation"
-],
-0,
-"A fourfold rise means reinfection or failure: retreat according to stage and check for neurological involvement.",
-[
-"Syphilis serology",
-"/syphilis/"
-]
-],
-[
-"A 28-year-old with latent TB has no liver concerns or interacting drugs.",
-"Which NICE regimen is preferred?",
-[
-"3 months of isoniazid plus rifampicin",
-"6 months of rifampicin alone",
-"9 months of ethambutol",
-"No treatment under 35"
-],
-0,
-"3 months of isoniazid plus rifampicin (with pyridoxine) is preferred under 35; 6 months of isoniazid if rifamycin interactions matter.",
+"A man who moved from Somalia 2 years ago has 3 months of cough, night sweats and weight loss. Chest X-ray shows right upper lobe cavitation.",
+"What is the most likely diagnosis?",
 [
 "Tuberculosis",
-"/tb/"
-]
-],
-[
-"ALT is 6 times the upper limit of normal on standard TB treatment in an asymptomatic man.",
-"What should happen?",
-[
-"Stop rifampicin, isoniazid and pyrazinamide",
-"Continue and recheck in a week",
-"Stop ethambutol only",
-"Halve all doses"
-],
-0,
-"Stop if ALT is over 5 times normal, over 3 times with symptoms, or bilirubin rises; reintroduce one at a time.",
-[
-"Tuberculosis",
-"/tb/"
-]
-],
-[
-"A woman on the combined pill starts rifampicin.",
-"What should she be told?",
-[
-"Rifampicin makes hormonal contraception unreliable",
-"No interaction",
-"It turns the pill orange",
-"Double the pill dose and continue"
-],
-0,
-"Rifampicin is a strong enzyme inducer: check every interaction, including contraception.",
-[
-"Tuberculosis",
-"/tb/"
-]
-],
-[
-"A patient is about to start ethambutol.",
-"Which baseline check is specific to this drug?",
-[
-"Visual acuity and colour vision",
-"Hearing test",
-"ECG",
-"Uric acid"
-],
-0,
-"Ethambutol can cause optic neuritis: check vision at baseline and warn about visual symptoms.",
-[
-"Tuberculosis",
-"/tb/"
-]
-],
-[
-"A man is listed for a kidney transplant and needs latent TB screening.",
-"Which testing does NICE suggest in severe immunocompromise?",
-[
-"IGRA plus a concurrent Mantoux",
-"Mantoux alone",
-"Chest X-ray alone",
-"No testing"
-],
-0,
-"For severe immunocompromise, test with an IGRA plus a concurrent Mantoux.",
-[
-"Tuberculosis",
-"/tb/"
-]
-],
-[
-"Which streptococcus carries the highest risk of endocarditis per bacteraemia in the 2025 meta-analysis?",
-"Pick the highest-risk species.",
-[
-"S. mutans (about 47%)",
-"S. salivarius",
-"S. anginosus",
-"S. pneumoniae"
-],
-0,
-"S. mutans, S. cristatus, S. gordonii, S. sanguinis and S. gallolyticus carry the highest risk (Deas 2025).",
-[
-"Strep species and endocarditis risk",
-"/strep-ie-risk/"
-]
-],
-[
-"A patient is listed for elective splenectomy.",
-"When should vaccines ideally be given?",
-[
-"4–6 weeks before surgery (at least 2 weeks)",
-"The day before surgery",
-"6 months after",
-"Only if fever develops"
-],
-0,
-"Vaccinate 4–6 weeks before, at least 2 weeks before; if missed, give from 2 weeks after.",
-[
-"Asplenia and hyposplenism",
-"/asplenia/"
-]
-],
-[
-"A man without a spleen received PCV20 in 2026.",
-"When is he due another pneumococcal vaccine?",
-[
-"Every 5 years",
-"Never",
-"Every year",
-"At 65 only"
-],
-0,
-"Green Book chapter 25 recommends PCV20 every 5 years for asplenia and splenic dysfunction.",
-[
-"Asplenia and hyposplenism",
-"/asplenia/"
-]
-],
-[
-"A 34-year-old is starting a JAK inhibitor for rheumatoid arthritis.",
-"Which vaccine is particularly important?",
-[
-"Shingrix (non-live shingles vaccine)",
-"Live zoster vaccine",
-"BCG",
-"Yellow fever"
-],
-0,
-"JAK inhibitors raise shingles risk; Shingrix is offered to severely immunosuppressed adults from 18.",
-[
-"Infection screen before immunosuppression",
-"/immunosuppression-screen/"
-]
-],
-[
-"A woman from Bangladesh is about to start high-dose prednisolone for vasculitis.",
-"Which parasite should be screened for?",
-[
-"Strongyloides (serology), treating with ivermectin if positive",
-"Giardia",
-"Toxoplasma",
-"Enterobius"
-],
-0,
-"Steroids can trigger fatal Strongyloides hyperinfection in people from endemic areas.",
-[
-"Infection screen before immunosuppression",
-"/immunosuppression-screen/"
-]
-],
-[
-"A man stopped adalimumab 4 months ago and wants a yellow fever vaccine.",
-"What is the advice?",
-[
-"Live vaccines are avoided for 12 months after biologics, unless a specialist advises otherwise",
-"Give it now",
-"Give it with HNIG",
-"Give half a dose"
-],
-0,
-"Green Book chapter 6: no live vaccines during and for 12 months after biologic therapy without specialist advice.",
-[
-"Infection screen before immunosuppression",
-"/immunosuppression-screen/"
-]
-],
-[
-"A healthy child developed a chickenpox rash on Monday.",
-"Until when is she infectious (UKHSA, immunocompetent)?",
-[
-"5 days after the rash first appears",
-"21 days",
-"48 hours after the rash",
-"Until all scabs fall off"
-],
-0,
-"Immunocompetent cases are infectious from 24 hours before the rash to 5 days after it appears.",
-[
-"Infectious period calculator",
-"/infectious-period/"
-]
-],
-[
-"A measles rash started on Saturday.",
-"What is the infectious period?",
-[
-"4 days before to 4 full days after rash onset",
-"From rash onset for 7 days",
-"2 days before to 2 days after",
-"Until the rash fades"
-],
-0,
-"Measles cases are infectious from 4 days before to 4 full days after rash onset.",
-[
-"Infectious period calculator",
-"/infectious-period/"
-]
-],
-[
-"A child with whooping cough started azithromycin yesterday.",
-"When can she return to school?",
-[
-"After 48 hours of antibiotics",
-"After 21 days",
-"When the cough stops",
-"Immediately"
-],
-0,
-"Exclude for 48 hours after starting appropriate antibiotics (21 days from cough onset if untreated).",
-[
-"Infectious period calculator",
-"/infectious-period/"
-]
-],
-[
-"Which of these countries has endemic Lassa fever?",
-"Pick one.",
-[
-"Sierra Leone",
-"Kenya",
-"Brazil",
-"Thailand"
-],
-0,
-"Lassa fever is endemic in West Africa, including Sierra Leone, Liberia, Guinea and Nigeria.",
-[
-"Country lookup",
-"/countries/"
-]
-],
-[
-"A traveller is going to Sri Lanka.",
-"What is the malaria advice (UKHSA 2026)?",
-[
-"No risk: no chemoprophylaxis",
-"Atovaquone-proguanil",
-"Doxycycline",
-"Mefloquine"
-],
-0,
-"Sri Lanka has no malaria risk; dengue is the main mosquito-borne concern.",
-[
-"Country lookup",
-"/countries/"
-]
-],
-[
-"A man returns from a safari in South Africa with fever, headache and a black eschar on his ankle.",
-"What is the likely diagnosis and treatment?",
-[
-"African tick bite fever: doxycycline",
-"Anthrax: ciprofloxacin",
-"Malaria: artesunate",
-"Dengue: supportive care"
-],
-0,
-"Rickettsia africae causes fever with an eschar 5–14 days after tick bites; doxycycline treats it.",
-[
-"Returned traveller with fever",
-"/returned-traveller/"
-]
-],
-[
-"A patient has norovirus on a ward.",
-"When can isolation end?",
-[
-"48 hours after diarrhoea and vomiting stop",
-"After 24 hours of treatment",
-"After a negative stool PCR",
-"After 7 days"
-],
-0,
-"Norovirus: isolate until 48 hours symptom free; close bays to admissions in outbreaks.",
-[
-"Isolation and precautions",
-"/isolation/"
-]
-],
-[
-"A nursery child has had diarrhoea and vomiting.",
-"When can they return (no specific pathogen of concern)?",
-[
-"48 hours after symptoms stop",
-"24 hours after symptoms stop",
-"After a negative stool sample",
-"Immediately"
-],
-0,
-"Exclude until 48 hours after symptoms stop; no clearance samples are needed.",
-[
-"Exclusion and clearance",
-"/exclusion/"
-]
-],
-[
-"Vancomycin AUC monitoring with two levels is planned.",
-"When should the levels be taken?",
-[
-"Peak 1–2 hours after the end of the infusion and trough within 1 hour before the next dose, in the same interval",
-"Any two random times",
-"Trough only",
-"During the infusion"
-],
-0,
-"Two levels in the same dosing interval, ideally at steady state, with exact sample times recorded.",
-[
-"Vancomycin AUC calculator",
-"/vancomycin-auc/"
-]
-],
-[
-"A patient on voriconazole for aspergillosis needs TDM.",
-"When and what target?",
-[
-"Trough at day 2–5; aim for 1–5.5 mg/L",
-"Peak at 1 hour; aim for 20 mg/L",
-"Only if toxic",
-"Trough at week 6; aim for 0.5 mg/L"
-],
-0,
-"Check a trough at day 2–5 and again in week 2: 1–5.5 mg/L (2–5.5 for severe disease).",
-[
-"Antifungals and TDM",
-"/antifungals/"
-]
-],
-[
-"Invasive aspergillosis is diagnosed in a patient on tacrolimus.",
-"Which first-line drug has fewer side effects and shortens the QT?",
-[
-"Isavuconazole",
-"Voriconazole",
-"Fluconazole",
-"Caspofungin"
-],
-0,
-"Isavuconazole has fewer liver, visual and skin effects, shortens QT and does not routinely need TDM; check interactions with tacrolimus.",
-[
+"Community-acquired pneumonia",
 "Aspergillosis",
-"/aspergillosis/"
+"Aspiration pneumonia"
+],
+0,
+"Weeks of cough, sweats and weight loss with upper-lobe cavitation in someone from a high-incidence country is pulmonary TB. Isolate, send 3 sputum samples for smear, culture and NAAT.",
+[
+"Tuberculosis",
+"/diseases/#dz-tb"
+]
+],
+[
+"An unvaccinated teacher came back from Morocco a month ago. She has nausea, dark urine, jaundice and ALT 2,400.",
+"What is the most likely diagnosis?",
+[
+"Hepatitis A",
+"Hepatitis B",
+"Leptospirosis",
+"Malaria"
+],
+0,
+"Acute hepatitis 2 to 6 weeks after travel to an endemic area without vaccination is most likely hepatitis A. Send HAV IgM; notify, and vaccinate household contacts.",
+[
+"Hepatitis A",
+"/diseases/#dz-hepa"
+]
+],
+[
+"A 60-year-old man who has not travelled has jaundice and ALT 1,800. He often eats undercooked pork sausages. HAV IgM and HBsAg are negative.",
+"What is the most likely diagnosis?",
+[
+"Hepatitis E",
+"Hepatitis C",
+"Hepatitis A",
+"Liver abscess"
+],
+0,
+"In the UK hepatitis E genotype 3 is the commonest acute viral hepatitis and comes from undercooked pork. Send HEV IgM and PCR; it can become chronic in the immunosuppressed.",
+[
+"Hepatitis E",
+"/diseases/#dz-hepe"
+]
+],
+[
+"A 25-year-old man returns from a holiday in Thailand where he had unprotected sex. Three months later he has jaundice and ALT 3,000.",
+"What is the most likely diagnosis?",
+[
+"Hepatitis B",
+"Hepatitis A",
+"Hepatitis E",
+"Glandular fever (EBV)"
+],
+0,
+"Acute hepatitis 6 weeks to 6 months after unprotected sex suggests hepatitis B. Send HBsAg and anti-HBc IgM, and test for HIV, syphilis and hepatitis C.",
+[
+"Hepatitis B",
+"/diseases/#dz-hepb"
+]
+],
+[
+"A man who injected drugs in his twenties is found to have ALT 110 and a platelet count of 130 on routine bloods. He feels well.",
+"What is the most likely diagnosis?",
+[
+"Hepatitis C",
+"Hepatitis A",
+"Hepatitis E",
+"Brucellosis"
+],
+0,
+"Past injecting drug use is the main UK risk for hepatitis C, which is usually silent for years. Test for HCV antibody with reflex RNA; treatment cures over 95%.",
+[
+"Hepatitis C",
+"/diseases/#dz-hepc"
+]
+],
+[
+"A man returns from trekking in Nepal with 3 weeks of bloating, sulphurous burps and loose, greasy stools. No fever or blood.",
+"What is the most likely diagnosis?",
+[
+"Giardiasis",
+"Shigella",
+"Campylobacter",
+"Enteric fever"
+],
+0,
+"Prolonged non-bloody diarrhoea with bloating, malabsorption and eggy burps after drinking untreated water is giardiasis. Send stool antigen or PCR; treat with metronidazole or tinidazole.",
+[
+"Giardiasis",
+"/diseases/#dz-giardia"
+]
+],
+[
+"A man who has sex with men has fever, abdominal cramps and bloody diarrhoea with no travel. Two partners have similar symptoms.",
+"What is the most likely diagnosis?",
+[
+"Shigella",
+"Campylobacter",
+"Norovirus",
+"C. difficile infection"
+],
+0,
+"Shigella spreads sexually between men, often with multidrug resistance. Send stool culture so susceptibilities guide treatment, and offer a sexual health screen.",
+[
+"Shigella",
+"/diseases/#dz-shigella"
+]
+],
+[
+"A 5-year-old has bloody diarrhoea 4 days after a petting farm visit. Bloods show haemoglobin 82, platelets 40 and creatinine 140.",
+"What is the most likely diagnosis?",
+[
+"STEC (E. coli O157)",
+"Shigella",
+"Campylobacter",
+"Salmonella"
+],
+0,
+"Bloody diarrhoea after a farm visit, then anaemia, thrombocytopenia and AKI, is STEC with haemolytic uraemic syndrome. Avoid antibiotics and antimotility drugs; notify urgently.",
+[
+"STEC (E. coli O157)",
+"/diseases/#dz-stec"
+]
+],
+[
+"A man has fever, severe cramping abdominal pain and bloody diarrhoea 3 days after a barbecue with undercooked chicken.",
+"What is the most likely diagnosis?",
+[
+"Campylobacter",
+"STEC (E. coli O157)",
+"Norovirus",
+"Giardiasis"
+],
+0,
+"Campylobacter is the commonest bacterial gastroenteritis in the UK, usually from poultry, with an incubation of 2 to 5 days. Most need no antibiotics.",
+[
+"Campylobacter",
+"/diseases/#dz-campylobacter"
+]
+],
+[
+"Eighteen people at a wedding have fever, vomiting and diarrhoea 12 to 36 hours after a buffet that included homemade mayonnaise made with raw eggs.",
+"What is the most likely diagnosis?",
+[
+"Non-typhoidal Salmonella",
+"Norovirus",
+"Campylobacter",
+"Enteric fever"
+],
+0,
+"An incubation of 12 to 72 hours with fever and diarrhoea after raw egg points to non-typhoidal Salmonella. Notify the health protection team; antibiotics only for severe disease or high risk.",
+[
+"Non-typhoidal Salmonella",
+"/diseases/#dz-salmonella"
+]
+],
+[
+"On a care home unit 12 residents and 4 staff develop sudden projectile vomiting and watery diarrhoea over 2 days in January. Each recovers in 48 hours.",
+"What is the most likely diagnosis?",
+[
+"Norovirus",
+"C. difficile infection",
+"Salmonella",
+"Campylobacter"
+],
+0,
+"Explosive vomiting and diarrhoea in winter, an incubation of 12 to 48 hours, short illness and staff affected is norovirus. Close the unit to admissions and clean with chlorine.",
+[
+"Norovirus",
+"/diseases/#dz-norovirus"
+]
+],
+[
+"A woman on day 6 of co-amoxiclav for pneumonia has 6 watery stools a day, fever and WCC 19.",
+"What is the most likely diagnosis?",
+[
+"C. difficile infection",
+"Norovirus",
+"Diverticulitis",
+"Salmonella"
+],
+0,
+"New diarrhoea after antibiotics with fever and a raised white count is C. difficile until shown otherwise. Send stool for GDH and toxin, isolate, and stop unnecessary antibiotics. WCC over 15 marks severe disease.",
+[
+"Clostridioides difficile infection",
+"/diseases/#dz-cdiff"
+]
+],
+[
+"A man returns from a hotel stay in Spain with fever, confusion, diarrhoea and right lower lobe consolidation. Sodium is 126.",
+"What is the most likely diagnosis?",
+[
+"Legionnaires’ disease",
+"Community-acquired pneumonia (pneumococcal)",
+"Q fever",
+"Influenza"
+],
+0,
+"Pneumonia after a hotel stay, with hyponatraemia, confusion and diarrhoea, suggests Legionella. Send a urinary antigen and a sputum for culture and PCR; add a macrolide or quinolone.",
+[
+"Legionnaires’ disease",
+"/diseases/#dz-legionella"
+]
+],
+[
+"A 30-year-old has had a cough for 5 weeks with bouts that end in a whoop and vomiting. Between bouts she feels well.",
+"What is the most likely diagnosis?",
+[
+"Whooping cough (pertussis)",
+"Influenza",
+"Tuberculosis",
+"Community-acquired pneumonia"
+],
+0,
+"Paroxysmal cough over 2 weeks with whoop or post-tussive vomiting is pertussis. After 3 weeks culture is unlikely to help: use anti-pertussis toxin IgG in oral fluid or serum. Notify.",
+[
+"Whooping cough (pertussis)",
+"/diseases/#dz-pertussis"
+]
+],
+[
+"In January a care home resident develops sudden fever, myalgia and dry cough. Three other residents have the same symptoms.",
+"What is the most likely diagnosis?",
+[
+"Influenza",
+"COVID-19",
+"Legionnaires’ disease",
+"Norovirus"
+],
+0,
+"Abrupt fever and myalgia in winter in a closed setting is influenza until tested. Send a respiratory viral PCR and start oseltamivir for those at risk without waiting.",
+[
+"Influenza",
+"/diseases/#dz-influenza"
+]
+],
+[
+"A man found collapsed after an alcohol binge has fever and right lower lobe consolidation 2 days later.",
+"What is the most likely diagnosis?",
+[
+"Aspiration pneumonia",
+"Legionnaires’ disease",
+"Tuberculosis",
+"Empyema"
+],
+0,
+"Reduced consciousness then right lower lobe consolidation (the right main bronchus is more vertical) suggests aspiration. Most cases are covered by standard pneumonia treatment.",
+[
+"Aspiration pneumonia",
+"/diseases/#dz-aspiration"
+]
+],
+[
+"A man treated for pneumonia for a week still spikes fevers. Ultrasound shows a loculated pleural effusion; aspirate pH is 7.0.",
+"What is the most likely diagnosis?",
+[
+"Empyema and parapneumonic effusion",
+"Hospital-acquired pneumonia",
+"Tuberculosis",
+"Aspergillosis"
+],
+0,
+"Ongoing fever with a pleural fluid pH under 7.2 means a complicated parapneumonic effusion or empyema. It needs a chest drain, and prolonged antibiotics.",
+[
+"Empyema and parapneumonic effusion",
+"/diseases/#dz-empyema"
+]
+],
+[
+"A man with untreated HIV (CD4 40) has 3 weeks of dry cough and breathlessness. He desaturates to 86% on walking. Chest X-ray shows bilateral perihilar ground glass.",
+"What is the most likely diagnosis?",
+[
+"Pneumocystis pneumonia",
+"Tuberculosis",
+"Community-acquired pneumonia",
+"Influenza"
+],
+0,
+"Subacute dry cough, exertional desaturation and diffuse ground glass at a CD4 under 200 is PCP. Send induced sputum or BAL PCR and β-D-glucan; treat with co-trimoxazole plus steroids if hypoxic.",
+[
+"Pneumocystis pneumonia (PCP/PJP)",
+"/diseases/#dz-pjp"
+]
+],
+[
+"A woman with advanced HIV has 2 weeks of worsening headache and mild confusion. The LP opening pressure is 34 cm H2O.",
+"What is the most likely diagnosis?",
+[
+"Cryptococcal meningitis",
+"Bacterial meningitis",
+"Brain abscess",
+"Encephalitis"
+],
+0,
+"Subacute headache with high opening pressure in advanced HIV is cryptococcal meningitis. Send CSF cryptococcal antigen. Manage raised pressure with repeated LPs.",
+[
+"Cryptococcal meningitis",
+"/diseases/#dz-crypto"
+]
+],
+[
+"A man 2 weeks into induction chemotherapy for AML is still neutropenic and febrile on broad-spectrum antibiotics. CT chest shows nodules with a halo sign.",
+"What is the most likely diagnosis?",
+[
+"Invasive aspergillosis",
+"Pneumocystis pneumonia",
+"Candidaemia",
+"Tuberculosis"
+],
+0,
+"Persistent neutropenic fever with nodules and a halo sign on CT suggests invasive aspergillosis. Send serum galactomannan and consider BAL; start voriconazole or another mould-active azole.",
+[
+"Invasive aspergillosis",
+"/diseases/#dz-aspergillosis"
+]
+],
+[
+"A patient on ICU after a bowel perforation, with a central line and TPN, is febrile on meropenem. Serum β-D-glucan is strongly positive.",
+"What is the most likely diagnosis?",
+[
+"Candidaemia",
+"Gram-negative bacteraemia",
+"Invasive aspergillosis",
+"C. difficile infection"
+],
+0,
+"Abdominal surgery, a central line, TPN and broad-spectrum antibiotics are the classic risks for Candida bloodstream infection. Take cultures, remove the line, start an echinocandin and do eye and echo checks.",
+[
+"Candidaemia",
+"/diseases/#dz-candidaemia"
+]
+],
+[
+"A woman 8 days after chemotherapy for breast cancer has a temperature of 38.4 °C. Neutrophils are 0.2. She has no focus.",
+"What is the most likely diagnosis?",
+[
+"Neutropenic sepsis",
+"Invasive aspergillosis",
+"Line infection",
+"Candidaemia"
+],
+0,
+"Fever with neutrophils under 0.5 after chemotherapy is neutropenic sepsis. Give IV piperacillin–tazobactam within an hour of arrival; do not wait for the count.",
+[
+"Neutropenic sepsis",
+"/diseases/#dz-neutsep"
+]
+],
+[
+"A student in halls has had fever and headache for 12 hours and is now drowsy with neck stiffness and a non-blanching rash.",
+"What is the most likely diagnosis?",
+[
+"Bacterial meningitis",
+"Encephalitis",
+"Measles",
+"Viral haemorrhagic fever"
+],
+0,
+"Fever, headache, neck stiffness and a non-blanching rash is meningococcal disease. Give IV ceftriaxone at once; take blood cultures and meningococcal PCR, but do not delay treatment for an LP.",
+[
+"Bacterial meningitis",
+"/diseases/#dz-meningitis"
+]
+],
+[
+"A 50-year-old woman has 3 days of fever, odd behaviour and word-finding difficulty, then a seizure. MRI shows a left temporal lobe abnormality.",
+"What is the most likely diagnosis?",
+[
+"Encephalitis",
+"Bacterial meningitis",
+"Brain abscess",
+"Cryptococcal meningitis"
+],
+0,
+"Fever with altered behaviour, seizure and temporal lobe changes is herpes simplex encephalitis until shown otherwise. Start IV aciclovir straight away and send CSF HSV PCR.",
+[
+"Encephalitis",
+"/diseases/#dz-encephalitis"
+]
+],
+[
+"A man with a recent dental abscess has 2 weeks of worsening headache and a new left-sided weakness. He is afebrile. CT shows a ring-enhancing lesion.",
+"What is the most likely diagnosis?",
+[
+"Brain abscess",
+"Bacterial meningitis",
+"Encephalitis",
+"Cryptococcal meningitis"
+],
+0,
+"Headache with a focal deficit and a ring-enhancing lesion, after a dental or sinus source, is a brain abscess; fever is often absent. Discuss with neurosurgery for aspiration before antibiotics if possible.",
+[
+"Brain abscess",
+"/diseases/#dz-brainabscess"
+]
+],
+[
+"A man who injects drugs has a fortnight of fever and breathlessness. A new murmur is heard; chest X-ray shows multiple cavitating nodules.",
+"What is the most likely diagnosis?",
+[
+"Infective endocarditis",
+"Tuberculosis",
+"Community-acquired pneumonia",
+"Aspergillosis"
+],
+0,
+"Fever in someone who injects drugs, with a murmur and septic pulmonary emboli, is right-sided (tricuspid) endocarditis, usually S. aureus. Take 3 sets of blood cultures and arrange echo.",
+[
+"Infective endocarditis",
+"/diseases/#dz-ie"
+]
+],
+[
+"A haemodialysis patient with a tunnelled line has rigors during dialysis. Blood cultures grow Gram-positive cocci in clusters, coagulase-positive.",
+"What is the most likely diagnosis?",
+[
+"Staphylococcus aureus bacteraemia",
+"Line infection with coagulase-negative staph",
+"Infective endocarditis (streptococcal)",
+"Candidaemia"
+],
+0,
+"Coagulase-positive cocci in clusters is S. aureus. Every S. aureus bacteraemia needs repeat cultures, a source search, echo, and at least 14 days of IV treatment; remove the line.",
+[
+"Staphylococcus aureus bacteraemia",
+"/diseases/#dz-sab"
+]
+],
+[
+"A woman on home TPN through a Hickman line has fever and rigors starting minutes after each line flush. Line cultures flag positive 3 hours before peripheral cultures.",
+"What is the most likely diagnosis?",
+[
+"Line infection (catheter-related bloodstream infection)",
+"Infective endocarditis",
+"Pyelonephritis",
+"Candidaemia"
+],
+0,
+"Rigors on flushing, and a line culture positive 2 hours or more before the peripheral one (differential time to positivity), point to a catheter-related bloodstream infection.",
+[
+"Line infection (catheter-related bloodstream infection)",
+"/diseases/#dz-crbsi"
+]
+],
+[
+"A 78-year-old woman with a long-term catheter is confused and hypotensive. Blood cultures grow Gram-negative rods; the urine dip is strongly positive.",
+"What is the most likely diagnosis?",
+[
+"Gram-negative bacteraemia (urinary source)",
+"Staphylococcus aureus bacteraemia",
+"Candidaemia",
+"C. difficile infection"
+],
+0,
+"Gram-negative rods in blood with a urinary catheter and positive urine is a urosepsis bacteraemia, usually E. coli or Klebsiella. Change the catheter and tailor to susceptibilities.",
+[
+"Gram-negative bacteraemia",
+"/diseases/#dz-gnb"
+]
+],
+[
+"A woman with known gallstones has fever with rigors, right upper quadrant pain and jaundice. ALP and bilirubin are both high.",
+"What is the most likely diagnosis?",
+[
+"Acute cholangitis",
+"Liver abscess",
+"Hepatitis A",
+"Pyelonephritis"
+],
+0,
+"Charcot’s triad of fever, right upper quadrant pain and jaundice is ascending cholangitis. It needs antibiotics and biliary drainage (ERCP) if not settling.",
+[
+"Acute cholangitis",
+"/diseases/#dz-cholangitis"
+]
+],
+[
+"A man of Taiwanese origin with diabetes has fever and right upper quadrant pain. Ultrasound shows a 6 cm fluid-filled lesion in the right lobe of the liver, and he has new floaters in one eye. Blood cultures grow Klebsiella pneumoniae.",
+"What is the most likely diagnosis?",
+[
+"Liver abscess",
+"Acute cholangitis",
+"Hepatitis E",
+"Infective endocarditis"
+],
+0,
+"Hypervirulent Klebsiella pneumoniae causes liver abscess in East Asian diabetics, with metastatic spread such as endophthalmitis. Drain, culture and get an urgent eye review.",
+[
+"Liver abscess",
+"/diseases/#dz-liverabscess"
+]
+],
+[
+"A man with alcohol-related cirrhosis and ascites becomes more confused, with mild abdominal discomfort. Ascitic neutrophils are 480 per mm³.",
+"What is the most likely diagnosis?",
+[
+"Spontaneous bacterial peritonitis",
+"Intra-abdominal infection (secondary peritonitis)",
+"C. difficile infection",
+"Encephalitis"
+],
+0,
+"An ascitic neutrophil count of 250 or more in cirrhosis is SBP. Symptoms can be subtle, such as encephalopathy alone. Treat, give albumin, and consider prophylaxis afterwards.",
+[
+"Spontaneous bacterial peritonitis",
+"/diseases/#dz-sbp"
+]
+],
+[
+"A 64-year-old has 3 days of left iliac fossa pain, fever and tenderness. CRP 140. He opens his bowels normally.",
+"What is the most likely diagnosis?",
+[
+"Diverticulitis",
+"Acute cholangitis",
+"Pyelonephritis",
+"C. difficile infection"
+],
+0,
+"Left iliac fossa pain with fever in an older adult is diverticulitis. Uncomplicated disease in a well patient may not need antibiotics; CT if severe or not settling.",
+[
+"Diverticulitis",
+"/diseases/#dz-diverticulitis"
+]
+],
+[
+"A 45-year-old has had epigastric pain for 3 months. He has no alarm features and is not on NSAIDs. A stool antigen test is positive.",
+"What is the most likely diagnosis?",
+[
+"Helicobacter pylori",
+"Diverticulitis",
+"Giardiasis",
+"Acute cholangitis"
+],
+0,
+"A positive stool antigen in dyspepsia without alarm features confirms H. pylori. Stop PPIs 2 weeks before testing; treat with triple therapy for 7 days.",
+[
+"Helicobacter pylori",
+"/diseases/#dz-hpylori"
+]
+],
+[
+"A 25-year-old woman has 2 days of dysuria, then fever, rigors, loin pain and vomiting. She is tender in the right renal angle.",
+"What is the most likely diagnosis?",
+[
+"Pyelonephritis",
+"Lower UTI (cystitis)",
+"PID",
+"Acute cholangitis"
+],
+0,
+"Urinary symptoms with fever, loin pain and renal angle tenderness is pyelonephritis. Send urine culture (and blood cultures if unwell); first-line oral options are cefalexin or ciprofloxacin.",
+[
+"Pyelonephritis",
+"/diseases/#dz-pyelo"
+]
+],
+[
+"A healthy 30-year-old non-pregnant woman has 2 days of dysuria, frequency and suprapubic discomfort. No fever, no vaginal discharge.",
+"What is the most likely diagnosis?",
+[
+"Lower UTI (cystitis)",
+"Pyelonephritis",
+"Chlamydia",
+"Vulvovaginal candidiasis"
+],
+0,
+"Two or more of dysuria, nocturia and cloudy urine without discharge in a woman under 65 is likely cystitis. Diagnose on symptoms and treat with 3 days of nitrofurantoin.",
+[
+"Lower UTI (cystitis)",
+"/diseases/#dz-cystitis"
+]
+],
+[
+"A 55-year-old man has fever, perineal pain, dysuria and difficulty passing urine. Rectal examination finds an exquisitely tender prostate.",
+"What is the most likely diagnosis?",
+[
+"Acute prostatitis",
+"Pyelonephritis",
+"Epididymo-orchitis",
+"Gonorrhoea"
+],
+0,
+"Fever with perineal pain, urinary symptoms and a tender, boggy prostate is acute bacterial prostatitis. Send urine culture; treat with a quinolone such as ciprofloxacin.",
+[
+"Acute prostatitis",
+"/diseases/#dz-prostatitis"
+]
+],
+[
+"A 22-year-old man has a 2-day history of one-sided scrotal pain and swelling with urethral discharge.",
+"What is the most likely diagnosis?",
+[
+"Epididymo-orchitis",
+"Mumps",
+"Acute prostatitis",
+"Syphilis"
+],
+0,
+"Gradual unilateral scrotal pain with urethral discharge in a young man is epididymo-orchitis, usually from chlamydia or gonorrhoea. Exclude torsion; send NAAT and treat for both.",
+[
+"Epididymo-orchitis",
+"/diseases/#dz-epididymo"
+]
+],
+[
+"A man has 3 days of purulent urethral discharge and dysuria after unprotected sex with a new partner. Urethral Gram stain shows intracellular Gram-negative diplococci.",
+"What is the most likely diagnosis?",
+[
+"Gonorrhoea",
+"Chlamydia",
+"Trichomoniasis",
+"Genital herpes"
+],
+0,
+"Gram-negative intracellular diplococci on urethral microscopy is gonorrhoea. Take a culture for susceptibilities before giving ceftriaxone 1 g IM.",
+[
+"Gonorrhoea",
+"/diseases/#dz-gonorrhoea"
+]
+],
+[
+"A man has a painless ulcer on his penis that has healed. Six weeks later he has a non-itchy rash on his trunk, palms and soles.",
+"What is the most likely diagnosis?",
+[
+"Syphilis",
+"Genital herpes",
+"Mpox",
+"Scabies"
+],
+0,
+"A painless chancre followed by a palm and sole rash is primary then secondary syphilis. Send syphilis serology (treponemal EIA, then RPR); treat with benzathine penicillin.",
+[
+"Syphilis",
+"/diseases/#dz-syphilis"
+]
+],
+[
+"A 20-year-old woman has several painful shallow ulcers on the vulva, dysuria and fever with tender inguinal nodes.",
+"What is the most likely diagnosis?",
+[
+"Genital herpes",
+"Syphilis",
+"Chlamydia",
+"Bacterial vaginosis"
+],
+0,
+"Multiple painful genital ulcers with systemic upset is primary genital herpes. Swab for HSV PCR and start aciclovir within 5 days of onset.",
+[
+"Genital herpes",
+"/diseases/#dz-herpes"
+]
+],
+[
+"A 24-year-old woman has lower abdominal pain, deep dyspareunia and fever. On exam there is cervical motion tenderness. Pregnancy test negative.",
+"What is the most likely diagnosis?",
+[
+"Pelvic inflammatory disease",
+"Lower UTI (cystitis)",
+"Diverticulitis",
+"Bacterial vaginosis"
+],
+0,
+"Lower abdominal pain with cervical motion or adnexal tenderness in a sexually active woman is PID. Treat empirically; a negative chlamydia or gonorrhoea test does not exclude it.",
+[
+"Pelvic inflammatory disease",
+"/diseases/#dz-pid"
+]
+],
+[
+"A woman has a frothy, yellow-green, offensive vaginal discharge with vulval itch. The cervix has punctate haemorrhages.",
+"What is the most likely diagnosis?",
+[
+"Trichomoniasis",
+"Bacterial vaginosis",
+"Vulvovaginal candidiasis",
+"Gonorrhoea"
+],
+0,
+"Frothy green-yellow discharge and a ‘strawberry cervix’ suggest Trichomonas vaginalis. Confirm with NAAT; treat with metronidazole and treat partners.",
+[
+"Trichomoniasis",
+"/diseases/#dz-trich"
+]
+],
+[
+"A woman has a thin, grey, fishy-smelling discharge that is worse after sex. Vaginal pH is 5.5. No itch.",
+"What is the most likely diagnosis?",
+[
+"Bacterial vaginosis",
+"Vulvovaginal candidiasis",
+"Trichomoniasis",
+"Chlamydia"
+],
+0,
+"Thin grey discharge with a fishy odour and pH over 4.5 is bacterial vaginosis. It is not sexually transmitted, so partners do not need treatment.",
+[
+"Bacterial vaginosis",
+"/diseases/#dz-bv"
+]
+],
+[
+"A woman recently treated with antibiotics has vulval itch and soreness with a thick white non-offensive discharge. Vaginal pH is 4.",
+"What is the most likely diagnosis?",
+[
+"Vulvovaginal candidiasis",
+"Bacterial vaginosis",
+"Trichomoniasis",
+"Genital herpes"
+],
+0,
+"Itch with thick white discharge and a normal pH (4.5 or below) is thrush. Treat with oral fluconazole 150 mg or a clotrimazole pessary.",
+[
+"Vulvovaginal candidiasis",
+"/diseases/#dz-vvc"
+]
+],
+[
+"A 19-year-old woman has postcoital bleeding and a mucopurulent cervicitis. Her partner has dysuria.",
+"What is the most likely diagnosis?",
+[
+"Chlamydia",
+"Bacterial vaginosis",
+"Vulvovaginal candidiasis",
+"Trichomoniasis"
+],
+0,
+"Chlamydia is the commonest bacterial STI in the UK and often presents with cervicitis and postcoital bleeding. Send a vulvovaginal NAAT; treat with doxycycline for 7 days.",
+[
+"Chlamydia",
+"/diseases/#dz-chlamydia"
+]
+],
+[
+"A man who has sex with men has fever, sore throat, a maculopapular rash and mouth ulcers 3 weeks after condomless sex. EBV and CMV IgM are negative.",
+"What is the most likely diagnosis?",
+[
+"HIV (primary infection)",
+"Glandular fever (EBV)",
+"Syphilis",
+"Measles"
+],
+0,
+"A glandular fever-like illness with rash and ulcers after a recent sexual risk is primary HIV. Send a fourth-generation HIV test (antigen and antibody).",
+[
+"HIV (new diagnosis and PEP)",
+"/diseases/#dz-hiv"
+]
+],
+[
+"A man has fever and swollen inguinal nodes, then several firm, umbilicated pustules on the genitals and perianal area after sex with new partners at a festival.",
+"What is the most likely diagnosis?",
+[
+"Mpox",
+"Genital herpes",
+"Syphilis",
+"Chickenpox"
+],
+0,
+"Lymphadenopathy, then firm umbilicated lesions in the anogenital area after sexual contact, suggests mpox. Swab lesions for mpox PCR and isolate.",
+[
+"Mpox",
+"/diseases/#dz-mpox"
+]
+],
+[
+"An unvaccinated 4-year-old has fever, cough, coryza and red eyes, and 3 days later a red maculopapular rash starting behind the ears. There are white spots on the buccal mucosa.",
+"What is the most likely diagnosis?",
+[
+"Measles",
+"Scarlet fever",
+"Chickenpox",
+"Glandular fever (EBV)"
+],
+0,
+"The 3 Cs (cough, coryza, conjunctivitis), Koplik spots and a rash spreading from the head is measles. Isolate, send a saliva swab for PCR and notify on suspicion.",
+[
+"Measles",
+"/diseases/#dz-measles"
+]
+],
+[
+"A 20-year-old student who had one MMR dose has fever and painful swelling in front of both ears. A week later he has a painful, swollen testicle.",
+"What is the most likely diagnosis?",
+[
+"Mumps",
+"Epididymo-orchitis (bacterial)",
+"Glandular fever (EBV)",
+"Measles"
+],
+0,
+"Bilateral parotitis, then orchitis, in a partly vaccinated young adult is mumps. Send a saliva swab for PCR; notify. Orchitis is commoner after puberty.",
+[
+"Mumps",
+"/diseases/#dz-mumps"
+]
+],
+[
+"A 3-year-old has fever and itchy crops of spots on the trunk: some are papules, some vesicles and some crusted.",
+"What is the most likely diagnosis?",
+[
+"Chickenpox (varicella)",
+"Impetigo",
+"Scabies",
+"Mpox"
+],
+0,
+"Lesions at different stages (papules, vesicles, crusts) spreading in crops, mainly on the trunk, are chickenpox. Infectious until all lesions have crusted over.",
+[
+"Chickenpox (varicella)",
+"/diseases/#dz-chickenpox"
+]
+],
+[
+"A 74-year-old has burning pain in a band around the left side of her chest, then 2 days later a vesicular rash that stops at the midline.",
+"What is the most likely diagnosis?",
+[
+"Shingles (herpes zoster)",
+"Cellulitis",
+"Chickenpox",
+"Impetigo"
+],
+0,
+"Pain then a vesicular rash in one dermatome, not crossing the midline, is shingles. Antivirals help most within 72 hours of rash onset.",
+[
+"Shingles (herpes zoster)",
+"/diseases/#dz-shingles"
+]
+],
+[
+"A 6-year-old has a sore throat, fever and a sandpaper-like rash on the trunk with flushed cheeks and a strawberry tongue.",
+"What is the most likely diagnosis?",
+[
+"Scarlet fever",
+"Measles",
+"Glandular fever (EBV)",
+"Toxic shock syndrome"
+],
+0,
+"A rough sandpaper rash with a strawberry tongue after a sore throat is scarlet fever, from group A strep. Treat with penicillin V for 10 days and notify.",
+[
+"Scarlet fever and invasive group A strep",
+"/diseases/#dz-scarlet"
+]
+],
+[
+"A 19-year-old woman using tampons has sudden high fever, vomiting, a diffuse red sunburn-like rash and BP 80/40.",
+"What is the most likely diagnosis?",
+[
+"Toxic shock syndrome",
+"Bacterial meningitis",
+"Scarlet fever",
+"Measles"
+],
+0,
+"Fever, shock and an erythrodermic rash with a retained tampon is staphylococcal toxic shock. Remove the source, give a cell-wall antibiotic plus clindamycin, and consider IVIG.",
+[
+"Toxic shock syndrome",
+"/diseases/#dz-tss"
+]
+],
+[
+"An 18-year-old has 10 days of sore throat with exudates, fever, tiredness and posterior neck nodes. He develops a widespread rash after amoxicillin. ALT is 180.",
+"What is the most likely diagnosis?",
+[
+"Glandular fever (EBV)",
+"Sore throat (tonsillitis, strep)",
+"Scarlet fever",
+"Primary HIV infection"
+],
+0,
+"Exudative tonsillitis with posterior nodes, mild hepatitis and a rash after amoxicillin is classic EBV. Send a heterophile (Monospot) test or EBV serology; advise no contact sport.",
+[
+"Glandular fever (EBV)",
+"/diseases/#dz-ebv"
+]
+],
+[
+"A 25-year-old has a 2-day sore throat with fever, tonsillar exudate and tender anterior neck nodes. No cough.",
+"What is the most likely diagnosis?",
+[
+"Sore throat (tonsillitis, strep)",
+"Glandular fever (EBV)",
+"Influenza",
+"Scarlet fever"
+],
+0,
+"Fever, exudate, tender anterior nodes and no cough give a high FeverPAIN or Centor score for group A strep tonsillitis. Treat with penicillin V for 5 to 10 days.",
+[
+"Sore throat (tonsillitis)",
+"/diseases/#dz-sorethroat"
+]
+],
+[
+"A woman has had a blocked nose and purulent discharge for 12 days, with facial pain over the cheeks that worsens on bending forward.",
+"What is the most likely diagnosis?",
+[
+"Acute sinusitis",
+"Sore throat (tonsillitis)",
+"Necrotising otitis externa",
+"Influenza"
+],
+0,
+"Nasal blockage, discharge and facial pain is acute sinusitis. Most is viral and settles in 2 to 3 weeks; consider antibiotics only if symptoms are worsening or over 10 days.",
+[
+"Acute sinusitis",
+"/diseases/#dz-sinusitis"
+]
+],
+[
+"A 72-year-old man with diabetes has 6 weeks of severe ear pain worse at night and otorrhoea, despite ear drops. There is granulation tissue in the canal.",
+"What is the most likely diagnosis?",
+[
+"Necrotising (malignant) otitis externa",
+"Acute sinusitis",
+"Brain abscess",
+"Shingles (Ramsay Hunt)"
+],
+0,
+"Severe night-time ear pain, granulation tissue and diabetes in an older man is necrotising otitis externa, usually Pseudomonas. Get CT or MRI and urgent ENT input; it needs prolonged anti-pseudomonal treatment.",
+[
+"Necrotising (malignant) otitis externa",
+"/diseases/#dz-otitisext"
+]
+],
+[
+"A 60-year-old has a hot, red, swollen, tender left lower leg with fever. The right leg is normal.",
+"What is the most likely diagnosis?",
+[
+"Cellulitis and erysipelas",
+"Necrotising fasciitis",
+"Shingles",
+"Lyme disease"
+],
+0,
+"A unilateral hot, red, tender leg with fever is cellulitis. Bilateral redness is usually not. Mark the margin and treat with flucloxacillin.",
+[
+"Cellulitis and erysipelas",
+"/diseases/#dz-cellulitis"
+]
+],
+[
+"A man with diabetes has a red, swollen thigh with pain far worse than the skin looks, rising lactate, and crepitus under the skin.",
+"What is the most likely diagnosis?",
+[
+"Necrotising fasciitis",
+"Cellulitis and erysipelas",
+"Diabetic foot infection",
+"Septic arthritis"
+],
+0,
+"Pain out of proportion, rapid progression, systemic toxicity and crepitus mean necrotising fasciitis. It needs immediate surgical debridement, not just antibiotics.",
+[
+"Necrotising fasciitis",
+"/diseases/#dz-necfasc"
+]
+],
+[
+"A woman was bitten on the hand by her cat yesterday. The bite is now red, swollen and very painful, with spreading redness.",
+"What is the most likely diagnosis?",
+[
+"Pasteurella infection from an animal bite",
+"Cellulitis (staphylococcal)",
+"Necrotising fasciitis",
+"Rabies"
+],
+0,
+"Rapid-onset infection within 24 hours of a cat or dog bite is usually Pasteurella. Treat with co-amoxiclav; hand bites may need surgical review.",
+[
+"Human and animal bites",
+"/diseases/#dz-bites"
+]
+],
+[
+"A man with diabetes has a deep ulcer on his first metatarsal head. A probe touches bone and the toe is red and swollen.",
+"What is the most likely diagnosis?",
+[
+"Diabetic foot infection with osteomyelitis",
+"Cellulitis and erysipelas",
+"Septic arthritis",
+"Necrotising fasciitis"
+],
+0,
+"A positive probe-to-bone test in a diabetic foot ulcer strongly suggests osteomyelitis. Get an X-ray or MRI and deep tissue or bone samples for culture.",
+[
+"Diabetic foot infection",
+"/diseases/#dz-diabeticfoot"
+]
+],
+[
+"A 5-year-old has golden, crusted sores around his nose and mouth. He is otherwise well.",
+"What is the most likely diagnosis?",
+[
+"Impetigo",
+"Chickenpox",
+"Shingles",
+"Scabies"
+],
+0,
+"Honey-coloured crusts around the nose and mouth are impetigo. For a few localised lesions use hydrogen peroxide cream; use fusidic acid only if that is unsuitable.",
+[
+"Impetigo",
+"/diseases/#dz-impetigo"
+]
+],
+[
+"A young rugby player has his third boil in 6 months, and two teammates have had abscesses too.",
+"What is the most likely diagnosis?",
+[
+"PVL Staphylococcus aureus",
+"Impetigo",
+"Cellulitis",
+"Scabies"
+],
+0,
+"Recurrent boils and abscesses, with spread through close contact sports, suggests PVL-producing S. aureus. Send a swab for PVL testing; decolonise after the infection settles.",
+[
+"PVL Staphylococcus aureus",
+"/diseases/#dz-pvl"
+]
+],
+[
+"A care home resident has had an intensely itchy rash for weeks, worse at night, with burrows between the fingers. Several staff are now itching.",
+"What is the most likely diagnosis?",
+[
+"Scabies",
+"Impetigo",
+"Chickenpox",
+"Shingles"
+],
+0,
+"Nocturnal itch, burrows in finger webs and spread among contacts is scabies. Treat all contacts at the same time with permethrin; crusted scabies needs oral ivermectin as well.",
+[
+"Scabies",
+"/diseases/#dz-scabies"
+]
+],
+[
+"A 70-year-old has a hot, swollen, painful right knee for 1 day and cannot bear weight. Temperature 38.5 °C. She has rheumatoid arthritis.",
+"What is the most likely diagnosis?",
+[
+"Septic arthritis",
+"Prosthetic joint infection",
+"Cellulitis",
+"Vertebral osteomyelitis"
+],
+0,
+"An acute hot, swollen joint with fever is septic until proven otherwise. Aspirate before antibiotics for Gram stain, culture and crystals; rheumatoid arthritis is a risk factor.",
+[
+"Septic arthritis",
+"/diseases/#dz-septicarthritis"
+]
+],
+[
+"A woman had a hip replacement 2 years ago. Over 4 months she has had increasing hip pain and now a sinus tract draining from the scar.",
+"What is the most likely diagnosis?",
+[
+"Prosthetic joint infection",
+"Septic arthritis (native joint)",
+"Cellulitis",
+"Vertebral osteomyelitis"
+],
+0,
+"A sinus tract communicating with a prosthesis confirms prosthetic joint infection. Get orthopaedic input and multiple intraoperative samples; avoid antibiotics before sampling if stable.",
+[
+"Prosthetic joint infection",
+"/diseases/#dz-pji"
+]
+],
+[
+"A man who had an E. coli bacteraemia 6 weeks ago now has constant thoracic back pain, worse at night, with fever. CRP 120.",
+"What is the most likely diagnosis?",
+[
+"Vertebral osteomyelitis and discitis",
+"Tuberculosis",
+"Brucellosis",
+"Pyelonephritis"
+],
+0,
+"New back pain with fever after a bacteraemia is vertebral osteomyelitis. Get an MRI of the whole spine and a biopsy if blood cultures are negative; treat for 6 weeks.",
+[
+"Vertebral osteomyelitis and discitis",
+"/diseases/#dz-vertebral"
+]
+],
+[
+"A woman on day 8 of a hip fracture admission develops fever, purulent sputum and new left lower lobe consolidation.",
+"What is the most likely diagnosis?",
+[
+"Hospital-acquired pneumonia",
+"Community-acquired pneumonia",
+"Aspiration pneumonia",
+"Empyema"
+],
+0,
+"Pneumonia starting 48 hours or more after admission is hospital-acquired. The choice of antibiotic depends on severity, prior antibiotics and resistance risk.",
+[
+"Hospital-acquired pneumonia",
+"/diseases/#dz-hap"
+]
+],
+[
+"A man with COPD has 3 days of more breathlessness, increased sputum volume and purulent sputum. Chest X-ray shows no consolidation.",
+"What is the most likely diagnosis?",
+[
+"COPD exacerbation (infective)",
+"Community-acquired pneumonia",
+"Bronchiectasis exacerbation",
+"Pertussis"
+],
+0,
+"Increased breathlessness, sputum volume and purulence without consolidation is an infective COPD exacerbation. Antibiotics help most when sputum turns purulent.",
+[
+"COPD exacerbation (infective)",
+"/diseases/#dz-copd"
+]
+],
+[
+"A woman with daily sputum and recurrent infections has worse cough and purulent sputum. Her previous sputum grew Pseudomonas aeruginosa.",
+"What is the most likely diagnosis?",
+[
+"Bronchiectasis exacerbation",
+"COPD exacerbation",
+"Tuberculosis",
+"Aspergillosis"
+],
+0,
+"Chronic sputum, recurrent infection and Pseudomonas colonisation fit bronchiectasis. Send sputum before antibiotics and treat for 14 days, guided by previous cultures.",
+[
+"Bronchiectasis exacerbation",
+"/diseases/#dz-bronchiectasis"
+]
+],
+[
+"A man has fever, cough and loss of smell, then on day 8 increasing breathlessness. Chest X-ray shows bilateral peripheral ground glass.",
+"What is the most likely diagnosis?",
+[
+"COVID-19",
+"Pneumocystis pneumonia",
+"Legionnaires’ disease",
+"Influenza"
+],
+0,
+"Anosmia, then hypoxia in the second week with bilateral peripheral ground glass, fits COVID-19 pneumonitis. Send a SARS-CoV-2 PCR; dexamethasone if hypoxic.",
+[
+"COVID-19",
+"/diseases/#dz-covid"
+]
+],
+[
+"A previously well 50-year-old has 2 days of fever, productive cough and pleuritic chest pain. Chest X-ray shows right lower lobe consolidation. CURB-65 is 1.",
+"What is the most likely diagnosis?",
+[
+"Community-acquired pneumonia",
+"Empyema",
+"Legionnaires’ disease",
+"Tuberculosis"
+],
+0,
+"Acute cough, fever and new consolidation in the community is CAP, usually pneumococcal. CURB-65 of 1 is low severity: amoxicillin for 5 days.",
+[
+"Community-acquired pneumonia",
+"/diseases/#dz-cap"
+]
+],
+[
+"A man with a long-term urinary catheter has a new fever and suprapubic pain. His catheter urine always dips positive.",
+"What is the most likely diagnosis?",
+[
+"Catheter-associated UTI",
+"Acute prostatitis",
+"Pyelonephritis",
+"Lower UTI (cystitis)"
+],
+0,
+"Dipsticks are always positive with a catheter, so diagnose CAUTI on symptoms. Change the catheter before taking a sample from the new one, and treat for 7 days.",
+[
+"Catheter-associated UTI",
+"/diseases/#dz-cauti"
+]
+],
+[
+"A man had a right hemicolectomy 6 days ago. He has a fever, a tender abdomen and a fluid collection next to the anastomosis on CT.",
+"What is the most likely diagnosis?",
+[
+"Intra-abdominal infection (anastomotic leak)",
+"C. difficile infection",
+"Liver abscess",
+"Spontaneous bacterial peritonitis"
+],
+0,
+"A postoperative fever with a peri-anastomotic collection suggests a leak with intra-abdominal infection. Source control (drainage) matters as much as antibiotics.",
+[
+"Intra-abdominal infection",
+"/diseases/#dz-intraabdo"
+]
+],
+[
+"An 80-year-old is confused with fever, BP 85/50, lactate 4.5 and no obvious source after examination and urine dip.",
+"What is the most likely diagnosis?",
+[
+"Sepsis of unknown source",
+"Encephalitis",
+"Neutropenic sepsis",
+"C. difficile infection"
+],
+0,
+"Hypotension and a raised lactate with suspected infection is septic shock. Take cultures and give broad-spectrum antibiotics within the hour, then keep searching for a source.",
+[
+"Sepsis (unknown source)",
+"/diseases/#dz-sepsis"
+]
+],
+[
+"A gardener cut his hand on a rusty tool while working with manure 6 days ago. He now has jaw stiffness and painful spasms.",
+"What is the most likely diagnosis?",
+[
+"Tetanus",
+"Rabies",
+"Necrotising fasciitis",
+"Encephalitis"
+],
+0,
+"Trismus and painful muscle spasms after a soil-contaminated wound is tetanus. Give human tetanus immunoglobulin, metronidazole and wound debridement; vaccinate after recovery.",
+[
+"Tetanus-prone wounds",
+"/diseases/#dz-tetanus"
+]
+],
+[
+"A pre-operative screen in a patient booked for a hip replacement grows a Staphylococcus aureus resistant to flucloxacillin. He is well with no wound.",
+"What is the most likely diagnosis?",
+[
+"MRSA carriage",
+"Staphylococcus aureus bacteraemia",
+"PVL Staphylococcus aureus",
+"Prosthetic joint infection"
+],
+0,
+"A positive screen in a well person with no infection is MRSA carriage. Decolonise with nasal mupirocin and chlorhexidine washes for 5 days before surgery, and use vancomycin or teicoplanin prophylaxis.",
+[
+"MRSA carriage and decolonisation",
+"/diseases/#dz-mrsa"
+]
+],
+[
+"A man was admitted to hospital in India last month and is now transferred to your ward. A rectal swab grows Klebsiella with an OXA-48 carbapenemase. He has no infection.",
+"What is the most likely diagnosis?",
+[
+"CPE carriage",
+"Gram-negative bacteraemia",
+"MRSA carriage",
+"C. difficile infection"
+],
+0,
+"Hospital care abroad in the past year is a key risk for carbapenemase-producing Enterobacterales. A positive rectal screen in a well patient is carriage: isolate with contact precautions.",
+[
+"CPE carriage",
+"/diseases/#dz-cpe"
 ]
 ]
 ];

@@ -1,4 +1,4 @@
-/* Case of the day: one short case per day, rotating; each links to the page on this site that covers it. */
+/* Case of the day: one diagnostic case per day (exposure, symptoms, sometimes a test result), rotating; each links to its disease lookup entry. */
 (function () {
   var host = document.getElementById('cotd');
   if (!host) return;
@@ -15,7 +15,7 @@
   var DAYMS = 864e5;
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function base() { return ((document.querySelector('script[data-base]') || { getAttribute: function () { return ''; } }).getAttribute('data-base') || '').replace(/\/$/, ''); }
-  function href(u) { return document.getElementById('view-links') ? '#' + u.replace(/^\/|\/$/g, '') : base() + u; }
+  function href(u) { if (!document.getElementById('view-links')) return base() + u; var m = /^\/[^#]*(#.+)$/.exec(u); return m ? m[1] : '#' + u.replace(/^\/|\/$/g, ''); }
   var d = new Date(), dayNo = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / DAYMS);
   var idx = ((dayNo * 7) % CASES.length + CASES.length) % CASES.length, today = idx, picked = null, open = false;
 
