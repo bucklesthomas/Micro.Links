@@ -1379,7 +1379,7 @@ button.opt { font: inherit; color: var(--ink); }
 .spec-scroll { max-height: 80vh; overflow: auto; }
 table.spec { width: auto; border-collapse: separate; border-spacing: 0; font-family: var(--sans); }
 /* The whole header sticks as one solid block, so nothing shows through between its rows or cells */
-table.spec thead { position: sticky; top: 0; z-index: 2; background: var(--surface); }
+table.spec thead { position: sticky; top: -1px; z-index: 2; background: var(--surface); box-shadow: 0 -2px 0 var(--surface); }
 table.spec thead th { background: var(--surface); font-weight: 600; }
 table.spec thead .spec-corner { position: sticky; }
 table.spec thead th.gap { background: var(--surface); }
