@@ -2263,3 +2263,11 @@ a.src-tag:hover { border-color: var(--accent); }
 .nt-tbl td:first-child { font-weight: 600; }
 .nt-p { font-size: 14px; margin: 6px 0 12px; }
 .nt-cmp td { vertical-align: top; width: 50%; }
+
+/* Spectrum chart on wider screens: no inner scroll box. The page scrolls and the chart header sticks under the top bar
+   (--tb is the top bar height, set by spectrum.js). Narrower screens keep the scroll box, because the chart needs sideways scrolling there. */
+@media (min-width: 1200px) {
+  #spec .spec-scroll { max-height: none; overflow: visible; }
+  #spec table.spec .spec-grp th { top: calc(var(--tb, 0px) - 1px); }
+  #spec table.spec .spec-org th { top: calc(var(--tb, 0px) + 26px); }
+}

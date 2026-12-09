@@ -94,5 +94,8 @@
     if (prev != null) Array.prototype.forEach.call(t.querySelectorAll('[data-col="' + prev + '"]'), function (x) { x.classList.remove('hl'); });
     if (col != null) { Array.prototype.forEach.call(t.querySelectorAll('[data-col="' + col + '"]'), function (x) { x.classList.add('hl'); }); t.setAttribute('data-hl', col); } else t.removeAttribute('data-hl');
   });
+  // Top bar height, so the chart header can stick just under it when the page scrolls
+  function setTb() { var tb = document.querySelector('.topbar'); host.style.setProperty('--tb', (tb && getComputedStyle(tb).position === 'sticky' ? tb.getBoundingClientRect().height : 0) + 'px'); }
+  setTb(); window.addEventListener('resize', setTb);
   draw();
 })();
