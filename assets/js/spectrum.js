@@ -13,14 +13,14 @@
   var LAB = ['Not reliable', 'Variable: check susceptibility', 'Reliable activity'];
   var CLASSES = [];
   A.drugs.forEach(function (d) { if (CLASSES.indexOf(d.cls) < 0) CLASSES.push(d.cls); });
-  var st = { grp: 'All', cls: [], q: '' };  // cls: the classes picked to compare (empty = all)
+  var st = { grp: [], cls: [], q: '' };  // grp, cls: the organism groups and classes picked (empty = all)
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function dl(id) { return hashMode ? '#drug-' + id : abxHref + '#drug-' + id; }
 
   function controls() {
     var h = '<div class="ab-bar"><input id="sp-q" type="search" placeholder="Filter antibiotics…" value="' + esc(st.q) + '" aria-label="Filter antibiotics" autocomplete="off"><div class="ab-aw" role="group" aria-label="Organism groups">';
-    ['All'].concat(A.groups).forEach(function (g) { h += '<button type="button" class="sp-chip' + (st.grp === g ? ' on' : '') + '" aria-pressed="' + (st.grp === g) + '" data-g="' + esc(g) + '">' + esc(g === 'All' ? 'All organisms' : g) + '</button>'; });
+    ['All'].concat(A.groups).forEach(function (g) { var on = g === 'All' ? !st.grp.length : st.grp.indexOf(g) >= 0; h += '<button type="button" class="sp-chip' + (on ? ' on' : '') + '" aria-pressed="' + on + '" data-g="' + esc(g) + '">' + esc(g === 'All' ? 'All organisms' : g) + '</button>'; });
     h += '</div></div><div class="ab-aw sp-cls" role="group" aria-label="Antibiotic classes">';
     ['All'].concat(CLASSES).forEach(function (c) { var on = c === 'All' ? !st.cls.length : st.cls.indexOf(c) >= 0; h += '<button type="button" class="sp-chip' + (on ? ' on' : '') + '" aria-pressed="' + on + '" data-c="' + esc(c) + '">' + esc(c === 'All' ? 'All classes' : c) + '</button>'; });
     h += '</div><div class="sp-key" aria-hidden="true"><span><i class="c2"></i>Reliable activity</span><span><i class="c1"></i>Variable: check susceptibility</span><span><i class="c0"></i>Not reliable or intrinsically resistant</span></div>';
@@ -29,7 +29,7 @@
 
   function table() {
     var cols = [];
-    A.orgs.forEach(function (o, i) { if (st.grp === 'All' || o[2] === st.grp) cols.push(i); });
+    A.orgs.forEach(function (o, i) { if (!st.grp.length || st.grp.indexOf(o[2]) >= 0) cols.push(i); });
     var q = st.q.toLowerCase().trim();
     var drugs = A.drugs.filter(function (d) { return (!st.cls.length || st.cls.indexOf(d.cls) >= 0) && (!q || (d.name + ' ' + (d.brands || '') + ' ' + d.cls).toLowerCase().indexOf(q) >= 0); });
     if (!drugs.length) return '<p class="ab-note">No antibiotics match.</p>';
@@ -71,7 +71,12 @@
 
   host.addEventListener('click', function (e) {
     var g = e.target.closest('[data-g]'), c = e.target.closest('[data-c]');
-    if (g) { st.grp = g.getAttribute('data-g'); draw(); }
+    if (g) {
+      var w = g.getAttribute('data-g'), j = st.grp.indexOf(w);
+      if (w === 'All') st.grp = []; else if (j >= 0) st.grp.splice(j, 1); else st.grp.push(w);
+      if (st.grp.length === A.groups.length) st.grp = [];
+      draw();
+    }
     else if (c) {
       var v = c.getAttribute('data-c'), i = st.cls.indexOf(v);
       if (v === 'All') st.cls = []; else if (i >= 0) st.cls.splice(i, 1); else st.cls.push(v);
