@@ -66,12 +66,13 @@
   // Charts more than twice as wide as the screen start as an indented list; the button switches views.
   function fit() {
     Array.prototype.forEach.call(root.querySelectorAll('.smi-tree'), function (t) {
-      if (t.getAttribute('data-user')) return;
+      if (t.getAttribute('data-user') || !t.clientWidth) return;
       setList(t, false);
       setList(t, t.scrollWidth > 2 * t.clientWidth);
     });
   }
   window.addEventListener('load', fit);
+  if (hashMode) window.addEventListener('hashchange', function () { setTimeout(fit, 60); });
   function fromHash() { var m = /^#([a-z0-9-]+)$/.exec(location.hash); return m && !hashMode ? m[1].replace(/^smi-/, '').replace(/-\d+$/, '') : null; }
   root.addEventListener('click', function (e) {
     var b = e.target.closest('button[data-id]');
