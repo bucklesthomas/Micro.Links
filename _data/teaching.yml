@@ -20,6 +20,7 @@ tools:
   - { name: "Antibiotic spectrum chart", url: /spectrum/, note: "Which antibiotic covers which organism, at a glance" }
   - { name: "Bacterial family map", url: /family-map/, note: "Interactive tree of about 160 medically important bacteria" }
   - { name: "Beta-lactamases: ESBL, AmpC, CPE", url: /beta-lactamases/, note: "How resistance enzymes work, with diagrams" }
+  - { name: "Virology SMI flowcharts", url: /virology-smi/, note: "UKHSA virology testing algorithms as interactive flow diagrams" }
   - { name: "HIV: CD4 explorer", url: /hiv-oi/, note: "Drag the CD4 count to see which infections become possible" }
 practice:
   - { name: "Antibiotic coverage quiz", url: /coverage-quiz/, note: "Every antibiotic on the site: tick Gram positive, MRSA, Gram negative, Pseudomonas, atypicals, anaerobes" }

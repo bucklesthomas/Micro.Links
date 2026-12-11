@@ -459,6 +459,10 @@
       url: "/rabies/"
       note: Wound care, vaccine and immunoglobulin
       tags: rabies bite bat dog lyssavirus pep vaccine immunoglobulin
+    - name: Virology SMI flowcharts
+      url: "/virology-smi/"
+      note: UKHSA SMI testing algorithms for EBV, hepatitis A to E, HIV, syphilis, CMV, encephalitis, rash in pregnancy, CT/NG and zoonotic chlamydia
+      tags: smi standards microbiology investigations ukhsa algorithm flowchart flow diagram virology testing ebv hav hbv hcv hev hiv syphilis cmv encephalitis rash pregnancy parvovirus b19 rubella measles vzv chlamydia gonorrhoea naat psittacosis
     - name: Viral serology interpreter
       url: "/viral-serology/"
       note: Hepatitis A, B, C and E, EBV, CMV, VZV and measles patterns
