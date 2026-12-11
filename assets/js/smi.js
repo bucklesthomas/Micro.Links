@@ -122,7 +122,8 @@
     var j = e.target.closest('a[data-jump]');
     if (j && hashMode) { e.preventDefault(); var t = document.getElementById(j.getAttribute('data-jump')); if (t) t.scrollIntoView({ behavior: 'smooth' }); }
   });
-  render(fromHash());
+  if (window.GUIDE_API) render(fromHash());
+  else document.addEventListener('DOMContentLoaded', function () { render(fromHash()); });
   var m = /^#smi-[a-z0-9]+-\d+$/.exec(location.hash);
   if (m && !hashMode) { var t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
   window.addEventListener('hashchange', function () { var id = fromHash(); if (id && id !== root.getAttribute('data-cur') && D.some(function (x) { return x.id === id; })) render(id); });
