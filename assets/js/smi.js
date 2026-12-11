@@ -67,7 +67,9 @@
     var h = '<section class="card af-card eo-tbl-wrap smi-tbl"><h3 class="smi-h3">' + esc(t.title) + '</h3><table class="ab-tbl eo-tbl"><thead><tr>';
     t.head.forEach(function (c) { h += '<th>' + esc(c) + '</th>'; });
     h += '</tr></thead><tbody>';
-    t.rows.forEach(function (r) { h += '<tr>' + r.map(function (c) { return '<td>' + esc(c) + '</td>'; }).join('') + '</tr>'; });
+    // Short result columns (e.g. "Not reactive") stay on one line; long text columns get room to breathe.
+    var short = t.head.map(function (_, ci) { return t.rows.every(function (r) { return String(r[ci] || '').length <= 22; }); });
+    t.rows.forEach(function (r) { h += '<tr>' + r.map(function (c, ci) { return '<td' + (short[ci] ? ' class="smi-res"' : ' class="smi-txt"') + '>' + esc(c) + '</td>'; }).join('') + '</tr>'; });
     return h + '</tbody></table></section>';
   }
 

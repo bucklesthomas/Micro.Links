@@ -2296,6 +2296,14 @@ a.src-tag:hover { border-color: var(--accent); }
 .smi-fns dd { margin: 0; }
 .smi-tbl { margin-bottom: 14px; padding-top: 12px; padding-bottom: 8px; }
 .smi-tbl .eo-tbl th { width: auto; }
+.smi-tbl { padding: 16px 18px 10px; }
+.smi-tbl .eo-tbl { border-collapse: collapse; }
+.smi-tbl .eo-tbl th, .smi-tbl .eo-tbl td { padding: 11px 18px 11px 0; line-height: 1.55; vertical-align: top; }
+.smi-tbl .eo-tbl th:last-child, .smi-tbl .eo-tbl td:last-child { padding-right: 0; }
+.smi-tbl .eo-tbl thead th { padding-top: 4px; padding-bottom: 8px; border-bottom: 2px solid var(--line); }
+.smi-tbl td.smi-res { white-space: nowrap; font-weight: 600; }
+.smi-tbl td.smi-txt { min-width: 200px; }
+.smi-tbl .smi-h3 { margin-bottom: 12px; }
 
 /* node boxes */
 .smi-n { position: relative; display: inline-block; box-sizing: border-box; min-width: 110px; max-width: 210px; padding: 6px 9px; border: 1.5px solid var(--line); border-radius: 8px; background: var(--surface); font-size: 13px; line-height: 1.35; text-align: center; color: var(--ink); }
