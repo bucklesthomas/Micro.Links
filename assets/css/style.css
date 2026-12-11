@@ -2326,6 +2326,7 @@ a.src-tag:hover { border-color: var(--accent); }
 .smi-tree li:last-child::before { border-right: 1.5px solid var(--c); border-radius: 0 6px 0 0; }
 .smi-tree li:first-child::after { border-radius: 6px 0 0 0; }
 .smi-tree li:first-child:last-child::after { border-radius: 0; }
+.smi-tree li:last-child:not(:only-child)::after { border-left: 0; }
 .smi-tree > ul > li::before, .smi-tree > ul > li::after { display: none; }
 .smi-tree ul ul::before { content: ''; position: absolute; top: 0; left: 50%; height: 16px; border-left: 1.5px solid var(--c); }
 
