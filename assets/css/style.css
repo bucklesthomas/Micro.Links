@@ -2362,3 +2362,10 @@ a.src-tag:hover { border-color: var(--accent); }
 .smi-tree.as-list .smi-n { display: block; max-width: none; text-align: left; }
 .smi-view { float: right; margin: -2px 0 0 10px; font-size: 12px; padding: 3px 10px; }
 @media (max-width: 720px) { .smi-view { display: none; } }
+.smi-lg-guide { color: var(--muted); font-size: 13.5px; }
+.smi-chart { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; }
+.smi-chart > summary { cursor: pointer; color: var(--accent-ink); font-weight: 600; font-size: 14px; }
+.smi-chart-in { margin-top: 10px; }
+.smi-chart-in .smi-view { float: right; }
+.ie-qnotes { padding-left: 18px; }
+.ie-qnotes li { margin: 2px 0; }

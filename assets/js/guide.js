@@ -11,7 +11,7 @@
  * answers: { questionId: { i: optionIndex, label: optionLabel } }
  */
 (function () {
-  var GUIDES = window.GUIDES || {};
+  var GUIDES = window.GUIDES = window.GUIDES || {};
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
@@ -200,7 +200,7 @@
       if (st.question) {
         var q = st.question;
         html += '<fieldset class="ie-step"><legend>' + esc(q.q) + '</legend>' +
-                (q.help ? '<p class="ie-help">' + esc(q.help) + '</p>' : '') + linkRow(q.links) + '<div class="ie-opts">';
+                (q.help ? '<p class="ie-help">' + esc(q.help) + '</p>' : '') + (q.notes && q.notes.length ? '<ul class="ie-help ie-qnotes">' + q.notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul>' : '') + linkRow(q.links) + '<div class="ie-opts">';
         q.options.forEach(function (o, j) {
           html += '<button type="button" class="opt ie-opt" data-pick="' + j + '"><span class="opt-text">' + esc(o.label) + '</span>' +
                   (o.sub ? '<span class="ie-sub">' + esc(o.sub) + '</span>' : '') + '</button>';
@@ -250,6 +250,6 @@
     return out;
   }
 
-  window.GUIDE_API = { resolve: function (n, p) { return resolve(GUIDES[n], p); }, walk: walk };
+  window.GUIDE_API = { resolve: function (n, p) { return resolve(GUIDES[n], p); }, walk: walk, mount: mount };
   Array.prototype.forEach.call(document.querySelectorAll('[data-guide]'), mount);
 })();

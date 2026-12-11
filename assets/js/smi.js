@@ -17,10 +17,43 @@
     return h + '</li>';
   }
 
+  // Turn a flowchart tree into a click-through guide for the shared guide engine (guide.js).
+  var PROMPT = { s: 'Which applies?', t: 'What is the result?', a: 'What happens next?', q: '' };
+  function guide(f, s) {
+    var Q = {}, R = {}, n = 0;
+    function notes(ls) { var seen = {}; return ls.filter(function (l) { if (seen[l] || !(f.fn && f.fn[l])) return false; seen[l] = 1; return true; }).map(function (l) { return l + ') ' + f.fn[l]; }); }
+    function at(nd, carry, isStart, ctx) {
+      var kids = nd[3] || [], fl = carry.concat(letters(nd[2]));
+      // A step with one follow-on is folded into that follow-on, so every click is a real choice.
+      if (kids.length === 1 && (kids[0][0] !== 'q' || (kids[0][3] || []).length > 1)) return at(kids[0], fl, isStart, (ctx ? ctx + ' → ' : '') + nd[1]);
+      var id = isStart ? 'start' : 'n' + (++n);
+      if (!kids.length) {
+        R[id] = { title: nd[1], tone: nd[0] === 'a' ? 'amber' : 'green', eyebrow: nd[0] === 'a' ? 'Next step' : nd[0] === 'r' ? 'Report' : 'Outcome', summary: ctx ? 'First: ' + ctx : '', notes: notes(fl) };
+        return id;
+      }
+      var allQ = kids.every(function (c) { return c[0] === 'q'; });
+      var prompt = nd[0] === 'q' ? '' : (allQ ? PROMPT[nd[0]] : 'These run alongside each other: pick one to follow.');
+      var q = Q[id] = { q: nd[1], help: (ctx ? 'First: ' + ctx + '. ' : '') + prompt, notes: notes(fl), options: [] };
+      kids.forEach(function (c) {
+        var ck = c[3] || [], next;
+        if (c[0] === 'q' && ck.length === 1) next = at(ck[0], letters(c[2]), false, '');
+        else next = at(c, [], false, '');
+        q.options.push({ label: c[1], sub: c[0] !== 'q' ? KIND[c[0]] : '', next: next });
+      });
+      return id;
+    }
+    at(f.tree, [], true, '');
+    return { Q: Q, R: R, eyebrow: 'Outcome', ref: 'UKHSA SMI ' + s.code + ' (issue ' + s.issue + ', ' + s.date + '): ' + f.title + '.' };
+  }
+
   function flow(f, i, s) {
-    var h = '<section class="card smi-flow" id="smi-' + s.id + '-' + (i + 1) + '"><button type="button" class="sp-chip smi-view" aria-pressed="false">Show as list</button><h3 class="smi-h3">' + esc(f.title) + '</h3>';
-    h += '<div class="smi-tree" tabindex="0" aria-label="Flowchart: ' + esc(f.title) + '"><ul>' + node(f.tree, f.fn, 0) + '</ul></div>';
+    var h = '<section class="card smi-flow" id="smi-' + s.id + '-' + (i + 1) + '"><h3 class="smi-h3">' + esc(f.title) + '</h3>';
+    var gid = 'smi-' + s.id + '-' + i;
+    (window.GUIDES = window.GUIDES || {})[gid] = guide(f, s);
+    h += '<div class="ie smi-guide" data-smi-guide="' + gid + '" aria-live="polite"></div>';
     if (f.note) h += '<p class="smi-note">' + esc(f.note) + '</p>';
+    h += '<details class="smi-chart"><summary>Show the whole flowchart</summary><div class="smi-chart-in"><button type="button" class="sp-chip smi-view" aria-pressed="false">Show as list</button>';
+    h += '<div class="smi-tree" tabindex="0" aria-label="Flowchart: ' + esc(f.title) + '"><ul>' + node(f.tree, f.fn, 0) + '</ul></div></div></details>';
     var keys = f.fn ? Object.keys(f.fn) : [];
     if (keys.length) {
       h += '<details class="smi-fns"><summary>Footnotes (' + keys.length + ')</summary><dl>';
@@ -49,11 +82,13 @@
     h += '</header>';
     if (s.key && s.key.length) h += '<section class="card smi-key"><h3 class="smi-h3">Key points</h3><ul>' + s.key.map(function (k) { return '<li>' + esc(k) + '</li>'; }).join('') + '</ul></section>';
     if (s.flows.length > 1) h += '<nav class="smi-jump">Flowcharts: ' + s.flows.map(function (f, i) { return '<a href="#smi-' + s.id + '-' + (i + 1) + '" data-jump="smi-' + s.id + '-' + (i + 1) + '">' + esc(f.title.replace(/^Algorithm \d+:\s*/, '')) + '</a>'; }).join('') + '</nav>';
-    if (s.flows.length) h += '<p class="smi-legend"><span class="smi-n k-s">Start</span><span class="smi-n k-t">Test</span><span class="smi-n k-q">Result</span><span class="smi-n k-a">Action</span><span class="smi-n k-r">Report</span><span class="smi-lg-note">Letters are footnotes: hover or tap them, or open the list under each chart. Wide charts scroll sideways.</span></p>';
+    if (s.flows.length) h += '<p class="smi-legend smi-lg-guide">Each algorithm is a click-through guide: pick the answer that fits at each step. Open the whole flowchart under any guide if you want to see every branch at once.</p>';
+    if (false) h += '<p class="smi-legend"><span class="smi-n k-s">Start</span><span class="smi-n k-t">Test</span><span class="smi-n k-q">Result</span><span class="smi-n k-a">Action</span><span class="smi-n k-r">Report</span><span class="smi-lg-note">Letters are footnotes: hover or tap them, or open the list under each chart. Wide charts scroll sideways.</span></p>';
     h += s.flows.map(function (f, i) { return flow(f, i, s); }).join('');
     h += (s.tables || []).map(table).join('');
     root.innerHTML = h + '</article>';
     root.setAttribute('data-cur', s.id);
+    Array.prototype.forEach.call(root.querySelectorAll('[data-smi-guide]'), function (g) { g.setAttribute('data-guide', g.getAttribute('data-smi-guide')); if (window.GUIDE_API && window.GUIDE_API.mount) window.GUIDE_API.mount(g); });
     fit();
   }
 
@@ -72,6 +107,7 @@
     });
   }
   window.addEventListener('load', fit);
+  root.addEventListener('toggle', function (e) { if (e.target.classList && e.target.classList.contains('smi-chart') && e.target.open) fit(); }, true);
   if (hashMode) window.addEventListener('hashchange', function () { setTimeout(fit, 60); });
   function fromHash() { var m = /^#([a-z0-9-]+)$/.exec(location.hash); return m && !hashMode ? m[1].replace(/^smi-/, '').replace(/-\d+$/, '') : null; }
   root.addEventListener('click', function (e) {

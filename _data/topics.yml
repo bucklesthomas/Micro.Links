@@ -30,7 +30,7 @@
 
 - title: CNS infection
   items:
-    - { name: "Encephalitis testing flowchart (SMI)", url: "/virology-smi/#encephalitis", kind: tool }
+    - { name: "Encephalitis testing guide (SMI)", url: "/virology-smi/#encephalitis", kind: guide }
     - { name: "Lyme disease and tick-borne encephalitis", url: /lyme-tick-borne/, kind: guide }
     - { name: "Meningitis and encephalitis", url: /meningitis-encephalitis/, kind: guide }
     - { name: "Cryptococcal disease treatment", url: /cryptococcus/, kind: guide }
@@ -59,7 +59,7 @@
     - { name: "C. difficile treatment", url: /cdiff/, kind: guide }
     - { name: "Spontaneous bacterial peritonitis", url: /sbp/, kind: guide }
     - { name: "Viral serology interpreter (hepatitis A, B, C, E)", url: /viral-serology/, kind: tool }
-    - { name: "Virology SMI flowcharts (hepatitis A to E, EBV, CMV)", url: /virology-smi/, kind: tool }
+    - { name: "Virology SMI guides (hepatitis A to E, EBV, CMV)", url: /virology-smi/, kind: guide }
     - { name: "Exclusion and clearance (enteric fever, STEC, Shigella)", url: /exclusion/, kind: guide }
     - { name: "Returned traveller with fever (enteric fever)", url: /returned-traveller/, kind: guide }
     - { name: "Lab test finder: stool, C. difficile, parasites", url: /lab-tests/, kind: tool }
@@ -102,7 +102,7 @@
 
 - title: HIV, TB and sexual health
   items:
-    - { name: "Virology SMI flowcharts (HIV, syphilis, chlamydia and gonorrhoea)", url: "/virology-smi/#hiv", kind: tool }
+    - { name: "Virology SMI guides (HIV, syphilis, chlamydia and gonorrhoea)", url: "/virology-smi/#hiv", kind: guide }
     - { name: "Infection in pregnancy (herpes, screening)", url: /pregnancy-infections/, kind: guide }
     - { name: "Non-tuberculous mycobacteria (NTM)", url: /ntm/, kind: guide }
     - { name: "HIV treatment step by step", url: /hiv-art/, kind: guide }
