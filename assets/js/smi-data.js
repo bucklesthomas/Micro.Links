@@ -35,7 +35,7 @@ S.push({ id: 'ebv', short: 'EBV', title: 'Epstein–Barr virus serology', code: 
       g: 'Interpret with caution: in under 5% EBNA IgG is detectable early, by immunofluorescence as soon as 10 days after onset.',
       h: 'If the blood count fits acute EBV, regard as confirmed. If not, or not available, regard as unconfirmed and consider EBV-specific serology.'
     } }],
-  tables: [{ title: 'Interpreting EBV serology', head: ['VCA IgM', 'VCA IgG', 'EBNA IgG', 'Interpretation', 'Notes'], rows: [
+  tables: [{ title: 'Interpreting EBV serology', foot: 'VCA is viral capsid antigen and EBNA is Epstein–Barr nuclear antigen (usually anti-EBNA-1). VCA IgM rises early in acute infection and fades over weeks to months. VCA IgG appears at the same time and stays for life. EBNA IgG only appears weeks to months after onset and then stays for life, so a positive EBNA IgG argues against recent primary infection; it can be lost when immunosuppressed.', head: ['VCA IgM', 'VCA IgG', 'EBNA IgG', 'Interpretation', 'Notes'], rows: [
     ['Not detected', 'Not detected', 'Not detected', 'No serological evidence of EBV infection at any time.', 'Retest if very recent onset. Consider HIV testing.'],
     ['Not detected', 'Detected', 'Detected', 'Consistent with past EBV infection.', 'Consider HIV testing if at risk.'],
     ['Detected', 'Detected', 'Not detected', 'Consistent with recent acute EBV infection.', 'Consider a false negative anti-EBNA-1.'],

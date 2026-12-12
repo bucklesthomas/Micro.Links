@@ -79,7 +79,7 @@
     // Short result columns (e.g. "Not reactive") stay on one line; long text columns get room to breathe.
     var short = t.head.map(function (_, ci) { return t.rows.every(function (r) { return String(r[ci] || '').length <= 22; }); });
     t.rows.forEach(function (r) { h += '<tr>' + r.map(function (c, ci) { return '<td' + (short[ci] ? ' class="smi-res' + tone(c) + '"' : ' class="smi-txt"') + '>' + esc(c) + '</td>'; }).join('') + '</tr>'; });
-    return h + '</tbody></table></section>';
+    return h + '</tbody></table>' + (t.foot ? '<p class="ab-note smi-foot">' + esc(t.foot) + '</p>' : '') + '</section>';
   }
 
   // Disease lookup pages that cover each SMI

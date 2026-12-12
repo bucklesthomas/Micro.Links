@@ -14,7 +14,7 @@
     { id: 'hcv', n: 'Hepatitis C', m: [['ab', 'HCV antibody', 'HCV Ab', PN], ['rna', 'HCV RNA (or core antigen)', 'HCV RNA', PN]] },
     { id: 'hav', n: 'Hepatitis A', m: [['igm', 'HAV IgM', 'HAV IgM', PN], ['igg', 'HAV IgG (or total)', 'HAV IgG', PN]] },
     { id: 'hev', n: 'Hepatitis E', m: [['igm', 'HEV IgM', 'HEV IgM', PN], ['igg', 'HEV IgG', 'HEV IgG', PN], ['rna', 'HEV RNA (blood or stool)', 'HEV RNA', PN]] },
-    { id: 'ebv', n: 'EBV', m: [['vcam', 'VCA IgM', 'VCA IgM', PN], ['vcag', 'VCA IgG', 'VCA IgG', PN], ['ebna', 'EBNA IgG', 'EBNA', PN]] },
+    { id: 'ebv', n: 'EBV', m: [['vcam', 'VCA IgM', 'VCA IgM', PN], ['vcag', 'VCA IgG', 'VCA IgG', PN], ['ebna', 'EBNA IgG', 'EBNA', PN]], foot: 'VCA is viral capsid antigen and EBNA is Epstein–Barr nuclear antigen (usually anti-EBNA-1). VCA IgM rises early in acute infection and fades over weeks to months. VCA IgG appears at the same time and stays for life. EBNA IgG only appears weeks to months after onset and then stays for life, so a positive EBNA IgG argues against recent primary infection; it can be lost when immunosuppressed.' },
     { id: 'cmv', n: 'CMV', m: [['igm', 'CMV IgM', 'CMV IgM', PN], ['igg', 'CMV IgG', 'CMV IgG', PN], ['av', 'IgG avidity', 'avidity', [['L', 'Low'], ['H', 'High']]]] },
     { id: 'vzv', n: 'VZV', m: [['igg', 'VZV IgG', 'VZV IgG', [['P', 'Positive'], ['E', 'Equivocal or low'], ['N', 'Negative']]]] },
     { id: 'mea', n: 'Measles', m: [['igm', 'Measles IgM', 'measles IgM', PN], ['igg', 'Measles IgG', 'measles IgG', PN]] }
@@ -128,7 +128,7 @@
   function draw() {
     var vir = V.filter(function (x) { return x.id === st.v; })[0];
     host.innerHTML = (only ? '' : '<div class="ab-sec" style="margin-top:0"><h4>Virus</h4><div class="opts wide">' + V.map(function (x) { return '<button type="button" class="opt' + (st.v === x.id ? ' on' : '') + '" aria-pressed="' + (st.v === x.id) + '" data-vir="' + x.id + '"><span class="opt-text">' + esc(x.n) + '</span></button>'; }).join('') + '</div></div>') +
-      '<div class="ab-sec"' + (only ? ' style="margin-top:0"' : '') + '><h4>Results</h4>' + vir.m.map(chips).join('') + '</div>' +
+      '<div class="ab-sec"' + (only ? ' style="margin-top:0"' : '') + '><h4>Results</h4>' + vir.m.map(chips).join('') + (vir.foot ? '<p class="ab-note sero-foot">' + esc(vir.foot) + '</p>' : '') + '</div>' +
       '<div class="ab-sec"><div class="iep-list sero-ctx">' + tog('se-preg', 'Pregnant', st.ctx.preg) + tog('se-imm', 'Immunosuppressed', st.ctx.imm) + '</div></div>' +
       '<div id="se-out" class="bp-result" aria-live="polite"></div>' +
       (only || !DZ[st.v] ? '' : '<p class="dzm-link"><a href="' + esc(dzHref(DZ[st.v][0])) + '">' + esc(DZ[st.v][1]) + ': everything on one page</a></p>');

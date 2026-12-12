@@ -2427,3 +2427,4 @@ td.res-pos { background: var(--low-bg); }
 td.res-neg { background: var(--high-bg); }
 td.res-nd { background: var(--mid-bg); }
 td.res-pos, td.res-neg, td.res-nd { padding-left: 10px !important; padding-right: 10px !important; box-shadow: inset 0 0 0 2px var(--surface); border-radius: 6px; }
+.smi-foot, .sero-foot { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
