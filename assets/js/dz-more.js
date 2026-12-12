@@ -17,6 +17,11 @@
     if (o.tx) dl.push(['Treatment', o.tx]);
     if (o.alt) dl.push(['Alternatives', o.alt]);
     if (dl.length) h += '<dl class="dz-dl">' + dl.map(function (f) { return '<dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd>'; }).join('') + '</dl>';
+    if (o.pearls && o.pearls.length) h += '<p class="org-lab">Clinical pearls</p><ul class="org-pearls">' + o.pearls.map(function (f) { var i = f.indexOf(': '); return '<li>' + (i > 0 ? '<b>' + esc(f.slice(0, i)) + '</b> ' + esc(f.slice(i + 2)) : esc(f)) + '</li>'; }).join('') + '</ul>';
+    var IR = window.IR_DATA, ir = null, am = IR && IR.ampc && o.ir ? IR.ampc[o.ir] : null;
+    if (IR && o.ir) IR.groups.forEach(function (g) { g[1].forEach(function (x) { if (x[0] === o.ir) ir = x[1]; }); });
+    if (am) h += '<div class="ir-flag ' + am[0] + '"><b>' + (am[0] === 'high' ? 'AmpC: high risk' : 'AmpC: low risk') + '</b> ' + esc(am[1]) + '</div>';
+    if (ir && ir.length) h += '<p class="org-lab">Intrinsically resistant to (EUCAST)</p><p class="ab-pills">' + ir.map(function (n) { return '<span class="ir-pill">' + esc(n) + '</span>'; }).join('') + '</p>';
     h += '<p class="dzm-link"><a href="' + esc(href('/organisms/', 'bug-' + o.id)) + '">Full organism card, spectrum and resistance</a></p>';
     return h + '</div></details>';
   }
