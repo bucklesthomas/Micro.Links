@@ -32,7 +32,7 @@
 - category: Prescribing & interactions
   links:
     - name: Antibiotic coverage checker
-      url: "/coverage/"
+      url: "/spectrum/#check"
       note: Is the current regimen covering the bugs you are worried about?
       tags: coverage spectrum regimen gram-positive gram-negative anaerobes atypical covering gaps empirical
     - name: Antibiotic mechanisms of action

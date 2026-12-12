@@ -1,19 +1,10 @@
 ---
-layout: default
-title: Coverage checker
+layout: null
 permalink: /coverage/
-scripts:
-  - /assets/js/abx-data.js
-  - /assets/js/coverage.js
 ---
-<header class="page-head">
-  <p class="page-kind k-calculator">Calculator</p>
-  <h1 class="page-title">Coverage checker</h1>
-  <p class="lede">Pick the antibiotics the patient is on and the organisms you are worried about, to see whether the current regimen is likely to cover them.</p>
-  <p class="page-meta"><span class="pm-check">Checked November 2026</span><span>Main source: EUCAST intrinsic resistance; site antibiotic data</span></p>
-</header>
-<p class="ie-disclaimer">Based on typical UK susceptibility, not the patient’s isolate. “Likely covered” is not a guarantee: always check culture results, the site of infection, dosing and local resistance rates.</p>
-
-<div id="cov" data-abx="{{ '/antibiotics/' | relative_url }}"><noscript>This tool needs JavaScript turned on.</noscript></div>
-
-<p class="ie-source">See every drug at once on the <a href="{{ '/spectrum/' | relative_url }}">antibiotic spectrum chart</a>. Uses the same spectrum data as the <a href="{{ '/antibiotics/' | relative_url }}">antibiotics page</a>, checked against the <a href="{{ '/intrinsic-resistance/' | relative_url }}">EUCAST intrinsic resistance table</a>.</p>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Moved to the spectrum chart</title>
+<link rel="canonical" href="{{ '/spectrum/' | relative_url }}#check">
+<script>location.replace('{{ '/spectrum/' | relative_url }}' + (location.hash || '#check'));</script>
+<noscript><meta http-equiv="refresh" content="0; url={{ '/spectrum/' | relative_url }}#check"></noscript>
+</head><body><p>The coverage checker is now part of the <a href="{{ '/spectrum/' | relative_url }}#check">antibiotic spectrum chart</a>.</p></body></html>

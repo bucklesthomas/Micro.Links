@@ -5,17 +5,33 @@ permalink: /spectrum/
 scripts:
   - /assets/js/abx-data.js
   - /assets/js/spectrum.js
+  - /assets/js/coverage.js
+  - /assets/js/tabs.js
 ---
 <header class="page-head">
   <p class="page-kind k-reference">Reference</p>
   <h1 class="page-title">Antibiotic spectrum chart</h1>
-  <p class="lede">Every antibiotic on this site against the organisms that matter, colour coded at a glance. Pick one or more organism groups and antibiotic classes to compare side by side, or tap a drug name for doses and details.</p>
+  <p class="lede">Every antibiotic on this site against the organisms that matter, colour coded at a glance. Pick one or more organism groups and antibiotic classes to compare side by side, or tap a drug name for doses and details. Switch to <b>Check a regimen</b> to see whether the antibiotics a patient is on cover the organisms you are worried about.</p>
   <p class="page-meta"><span class="pm-check">Checked November 2026</span><span>Main source: EUCAST intrinsic resistance; site antibiotic data</span></p>
 </header>
+<div class="ic-wrap">
+<div class="ic-tabs" role="tablist" aria-label="Spectrum chart or regimen check">
+  <button type="button" role="tab" class="sp-chip on" aria-selected="true" data-tab="chart">Spectrum chart</button>
+  <button type="button" role="tab" class="sp-chip" aria-selected="false" data-tab="check">Check a regimen</button>
+</div>
+<div class="ic-panel" role="tabpanel" data-panel="chart">
 <p class="ie-disclaimer">Typical UK activity, not the patient’s isolate. Green does not guarantee susceptibility: check culture results, the site of infection, dosing and local resistance rates.</p>
 
 <section class="card af-card">
   <div id="spec" data-abx="{{ '/antibiotics/' | relative_url }}"><noscript>This chart needs JavaScript turned on.</noscript></div>
 </section>
+</div>
+<div class="ic-panel" role="tabpanel" data-panel="check" data-prefix="on-" hidden>
+<p class="ab-note">Pick the antibiotics the patient is on and the organisms you are worried about, to see whether the current regimen is likely to cover them.</p>
+<p class="ie-disclaimer">Based on typical UK susceptibility, not the patient’s isolate. “Likely covered” is not a guarantee: always check culture results, the site of infection, dosing and local resistance rates.</p>
 
-<p class="ie-source">Uses the same spectrum data as the <a href="{{ '/antibiotics/' | relative_url }}">antibiotics page</a> and the <a href="{{ '/coverage/' | relative_url }}">coverage checker</a>, checked against the <a href="{{ '/intrinsic-resistance/' | relative_url }}">EUCAST intrinsic resistance table</a>.</p>
+<div id="cov" data-abx="{{ '/antibiotics/' | relative_url }}"><noscript>This tool needs JavaScript turned on.</noscript></div>
+</div>
+</div>
+
+<p class="ie-source">Uses the same spectrum data as the <a href="{{ '/antibiotics/' | relative_url }}">antibiotics page</a>, checked against the <a href="{{ '/intrinsic-resistance/' | relative_url }}">EUCAST intrinsic resistance table</a>.</p>

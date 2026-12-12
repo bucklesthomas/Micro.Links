@@ -12,7 +12,12 @@
       return true;
     }
     bar.addEventListener('click', function (e) { var b = e.target.closest('[data-tab]'); if (b) show(b.getAttribute('data-tab'), true); });
-    function fromHash() { if (!hashMode && location.hash) show(location.hash.slice(1), false); }
+    function fromHash() {
+      if (hashMode || !location.hash) return;
+      var h = location.hash.slice(1);
+      if (show(h, false)) return;
+      Array.prototype.forEach.call(panels, function (p) { var pre = p.getAttribute('data-prefix'); if (pre && h.indexOf(pre) === 0) show(p.getAttribute('data-panel'), false); });
+    }
     window.addEventListener('hashchange', fromHash);
     fromHash();
   });
