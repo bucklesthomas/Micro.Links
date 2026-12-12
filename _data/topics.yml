@@ -1,6 +1,7 @@
 # Topics page: everything on the site grouped by infection type.
 # kind: guide (click-through guide), tool (reference page or calculator on this site), score, trials, link (external).
 - title: Bloodstream infection and sepsis
+  diseases: [sepsis, sab, gnb, crbsi, neutsep, candidaemia, tss]
   items:
     - { name: "Disease lookup (all infections)", url: /diseases/, kind: tool }
     - { name: "Positive blood culture triage", url: /blood-culture-triage/, kind: guide }
@@ -18,6 +19,7 @@
     - { name: "Treatment duration trials", url: "/trials/#treatment-duration", kind: trials }
 
 - title: Endocarditis
+  diseases: [ie, sab]
   items:
     - { name: "Endocarditis workup and treatment", url: /endocarditis/, kind: guide }
     - { name: "S. aureus bacteraemia", url: /sab/, kind: guide }
@@ -29,6 +31,7 @@
     - { name: "WikiGuidelines – infective endocarditis", url: "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2807791", kind: link }
 
 - title: CNS infection
+  diseases: [meningitis, encephalitis, brainabscess, crypto, listeria, rabies]
   items:
     - { name: "Encephalitis testing guide (SMI)", url: "/virology-smi/#encephalitis", kind: guide }
     - { name: "Lyme disease and tick-borne encephalitis", url: /lyme-tick-borne/, kind: guide }
@@ -42,6 +45,7 @@
     - { name: "Encephalitis (UK 2026)", url: "https://www.encephalitis.info/wp-content/uploads/2026/11/Management-of-suspected-infectious-and-autoimmune-encephalitis-in-adults_United-Kingdom_2026.pdf", kind: link }
 
 - title: Respiratory infection
+  diseases: [cap, hap, aspiration, copd, bronchiectasis, empyema, influenza, covid, pertussis, legionella, sorethroat, sinusitis, pjp]
   items:
     - { name: "Non-tuberculous mycobacteria (NTM)", url: /ntm/, kind: guide }
     - { name: "CURB-65", url: "/scores/#curb65", kind: score }
@@ -54,6 +58,7 @@
     - { name: "TST/IGRA Interpreter", url: "https://www.tstin3d.com/en/calc.html", kind: link }
 
 - title: Gastrointestinal and liver
+  diseases: [cdiff, campylobacter, salmonella, shigella, stec, norovirus, giardia, typhoid, hpylori, sbp, cholangitis, liverabscess, intraabdo, diverticulitis, hepa, hepb, hepc, hepe]
   items:
     - { name: "Hepatitis B and C management", url: /hepatitis-b-c/, kind: guide }
     - { name: "C. difficile treatment", url: /cdiff/, kind: guide }
@@ -67,6 +72,7 @@
     - { name: "Liverpool hepatitis drug interactions", url: "https://www.hep-druginteractions.org/checker", kind: link }
 
 - title: Urinary tract infection
+  diseases: [cystitis, pyelo, cauti, prostatitis, epididymo]
   items:
     - { name: "Gram-negative bacteraemia", url: /gram-negative-bacteraemia/, kind: guide }
     - { name: "IV-to-oral switch and durations", url: /iv-oral-durations/, kind: tool }
@@ -76,6 +82,7 @@
     - { name: "NICE antimicrobial guidance", url: "https://www.nice.org.uk/guidance/ng15", kind: link }
 
 - title: Bone, joint and soft tissue
+  diseases: [cellulitis, necfasc, diabeticfoot, bites, impetigo, pvl, scabies, septicarthritis, pji, vertebral, tetanus]
   items:
     - { name: "Animal and human bites (NICE NG184)", url: /zoonoses/, kind: guide }
     - { name: "Bone and joint infection pathways", url: /bone-joint/, kind: guide }
@@ -87,6 +94,7 @@
     - { name: "WikiGuidelines – pyogenic osteomyelitis", url: "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2792124", kind: link }
 
 - title: Fungal infection
+  diseases: [candidaemia, aspergillosis, crypto, pjp, vvc]
   items:
     - { name: "Endemic fungi and mucormycosis", url: /endemic-fungi/, kind: guide }
     - { name: "Candidaemia treatment", url: /candidaemia/, kind: guide }
@@ -101,6 +109,7 @@
     - { name: "UKHSA Mycology Reference Laboratory", url: "https://www.gov.uk/guidance/mycology-reference-laboratory-mrl-reference-and-diagnostic-services", kind: link }
 
 - title: HIV, TB and sexual health
+  diseases: [hiv, tb, syphilis, gonorrhoea, chlamydia, pid, trich, bv, herpes, mpox, epididymo]
   items:
     - { name: "Virology SMI guides (HIV, syphilis, chlamydia and gonorrhoea)", url: "/virology-smi/#hiv", kind: guide }
     - { name: "Infection in pregnancy (herpes, screening)", url: /pregnancy/#infections, kind: guide }
@@ -119,6 +128,7 @@
     - { name: "TST/IGRA Interpreter", url: "https://www.tstin3d.com/en/calc.html", kind: link }
 
 - title: Travel and tropical infection
+  diseases: [malaria, dengue, typhoid, vhf, schisto, strongyloides, lepto, brucella, qfever, lyme, rabies]
   items:
     - { name: "Endemic fungi in travellers", url: /endemic-fungi/, kind: guide }
     - { name: "Zoonoses and animal exposure", url: /zoonoses/, kind: guide }
@@ -138,6 +148,7 @@
     - { name: "TravelHealthPro (NaTHNaC)", url: "https://travelhealthpro.org.uk/", kind: link }
 
 - title: Immunocompromised host
+  diseases: [neutsep, pjp, cmv, aspergillosis, candidaemia, crypto, strongyloides]
   items:
     - { name: "Transplant and haematology prophylaxis", url: /transplant-prophylaxis/, kind: guide }
     - { name: "Hepatitis B reactivation prophylaxis", url: /hepatitis-b-c/, kind: guide }
@@ -153,6 +164,7 @@
     - { name: "Green Book (immunisation)", url: "https://www.gov.uk/government/collections/immunisation-against-infectious-disease-the-green-book", kind: link }
 
 - title: Antimicrobials and resistance
+  diseases: [mrsa, cpe, gnb]
   items:
     - { name: "Infection in pregnancy", url: /pregnancy/#infections, kind: guide }
     - { name: "Antibiotics (UK-AWaRe, dosing, PK/PD)", url: /antibiotics/, kind: tool }
@@ -175,6 +187,7 @@
     - { name: "BNF", url: "https://bnf.nice.org.uk/", kind: link }
 
 - title: Infection control and public health
+  diseases: [measles, chickenpox, shingles, mumps, rubella, parvo, scarlet, norovirus, cdiff, mrsa, cpe, tb, influenza, covid, pertussis]
   items:
     - { name: "Zoonoses and animal exposure", url: /zoonoses/, kind: guide }
     - { name: "Notifiable diseases", url: /notifiable-diseases/, kind: guide }

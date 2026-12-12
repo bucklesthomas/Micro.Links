@@ -2404,3 +2404,7 @@ a.src-tag:hover { border-color: var(--accent); }
 .dzm-hpt { display: block; font-size: 13px; color: var(--muted); margin-top: 2px; }
 .ic-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
 .ic-tabs .sp-chip { font-size: 14px; padding: 7px 14px; }
+.tp-dz { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 10px; }
+.tp-dz .sp-chip { font-size: 12.5px; padding: 3px 10px; text-decoration: none; }
+.tp-also { margin-top: 10px; }
+.tp-also .sp-chip { text-decoration: none; }

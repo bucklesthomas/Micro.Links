@@ -8,7 +8,8 @@ scripts:
 <header class="page-head">
   <p class="page-kind k-directory">Directory</p>
   <h1 class="page-title">Topics</h1>
-  <p class="lede">Everything on the site for each kind of infection in one place: guides, tools, scores, trials and key external guidelines.</p>
+  <p class="lede">The site's main index. Each kind of infection lists its disease pages first (diagnosis, treatment, organism, serology, testing guide, samples and infection control on one page), then its guides, tools, scores, trials and key external guidelines.</p>
+  <p class="cov-chips tp-also"><a class="sp-chip" href="{{ '/diseases/' | relative_url }}">All disease pages</a><a class="sp-chip" href="{{ '/scores/' | relative_url }}">Clinical scores</a><a class="sp-chip" href="{{ '/trials/' | relative_url }}">Key trials</a><a class="sp-chip" href="{{ '/teaching/' | relative_url }}">Teaching</a></p>
   <p class="page-meta"><span class="pm-check">Checked November 2026</span></p>
 </header>
 
@@ -25,6 +26,7 @@ scripts:
 {% for t in site.data.topics %}
   <section class="card cat" id="tp-{{ t.title | slugify }}">
     <h2>{{ t.title }}</h2>
+    {% if t.diseases %}<p class="tp-dz">{% for id in t.diseases %}{% assign d = site.data.diseases.dz | where: "id", id | first %}{% if d %}<a class="sp-chip" href="{{ '/diseases/' | relative_url }}#dz-{{ id }}" data-search="{{ d.n | downcase }}">{{ d.n }}</a>{% endif %}{% endfor %}</p>{% endif %}
     <ul>
     {% for l in t.items %}
       {% assign first = l.url | slice: 0 %}
