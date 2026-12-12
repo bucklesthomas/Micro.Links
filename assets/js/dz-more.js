@@ -55,6 +55,8 @@
     var box = document.createElement('div');
     box.className = 'dzm';
     box.innerHTML = h;
+    // Clicks inside these sections belong to their own tools, not to the disease list (guide options also use data-pick).
+    box.addEventListener('click', function (e) { if (e.target.closest('[data-pick]')) e.stopPropagation(); });
     var actions = el.querySelector('.ie-actions');
     el.insertBefore(box, actions || null);
     // Jump row under the summary
