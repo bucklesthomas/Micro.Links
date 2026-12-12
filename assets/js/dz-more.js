@@ -32,8 +32,8 @@
     orgs.sort(function (a, b) { return m.org.indexOf(a.id) - m.org.indexOf(b.id); });
     var labs = (window.LAB_DATA || []).filter(function (t) { return (m.lab || []).indexOf(t[0]) >= 0; });
     var smis = (m.smi || []).filter(function () { return !!window.SMI_RENDER; });
-    // A virus-specific SMI already has the result guides and table, so the serology interpreter would repeat it.
-    var ownSmi = smis.some(function (id) { return id !== 'rash'; });
+    // A virus-specific SMI with its own results table, so the serology interpreter would repeat it.
+    var ownSmi = smis.some(function (id) { var x = (window.SMI_DATA || []).filter ? (window.SMI_DATA || []).filter(function (q) { return q.id === id; })[0] : (window.SMI_DATA || {})[id]; return id !== 'rash' && x && x.tables && x.tables.length; });
     var sero = m.sero && window.SERO_MOUNT && !ownSmi ? m.sero : null;
     var secs = [], h = '';
     if (orgs.length) {

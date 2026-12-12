@@ -29,7 +29,7 @@
     amk: ['Amikacin', '15 mg/kg once daily (single dose for cystitis)', 'amikacin', 'UK licensed'],
     gen: ['Gentamicin', '5–7 mg/kg once daily (single dose for cystitis)', 'gentamicin']
   };
-  function D(k) { var d = DOSE[k]; return (d[2] ? dl(d[2, 'UK licensed'], d[0]) : '<b>' + esc(d[0]) + '</b>'); }
+  function D(k) { var d = DOSE[k]; return (d[2] ? dl(d[2], d[0]) : '<b>' + esc(d[0]) + '</b>'); }
 
   var MECH = [
     ['kpc', 'KPC'], ['oxa', 'OXA-48-like'], ['mbl', 'NDM, VIM or IMP (metallo)'], ['unk', 'Carbapenemase not yet known'], ['noncp', 'Carbapenem resistant, no carbapenemase'],
