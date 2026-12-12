@@ -170,7 +170,7 @@
     - { name: "Antibiotics (UK-AWaRe, dosing, PK/PD)", url: /antibiotics/, kind: tool }
     - { name: "Antibiotic mechanisms of action", url: /mechanisms/, kind: tool }
     - { name: "Antibiotic structures", url: /structures/, kind: tool }
-    - { name: "Antibiotic coverage checker", url: "/spectrum/#check", kind: tool }
+    - { name: "Antibiotic spectrum and coverage checker", url: /spectrum/, kind: tool }
     - { name: "EUCAST breakpoint interpreter", url: /breakpoints/, kind: tool }
     - { name: "Organism family trees (bacteria, viruses, fungi, parasites)", url: /family-map/, kind: tool }
     - { name: "Intrinsic resistance table", url: /intrinsic-resistance/, kind: tool }

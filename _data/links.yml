@@ -31,18 +31,14 @@
 
 - category: Prescribing & interactions
   links:
-    - name: Antibiotic coverage checker
-      url: "/spectrum/#check"
-      note: Is the current regimen covering the bugs you are worried about?
-      tags: coverage spectrum regimen gram-positive gram-negative anaerobes atypical covering gaps empirical
     - name: Antibiotic mechanisms of action
       url: "/mechanisms/"
       note: Diagram of a bacterial cell showing where each antibiotic class acts, with resistance mechanisms
       tags: mechanism mechanisms of action moa target cell wall pbp ribosome 30s 50s gyrase rna polymerase folate membrane resistance bactericidal bacteriostatic teaching diagram
-    - name: Antibiotic spectrum chart
+    - name: Antibiotic spectrum and coverage checker
       url: "/spectrum/"
-      note: Every antibiotic against key organisms, colour coded at a glance
-      tags: spectrum chart table grid activity coverage antibiotic antibiotics gram positive negative anaerobes atypicals mrsa esbl pseudomonas heatmap
+      note: Every antibiotic against key organisms at a glance, and a checker for whether a regimen covers the bugs you are worried about
+      tags: spectrum chart table grid activity coverage checker regimen covering gaps empirical antibiotic antibiotics gram positive negative anaerobes atypicals mrsa esbl pseudomonas heatmap
     - name: Antibiotic structures
       url: "/structures/"
       note: Chemical structures with the β-lactam ring and side chains highlighted, and what each feature does
