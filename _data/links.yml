@@ -52,7 +52,7 @@
       note: Doses, PK/PD and AUC targets, spectrum and AWaRe category
       tags: antibiotic aware access watch reserve dose dosing pk pd auc pharmacokinetics tdm half-life bioavailability spectrum
     - name: Antimicrobials in pregnancy and breastfeeding
-      url: "/pregnancy/"
+      url: "/pregnancy/#drugs"
       note: Which antimicrobials are safe, by trimester and in breastfeeding
       tags: pregnancy pregnant breastfeeding lactation trimester teratogen uktis antibiotics antifungals antivirals antimalarials safe
     - name: Antiparasitics
@@ -133,7 +133,7 @@
       url: "https://www.idsociety.org/practice-guideline/practice-guidelines/"
       tags: us guidelines
     - name: Infection in pregnancy
-      url: "/pregnancy-infections/"
+      url: "/pregnancy/#infections"
       note: "GBS, CMV, toxoplasmosis, listeria, rash and chickenpox, herpes, UTI and antenatal screening"
       tags: pregnancy pregnant antenatal gbs group b strep cmv congenital toxoplasmosis listeria chickenpox varicella parvovirus rubella measles herpes bacteriuria rcog
     - name: Lyme disease (NICE NG95)

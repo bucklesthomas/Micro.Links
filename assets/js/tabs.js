@@ -12,6 +12,7 @@
       return true;
     }
     bar.addEventListener('click', function (e) { var b = e.target.closest('[data-tab]'); if (b) show(b.getAttribute('data-tab'), true); });
+    wrap.addEventListener('click', function (e) { var a = e.target.closest('[data-tab-link]'); if (a && show(a.getAttribute('data-tab-link'), true)) { e.preventDefault(); bar.scrollIntoView({ block: 'start', behavior: 'smooth' }); } });
     function fromHash() {
       if (hashMode || !location.hash) return;
       var h = location.hash.slice(1);

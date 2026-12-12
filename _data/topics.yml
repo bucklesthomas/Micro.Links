@@ -70,7 +70,7 @@
   items:
     - { name: "Gram-negative bacteraemia", url: /gram-negative-bacteraemia/, kind: guide }
     - { name: "IV-to-oral switch and durations", url: /iv-oral-durations/, kind: tool }
-    - { name: "Antimicrobials in pregnancy and breastfeeding", url: /pregnancy/, kind: tool }
+    - { name: "Antimicrobials in pregnancy and breastfeeding", url: "/pregnancy/#drugs", kind: tool }
     - { name: "Treatment duration trials", url: "/trials/#treatment-duration", kind: trials }
     - { name: "WikiGuidelines – urinary tract infection", url: "https://pubmed.ncbi.nlm.nih.gov/39495518/", kind: link }
     - { name: "NICE antimicrobial guidance", url: "https://www.nice.org.uk/guidance/ng15", kind: link }
@@ -103,7 +103,7 @@
 - title: HIV, TB and sexual health
   items:
     - { name: "Virology SMI guides (HIV, syphilis, chlamydia and gonorrhoea)", url: "/virology-smi/#hiv", kind: guide }
-    - { name: "Infection in pregnancy (herpes, screening)", url: /pregnancy-infections/, kind: guide }
+    - { name: "Infection in pregnancy (herpes, screening)", url: /pregnancy/#infections, kind: guide }
     - { name: "Non-tuberculous mycobacteria (NTM)", url: /ntm/, kind: guide }
     - { name: "HIV treatment step by step", url: /hiv-art/, kind: guide }
     - { name: "HIV opportunistic infections", url: /hiv-oi/, kind: guide }
@@ -154,7 +154,7 @@
 
 - title: Antimicrobials and resistance
   items:
-    - { name: "Infection in pregnancy", url: /pregnancy-infections/, kind: guide }
+    - { name: "Infection in pregnancy", url: /pregnancy/#infections, kind: guide }
     - { name: "Antibiotics (UK-AWaRe, dosing, PK/PD)", url: /antibiotics/, kind: tool }
     - { name: "Antibiotic mechanisms of action", url: /mechanisms/, kind: tool }
     - { name: "Antibiotic structures", url: /structures/, kind: tool }
@@ -169,7 +169,7 @@
     - { name: "Organisms", url: /organisms/, kind: tool }
     - { name: "Penicillin allergy and cross-reactivity", url: /penicillin-allergy/, kind: guide }
     - { name: "PEN-FAST", url: "/scores/#penfast", kind: score }
-    - { name: "Antimicrobials in pregnancy and breastfeeding", url: /pregnancy/, kind: tool }
+    - { name: "Antimicrobials in pregnancy and breastfeeding", url: "/pregnancy/#drugs", kind: tool }
     - { name: "Gram-negative and resistant organism trials", url: "/trials/#gram-negative-and-resistant-organisms", kind: trials }
     - { name: "EUCAST clinical breakpoints", url: "https://www.eucast.org/fileadmin/eucast/pdf/breakpoints/v_16.1_Breakpoint_Tables.pdf", kind: link }
     - { name: "BNF", url: "https://bnf.nice.org.uk/", kind: link }
