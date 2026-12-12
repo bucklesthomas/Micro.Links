@@ -1,0 +1,79 @@
+/* Disease pages: adds everything else on the site about an infection to its disease lookup entry:
+   the organism card, the viral serology interpreter for that virus, the UKHSA SMI click-through guides and the lab tests.
+   Links come from infection-map.js; content from org-data.js, serology.js, smi-data.js/smi.js and labtests.js. */
+(function () {
+  var MAP = window.INF_MAP || {};
+  var hashMode = !!document.getElementById('view-links');
+  var sbase = ((document.querySelector('script[data-base]') || { getAttribute: function () { return ''; } }).getAttribute('data-base') || '').replace(/\/$/, '');
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function href(path, hash) { return hashMode ? '#' + (hash || path.replace(/^\/|\/$/g, '')) : sbase + path + (hash ? '#' + hash : ''); }
+  var SERO_NAME = { hbv: 'hepatitis B', hcv: 'hepatitis C', hav: 'hepatitis A', hev: 'hepatitis E', ebv: 'EBV', cmv: 'CMV', vzv: 'VZV', mea: 'measles' };
+
+  function orgCard(o, open) {
+    var h = '<details class="dzm-org"' + (open ? ' open' : '') + '><summary><b>' + esc(o.n) + '</b>' + (open ? '' : '<span>' + esc((o.facts || [])[0] || '') + '</span>') + '</summary><div class="dzm-org-in">';
+    if (o.facts && o.facts.length) h += '<ul>' + o.facts.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul>';
+    var dl = [];
+    if (o.dx) dl.push(['Diagnosis', o.dx]);
+    if (o.tx) dl.push(['Treatment', o.tx]);
+    if (o.alt) dl.push(['Alternatives', o.alt]);
+    if (dl.length) h += '<dl class="dz-dl">' + dl.map(function (f) { return '<dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd>'; }).join('') + '</dl>';
+    h += '<p class="dzm-link"><a href="' + esc(href('/organisms/', 'bug-' + o.id)) + '">Full organism card, spectrum and resistance</a></p>';
+    return h + '</div></details>';
+  }
+
+  window.DZ_MORE = function (d, el) {
+    var m = MAP[d.id];
+    if (!m) return;
+    var orgs = ((window.ORG_DATA && window.ORG_DATA.orgs) || []).filter(function (o) { return (m.org || []).indexOf(o.id) >= 0; });
+    orgs.sort(function (a, b) { return m.org.indexOf(a.id) - m.org.indexOf(b.id); });
+    var labs = (window.LAB_DATA || []).filter(function (t) { return (m.lab || []).indexOf(t[0]) >= 0; });
+    var smis = (m.smi || []).filter(function () { return !!window.SMI_RENDER; });
+    var sero = m.sero && window.SERO_MOUNT ? m.sero : null;
+    var secs = [], h = '';
+    if (orgs.length) {
+      secs.push(['dzm-org', orgs.length > 1 ? 'Organisms' : 'Organism']);
+      h += '<section class="dzm-sec" id="dzm-org"><h4 class="dzm-h">' + (orgs.length > 1 ? 'Organisms' : 'Organism') + '</h4>' + orgs.map(function (o, i) { return orgCard(o, orgs.length === 1); }).join('') + '</section>';
+    }
+    if (sero) {
+      secs.push(['dzm-sero', 'Serology']);
+      h += '<section class="dzm-sec" id="dzm-sero"><h4 class="dzm-h">Reading ' + esc(SERO_NAME[sero] || '') + ' serology</h4><p class="dzm-note">Pick each result to see the usual interpretation and next steps.</p><div class="dzm-sero-host"></div></section>';
+    }
+    if (smis.length) {
+      secs.push(['dzm-smi', 'UKHSA testing guide']);
+      h += '<section class="dzm-sec" id="dzm-smi"><h4 class="dzm-h">UKHSA testing guide (SMI)</h4>' + smis.map(function (id) { return '<div class="dzm-smi-host" data-smi="' + id + '"></div>'; }).join('') + '</section>';
+    }
+    if (labs.length) {
+      secs.push(['dzm-lab', 'Lab tests']);
+      h += '<section class="dzm-sec" id="dzm-lab"><h4 class="dzm-h">Which sample and where to send it</h4><div class="sp-scroll"><table class="cov-tbl pg-tbl lab-tbl"><thead><tr><th>Test</th><th>Sample</th><th>How to send</th><th>Where</th></tr></thead><tbody>' +
+        labs.map(function (t) { return '<tr><th scope="row">' + esc(t[0]) + '</th><td>' + esc(t[2]) + '</td><td>' + esc(t[3]) + '</td><td>' + esc(t[4]) + '</td></tr>'; }).join('') +
+        '</tbody></table></div><p class="dzm-link"><a href="' + esc(href('/lab-tests/')) + '">All lab tests</a></p></section>';
+    }
+    if (!secs.length) return;
+    var box = document.createElement('div');
+    box.className = 'dzm';
+    box.innerHTML = h;
+    var actions = el.querySelector('.ie-actions');
+    el.insertBefore(box, actions || null);
+    // Jump row under the summary
+    var nav = document.createElement('nav');
+    nav.className = 'dzm-jump';
+    nav.setAttribute('aria-label', 'On this page');
+    nav.innerHTML = '<span>On this page:</span>' + [['dzm-top', 'Treatment']].concat(secs).map(function (s) { return '<a class="sp-chip" href="#' + s[0] + '" data-dzm="' + s[0] + '">' + esc(s[1]) + '</a>'; }).join('');
+    var sum = el.querySelector('.dz-sum') || el.querySelector('h3');
+    sum.parentNode.insertBefore(nav, sum.nextSibling);
+    var top = el.querySelector('.org-tx') || el.querySelector('.ab-sec');
+    if (top) top.id = 'dzm-top';
+    if (sero) window.SERO_MOUNT(box.querySelector('.dzm-sero-host'), sero);
+    Array.prototype.forEach.call(box.querySelectorAll('.dzm-smi-host'), function (x) { window.SMI_RENDER(x, x.getAttribute('data-smi')); });
+    if (!el.getAttribute('data-dzm')) {
+      el.setAttribute('data-dzm', '1');
+      el.addEventListener('click', function (e) {
+        var a = e.target.closest('[data-dzm]');
+        if (!a) return;
+        e.preventDefault();
+        var t = document.getElementById(a.getAttribute('data-dzm'));
+        if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
+  };
+})();

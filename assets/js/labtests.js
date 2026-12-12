@@ -3,7 +3,6 @@
    Tube colours and local routing differ between laboratories: always check the local pathology handbook. */
 (function () {
   var host = document.getElementById('lab');
-  if (!host) return;
   var RIPL = 'UKHSA Rare and Imported Pathogens Laboratory (RIPL), Porton Down';
   var LOCAL = 'Local laboratory';
   // [test, category, sample, how to collect and send, where, search terms]
@@ -68,6 +67,8 @@
     ['Carbapenemase confirmation and unusual resistance', 'Reference and typing', 'Bacterial isolate (sent by the local lab)', 'Unusual or new resistance, colistin or cefiderocol resistance, and confirmation of carbapenemases.', 'UKHSA Antimicrobial Resistance and Healthcare Associated Infections (AMRHAI) Reference Unit', 'amrhai carbapenemase resistance colistin'],
     ['Outbreak typing (whole-genome sequencing)', 'Reference and typing', 'Bacterial isolates (sent by the local lab)', 'Requested by IPC or the health protection team when transmission is suspected.', 'UKHSA reference units (e.g. GBRU, AMRHAI)', 'wgs typing outbreak snp']
   ];
+  window.LAB_DATA = D;
+  if (!host) return;
   var CATS = ['All'];
   D.forEach(function (d) { if (CATS.indexOf(d[1]) === -1) CATS.push(d[1]); });
   var st = { q: '', c: 'All' };

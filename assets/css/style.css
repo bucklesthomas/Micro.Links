@@ -2378,3 +2378,24 @@ a.src-tag:hover { border-color: var(--accent); }
 .smi-chart-in .smi-view { float: right; }
 .ie-qnotes { padding-left: 18px; }
 .ie-qnotes li { margin: 2px 0; }
+
+/* ── Disease pages: everything on one infection ─────────────── */
+.dzm-jump { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 4px 0 14px; font-size: 13px; color: var(--muted); }
+.dzm-jump span { margin-right: 2px; }
+.dzm { margin-top: 18px; }
+.dzm-sec { margin: 0 0 22px; padding-top: 16px; border-top: 1px solid var(--line); scroll-margin-top: 70px; }
+#dzm-top { scroll-margin-top: 70px; }
+.dzm-h { margin: 0 0 10px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--accent-ink); }
+.dzm-note { margin: -4px 0 10px; font-size: 13.5px; color: var(--muted); }
+.dzm-link { margin: 8px 0 0; font-size: 14px; }
+.dzm-org { border: 1px solid var(--line); border-radius: var(--radius); margin: 0 0 8px; background: var(--surface); }
+.dzm-org > summary { cursor: pointer; padding: 10px 14px; display: flex; flex-direction: column; gap: 2px; }
+.dzm-org > summary span { font-size: 13px; color: var(--muted); }
+.dzm-org-in { padding: 0 14px 12px; }
+.dzm-org-in ul { margin: 0 0 8px; padding-left: 20px; }
+.dzm-org-in li { margin: 3px 0; }
+.dzm .smi-head, .dzm .smi-key, .dzm .smi-flow, .dzm .smi-tbl { box-shadow: none; border: 1px solid var(--line); }
+.dzm .smi-title { font-size: 17px; }
+.dzm .lab-tbl th[scope=row] { min-width: 120px; }
+.ir-detail .dzm h3.smi-h3 { font-size: 16px; margin: 0 0 10px; }
+.ir-detail .dzm h2.smi-title { font-size: 17px; }

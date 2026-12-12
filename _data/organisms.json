@@ -33,6 +33,22 @@
    "alt": "Penicillin allergy: vancomycin or teicoplanin (inferior to β-lactams for MSSA). Oral options by susceptibility: doxycycline, co-trimoxazole, clindamycin, linezolid; rifampicin only in combination for prosthetic material.",
    "links": [
     [
+     "Septic arthritis (disease page)",
+     "/diseases/#dz-septicarthritis"
+    ],
+    [
+     "PVL Staphylococcus aureus (disease page)",
+     "/diseases/#dz-pvl"
+    ],
+    [
+     "Impetigo (disease page)",
+     "/diseases/#dz-impetigo"
+    ],
+    [
+     "Diabetic foot infection (disease page)",
+     "/diseases/#dz-diabeticfoot"
+    ],
+    [
      "Positive blood culture triage",
      "/blood-culture-triage/"
     ],
@@ -77,6 +93,10 @@
    "tx": "Vancomycin (AUC-guided) or teicoplanin IV for serious infection; daptomycin for bacteraemia or endocarditis (specialist).",
    "alt": "Oral by susceptibility: doxycycline, co-trimoxazole, linezolid, clindamycin (check D-test). Ceftaroline for salvage.",
    "links": [
+    [
+     "MRSA carriage and decolonisation (disease page)",
+     "/diseases/#dz-mrsa"
+    ],
     [
      "Positive blood culture triage",
      "/blood-culture-triage/"
@@ -133,6 +153,10 @@
    "tx": "If significant: vancomycin or teicoplanin, and remove the infected line or device where possible.",
    "alt": "Line kept: 10–14 days with antibiotic lock. Prosthetic joint or valve: specialist regimens, often with rifampicin.",
    "links": [
+    [
+     "Line infection (catheter-related bloodstream infection) (disease page)",
+     "/diseases/#dz-crbsi"
+    ],
     [
      "Positive blood culture triage",
      "/blood-culture-triage/"
@@ -215,6 +239,22 @@
    "tx": "Benzylpenicillin 1.2–2.4 g IV every 4–6 hours (2.4 g every 4 hours if severe); add clindamycin 1.2 g IV every 6 hours for necrotising infection or toxic shock.",
    "alt": "Consider IVIG in streptococcal toxic shock. Urgent surgical review for necrotising fasciitis.",
    "links": [
+    [
+     "Scarlet fever and invasive group A strep (disease page)",
+     "/diseases/#dz-scarlet"
+    ],
+    [
+     "Necrotising fasciitis (disease page)",
+     "/diseases/#dz-necfasc"
+    ],
+    [
+     "Cellulitis and erysipelas (disease page)",
+     "/diseases/#dz-cellulitis"
+    ],
+    [
+     "Sore throat (tonsillitis) (disease page)",
+     "/diseases/#dz-sorethroat"
+    ],
     [
      "Contact prophylaxis",
      "/contact-prophylaxis/"
@@ -314,6 +354,14 @@
    "alt": "Doxycycline or a macrolide for non-severe pneumonia in penicillin allergy; levofloxacin for severe allergy.",
    "links": [
     [
+     "Acute sinusitis (disease page)",
+     "/diseases/#dz-sinusitis"
+    ],
+    [
+     "Community-acquired pneumonia (disease page)",
+     "/diseases/#dz-cap"
+    ],
+    [
      "Meningitis and encephalitis",
      "/meningitis-encephalitis/"
     ],
@@ -357,6 +405,10 @@
    "alt": "Penicillin allergy: vancomycin or teicoplanin.",
    "links": [
     [
+     "Infective endocarditis (disease page)",
+     "/diseases/#dz-ie"
+    ],
+    [
      "Endocarditis therapy",
      "/endocarditis/"
     ],
@@ -399,6 +451,14 @@
    "alt": "Brain abscess: ceftriaxone plus metronidazole, 6–8 weeks.",
    "links": [
     [
+     "Brain abscess (disease page)",
+     "/diseases/#dz-brainabscess"
+    ],
+    [
+     "Empyema and parapneumonic effusion (disease page)",
+     "/diseases/#dz-empyema"
+    ],
+    [
      "Positive blood culture triage",
      "/blood-culture-triage/"
     ],
@@ -437,6 +497,14 @@
    "tx": "Amoxicillin 2 g IV every 4–6 hours. Endocarditis: amoxicillin plus ceftriaxone, or amoxicillin plus gentamicin if no high-level resistance.",
    "alt": "Penicillin allergy: vancomycin or teicoplanin. Lower UTI: nitrofurantoin or fosfomycin.",
    "links": [
+    [
+     "Acute cholangitis (disease page)",
+     "/diseases/#dz-cholangitis"
+    ],
+    [
+     "Infective endocarditis (disease page)",
+     "/diseases/#dz-ie"
+    ],
     [
      "Endocarditis therapy",
      "/endocarditis/"
@@ -522,6 +590,10 @@
    "alt": "Penicillin allergy: co-trimoxazole. Add amoxicillin to empirical meningitis treatment when Listeria is possible.",
    "links": [
     [
+     "Listeriosis (disease page)",
+     "/diseases/#dz-listeria"
+    ],
+    [
      "Meningitis and encephalitis",
      "/meningitis-encephalitis/"
     ],
@@ -556,6 +628,10 @@
    "tx": "Oral vancomycin 125 mg every 6 hours for 10 days, or fidaxomicin 200 mg every 12 hours for 10 days.",
    "alt": "Recurrence: fidaxomicin; consider faecal microbiota transplant after multiple recurrences. See the C. difficile guide.",
    "links": [
+    [
+     "Clostridioides difficile infection (disease page)",
+     "/diseases/#dz-cdiff"
+    ],
     [
      "C. difficile treatment",
      "/cdiff/"
@@ -594,6 +670,10 @@
    "tx": "Benzylpenicillin plus clindamycin, with urgent surgical debridement.",
    "alt": "Metronidazole or co-amoxiclav for mixed intra-abdominal infection.",
    "links": [
+    [
+     "Necrotising fasciitis (disease page)",
+     "/diseases/#dz-necfasc"
+    ],
     [
      "Positive blood culture triage",
      "/blood-culture-triage/"
@@ -636,6 +716,22 @@
    "tx": "Narrow by susceptibility; bacteraemia commonly treated with ceftriaxone or co-amoxiclav, then oral step-down, 7 days total if uncomplicated.",
    "alt": "Lower UTI: nitrofurantoin, pivmecillinam or fosfomycin. ESBL: see the Gram-negative bacteraemia guide.",
    "links": [
+    [
+     "Intra-abdominal infection (disease page)",
+     "/diseases/#dz-intraabdo"
+    ],
+    [
+     "Acute cholangitis (disease page)",
+     "/diseases/#dz-cholangitis"
+    ],
+    [
+     "Spontaneous bacterial peritonitis (disease page)",
+     "/diseases/#dz-sbp"
+    ],
+    [
+     "Gram-negative bacteraemia (disease page)",
+     "/diseases/#dz-gnb"
+    ],
     [
      "Gram-negative bacteraemia",
      "/gram-negative-bacteraemia/"
@@ -680,6 +776,14 @@
    "tx": "Ceftriaxone or a carbapenem by susceptibility (ESBL: meropenem).",
    "alt": "Liver abscess: drain and treat 4–6 weeks; check eyes in hypervirulent infection.",
    "links": [
+    [
+     "CPE carriage (disease page)",
+     "/diseases/#dz-cpe"
+    ],
+    [
+     "Liver abscess (disease page)",
+     "/diseases/#dz-liverabscess"
+    ],
     [
      "Gram-negative bacteraemia",
      "/gram-negative-bacteraemia/"
@@ -918,6 +1022,10 @@
    "alt": "Bacteraemia over 50: consider vascular imaging for endovascular infection.",
    "links": [
     [
+     "Non-typhoidal Salmonella (disease page)",
+     "/diseases/#dz-salmonella"
+    ],
+    [
      "Gram-negative bacteraemia",
      "/gram-negative-bacteraemia/"
     ],
@@ -961,6 +1069,10 @@
    "alt": "Usual total 7–14 days.",
    "links": [
     [
+     "Enteric fever (typhoid and paratyphoid) (disease page)",
+     "/diseases/#dz-typhoid"
+    ],
+    [
      "Gram-negative bacteraemia",
      "/gram-negative-bacteraemia/"
     ],
@@ -1003,6 +1115,18 @@
    "tx": "Piperacillin–tazobactam, ceftazidime, cefepime or meropenem by susceptibility (extended infusions in critical illness).",
    "alt": "Oral: ciprofloxacin 750 mg every 12 hours. Difficult-to-treat: ceftolozane–tazobactam or ceftazidime–avibactam.",
    "links": [
+    [
+     "Necrotising (malignant) otitis externa (disease page)",
+     "/diseases/#dz-otitisext"
+    ],
+    [
+     "Bronchiectasis exacerbation (disease page)",
+     "/diseases/#dz-bronchiectasis"
+    ],
+    [
+     "Hospital-acquired pneumonia (disease page)",
+     "/diseases/#dz-hap"
+    ],
     [
      "Gram-negative bacteraemia",
      "/gram-negative-bacteraemia/"
@@ -1137,6 +1261,10 @@
    "alt": "Type b meningitis: ceftriaxone for 7 days if recovered, otherwise 10 (NICE NG240).",
    "links": [
     [
+     "COPD exacerbation (infective) (disease page)",
+     "/diseases/#dz-copd"
+    ],
+    [
      "Meningitis and encephalitis",
      "/meningitis-encephalitis/"
     ],
@@ -1173,7 +1301,12 @@
    ],
    "tx": "Co-amoxiclav, doxycycline or clarithromycin.",
    "alt": "",
-   "links": [],
+   "links": [
+    [
+     "COPD exacerbation (infective) (disease page)",
+     "/diseases/#dz-copd"
+    ]
+   ],
    "id": "moraxella-catarrhalis",
    "pearls": [
     "Moraxella catarrhalis: almost always β-lactamase-producing; co-amoxiclav or a macrolide."
@@ -1200,6 +1333,10 @@
    "tx": "Ceftriaxone 2 g IV every 12 hours for 5 days.",
    "alt": "Index case: ciprofloxacin before discharge if not treated with ceftriaxone.",
    "links": [
+    [
+     "Bacterial meningitis (disease page)",
+     "/diseases/#dz-meningitis"
+    ],
     [
      "Meningitis and encephalitis",
      "/meningitis-encephalitis/"
@@ -1250,7 +1387,20 @@
    ],
    "tx": "Ceftriaxone 1 g IM single dose (BASHH).",
    "alt": "If susceptibility known: ciprofloxacin 500 mg orally single dose. Disseminated infection: ceftriaxone 1 g IV daily.",
-   "links": [],
+   "links": [
+    [
+     "Pelvic inflammatory disease (disease page)",
+     "/diseases/#dz-pid"
+    ],
+    [
+     "Gonorrhoea (disease page)",
+     "/diseases/#dz-gonorrhoea"
+    ],
+    [
+     "Epididymo-orchitis (disease page)",
+     "/diseases/#dz-epididymo"
+    ]
+   ],
    "id": "neisseria-gonorrhoeae",
    "pearls": [
     "N. gonorrhoeae: NAAT to diagnose but always culture for susceptibility; ceftriaxone monotherapy now standard."
@@ -1276,6 +1426,10 @@
    "tx": "Usually no antibiotics. If severe, immunosuppressed or prolonged: clarithromycin or azithromycin.",
    "alt": "",
    "links": [
+    [
+     "Campylobacter (disease page)",
+     "/diseases/#dz-campylobacter"
+    ],
     [
      "Exclusion and clearance",
      "/exclusion/"
@@ -1310,6 +1464,10 @@
    "tx": "Metronidazole, co-amoxiclav or piperacillin–tazobactam, with drainage.",
    "alt": "Bacteraemia: look for an abscess or perforation.",
    "links": [
+    [
+     "Aspiration pneumonia (disease page)",
+     "/diseases/#dz-aspiration"
+    ],
     [
      "Positive blood culture triage",
      "/blood-culture-triage/"
@@ -1346,6 +1504,10 @@
    "alt": "Usually 7–10 days; longer if immunosuppressed.",
    "links": [
     [
+     "Legionnaires’ disease (disease page)",
+     "/diseases/#dz-legionella"
+    ],
+    [
      "Lab test finder",
      "/lab-tests/"
     ]
@@ -1381,6 +1543,10 @@
    "alt": "Levofloxacin for macrolide-resistant or severe infection.",
    "links": [
     [
+     "Community-acquired pneumonia (disease page)",
+     "/diseases/#dz-cap"
+    ],
+    [
      "Lab test finder",
      "/lab-tests/"
     ]
@@ -1408,6 +1574,14 @@
    "tx": "Echinocandin first, step down to fluconazole when stable and cleared.",
    "alt": "14 days from first negative culture if uncomplicated.",
    "links": [
+    [
+     "Candidaemia (disease page)",
+     "/diseases/#dz-candidaemia"
+    ],
+    [
+     "Vulvovaginal candidiasis (disease page)",
+     "/diseases/#dz-vvc"
+    ],
     [
      "Candidaemia treatment",
      "/candidaemia/"
@@ -1440,6 +1614,10 @@
    "alt": "Liposomal amphotericin B if resistant to both.",
    "links": [
     [
+     "Candidaemia (disease page)",
+     "/diseases/#dz-candidaemia"
+    ],
+    [
      "Candidaemia treatment",
      "/candidaemia/"
     ],
@@ -1471,6 +1649,10 @@
    "tx": "Echinocandin; liposomal amphotericin B if resistant or failing.",
    "alt": "Do not treat colonisation. Inform IPC and UKHSA.",
    "links": [
+    [
+     "Candidaemia (disease page)",
+     "/diseases/#dz-candidaemia"
+    ],
     [
      "Candidaemia treatment",
      "/candidaemia/"
@@ -1512,6 +1694,10 @@
    "alt": "Liposomal amphotericin B if azole resistant or unsuitable.",
    "links": [
     [
+     "Invasive aspergillosis (disease page)",
+     "/diseases/#dz-aspergillosis"
+    ],
+    [
      "Invasive aspergillosis treatment",
      "/aspergillosis/"
     ],
@@ -1547,6 +1733,10 @@
    "tx": "Liposomal amphotericin B plus flucytosine induction, then fluconazole.",
    "alt": "Therapeutic LPs for raised pressure; delay ART 4–6 weeks.",
    "links": [
+    [
+     "Cryptococcal meningitis (disease page)",
+     "/diseases/#dz-crypto"
+    ],
     [
      "Cryptococcal disease",
      "/cryptococcus/"
@@ -1585,6 +1775,14 @@
     "Anti-NMDA receptor encephalitis follows HSV encephalitis in up to 1 in 4: think of it if symptoms return weeks later."
    ],
    "links": [
+    [
+     "Genital herpes (disease page)",
+     "/diseases/#dz-herpes"
+    ],
+    [
+     "Encephalitis (disease page)",
+     "/diseases/#dz-encephalitis"
+    ],
     [
      "Meningitis and encephalitis",
      "/meningitis-encephalitis/"
@@ -1634,6 +1832,14 @@
    "tx": "Shingles within 72 hours: aciclovir 800 mg 5 times daily or valaciclovir 1 g 3 times daily for 7 days. Severe, disseminated or immunocompromised: aciclovir 10 mg/kg IV every 8 hours.",
    "alt": "Chickenpox in adults within 24 hours of rash: aciclovir 800 mg 5 times daily for 7 days. Exposed and not immune (pregnant, immunosuppressed): antiviral PEP from day 7 (see contact prophylaxis).",
    "links": [
+    [
+     "Chickenpox (varicella) (disease page)",
+     "/diseases/#dz-chickenpox"
+    ],
+    [
+     "Shingles (herpes zoster) (disease page)",
+     "/diseases/#dz-shingles"
+    ],
     [
      "Contact prophylaxis",
      "/contact-prophylaxis/"
@@ -1696,6 +1902,10 @@
    "tx": "Ganciclovir 5 mg/kg IV every 12 hours, or valganciclovir 900 mg orally twice daily (if absorbing), for at least 2–3 weeks; adjust for renal function.",
    "alt": "Ganciclovir resistance (UL97/UL54): foscarnet, cidofovir or maribavir (specialist). Prophylaxis after stem cell transplant: letermovir.",
    "links": [
+    [
+     "Cytomegalovirus (CMV) (disease page)",
+     "/diseases/#dz-cmv"
+    ],
     [
      "HIV opportunistic infections",
      "/hiv-oi/"
@@ -1762,6 +1972,10 @@
    "tx": "Supportive; avoid contact sports for at least 3–4 weeks (splenic rupture).",
    "alt": "Steroids only for airway obstruction, severe haemolysis or thrombocytopenia. PTLD: reduce immunosuppression, rituximab (specialist).",
    "links": [
+    [
+     "Glandular fever (EBV) (disease page)",
+     "/diseases/#dz-ebv"
+    ],
     [
      "Viral serology interpreter",
      "/viral-serology/"
@@ -1859,6 +2073,10 @@
    ],
    "links": [
     [
+     "HIV (new diagnosis and PEP) (disease page)",
+     "/diseases/#dz-hiv"
+    ],
+    [
      "Needlestick and BBV exposure",
      "/needlestick/"
     ],
@@ -1916,6 +2134,10 @@
    "alt": "Prophylaxis before high-risk immunosuppression in HBsAg-positive or anti-HBc-positive patients: entecavir or tenofovir (specialist).",
    "links": [
     [
+     "Hepatitis B (disease page)",
+     "/diseases/#dz-hepb"
+    ],
+    [
      "Viral serology interpreter",
      "/viral-serology/"
     ],
@@ -1961,6 +2183,10 @@
    "tx": "Refer to the local Operational Delivery Network: sofosbuvir–velpatasvir for 12 weeks or glecaprevir–pibrentasvir for 8 weeks.",
    "alt": "Check drug interactions (Liverpool HEP interactions) and hepatitis B status (reactivation risk) before starting.",
    "links": [
+    [
+     "Hepatitis C (disease page)",
+     "/diseases/#dz-hepc"
+    ],
     [
      "Viral serology interpreter",
      "/viral-serology/"
@@ -2045,6 +2271,10 @@
    "alt": "",
    "links": [
     [
+     "Hepatitis B (disease page)",
+     "/diseases/#dz-hepb"
+    ],
+    [
      "Viral serology interpreter",
      "/viral-serology/"
     ]
@@ -2074,6 +2304,10 @@
    "tx": "Oseltamivir 75 mg twice daily for 5 days (10 days if severely immunocompromised); reduce the dose if creatinine clearance is 60 mL/min or less. Start in hospital even after 48 hours.",
    "alt": "Severe immunosuppression or suspected oseltamivir resistance: zanamivir. Prophylaxis for at-risk contacts: oseltamivir 75 mg once daily for 10 days.",
    "links": [
+    [
+     "Influenza (disease page)",
+     "/diseases/#dz-influenza"
+    ],
     [
      "Isolation and precautions",
      "/isolation/"
@@ -2111,6 +2345,10 @@
    "tx": "Needing oxygen: dexamethasone 6 mg daily for up to 10 days, with tocilizumab or baricitinib if progressing (NICE). Not in hospital but at high risk: nirmatrelvir–ritonavir within 5 days of symptoms.",
    "alt": "Remdesivir as an alternative for high-risk outpatients (3 days) or inpatients on low-flow oxygen. Always check ritonavir drug interactions.",
    "links": [
+    [
+     "COVID-19 (disease page)",
+     "/diseases/#dz-covid"
+    ],
     [
      "Isolation and precautions",
      "/isolation/"
@@ -2241,6 +2479,10 @@
    "alt": "Chronic norovirus in the immunosuppressed: specialist advice.",
    "links": [
     [
+     "Norovirus (disease page)",
+     "/diseases/#dz-norovirus"
+    ],
+    [
      "Exclusion and clearance",
      "/exclusion/"
     ],
@@ -2306,6 +2548,10 @@
    "alt": "Exclude from work or school for 7 days after jaundice (or symptom) onset.",
    "links": [
     [
+     "Hepatitis A (disease page)",
+     "/diseases/#dz-hepa"
+    ],
+    [
      "Viral serology interpreter",
      "/viral-serology/"
     ],
@@ -2344,6 +2590,10 @@
    "alt": "Chronic HEV (RNA over 3 months) in transplant recipients: reduce immunosuppression, then ribavirin (specialist).",
    "links": [
     [
+     "Hepatitis E (disease page)",
+     "/diseases/#dz-hepe"
+    ],
+    [
      "Viral serology interpreter",
      "/viral-serology/"
     ]
@@ -2377,6 +2627,10 @@
    "tx": "Supportive; isolate. Vitamin A in children (WHO).",
    "alt": "Exposed, susceptible contacts: MMR within 72 hours, or immunoglobulin within 6 days if pregnant, immunosuppressed or an infant (UKHSA).",
    "links": [
+    [
+     "Measles (disease page)",
+     "/diseases/#dz-measles"
+    ],
     [
      "Contact prophylaxis",
      "/contact-prophylaxis/"
@@ -2419,6 +2673,10 @@
    "alt": "Rubella contact in pregnancy: urgent serology and fetal medicine advice.",
    "links": [
     [
+     "Rubella (disease page)",
+     "/diseases/#dz-rubella"
+    ],
+    [
      "Infections in pregnancy",
      "/pregnancy/"
     ]
@@ -2453,6 +2711,10 @@
    "alt": "Chronic anaemia in the immunosuppressed: IVIG. Pregnancy exposure: serology and fetal medicine.",
    "links": [
     [
+     "Parvovirus B19 (slapped cheek) (disease page)",
+     "/diseases/#dz-parvo"
+    ],
+    [
      "Infections in pregnancy",
      "/pregnancy/"
     ]
@@ -2480,6 +2742,10 @@
    "tx": "Supportive.",
    "alt": "Exclude for 5 days after parotid swelling starts.",
    "links": [
+    [
+     "Mumps (disease page)",
+     "/diseases/#dz-mumps"
+    ],
     [
      "Exclusion and clearance",
      "/exclusion/"
@@ -2510,6 +2776,10 @@
    "alt": "Severe neonatal disease or agammaglobulinaemia: IVIG (specialist).",
    "links": [
     [
+     "Encephalitis (disease page)",
+     "/diseases/#dz-encephalitis"
+    ],
+    [
      "Meningitis and encephalitis",
      "/meningitis-encephalitis/"
     ]
@@ -2539,6 +2809,10 @@
    "tx": "Supportive: fluids, paracetamol; avoid NSAIDs and aspirin.",
    "alt": "",
    "links": [
+    [
+     "Dengue (disease page)",
+     "/diseases/#dz-dengue"
+    ],
     [
      "Returned traveller with fever",
      "/returned-traveller/"
@@ -2576,6 +2850,10 @@
    "tx": "Supportive.",
    "alt": "Zika in pregnancy or a partner: follow UKHSA travel and pregnancy advice.",
    "links": [
+    [
+     "Dengue (disease page)",
+     "/diseases/#dz-dengue"
+    ],
     [
      "Returned traveller with fever",
      "/returned-traveller/"
@@ -2618,6 +2896,10 @@
    "alt": "",
    "links": [
     [
+     "Rabies exposure (disease page)",
+     "/diseases/#dz-rabies"
+    ],
+    [
      "Rabies post-exposure advice",
      "/rabies/"
     ],
@@ -2651,6 +2933,10 @@
    "alt": "Severe disease or high risk: tecovirimat via national guidance. Vaccine for eligible contacts and groups.",
    "links": [
     [
+     "Mpox (disease page)",
+     "/diseases/#dz-mpox"
+    ],
+    [
      "Isolation and precautions",
      "/isolation/"
     ],
@@ -2683,6 +2969,10 @@
    "tx": "Isolate and discuss urgently with the infection consultant on call and the Imported Fever Service.",
    "alt": "",
    "links": [
+    [
+     "Viral haemorrhagic fever (disease page)",
+     "/diseases/#dz-vhf"
+    ],
     [
      "Returned traveller with fever",
      "/returned-traveller/"
@@ -2754,6 +3044,10 @@
    "alt": "",
    "links": [
     [
+     "Encephalitis (disease page)",
+     "/diseases/#dz-encephalitis"
+    ],
+    [
      "Meningitis and encephalitis",
      "/meningitis-encephalitis/"
     ],
@@ -2795,6 +3089,10 @@
     "Delayed haemolysis: check haemoglobin 1–2 weeks after artesunate."
    ],
    "links": [
+    [
+     "Malaria (disease page)",
+     "/diseases/#dz-malaria"
+    ],
     [
      "Malaria treatment",
      "/malaria/"
@@ -2844,6 +3142,10 @@
    "tx": "Artemether–lumefantrine or chloroquine (if chloroquine-sensitive), then primaquine for 14 days to clear hypnozoites if G6PD is normal (30 mg daily for vivax, 15 mg for ovale).",
    "alt": "Pregnancy or breastfeeding: weekly chloroquine until primaquine can be given. G6PD deficiency: weekly primaquine with specialist advice.",
    "links": [
+    [
+     "Malaria (disease page)",
+     "/diseases/#dz-malaria"
+    ],
     [
      "Malaria treatment",
      "/malaria/"
@@ -2941,6 +3243,10 @@
    "alt": "Tinidazole 2 g single dose. Treatment failure: repeat with a different class (e.g. albendazole or nitazoxanide) with specialist advice.",
    "links": [
     [
+     "Giardiasis (disease page)",
+     "/diseases/#dz-giardia"
+    ],
+    [
      "Exclusion and clearance",
      "/exclusion/"
     ],
@@ -3028,6 +3334,10 @@
    "tx": "Metronidazole 800 mg 3 times daily for 5 days (colitis) or 7–10 days (liver abscess), then a luminal agent to clear gut cysts.",
    "alt": "Luminal agent: paromomycin 25–35 mg/kg/day in 3 doses for 7 days (unlicensed). Drain only large or left-lobe abscesses or if not responding.",
    "links": [
+    [
+     "Liver abscess (disease page)",
+     "/diseases/#dz-liverabscess"
+    ],
     [
      "Returned traveller with fever",
      "/returned-traveller/"
@@ -3125,7 +3435,12 @@
    "dx": "NAAT on a vaginal swab or first-void urine.",
    "tx": "Metronidazole 400–500 mg twice daily for 7 days (BASHH).",
    "alt": "Avoid alcohol during and for 48 hours after metronidazole. Treat partners at the same time.",
-   "links": [],
+   "links": [
+    [
+     "Trichomoniasis (disease page)",
+     "/diseases/#dz-trich"
+    ]
+   ],
    "pearls": [],
    "id": "trichomonas-vaginalis",
    "ir": "",
@@ -3295,6 +3610,10 @@
    ],
    "links": [
     [
+     "Strongyloides (disease page)",
+     "/diseases/#dz-strongyloides"
+    ],
+    [
      "Eosinophilia workup",
      "/eosinophilia/"
     ],
@@ -3342,6 +3661,10 @@
     "Serology cannot confirm cure: follow symptoms and eosinophil count."
    ],
    "links": [
+    [
+     "Schistosomiasis (disease page)",
+     "/diseases/#dz-schisto"
+    ],
     [
      "Eosinophilia workup",
      "/eosinophilia/"
@@ -3837,6 +4160,10 @@
    "tx": "Permethrin 5% cream to the whole body (including scalp and face in older people and children), repeated after 7 days. Treat all household and close contacts at the same time.",
    "alt": "Crusted scabies or outbreaks: add oral ivermectin 200 micrograms/kg (specialist advice). Itch can last 4 weeks after successful treatment.",
    "links": [
+    [
+     "Scabies (disease page)",
+     "/diseases/#dz-scabies"
+    ],
     [
      "Isolation and precautions",
      "/isolation/"

@@ -1,7 +1,7 @@
 /* Virology SMI flowcharts: renders window.SMI_DATA as interactive top-down flow diagrams. */
 (function () {
   var root = document.getElementById('smi');
-  if (!root || !window.SMI_DATA) return;
+  if (!window.SMI_DATA) return;
   var D = window.SMI_DATA, hashMode = !!document.getElementById('view-links');
   var KIND = { s: 'Start', t: 'Test', q: 'Result', r: 'Report', a: 'Action' };
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -73,25 +73,57 @@
     return h + '</tbody></table></section>';
   }
 
+  // Disease lookup pages that cover each SMI
+  var DZ_OF = { ebv: [['Glandular fever (EBV)', 'ebv']], hav: [['Hepatitis A', 'hepa']], encephalitis: [['Encephalitis', 'encephalitis']], hcv: [['Hepatitis C', 'hepc']], hbv: [['Hepatitis B', 'hepb']], hiv: [['HIV', 'hiv']], syphilis: [['Syphilis', 'syphilis']], ctng: [['Chlamydia', 'chlamydia'], ['Gonorrhoea', 'gonorrhoea']], hev: [['Hepatitis E', 'hepe']], cmv: [['CMV', 'cmv']], rash: [['Parvovirus B19', 'parvo'], ['Rubella', 'rubella'], ['Measles', 'measles'], ['Chickenpox', 'chickenpox']] };
+  var sbase = ((document.querySelector('script[data-base]') || { getAttribute: function () { return ''; } }).getAttribute('data-base') || '').replace(/\/$/, '');
+  function dzHref(id) { return hashMode ? '#dz-' + id : sbase + '/diseases/#dz-' + id; }
+
+  // The SMI's content: header, key points, click-through guides and tables. opts.inline: shown inside a disease page.
+  function body(s, opts) {
+    opts = opts || {};
+    var h = '<article class="smi-doc">';
+    h += '<header class="card smi-head"><p class="smi-code">SMI ' + esc(s.code) + ' · issue ' + esc(s.issue) + ' · ' + esc(s.date) + '</p><h2 class="smi-title">' + esc(s.title) + '</h2>';
+    h += '<p class="smi-scope">' + esc(s.scope) + '</p>';
+    var dz = (DZ_OF[s.id] || []).map(function (d) { return '<a class="sp-chip" href="' + esc(dzHref(d[1])) + '">' + esc(d[0]) + ': everything on one page</a>'; });
+    if (!opts.inline && dz.length) h += '<p class="cov-chips smi-dz">' + dz.join('') + '</p>';
+    if (s.url) h += '<p class="smi-src"><a href="' + esc(s.url) + '" target="_blank" rel="noopener">Find the full SMI</a></p>';
+    h += '</header>';
+    if (s.key && s.key.length) h += '<section class="card smi-key"><h3 class="smi-h3">Key points</h3><ul>' + s.key.map(function (k) { return '<li>' + esc(k) + '</li>'; }).join('') + '</ul></section>';
+    if (s.flows.length > 1) h += '<nav class="smi-jump">Guides: ' + s.flows.map(function (f, i) { return '<a href="#smi-' + s.id + '-' + (i + 1) + '" data-jump="smi-' + s.id + '-' + (i + 1) + '">' + esc(f.title.replace(/^Algorithm \d+:\s*/, '')) + '</a>'; }).join('') + '</nav>';
+    if (s.flows.length) h += '<p class="smi-legend smi-lg-guide">Each algorithm is a click-through guide: pick the answer that fits at each step. Open the whole flowchart under any guide if you want to see every branch at once.</p>';
+    h += s.flows.map(function (f, i) { return flow(f, i, s); }).join('');
+    h += (s.tables || []).map(table).join('');
+    return h + '</article>';
+  }
+  function activate(box) {
+    Array.prototype.forEach.call(box.querySelectorAll('[data-smi-guide]'), function (g) { g.setAttribute('data-guide', g.getAttribute('data-smi-guide')); if (window.GUIDE_API && window.GUIDE_API.mount) window.GUIDE_API.mount(g); });
+    fit(box);
+    if (box.getAttribute('data-smi-on')) return;
+    box.setAttribute('data-smi-on', '1');
+    box.addEventListener('toggle', function (e) { if (e.target.classList && e.target.classList.contains('smi-chart') && e.target.open) fit(box); }, true);
+    box.addEventListener('click', function (e) {
+      var v = e.target.closest('.smi-view');
+      if (v) { var tr = v.parentNode.querySelector('.smi-tree'); tr.setAttribute('data-user', '1'); setList(tr, !tr.classList.contains('as-list')); return; }
+      var j = e.target.closest('a[data-jump]');
+      if (j && (hashMode || !root || !root.contains(j))) { e.preventDefault(); var t = document.getElementById(j.getAttribute('data-jump')); if (t) t.scrollIntoView({ behavior: 'smooth' }); }
+    });
+  }
+  // Used by the disease pages: render one SMI into any element.
+  window.SMI_RENDER = function (host, id) {
+    var s = D.filter(function (x) { return x.id === id; })[0];
+    if (!s) return false;
+    host.innerHTML = body(s, { inline: true });
+    activate(host);
+    return true;
+  };
+
   function render(id) {
     var s = D.filter(function (x) { return x.id === id; })[0] || D[0];
     var h = '<div class="smi-chips" role="tablist" aria-label="Choose an SMI">';
     D.forEach(function (x) { var on = x === s; h += '<button type="button" role="tab" class="sp-chip' + (on ? ' on' : '') + '" aria-selected="' + on + '" data-id="' + x.id + '">' + esc(x.short) + '</button>'; });
-    h += '</div><article class="smi-doc">';
-    h += '<header class="card smi-head"><p class="smi-code">SMI ' + esc(s.code) + ' · issue ' + esc(s.issue) + ' · ' + esc(s.date) + '</p><h2 class="smi-title">' + esc(s.title) + '</h2>';
-    h += '<p class="smi-scope">' + esc(s.scope) + '</p>';
-    if (s.url) h += '<p class="smi-src"><a href="' + esc(s.url) + '" target="_blank" rel="noopener">Find the full SMI</a></p>';
-    h += '</header>';
-    if (s.key && s.key.length) h += '<section class="card smi-key"><h3 class="smi-h3">Key points</h3><ul>' + s.key.map(function (k) { return '<li>' + esc(k) + '</li>'; }).join('') + '</ul></section>';
-    if (s.flows.length > 1) h += '<nav class="smi-jump">Flowcharts: ' + s.flows.map(function (f, i) { return '<a href="#smi-' + s.id + '-' + (i + 1) + '" data-jump="smi-' + s.id + '-' + (i + 1) + '">' + esc(f.title.replace(/^Algorithm \d+:\s*/, '')) + '</a>'; }).join('') + '</nav>';
-    if (s.flows.length) h += '<p class="smi-legend smi-lg-guide">Each algorithm is a click-through guide: pick the answer that fits at each step. Open the whole flowchart under any guide if you want to see every branch at once.</p>';
-    if (false) h += '<p class="smi-legend"><span class="smi-n k-s">Start</span><span class="smi-n k-t">Test</span><span class="smi-n k-q">Result</span><span class="smi-n k-a">Action</span><span class="smi-n k-r">Report</span><span class="smi-lg-note">Letters are footnotes: hover or tap them, or open the list under each chart. Wide charts scroll sideways.</span></p>';
-    h += s.flows.map(function (f, i) { return flow(f, i, s); }).join('');
-    h += (s.tables || []).map(table).join('');
-    root.innerHTML = h + '</article>';
+    root.innerHTML = h + '</div>' + body(s);
     root.setAttribute('data-cur', s.id);
-    Array.prototype.forEach.call(root.querySelectorAll('[data-smi-guide]'), function (g) { g.setAttribute('data-guide', g.getAttribute('data-smi-guide')); if (window.GUIDE_API && window.GUIDE_API.mount) window.GUIDE_API.mount(g); });
-    fit();
+    activate(root);
   }
 
   function setList(t, on) {
@@ -101,16 +133,16 @@
     if (!on && t.scrollWidth > t.clientWidth) t.scrollLeft = (t.scrollWidth - t.clientWidth) / 2;
   }
   // Charts more than twice as wide as the screen start as an indented list; the button switches views.
-  function fit() {
-    Array.prototype.forEach.call(root.querySelectorAll('.smi-tree'), function (t) {
+  function fit(box) {
+    Array.prototype.forEach.call((box || document).querySelectorAll('.smi-tree'), function (t) {
       if (t.getAttribute('data-user') || !t.clientWidth) return;
       setList(t, false);
       setList(t, t.scrollWidth > 2 * t.clientWidth);
     });
   }
-  window.addEventListener('load', fit);
-  root.addEventListener('toggle', function (e) { if (e.target.classList && e.target.classList.contains('smi-chart') && e.target.open) fit(); }, true);
+  window.addEventListener('load', function () { fit(); });
   if (hashMode) window.addEventListener('hashchange', function () { setTimeout(fit, 60); });
+  if (!root) return;
   function fromHash() { var m = /^#([a-z0-9-]+)$/.exec(location.hash); return m && !hashMode ? m[1].replace(/^smi-/, '').replace(/-\d+$/, '') : null; }
   root.addEventListener('click', function (e) {
     var b = e.target.closest('button[data-id]');
@@ -119,10 +151,6 @@
       if (!hashMode && history.replaceState) history.replaceState(null, '', '#' + b.getAttribute('data-id'));
       return;
     }
-    var v = e.target.closest('.smi-view');
-    if (v) { var tr = v.parentNode.querySelector('.smi-tree'); tr.setAttribute('data-user', '1'); setList(tr, !tr.classList.contains('as-list')); return; }
-    var j = e.target.closest('a[data-jump]');
-    if (j && hashMode) { e.preventDefault(); var t = document.getElementById(j.getAttribute('data-jump')); if (t) t.scrollIntoView({ behavior: 'smooth' }); }
   });
   if (window.GUIDE_API) render(fromHash());
   else document.addEventListener('DOMContentLoaded', function () { render(fromHash()); });

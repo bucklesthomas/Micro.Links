@@ -2399,6 +2399,115 @@
    "site": []
   },
   {
+   "id": "cmv",
+   "n": "Cytomegalovirus (CMV)",
+   "g": "Viral and vaccine-preventable",
+   "syn": "cmv cytomegalovirus congenital cmv mononucleosis transplant viraemia",
+   "s": "Usually a mild glandular-fever-like illness, but serious in pregnancy (congenital CMV), after transplant and in advanced HIV.",
+   "cause": "A herpesvirus that stays latent for life after primary infection; spread by saliva, urine, sex, blood and transplanted organs.",
+   "dx": [
+    "CMV IgM and IgG; IgG avidity to date a primary infection in pregnancy",
+    "Immunocompromised: blood CMV PCR (viral load), as serology is unreliable",
+    "Suspected congenital CMV: urine or saliva CMV PCR within 21 days of birth"
+   ],
+   "rx": "Immunocompetent: supportive. CMV disease in the immunocompromised: ganciclovir IV or valganciclovir orally (specialist).",
+   "alt": "Resistance or intolerance: foscarnet or maribavir (specialist). Prophylaxis after transplant: letermovir or valganciclovir.",
+   "dur": "Treat CMV disease until the viral load is undetectable, usually for at least 2 to 3 weeks.",
+   "ipc": "Standard precautions. Pregnant staff and carers: wash hands after contact with saliva and urine of young children.",
+   "notes": [
+    "Symptomatic congenital CMV with CNS disease: valganciclovir for 6 months, started within the first month of life (specialist)."
+   ],
+   "src": [
+    [
+     "UK SMI V 28: investigation of CMV infection",
+     "https://www.rcpath.org/profession/publications/standards-for-microbiology-investigations.html"
+    ],
+    [
+     "Congenital CMV international consensus (Lancet Infect Dis 2017)",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=Rawlinson+congenital+cytomegalovirus+infection+pregnancy+neonate+consensus+2017"
+    ]
+   ],
+   "site": [
+    [
+     "HIV opportunistic infections",
+     "/hiv-oi/"
+    ],
+    [
+     "Transplant prophylaxis",
+     "/transplant-prophylaxis/"
+    ]
+   ]
+  },
+  {
+   "id": "parvo",
+   "n": "Parvovirus B19 (slapped cheek)",
+   "g": "Viral and vaccine-preventable",
+   "syn": "parvovirus b19 slapped cheek fifth disease erythema infectiosum aplastic crisis hydrops",
+   "s": "Slapped cheek rash in children and arthralgia in adults. The risks are fetal loss and hydrops in pregnancy, and aplastic crisis with haemolytic anaemia.",
+   "dx": [
+    "Parvovirus B19 IgM and IgG; B19 PCR in blood",
+    "Pregnant contact: follow the rash-in-pregnancy SMI and test the booking blood for IgG first",
+    "Immunocompromised with anaemia: B19 PCR, as antibodies may not form"
+   ],
+   "rx": "Supportive. Aplastic crisis: transfusion. Chronic infection in the immunocompromised: IVIG (specialist).",
+   "alt": "",
+   "dur": "",
+   "ipc": "Infectious before the rash appears: no exclusion once the rash is present.",
+   "notes": [
+    "Infection before 20 weeks of pregnancy: refer to fetal medicine for serial scans for hydrops; intrauterine transfusion if needed."
+   ],
+   "src": [
+    [
+     "UKHSA viral rash in pregnancy",
+     "https://www.gov.uk/government/publications/viral-rash-in-pregnancy"
+    ],
+    [
+     "UK SMI V 30: rash in pregnancy",
+     "https://www.rcpath.org/profession/publications/standards-for-microbiology-investigations.html"
+    ]
+   ],
+   "site": [
+    [
+     "Infection in pregnancy",
+     "/pregnancy-infections/"
+    ]
+   ]
+  },
+  {
+   "id": "rubella",
+   "n": "Rubella",
+   "g": "Viral and vaccine-preventable",
+   "syn": "rubella german measles congenital rubella syndrome crs",
+   "s": "Mild rash illness with lymphadenopathy and arthralgia. The danger is congenital rubella syndrome after infection in early pregnancy.",
+   "dx": [
+    "Rubella IgM and IgG; oral fluid or throat swab PCR",
+    "A reactive IgM is often false positive in the UK: confirm at the reference laboratory with IgG avidity"
+   ],
+   "rx": "Supportive.",
+   "alt": "",
+   "dur": "",
+   "ipc": "Notifiable. Exclude for 5 days from the onset of the rash. Prevention is two doses of MMR.",
+   "notes": [
+    "Infection in the first 16 weeks of pregnancy carries a high risk of congenital rubella syndrome (deafness, cataracts, heart defects)."
+   ],
+   "src": [
+    [
+     "UKHSA viral rash in pregnancy",
+     "https://www.gov.uk/government/publications/viral-rash-in-pregnancy"
+    ],
+    [
+     "Green Book chapter 28: rubella",
+     "https://www.gov.uk/government/publications/rubella-the-green-book-chapter-28"
+    ]
+   ],
+   "site": [
+    [
+     "Infection in pregnancy",
+     "/pregnancy-infections/"
+    ]
+   ]
+  },
+  {
    "id": "mpox",
    "n": "Mpox",
    "g": "Viral and vaccine-preventable",

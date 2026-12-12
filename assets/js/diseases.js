@@ -90,6 +90,11 @@
     h += '<div class="ie-actions"><button type="button" class="reset" data-copy>Copy for Epic</button></div>';
     return h;
   }
+  // Extra sections (organism, serology, SMI guides, lab tests, case) from dz-more.js, when that file is loaded.
+  function more() {
+    var d = D.dz.filter(function (x) { return x.id === st.pick; })[0], el = host.querySelector('.ir-detail');
+    if (d && el && window.DZ_MORE) window.DZ_MORE(d, el);
+  }
   function epicText(d) {
     var t = [d.n];
     if (d.s) t.push(d.s);
@@ -118,6 +123,7 @@
     st.pick = id;
     host.querySelectorAll('.ir-item').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-pick') === id); });
     host.querySelector('.ir-detail').innerHTML = detail();
+    more();
     try { history.replaceState(null, '', '#dz-' + id); } catch (err) {}
     if (scroll && window.innerWidth < 760) host.querySelector('.ir-detail').scrollIntoView({ block: 'start', behavior: 'smooth' });
   }
@@ -130,7 +136,7 @@
     if (e.target.id === 'dz-q' && e.key === 'Enter') { e.preventDefault(); var m = matches(); if (m.length) { pick(m[0].id, true); e.target.blur(); } }
   });
   function fromHash() { var m = /^#dz-(.+)$/.exec(location.hash); if (m && D.dz.some(function (d) { return d.id === m[1]; })) { st.pick = m[1]; return true; } return false; }
-  window.addEventListener('hashchange', function () { if (fromHash()) { draw(); host.scrollIntoView({ block: 'start' }); } });
-  var deep = fromHash(); draw();
+  window.addEventListener('hashchange', function () { if (fromHash()) { draw(); more(); host.scrollIntoView({ block: 'start' }); } });
+  var deep = fromHash(); draw(); more();
   if (deep) { var on = host.querySelector('.ir-item.on'); if (on) on.scrollIntoView({ block: 'nearest' }); host.scrollIntoView({ block: 'start' }); }
 })();

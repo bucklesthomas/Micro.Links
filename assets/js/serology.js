@@ -4,8 +4,8 @@
    measles chapter 21), UKHSA hepatitis A and E guidance, NICE PH43 and EASL (hepatitis C), EASL hepatitis B guideline,
    UKHSA post-exposure guidance (varicella, measles), standard virology interpretation. No patient data is stored. */
 (function () {
-  var host = document.getElementById('sero');
-  if (!host) return;
+  // mount(host, only): only = a virus id to show that virus alone (used on the disease pages)
+  function mount(host, only) {
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   var PN = [['P', 'Positive'], ['N', 'Negative']];
   // marker: [key, label, note short name, options]
@@ -19,7 +19,14 @@
     { id: 'vzv', n: 'VZV', m: [['igg', 'VZV IgG', 'VZV IgG', [['P', 'Positive'], ['E', 'Equivocal or low'], ['N', 'Negative']]]] },
     { id: 'mea', n: 'Measles', m: [['igm', 'Measles IgM', 'measles IgM', PN], ['igg', 'Measles IgG', 'measles IgG', PN]] }
   ];
-  var st = { v: 'hbv', r: {}, ctx: { preg: false, imm: false } };
+  // Disease page for each virus
+  var DZ = { hbv: ['hepb', 'Hepatitis B'], hcv: ['hepc', 'Hepatitis C'], hav: ['hepa', 'Hepatitis A'], hev: ['hepe', 'Hepatitis E'], ebv: ['ebv', 'Glandular fever (EBV)'], cmv: ['cmv', 'CMV'], vzv: ['chickenpox', 'Chickenpox and shingles'], mea: ['measles', 'Measles'] };
+  function dzHref(id) {
+    if (document.getElementById('view-links')) return '#dz-' + id;
+    var b = ((document.querySelector('script[data-base]') || { getAttribute: function () { return ''; } }).getAttribute('data-base') || '').replace(/\/$/, '');
+    return b + '/diseases/#dz-' + id;
+  }
+  var st = { v: only || 'hbv', r: {}, ctx: { preg: false, imm: false } };
   function R(k) { return st.r[st.v + ':' + k] || ''; }
 
   function interp() {
@@ -120,10 +127,11 @@
   function tog(id, label, on) { return '<label class="opt toggle"><input type="checkbox" id="' + id + '"' + (on ? ' checked' : '') + '><span class="tick" aria-hidden="true"></span><span class="opt-text">' + esc(label) + '</span></label>'; }
   function draw() {
     var vir = V.filter(function (x) { return x.id === st.v; })[0];
-    host.innerHTML = '<div class="ab-sec" style="margin-top:0"><h4>Virus</h4><div class="opts wide">' + V.map(function (x) { return '<button type="button" class="opt' + (st.v === x.id ? ' on' : '') + '" aria-pressed="' + (st.v === x.id) + '" data-vir="' + x.id + '"><span class="opt-text">' + esc(x.n) + '</span></button>'; }).join('') + '</div></div>' +
-      '<div class="ab-sec"><h4>Results</h4>' + vir.m.map(chips).join('') + '</div>' +
+    host.innerHTML = (only ? '' : '<div class="ab-sec" style="margin-top:0"><h4>Virus</h4><div class="opts wide">' + V.map(function (x) { return '<button type="button" class="opt' + (st.v === x.id ? ' on' : '') + '" aria-pressed="' + (st.v === x.id) + '" data-vir="' + x.id + '"><span class="opt-text">' + esc(x.n) + '</span></button>'; }).join('') + '</div></div>') +
+      '<div class="ab-sec"' + (only ? ' style="margin-top:0"' : '') + '><h4>Results</h4>' + vir.m.map(chips).join('') + '</div>' +
       '<div class="ab-sec"><div class="iep-list sero-ctx">' + tog('se-preg', 'Pregnant', st.ctx.preg) + tog('se-imm', 'Immunosuppressed', st.ctx.imm) + '</div></div>' +
-      '<div id="se-out" class="bp-result" aria-live="polite"></div>';
+      '<div id="se-out" class="bp-result" aria-live="polite"></div>' +
+      (only || !DZ[st.v] ? '' : '<p class="dzm-link"><a href="' + esc(dzHref(DZ[st.v][0])) + '">' + esc(DZ[st.v][1]) + ': everything on one page</a></p>');
     calc();
   }
   function calc() {
@@ -159,4 +167,8 @@
     if (e.target.id === 'se-imm') { st.ctx.imm = e.target.checked; calc(); }
   });
   draw();
+  }
+  window.SERO_MOUNT = mount;
+  var h = document.getElementById('sero');
+  if (h) mount(h);
 })();
