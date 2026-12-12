@@ -12,11 +12,7 @@
   function orgCard(o, open) {
     var h = '<details class="dzm-org"' + (open ? ' open' : '') + '><summary><b>' + esc(o.n) + '</b>' + (open ? '' : '<span>' + esc((o.facts || [])[0] || '') + '</span>') + '</summary><div class="dzm-org-in">';
     if (o.facts && o.facts.length) h += '<ul>' + o.facts.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul>';
-    var dl = [];
-    if (o.dx) dl.push(['Diagnosis', o.dx]);
-    if (o.tx) dl.push(['Treatment', o.tx]);
-    if (o.alt) dl.push(['Alternatives', o.alt]);
-    if (dl.length) h += '<dl class="dz-dl">' + dl.map(function (f) { return '<dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd>'; }).join('') + '</dl>';
+    // Diagnosis and treatment are left out here: the disease summary above already gives them.
     if (o.pearls && o.pearls.length) h += '<p class="org-lab">Clinical pearls</p><ul class="org-pearls">' + o.pearls.map(function (f) { var i = f.indexOf(': '); return '<li>' + (i > 0 ? '<b>' + esc(f.slice(0, i)) + '</b> ' + esc(f.slice(i + 2)) : esc(f)) + '</li>'; }).join('') + '</ul>';
     var IR = window.IR_DATA, ir = null, am = IR && IR.ampc && o.ir ? IR.ampc[o.ir] : null;
     if (IR && o.ir) IR.groups.forEach(function (g) { g[1].forEach(function (x) { if (x[0] === o.ir) ir = x[1]; }); });
@@ -36,7 +32,9 @@
     orgs.sort(function (a, b) { return m.org.indexOf(a.id) - m.org.indexOf(b.id); });
     var labs = (window.LAB_DATA || []).filter(function (t) { return (m.lab || []).indexOf(t[0]) >= 0; });
     var smis = (m.smi || []).filter(function () { return !!window.SMI_RENDER; });
-    var sero = m.sero && window.SERO_MOUNT ? m.sero : null;
+    // A virus-specific SMI already has the result guides and table, so the serology interpreter would repeat it.
+    var ownSmi = smis.some(function (id) { return id !== 'rash'; });
+    var sero = m.sero && window.SERO_MOUNT && !ownSmi ? m.sero : null;
     var secs = [], h = '';
     if (orgs.length) {
       secs.push(['dzm-org', orgs.length > 1 ? 'Organisms' : 'Organism']);
@@ -48,7 +46,8 @@
     }
     if (smis.length) {
       secs.push(['dzm-smi', 'UKHSA testing guide']);
-      h += '<section class="dzm-sec" id="dzm-smi"><h4 class="dzm-h">UKHSA testing guide (SMI)</h4>' + smis.map(function (id) { return '<div class="dzm-smi-host" data-smi="' + id + '"></div>'; }).join('') + '</section>';
+      h += '<section class="dzm-sec" id="dzm-smi"><h4 class="dzm-h">UKHSA testing guide (SMI)</h4>' + smis.map(function (id) { return '<div class="dzm-smi-host" data-smi="' + id + '"></div>'; }).join('') +
+        (ownSmi && m.sero ? '<p class="dzm-link"><a href="' + esc(href('/viral-serology/')) + '">Quick serology interpreter (pick each result)</a></p>' : '') + '</section>';
     }
     if (labs.length) {
       secs.push(['dzm-lab', 'Lab tests']);
