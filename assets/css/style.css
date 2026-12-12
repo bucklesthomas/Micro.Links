@@ -2439,3 +2439,10 @@ td.res-nd .res-pill { background: var(--mid-bg); }
 .ab-tbl thead th:has(+ th) { }
 .ab-tbl th.res-h { text-align: center; }
 .ab-tbl tr:has(td.smi-res) > td { vertical-align: middle; }
+
+/* More breathing space in result tables */
+td.smi-res { width: 136px; min-width: 136px; padding: 10px 8px !important; }
+.ab-tbl tr:has(td.smi-res) > td:not(.smi-res) { padding: 14px 18px !important; line-height: 1.5; }
+.ab-tbl:has(td.smi-res) th { padding: 10px 18px 12px !important; }
+.ab-tbl:has(td.smi-res) th.res-h { padding-left: 8px !important; padding-right: 8px !important; }
+.smi-foot, .sero-foot { margin-top: 16px; line-height: 1.55; }
