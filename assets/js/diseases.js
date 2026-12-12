@@ -137,6 +137,7 @@
   });
   function fromHash() { var m = /^#dz-(.+)$/.exec(location.hash); if (m && D.dz.some(function (d) { return d.id === m[1]; })) { st.pick = m[1]; return true; } return false; }
   window.addEventListener('hashchange', function () { if (fromHash()) { draw(); more(); host.scrollIntoView({ block: 'start' }); } });
-  var deep = fromHash(); draw(); more();
+  var deep = fromHash(); draw();
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', more); else more();
   if (deep) { var on = host.querySelector('.ir-item.on'); if (on) on.scrollIntoView({ block: 'nearest' }); host.scrollIntoView({ block: 'start' }); }
 })();
