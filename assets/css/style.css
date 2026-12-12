@@ -2421,3 +2421,9 @@ a.src-tag:hover { border-color: var(--accent); }
 .fm-node.lite .fm-gram.g-e { stroke: #2f7d9a; } .fm-node.lite .fm-gram.g-u { stroke: #c0782a; } .fm-node.lite .fm-gram.g-y { stroke: #7b4fb8; }
 .fm-node.lite .fm-gram.g-m { stroke: #3d8b5a; } .fm-node.lite .fm-gram.g-d { stroke: #b3402f; } .fm-node.lite .fm-gram.g-q { stroke: #d9579b; }
 .fm-node.lite .fm-gram.g-w { stroke: #2f7d9a; } .fm-node.lite .fm-gram.g-f { stroke: #c0782a; } .fm-node.lite .fm-gram.g-r { stroke: #5b6875; }
+
+/* Result shading in serology tables: positive green, negative red, not done yellow */
+td.res-pos { background: var(--low-bg); }
+td.res-neg { background: var(--high-bg); }
+td.res-nd { background: var(--mid-bg); }
+td.res-pos, td.res-neg, td.res-nd { padding-left: 10px !important; padding-right: 10px !important; box-shadow: inset 0 0 0 2px var(--surface); border-radius: 6px; }

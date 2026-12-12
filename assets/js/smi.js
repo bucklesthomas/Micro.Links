@@ -63,13 +63,22 @@
     return h + '</section>';
   }
 
+  // Light shading for result cells: positive green, negative red, not done yellow.
+  function tone(c) {
+    c = String(c).toLowerCase();
+    if (/^(not detected|not reactive|non-reactive|negative)/.test(c) || /or negative$/.test(c)) return ' res-neg';
+    if (/^(not tested|not done|not needed)/.test(c)) return ' res-nd';
+    if (/^(positive|detected|reactive)/.test(c)) return ' res-pos';
+    return '';
+  }
+
   function table(t) {
     var h = '<section class="card af-card eo-tbl-wrap smi-tbl"><h3 class="smi-h3">' + esc(t.title) + '</h3><table class="ab-tbl eo-tbl"><thead><tr>';
     t.head.forEach(function (c) { h += '<th>' + esc(c) + '</th>'; });
     h += '</tr></thead><tbody>';
     // Short result columns (e.g. "Not reactive") stay on one line; long text columns get room to breathe.
     var short = t.head.map(function (_, ci) { return t.rows.every(function (r) { return String(r[ci] || '').length <= 22; }); });
-    t.rows.forEach(function (r) { h += '<tr>' + r.map(function (c, ci) { return '<td' + (short[ci] ? ' class="smi-res"' : ' class="smi-txt"') + '>' + esc(c) + '</td>'; }).join('') + '</tr>'; });
+    t.rows.forEach(function (r) { h += '<tr>' + r.map(function (c, ci) { return '<td' + (short[ci] ? ' class="smi-res' + tone(c) + '"' : ' class="smi-txt"') + '>' + esc(c) + '</td>'; }).join('') + '</tr>'; });
     return h + '</tbody></table></section>';
   }
 

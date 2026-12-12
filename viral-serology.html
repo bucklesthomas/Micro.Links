@@ -23,12 +23,12 @@ scripts:
   <table class="ab-tbl eo-tbl sero-tbl">
     <thead><tr><th>HBsAg</th><th>Anti-HBc</th><th>Anti-HBs</th><th>Meaning</th></tr></thead>
     <tbody>
-      <tr><td>Negative</td><td>Negative</td><td>Negative</td><td>Never infected, not immune: vaccinate if at risk</td></tr>
-      <tr><td>Negative</td><td>Negative</td><td>Positive</td><td>Immune from vaccination</td></tr>
-      <tr><td>Negative</td><td>Positive</td><td>Positive</td><td>Past infection, resolved (reactivation risk with immunosuppression)</td></tr>
-      <tr><td>Negative</td><td>Positive</td><td>Negative</td><td>Isolated anti-HBc: past infection, occult infection, window period or false positive</td></tr>
-      <tr><td>Positive</td><td>Positive (IgM positive)</td><td>Negative</td><td>Acute hepatitis B</td></tr>
-      <tr><td>Positive</td><td>Positive (IgM negative)</td><td>Negative</td><td>Chronic hepatitis B if HBsAg positive over 6 months</td></tr>
+      <tr><td class="res-neg">Negative</td><td class="res-neg">Negative</td><td class="res-neg">Negative</td><td>Never infected, not immune: vaccinate if at risk</td></tr>
+      <tr><td class="res-neg">Negative</td><td class="res-neg">Negative</td><td class="res-pos">Positive</td><td>Immune from vaccination</td></tr>
+      <tr><td class="res-neg">Negative</td><td class="res-pos">Positive</td><td class="res-pos">Positive</td><td>Past infection, resolved (reactivation risk with immunosuppression)</td></tr>
+      <tr><td class="res-neg">Negative</td><td class="res-pos">Positive</td><td class="res-neg">Negative</td><td>Isolated anti-HBc: past infection, occult infection, window period or false positive</td></tr>
+      <tr><td class="res-pos">Positive</td><td class="res-pos">Positive (IgM positive)</td><td class="res-neg">Negative</td><td>Acute hepatitis B</td></tr>
+      <tr><td class="res-pos">Positive</td><td class="res-pos">Positive (IgM negative)</td><td class="res-neg">Negative</td><td>Chronic hepatitis B if HBsAg positive over 6 months</td></tr>
     </tbody>
   </table>
   </div>
