@@ -2399,3 +2399,8 @@ a.src-tag:hover { border-color: var(--accent); }
 .dzm .lab-tbl th[scope=row] { min-width: 120px; }
 .ir-detail .dzm h3.smi-h3 { font-size: 16px; margin: 0 0 10px; }
 .ir-detail .dzm h2.smi-title { font-size: 17px; }
+.dzm-iso { margin: 0 0 10px; }
+.dzm-iso-n { margin: 0 0 6px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.dzm-hpt { display: block; font-size: 13px; color: var(--muted); margin-top: 2px; }
+.ic-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+.ic-tabs .sp-chip { font-size: 14px; padding: 7px 14px; }

@@ -2,7 +2,6 @@
    From UKHSA "Public health exclusion periods in children and young people's settings" (updated September 2026). */
 (function () {
   var host = document.getElementById('excl-tbl');
-  if (!host) return;
   // [infection, exclusion, when to contact the HPT]
   var D = [
     ['Athlete’s foot', 'None', ''],
@@ -41,6 +40,8 @@
     ['Typhoid and paratyphoid', '48 hours after symptoms stop; children under 6 until cleared (risk group B)', 'Always'],
     ['Whooping cough (pertussis)', 'Until 48 hours of antibiotics, or 21 days from symptom onset if untreated', 'More than 2 linked cases']
   ];
+  window.EXCL_DATA = D;
+  if (!host) return;
   var st = { q: '' };
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function draw(keep) {

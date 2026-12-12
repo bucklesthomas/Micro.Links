@@ -3,7 +3,6 @@
    (aide memoire for optimal patient placement and RPE). Typical durations: UKHSA guidance and common NHS practice (not part of Appendix 11). */
 (function () {
   var host = document.getElementById('iso');
-  if (!host) return;
   var SR = 'Single en-suite room', SRH = 'Single room in high-risk areas (ICU, neonatal, haematology/oncology)', NPR = 'Negative pressure room';
   var FR = 'FRSM; FFP3 for AGPs', FF = 'FFP3 for all care', NO = 'None beyond standard precautions';
   var ABX = 'Until established on appropriate antimicrobial treatment (commonly 24 hours; 48 hours for pertussis)';
@@ -61,6 +60,8 @@
     ['VRE / GRE', 'C', 'Local policy (prioritise a single room if diarrhoea or wounds)', NO, 'Not in NIPCM Appendix 11: local policy', 0],
     ['Viral haemorrhagic fever or other HCID', 'CDA', 'High-level isolation: follow the HCID pathway', 'Enhanced PPE per HCID guidance', 'Specialist infectious diseases and HCID network', 1]
   ];
+  window.ISO_DATA = D;
+  if (!host) return;
   var TAG = { C: ['Contact', 'c'], D: ['Droplet', 'd'], A: ['Airborne', 'a'] };
   var st = { q: '', f: 'All' };
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }

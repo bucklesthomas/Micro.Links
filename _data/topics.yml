@@ -48,7 +48,7 @@
     - { name: "Tuberculosis", url: /tb/, kind: guide }
     - { name: "Invasive aspergillosis treatment", url: /aspergillosis/, kind: guide }
     - { name: "Invasive aspergillosis (EORTC/MSGERC)", url: "/scores/#ipa", kind: score }
-    - { name: "Isolation and precautions", url: /isolation/, kind: tool }
+    - { name: "Isolation and precautions", url: /infection-control/#isolation, kind: tool }
     - { name: "Pneumonia and respiratory trials", url: "/trials/#pneumonia-and-respiratory-infection-including-covid-19", kind: trials }
     - { name: "Pneumonia (NICE NG250)", url: "https://www.nice.org.uk/guidance/ng250", kind: link }
     - { name: "TST/IGRA Interpreter", url: "https://www.tstin3d.com/en/calc.html", kind: link }
@@ -60,7 +60,7 @@
     - { name: "Spontaneous bacterial peritonitis", url: /sbp/, kind: guide }
     - { name: "Viral serology interpreter (hepatitis A, B, C, E)", url: /viral-serology/, kind: tool }
     - { name: "Virology SMI guides (hepatitis A to E, EBV, CMV)", url: /virology-smi/, kind: guide }
-    - { name: "Exclusion and clearance (enteric fever, STEC, Shigella)", url: /exclusion/, kind: guide }
+    - { name: "Exclusion and clearance (enteric fever, STEC, Shigella)", url: /infection-control/#exclusion, kind: guide }
     - { name: "Returned traveller with fever (enteric fever)", url: /returned-traveller/, kind: guide }
     - { name: "Lab test finder: stool, C. difficile, parasites", url: /lab-tests/, kind: tool }
     - { name: "C. difficile trials", url: "/trials/#c-difficile-infection", kind: trials }
@@ -178,9 +178,9 @@
   items:
     - { name: "Zoonoses and animal exposure", url: /zoonoses/, kind: guide }
     - { name: "Notifiable diseases", url: /notifiable-diseases/, kind: guide }
-    - { name: "Infectious period calculator", url: /infectious-period/, kind: tool }
-    - { name: "Isolation and precautions", url: /isolation/, kind: tool }
-    - { name: "Exclusion and clearance", url: /exclusion/, kind: guide }
+    - { name: "Infectious period calculator", url: /infection-control/#infectious-period, kind: tool }
+    - { name: "Isolation and precautions", url: /infection-control/#isolation, kind: tool }
+    - { name: "Exclusion and clearance", url: /infection-control/#exclusion, kind: guide }
     - { name: "Contact prophylaxis", url: /contact-prophylaxis/, kind: guide }
     - { name: "Needlestick and BBV exposure", url: /needlestick/, kind: guide }
     - { name: "Rabies post-exposure advice", url: /rabies/, kind: guide }

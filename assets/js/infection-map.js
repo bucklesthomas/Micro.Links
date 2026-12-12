@@ -96,3 +96,47 @@ window.INF_MAP = (function () {
     cpe: { org: [KP], lab: ['CPE screen', 'Carbapenemase confirmation and unusual resistance'] }
   };
 })();
+
+/* Infection control rows for each disease page: [isolation rows (isolation.js), exclusion rows (exclusion-table.js)]. */
+window.INF_IPC = {
+  cap: [['Streptococcus pneumoniae: pneumonia', 'Mycoplasma pneumoniae'], []],
+  influenza: [['Influenza'], ['Flu']],
+  covid: [['COVID-19 and other seasonal coronaviruses'], ['COVID-19 and other respiratory infections, RSV']],
+  pertussis: [['Pertussis (whooping cough)'], ['Whooping cough (pertussis)']],
+  sorethroat: [['Group A streptococcus: respiratory'], ['Group A strep (including scarlet fever and iGAS)']],
+  scarlet: [['Group A streptococcus: respiratory', 'Group A streptococcus: invasive (iGAS)'], ['Group A strep (including scarlet fever and iGAS)']],
+  necfasc: [['Group A streptococcus: invasive (iGAS)'], []],
+  tss: [['Group A streptococcus: invasive (iGAS)'], []],
+  impetigo: [[], ['Impetigo']],
+  pvl: [['PVL-positive Staphylococcus aureus'], ['PVL Staphylococcus aureus']],
+  scabies: [[], ['Scabies']],
+  shingles: [['Shingles (herpes zoster), localised', 'Shingles, disseminated (or immunocompromised)'], ['Shingles']],
+  chickenpox: [['Chickenpox (varicella)'], ['Chickenpox']],
+  meningitis: [['Meningococcal disease (N. meningitidis)', 'Haemophilus influenzae (invasive)', 'Streptococcus pneumoniae: bacteraemia, meningitis, other sites'], ['Meningitis and meningococcal disease']],
+  cdiff: [['Clostridioides difficile'], ['Diarrhoea and vomiting']],
+  hepa: [['Hepatitis A'], ['Hepatitis A']],
+  hepb: [[], ['Hepatitis B and C, HIV']],
+  hepc: [[], ['Hepatitis B and C, HIV']],
+  hiv: [[], ['Hepatitis B and C, HIV']],
+  campylobacter: [['Gastroenteritis (e.g. Salmonella, Shigella, Campylobacter)'], ['Food poisoning']],
+  salmonella: [['Gastroenteritis (e.g. Salmonella, Shigella, Campylobacter)'], ['Food poisoning']],
+  shigella: [['Gastroenteritis (e.g. Salmonella, Shigella, Campylobacter)'], ['Diarrhoea and vomiting']],
+  typhoid: [['Gastroenteritis (e.g. Salmonella, Shigella, Campylobacter)'], ['Typhoid and paratyphoid']],
+  stec: [['STEC / VTEC (E. coli O157), HUS'], ['E. coli (STEC)']],
+  giardia: [[], ['Giardiasis']],
+  norovirus: [['Norovirus'], ['Norovirus and rotavirus']],
+  measles: [['Measles'], ['Measles']],
+  mumps: [['Mumps'], ['Mumps']],
+  rubella: [['Rubella'], ['Rubella']],
+  parvo: [['Parvovirus B19 (slapped cheek)'], ['Slapped cheek (parvovirus B19)']],
+  ebv: [[], ['Glandular fever']],
+  mpox: [['Mpox: no respiratory symptoms, not severe, limited lesions', 'Mpox: respiratory symptoms, severe disease or extensive lesions'], ['Mpox']],
+  tb: [['Tuberculosis: pulmonary or laryngeal', 'Tuberculosis: extrapulmonary only'], ['Tuberculosis (active)']],
+  vhf: [['Viral haemorrhagic fever or other HCID'], []],
+  pjp: [['Pneumocystis jirovecii'], []],
+  mrsa: [['MRSA'], ['MRSA']],
+  cpe: [['Carbapenemase-producing Enterobacterales (CPE)'], []],
+  candidaemia: [['Candidozyma auris (Candida auris)'], []],
+  legionella: [[], []],
+  herpes: [[], ['Cold sores']]
+};

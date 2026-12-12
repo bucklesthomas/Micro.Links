@@ -1,0 +1,19 @@
+/* Simple tabs: buttons with data-tab show the matching data-panel. The URL hash picks the tab (e.g. #exclusion). */
+(function () {
+  var hashMode = !!document.getElementById('view-links');
+  Array.prototype.forEach.call(document.querySelectorAll('.ic-tabs'), function (bar) {
+    var wrap = bar.parentNode, panels = wrap.querySelectorAll('[data-panel]');
+    function show(name, push) {
+      var hit = false;
+      Array.prototype.forEach.call(panels, function (p) { var on = p.getAttribute('data-panel') === name; p.hidden = !on; if (on) hit = true; });
+      if (!hit) return false;
+      Array.prototype.forEach.call(bar.querySelectorAll('[data-tab]'), function (b) { var on = b.getAttribute('data-tab') === name; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
+      if (push && !hashMode && history.replaceState) history.replaceState(null, '', '#' + name);
+      return true;
+    }
+    bar.addEventListener('click', function (e) { var b = e.target.closest('[data-tab]'); if (b) show(b.getAttribute('data-tab'), true); });
+    function fromHash() { if (!hashMode && location.hash) show(location.hash.slice(1), false); }
+    window.addEventListener('hashchange', fromHash);
+    fromHash();
+  });
+})();

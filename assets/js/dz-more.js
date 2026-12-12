@@ -51,6 +51,20 @@
         labs.map(function (t) { return '<tr><th scope="row">' + esc(t[0]) + '</th><td>' + esc(t[2]) + '</td><td>' + esc(t[3]) + '</td><td>' + esc(t[4]) + '</td></tr>'; }).join('') +
         '</tbody></table></div><p class="dzm-link"><a href="' + esc(href('/lab-tests/')) + '">All lab tests</a></p></section>';
     }
+    var ipc = (window.INF_IPC || {})[d.id] || [[], []];
+    var iso = (window.ISO_DATA || []).filter(function (r) { return ipc[0].indexOf(r[0]) >= 0; });
+    var exc = (window.EXCL_DATA || []).filter(function (r) { return ipc[1].indexOf(r[0]) >= 0; });
+    if (iso.length || exc.length) {
+      var PREC = { C: ['c', 'Contact'], D: ['d', 'Droplet'], A: ['a', 'Airborne'] };
+      secs.push(['dzm-ipc', 'Isolation and exclusion']);
+      h += '<section class="dzm-sec" id="dzm-ipc"><h4 class="dzm-h">Isolation and exclusion</h4>';
+      iso.forEach(function (r) {
+        h += '<div class="dzm-iso"><p class="dzm-iso-n"><b>' + esc(r[0]) + '</b> ' + r[1].split('').map(function (c) { return PREC[c] ? '<span class="iso-tag ' + PREC[c][0] + '">' + PREC[c][1] + '</span>' : ''; }).join(' ') + (r[5] ? ' <span class="iso-tag n">Notifiable</span>' : '') + '</p>' +
+          '<dl class="dz-dl"><dt>Room</dt><dd>' + esc(r[2]) + '</dd><dt>Staff RPE</dt><dd>' + esc(r[3]) + '</dd><dt>How long</dt><dd>' + esc(r[4]) + '</dd></dl></div>';
+      });
+      if (exc.length) h += '<dl class="dz-dl dzm-exc">' + exc.map(function (r) { return '<dt>School and nursery exclusion' + (exc.length > 1 ? ': ' + esc(r[0]) : '') + '</dt><dd>' + esc(r[1]) + (r[2] ? ' <span class="dzm-hpt">Contact the health protection team: ' + esc(r[2].charAt(0).toLowerCase() + r[2].slice(1)) + '.</span>' : '') + '</dd>'; }).join('') + '</dl>';
+      h += '<p class="dzm-link"><a href="' + esc(href('/infection-control/')) + '">Infection control: isolation, exclusion and infectious period calculator</a></p></section>';
+    }
     if (!secs.length) return;
     var box = document.createElement('div');
     box.className = 'dzm';

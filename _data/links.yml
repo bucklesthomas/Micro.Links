@@ -236,18 +236,18 @@
       note: Vaccines around splenectomy, prophylaxis by age, standby antibiotics and patient advice
       tags: asplenia splenectomy hyposplenism spleen sickle cell pcv20 pneumococcal menacwy menb penicillin prophylaxis standby capnocytophaga green book
     - name: Exclusion and clearance
-      url: "/exclusion/"
+      url: "/infection-control/#exclusion"
       note: Cases and contacts in risk groups (food handlers, care staff, childcare); school exclusion periods
       tags: exclusion clearance work school nursery childcare food handler risk group typhoid paratyphoid enteric fever stec e coli o157 hus shigella hepatitis a norovirus salmonella campylobacter cryptosporidium giardia cholera amoebiasis stool samples return to work chickenpox impetigo scarlet fever
     - name: Find your local health protection team
       url: "https://www.gov.uk/health-protection-team"
       tags: hpt phe ukhsa
     - name: Infectious period calculator
-      url: "/infectious-period/"
+      url: "/infection-control/#infectious-period"
       note: Infectious window, exclusion end, contacts and PEP deadlines from an onset date
       tags: infectious period calculator exclusion contacts measles chickenpox varicella shingles mumps pertussis whooping cough tb tuberculosis meningococcal igas hepatitis a pep deadline window incubation dates
     - name: Isolation and precautions
-      url: "/isolation/"
+      url: "/infection-control/#isolation"
       note: Room, precautions, RPE and duration by infection (NIPCM)
       tags: isolation side room single room precautions contact droplet airborne negative pressure ffp3 frsm rpe ipc infection control cohort norovirus c diff cpe mrsa tb measles chickenpox
     - name: Notifiable diseases
@@ -310,7 +310,7 @@
       note: Tests by region and exposure, empirical albendazole and ivermectin, helminth treatment table (BIA 2024)
       tags: eosinophilia eosinophils helminth worm parasite strongyloides schistosomiasis bilharzia filaria loa loa toxocara fasciola ivermectin albendazole praziquantel migrant traveller tropical bia
     - name: Exclusion and clearance
-      url: "/exclusion/"
+      url: "/infection-control/#exclusion"
       note: Cases and contacts in risk groups (food handlers, care staff, childcare); school exclusion periods
       tags: exclusion clearance work school nursery childcare food handler risk group typhoid paratyphoid enteric fever stec e coli o157 hus shigella hepatitis a norovirus salmonella campylobacter cryptosporidium giardia cholera amoebiasis stool samples return to work chickenpox impetigo scarlet fever
     - name: Gram-negative bacteraemia

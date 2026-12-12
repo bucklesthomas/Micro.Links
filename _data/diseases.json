@@ -194,11 +194,11 @@
    "site": [
     [
      "Isolation",
-     "/isolation/"
+     "/infection-control/#isolation"
     ],
     [
      "Infectious periods",
-     "/infectious-period/"
+     "/infection-control/#infectious-period"
     ]
    ],
    "cause": "Influenza A (H1N1, H3N2; avian H5N1, H7N9) and B; segmented RNA genome. Antigenic drift causes epidemics, shift causes pandemics.",
@@ -235,7 +235,7 @@
    "site": [
     [
      "Isolation",
-     "/isolation/"
+     "/infection-control/#isolation"
     ]
    ]
   },
@@ -273,7 +273,7 @@
    "site": [
     [
      "Exclusion periods",
-     "/exclusion/"
+     "/infection-control/#exclusion"
     ],
     [
      "Contact prophylaxis",
@@ -598,7 +598,7 @@
    "site": [
     [
      "Exclusion periods",
-     "/exclusion/"
+     "/infection-control/#exclusion"
     ]
    ]
   },
@@ -654,7 +654,7 @@
    "site": [
     [
      "Isolation",
-     "/isolation/"
+     "/infection-control/#isolation"
     ]
    ]
   },
@@ -687,7 +687,7 @@
    "site": [
     [
      "Infectious periods",
-     "/infectious-period/"
+     "/infection-control/#infectious-period"
     ]
    ]
   },
@@ -1171,7 +1171,7 @@
     ],
     [
      "Isolation",
-     "/isolation/"
+     "/infection-control/#isolation"
     ]
    ],
    "cause": "Toxigenic C. difficile (toxins A and B; binary toxin in ribotype 027) after clindamycin, cephalosporins, quinolones or co-amoxiclav; age and PPIs.",
@@ -1466,7 +1466,7 @@
    "site": [
     [
      "Exclusion periods",
-     "/exclusion/"
+     "/infection-control/#exclusion"
     ]
    ]
   },
@@ -1523,7 +1523,7 @@
    "site": [
     [
      "Exclusion periods",
-     "/exclusion/"
+     "/infection-control/#exclusion"
     ]
    ],
    "cause": "C. jejuni (and C. coli) from undercooked poultry, unpasteurised milk and untreated water; low infectious dose.",
@@ -1567,7 +1567,7 @@
    "site": [
     [
      "Exclusion periods",
-     "/exclusion/"
+     "/infection-control/#exclusion"
     ]
    ]
   },
@@ -1647,7 +1647,7 @@
    "site": [
     [
      "Exclusion periods",
-     "/exclusion/"
+     "/infection-control/#exclusion"
     ]
    ]
   },
@@ -1679,7 +1679,7 @@
    "site": [
     [
      "Exclusion periods",
-     "/exclusion/"
+     "/infection-control/#exclusion"
     ]
    ],
    "cause": "Shiga toxin-producing E. coli, mainly O157:H7; cattle reservoir, undercooked beef, raw vegetables, petting farms. Infectious dose <100 organisms.",
@@ -1740,7 +1740,7 @@
    "site": [
     [
      "Isolation",
-     "/isolation/"
+     "/infection-control/#isolation"
     ]
    ]
   },
@@ -2213,11 +2213,11 @@
    "site": [
     [
      "Infectious periods",
-     "/infectious-period/"
+     "/infection-control/#infectious-period"
     ],
     [
      "Isolation",
-     "/isolation/"
+     "/infection-control/#isolation"
     ]
    ]
   },
@@ -2254,11 +2254,11 @@
    "site": [
     [
      "Infectious periods",
-     "/infectious-period/"
+     "/infection-control/#infectious-period"
     ],
     [
      "Isolation",
-     "/isolation/"
+     "/infection-control/#isolation"
     ]
    ]
   },
@@ -2289,7 +2289,7 @@
    "site": [
     [
      "Infectious periods",
-     "/infectious-period/"
+     "/infection-control/#infectious-period"
     ]
    ]
   },
@@ -2331,7 +2331,7 @@
     ],
     [
      "Exclusion periods",
-     "/exclusion/"
+     "/infection-control/#exclusion"
     ]
    ]
   },
@@ -2537,7 +2537,7 @@
    "site": [
     [
      "Isolation",
-     "/isolation/"
+     "/infection-control/#isolation"
     ]
    ]
   },
@@ -3215,7 +3215,7 @@
    "site": [
     [
      "Isolation",
-     "/isolation/"
+     "/infection-control/#isolation"
     ]
    ]
   },
@@ -3250,7 +3250,7 @@
     ],
     [
      "Isolation",
-     "/isolation/"
+     "/infection-control/#isolation"
     ]
    ]
   }

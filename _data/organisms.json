@@ -115,7 +115,7 @@
     ],
     [
      "Isolation and precautions",
-     "/isolation/"
+     "/infection-control/#isolation"
     ]
    ],
    "id": "mrsa",
@@ -269,11 +269,11 @@
     ],
     [
      "Isolation and precautions",
-     "/isolation/"
+     "/infection-control/#isolation"
     ],
     [
      "Infectious period calculator",
-     "/infectious-period/"
+     "/infection-control/#infectious-period"
     ]
    ],
    "id": "streptococcus-pyogenes-group-a",
@@ -555,7 +555,7 @@
     ],
     [
      "Isolation and precautions",
-     "/isolation/"
+     "/infection-control/#isolation"
     ]
    ],
    "id": "enterococcus-faecium-including-vre",
@@ -638,7 +638,7 @@
     ],
     [
      "Isolation and precautions",
-     "/isolation/"
+     "/infection-control/#isolation"
     ],
     [
      "Lab test finder",
@@ -742,7 +742,7 @@
     ],
     [
      "Exclusion and clearance",
-     "/exclusion/"
+     "/infection-control/#exclusion"
     ]
    ],
    "id": "escherichia-coli",
@@ -1035,7 +1035,7 @@
     ],
     [
      "Exclusion and clearance",
-     "/exclusion/"
+     "/infection-control/#exclusion"
     ]
    ],
    "id": "salmonella-non-typhoidal",
@@ -1082,7 +1082,7 @@
     ],
     [
      "Exclusion and clearance",
-     "/exclusion/"
+     "/infection-control/#exclusion"
     ],
     [
      "Lab test finder",
@@ -1347,7 +1347,7 @@
     ],
     [
      "Isolation and precautions",
-     "/isolation/"
+     "/infection-control/#isolation"
     ],
     [
      "Asplenia and hyposplenism",
@@ -1355,7 +1355,7 @@
     ],
     [
      "Infectious period calculator",
-     "/infectious-period/"
+     "/infection-control/#infectious-period"
     ]
    ],
    "id": "neisseria-meningitidis",
@@ -1432,7 +1432,7 @@
     ],
     [
      "Exclusion and clearance",
-     "/exclusion/"
+     "/infection-control/#exclusion"
     ],
     [
      "Lab test finder",
@@ -1663,7 +1663,7 @@
     ],
     [
      "Isolation and precautions",
-     "/isolation/"
+     "/infection-control/#isolation"
     ]
    ],
    "id": "candidozyma-auris-candida-auris",
@@ -1846,11 +1846,11 @@
     ],
     [
      "Infectious period calculator",
-     "/infectious-period/"
+     "/infection-control/#infectious-period"
     ],
     [
      "Isolation and precautions",
-     "/isolation/"
+     "/infection-control/#isolation"
     ],
     [
      "Infections in pregnancy",
@@ -2310,7 +2310,7 @@
     ],
     [
      "Isolation and precautions",
-     "/isolation/"
+     "/infection-control/#isolation"
     ],
     [
      "Oseltamivir",
@@ -2351,7 +2351,7 @@
     ],
     [
      "Isolation and precautions",
-     "/isolation/"
+     "/infection-control/#isolation"
     ],
     [
      "Remdesivir",
@@ -2388,7 +2388,7 @@
    "links": [
     [
      "Isolation and precautions",
-     "/isolation/"
+     "/infection-control/#isolation"
     ]
    ],
    "pearls": [],
@@ -2418,7 +2418,7 @@
    "links": [
     [
      "Isolation and precautions",
-     "/isolation/"
+     "/infection-control/#isolation"
     ],
     [
      "Cidofovir",
@@ -2450,7 +2450,7 @@
    "links": [
     [
      "Isolation and precautions",
-     "/isolation/"
+     "/infection-control/#isolation"
     ]
    ],
    "pearls": [],
@@ -2484,15 +2484,15 @@
     ],
     [
      "Exclusion and clearance",
-     "/exclusion/"
+     "/infection-control/#exclusion"
     ],
     [
      "Isolation and precautions",
-     "/isolation/"
+     "/infection-control/#isolation"
     ],
     [
      "Infectious period calculator",
-     "/infectious-period/"
+     "/infection-control/#infectious-period"
     ]
    ],
    "pearls": [],
@@ -2520,7 +2520,7 @@
    "links": [
     [
      "Exclusion and clearance",
-     "/exclusion/"
+     "/infection-control/#exclusion"
     ]
    ],
    "pearls": [],
@@ -2561,7 +2561,7 @@
     ],
     [
      "Exclusion and clearance",
-     "/exclusion/"
+     "/infection-control/#exclusion"
     ]
    ],
    "pearls": [],
@@ -2637,11 +2637,11 @@
     ],
     [
      "Infectious period calculator",
-     "/infectious-period/"
+     "/infection-control/#infectious-period"
     ],
     [
      "Isolation and precautions",
-     "/isolation/"
+     "/infection-control/#isolation"
     ],
     [
      "Infections in pregnancy",
@@ -2748,7 +2748,7 @@
     ],
     [
      "Exclusion and clearance",
-     "/exclusion/"
+     "/infection-control/#exclusion"
     ]
    ],
    "pearls": [],
@@ -2938,7 +2938,7 @@
     ],
     [
      "Isolation and precautions",
-     "/isolation/"
+     "/infection-control/#isolation"
     ],
     [
      "Tecovirimat",
@@ -2979,7 +2979,7 @@
     ],
     [
      "Isolation and precautions",
-     "/isolation/"
+     "/infection-control/#isolation"
     ],
     [
      "Country risks",
@@ -3248,7 +3248,7 @@
     ],
     [
      "Exclusion and clearance",
-     "/exclusion/"
+     "/infection-control/#exclusion"
     ],
     [
      "Lab test finder",
@@ -3294,7 +3294,7 @@
    "links": [
     [
      "Exclusion and clearance",
-     "/exclusion/"
+     "/infection-control/#exclusion"
     ],
     [
      "HIV opportunistic infections",
@@ -4166,7 +4166,7 @@
     ],
     [
      "Isolation and precautions",
-     "/isolation/"
+     "/infection-control/#isolation"
     ],
     [
      "Ivermectin",
