@@ -68,7 +68,7 @@
           '<dl class="dz-dl"><dt>Room</dt><dd>' + esc(r[2]) + '</dd><dt>Staff RPE</dt><dd>' + esc(r[3]) + '</dd><dt>How long</dt><dd>' + esc(r[4]) + '</dd></dl></div>';
       });
       if (exc.length) h += '<dl class="dz-dl dzm-exc">' + exc.map(function (r) { return '<dt>School and nursery exclusion' + (exc.length > 1 ? ': ' + esc(r[0]) : '') + '</dt><dd>' + esc(r[1]) + (r[2] ? ' <span class="dzm-hpt">Contact the health protection team: ' + esc(r[2].charAt(0).toLowerCase() + r[2].slice(1)) + '.</span>' : '') + '</dd>'; }).join('') + '</dl>';
-      h += '<p class="dzm-link"><a href="' + esc(href('/infection-control/')) + '">Infection control: isolation, exclusion and infectious period calculator</a></p></section>';
+      h += '<p class="dzm-link"><a href="' + esc(hashMode ? '#isolation' : href('/infection-control/')) + '">Infection control: isolation, exclusion and infectious period calculator</a></p></section>';
     }
     if (!secs.length) return;
     var box = document.createElement('div');
