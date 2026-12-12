@@ -2428,3 +2428,14 @@ td.res-neg { background: var(--high-bg); }
 td.res-nd { background: var(--mid-bg); }
 td.res-pos, td.res-neg, td.res-nd { padding-left: 10px !important; padding-right: 10px !important; box-shadow: inset 0 0 0 2px var(--surface); border-radius: 6px; }
 .smi-foot, .sero-foot { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
+
+/* Uniform, centred result boxes */
+td.smi-res { width: 128px; min-width: 128px; padding: 4px 4px !important; vertical-align: middle; text-align: center; white-space: normal !important; }
+td.smi-res.res-pos, td.smi-res.res-neg, td.smi-res.res-nd { background: none; box-shadow: none; }
+.res-pill { display: flex; align-items: center; justify-content: center; text-align: center; width: 120px; height: 44px; margin: 0 auto; padding: 0 6px; box-sizing: border-box; border-radius: 6px; font-size: 13px; line-height: 1.2; font-weight: 600; }
+td.res-pos .res-pill { background: var(--low-bg); }
+td.res-neg .res-pill { background: var(--high-bg); }
+td.res-nd .res-pill { background: var(--mid-bg); }
+.ab-tbl thead th:has(+ th) { }
+.ab-tbl th.res-h { text-align: center; }
+.ab-tbl tr:has(td.smi-res) > td { vertical-align: middle; }

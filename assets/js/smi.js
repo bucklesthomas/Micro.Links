@@ -74,11 +74,11 @@
 
   function table(t) {
     var h = '<section class="card af-card eo-tbl-wrap smi-tbl"><h3 class="smi-h3">' + esc(t.title) + '</h3><table class="ab-tbl eo-tbl"><thead><tr>';
-    t.head.forEach(function (c) { h += '<th>' + esc(c) + '</th>'; });
-    h += '</tr></thead><tbody>';
-    // Short result columns (e.g. "Not reactive") stay on one line; long text columns get room to breathe.
+    // Short result columns (e.g. "Not reactive") get uniform centred boxes; long text columns get room to breathe.
     var short = t.head.map(function (_, ci) { return t.rows.every(function (r) { return String(r[ci] || '').length <= 22; }); });
-    t.rows.forEach(function (r) { h += '<tr>' + r.map(function (c, ci) { return '<td' + (short[ci] ? ' class="smi-res' + tone(c) + '"' : ' class="smi-txt"') + '>' + esc(c) + '</td>'; }).join('') + '</tr>'; });
+    t.head.forEach(function (c, ci) { h += '<th' + (short[ci] ? ' class="res-h"' : '') + '>' + esc(c) + '</th>'; });
+    h += '</tr></thead><tbody>';
+    t.rows.forEach(function (r) { h += '<tr>' + r.map(function (c, ci) { return short[ci] ? '<td class="smi-res' + tone(c) + '"><span class="res-pill">' + esc(c) + '</span></td>' : '<td class="smi-txt">' + esc(c) + '</td>'; }).join('') + '</tr>'; });
     return h + '</tbody></table>' + (t.foot ? '<p class="ab-note smi-foot">' + esc(t.foot) + '</p>' : '') + '</section>';
   }
 
