@@ -22,6 +22,9 @@
   }
 
   window.DZ_MORE = function (d, el) {
+    // Called before the other scripts have loaded: try again once the page is ready.
+    if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', function () { if (el.isConnected && !el.querySelector('.dzm')) window.DZ_MORE(d, el); }); return; }
+    if (el.querySelector('.dzm')) return;
     var m = MAP[d.id];
     if (!m) return;
     var orgs = ((window.ORG_DATA && window.ORG_DATA.orgs) || []).filter(function (o) { return (m.org || []).indexOf(o.id) >= 0; });
