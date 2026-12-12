@@ -1,22 +1,31 @@
 ---
 layout: default
-title: Bacterial family map
+title: Organism family trees
 permalink: /family-map/
 scripts:
   - /assets/js/org-data.js
+  - /assets/js/familymap-data.js
   - /assets/js/familymap.js
+  - /assets/js/tabs.js
 ---
-<div class="ie-wrap fm-wrap">
+<div class="ie-wrap fm-wrap ic-wrap">
   <header class="page-head">
     <p class="page-kind k-reference">Reference</p>
-    <h1 class="page-title">Bacterial family map</h1>
-    <p class="lede">Bacteria of medical importance arranged by phylum, family and genus. Solid dots have a full organism page on this site; hollow dots have a one-line summary. Fold and unfold branches, highlight an organism, and tap one for its summary.</p>
-    <p class="page-meta"><span class="pm-check">Checked November 2026</span><span>Names follow LPSN</span></p>
+    <h1 class="page-title">Organism family trees</h1>
+    <p class="lede">Bacteria, viruses, fungi and parasites of medical importance, arranged by phylum or genome type, family and genus. Solid dots have a full organism page on this site; hollow dots have a one-line summary. Fold and unfold branches, highlight an organism, and tap one for its summary.</p>
+    <p class="page-meta"><span class="pm-check">Checked December 2026</span><span>Names follow LPSN (bacteria), ICTV (viruses), MycoBank (fungi)</span></p>
   </header>
 
-  <div id="fam" data-base="{{ site.baseurl }}"><noscript>This map needs JavaScript turned on.</noscript></div>
+  <div class="ic-tabs" role="tablist" aria-label="Kind of organism">
+    <button type="button" role="tab" class="sp-chip on" aria-selected="true" data-tab="bacteria">Bacteria</button>
+    <button type="button" role="tab" class="sp-chip" aria-selected="false" data-tab="viruses">Viruses</button>
+    <button type="button" role="tab" class="sp-chip" aria-selected="false" data-tab="fungi">Fungi</button>
+    <button type="button" role="tab" class="sp-chip" aria-selected="false" data-tab="parasites">Parasites</button>
+  </div>
 
-  <h2 class="section-title">Notes on the names</h2>
+  <div class="ic-panel" role="tabpanel" data-panel="bacteria">
+    <div id="fam" data-fam="bacteria" data-base="{{ site.baseurl }}"><noscript>This map needs JavaScript turned on.</noscript></div>
+    <h2 class="section-title">Notes on the names</h2>
   <ul class="vc-notes">
     <li><b>Phylum names changed in 2021</b> to end in “-ota”: Firmicutes became Bacillota, Proteobacteria became Pseudomonadota, and Bacteroidetes became Bacteroidota.</li>
     <li><b>Enterobacterales</b> is the order that holds Enterobacteriaceae, Yersiniaceae (Serratia) and Morganellaceae (Proteus, Morganella, Providencia): the “CPE” and “ESBL-producing Enterobacterales” in infection control.</li>
@@ -29,5 +38,43 @@ scripts:
     <li><b>Lyme disease Borrelia</b> species are listed under Borreliella, a name that is valid but disputed; Borrelia burgdorferi is still widely used.</li>
     <li><b>Lactobacillus</b> was split into 25 genera in 2020; L. rhamnosus is now Lacticaseibacillus rhamnosus.</li>
   </ul>
-  <p class="ie-source">Source: List of Prokaryotic names with Standing in Nomenclature (LPSN, lpsn.dsmz.de); Oren A, Garrity GM. Valid publication of the names of forty-two phyla of prokaryotes. Int J Syst Evol Microbiol 2021;71:005056. Organism details on the <a href="{{ '/organisms/' | relative_url }}">organisms page</a>.</p>
+    <p class="ie-source">Source: List of Prokaryotic names with Standing in Nomenclature (LPSN, lpsn.dsmz.de); Oren A, Garrity GM. Valid publication of the names of forty-two phyla of prokaryotes. Int J Syst Evol Microbiol 2021;71:005056. Organism details on the <a href="{{ '/organisms/' | relative_url }}">organisms page</a>.</p>
+  </div>
+
+  <div class="ic-panel" role="tabpanel" data-panel="viruses" hidden>
+    <div data-fam="viruses" data-base="{{ site.baseurl }}"></div>
+    <h2 class="section-title">Notes on the names</h2>
+    <ul class="vc-notes">
+      <li><b>Viruses are grouped by genome</b> (the Baltimore classes), which predicts how they replicate and which drugs work: DNA polymerase inhibitors for herpesviruses, reverse transcriptase inhibitors for HIV and hepatitis B.</li>
+      <li><b>Enveloped viruses</b> (blue dots) are killed by alcohol hand rub. <b>Non-enveloped</b> ones (orange dots: norovirus, rotavirus, adenovirus, enteroviruses, hepatitis A and E) need soap and water and chlorine-based cleaning.</li>
+      <li><b>Herpesviridae was renamed Orthoherpesviridae</b> in 2023, and many virus species now have two-part Latin names (for example <i>Orthoflavivirus denguei</i>); the familiar names are kept here.</li>
+      <li><b>Hepatitis E</b> is now genus <i>Paslahepevirus</i>, and <b>hepatitis D</b> sits in its own family, Kolmioviridae, as a satellite that needs hepatitis B to replicate.</li>
+      <li><b>Rubella</b> moved from Togaviridae to its own family, Matonaviridae, in 2019. <b>Rhinoviruses</b> are now species within the genus <i>Enterovirus</i>.</li>
+    </ul>
+    <p class="ie-source">Source: International Committee on Taxonomy of Viruses (ICTV) Master Species List 2024. Organism details on the <a href="{{ '/organisms/' | relative_url }}">organisms page</a>.</p>
+  </div>
+
+  <div class="ic-panel" role="tabpanel" data-panel="fungi" hidden>
+    <div data-fam="fungi" data-base="{{ site.baseurl }}"></div>
+    <h2 class="section-title">Notes on the names</h2>
+    <ul class="vc-notes">
+      <li><b>Many Candida species have new genus names:</b> C. glabrata is <i>Nakaseomyces glabratus</i>, C. krusei is <i>Pichia kudriavzevii</i> and C. auris is <i>Candidozyma auris</i>. Laboratories often report both names.</li>
+      <li><b>Dimorphic fungi</b> grow as moulds in the environment and as yeasts in tissue. They are hazard group 3: tell the laboratory if you suspect them, so cultures are handled safely.</li>
+      <li><b>Pneumocystis</b> is a fungus but cannot be cultured and lacks ergosterol, so it does not respond to azoles or amphotericin: treat with co-trimoxazole.</li>
+      <li><b>Mucorales</b> (Rhizopus, Mucor, Lichtheimia) are not covered by voriconazole: use liposomal amphotericin B, and isavuconazole or posaconazole as alternatives.</li>
+    </ul>
+    <p class="ie-source">Source: MycoBank (Westerdijk Fungal Biodiversity Institute) for current names. Organism details on the <a href="{{ '/organisms/' | relative_url }}">organisms page</a>.</p>
+  </div>
+
+  <div class="ic-panel" role="tabpanel" data-panel="parasites" hidden>
+    <div data-fam="parasites" data-base="{{ site.baseurl }}"></div>
+    <h2 class="section-title">Notes on the groups</h2>
+    <ul class="vc-notes">
+      <li><b>Protozoa</b> are single-celled and multiply in the body, so a single exposure can cause overwhelming infection (malaria, amoebic liver abscess). <b>Helminths</b> mostly do not multiply in the host, so worm burden reflects exposure; Strongyloides is the key exception (autoinfection and hyperinfection with steroids).</li>
+      <li><b>Eosinophilia</b> points to tissue-invasive helminths, not protozoa: see the eosinophilia guide.</li>
+      <li><b>Platyhelminthes</b> are flatworms: cestodes (tapeworms) and trematodes (flukes). Praziquantel treats most of them; albendazole treats most roundworms and hydatid disease.</li>
+      <li><b>Arthropods</b> here are the ectoparasites (scabies, lice) and the UK tick, which matter as vectors as well as causes of disease.</li>
+    </ul>
+    <p class="ie-source">Groups follow current protist and helminth classification (Adl SM et al. J Eukaryot Microbiol 2019). Organism details on the <a href="{{ '/organisms/' | relative_url }}">organisms page</a>; see also <a href="{{ '/eosinophilia/' | relative_url }}">eosinophilia</a>.</p>
+  </div>
 </div>

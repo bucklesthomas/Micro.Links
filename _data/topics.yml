@@ -172,7 +172,7 @@
     - { name: "Antibiotic structures", url: /structures/, kind: tool }
     - { name: "Antibiotic coverage checker", url: "/spectrum/#check", kind: tool }
     - { name: "EUCAST breakpoint interpreter", url: /breakpoints/, kind: tool }
-    - { name: "Bacterial family map", url: /family-map/, kind: tool }
+    - { name: "Organism family trees (bacteria, viruses, fungi, parasites)", url: /family-map/, kind: tool }
     - { name: "Intrinsic resistance table", url: /intrinsic-resistance/, kind: tool }
     - { name: "Resistance takeover (animation)", url: /resistance-takeover/, kind: tool }
     - { name: "Teaching: sepsis", url: /teach-sepsis/, kind: tool }

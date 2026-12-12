@@ -2408,3 +2408,16 @@ a.src-tag:hover { border-color: var(--accent); }
 .tp-dz .sp-chip { font-size: 12.5px; padding: 3px 10px; text-decoration: none; }
 .tp-also { margin-top: 10px; }
 .tp-also .sp-chip { text-decoration: none; }
+/* Family trees: keys for viruses, fungi and parasites */
+.fm-gram.g-e, .fm-key i.g-e, .fm-gl i.g-e { fill: #2f7d9a; background: #2f7d9a; }
+.fm-gram.g-u, .fm-key i.g-u, .fm-gl i.g-u { fill: #c0782a; background: #c0782a; }
+.fm-gram.g-y, .fm-key i.g-y, .fm-gl i.g-y { fill: #7b4fb8; background: #7b4fb8; }
+.fm-gram.g-m, .fm-key i.g-m, .fm-gl i.g-m { fill: #3d8b5a; background: #3d8b5a; }
+.fm-gram.g-d, .fm-key i.g-d, .fm-gl i.g-d { fill: #b3402f; background: #b3402f; }
+.fm-gram.g-q, .fm-key i.g-q, .fm-gl i.g-q { fill: #d9579b; background: #d9579b; }
+.fm-gram.g-w, .fm-key i.g-w, .fm-gl i.g-w { fill: #2f7d9a; background: #2f7d9a; }
+.fm-gram.g-f, .fm-key i.g-f, .fm-gl i.g-f { fill: #c0782a; background: #c0782a; }
+.fm-gram.g-r, .fm-key i.g-r, .fm-gl i.g-r { fill: #5b6875; background: #5b6875; }
+.fm-node.lite .fm-gram.g-e { stroke: #2f7d9a; } .fm-node.lite .fm-gram.g-u { stroke: #c0782a; } .fm-node.lite .fm-gram.g-y { stroke: #7b4fb8; }
+.fm-node.lite .fm-gram.g-m { stroke: #3d8b5a; } .fm-node.lite .fm-gram.g-d { stroke: #b3402f; } .fm-node.lite .fm-gram.g-q { stroke: #d9579b; }
+.fm-node.lite .fm-gram.g-w { stroke: #2f7d9a; } .fm-node.lite .fm-gram.g-f { stroke: #c0782a; } .fm-node.lite .fm-gram.g-r { stroke: #5b6875; }

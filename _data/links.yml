@@ -189,10 +189,10 @@
       tags: zoonosis zoonoses animal bite dog cat farm sheep pig bird parrot fish rat q fever coxiella leptospirosis weil psittacosis brucella capnocytophaga pasteurella bartonella cat scratch orf
 - category: Microbiology & lab
   links:
-    - name: Bacterial family map
+    - name: Organism family trees
       url: "/family-map/"
-      note: Interactive tree of about 160 medically important bacteria by phylum, family and genus
-      tags: family taxonomy classification phylum genus species tree map bacteria enterobacterales firmicutes bacillota proteobacteria pseudomonadota actinomycetota spirochaetes hacek staphylococci streptococci klebsiella mycobacteria teaching
+      note: Interactive trees of medically important bacteria, viruses (by genome type), fungi and parasites
+      tags: family taxonomy classification phylum genus species tree map bacteria enterobacterales firmicutes bacillota proteobacteria pseudomonadota actinomycetota spirochaetes hacek staphylococci streptococci klebsiella mycobacteria teaching virus viruses ictv baltimore enveloped fungi fungus yeast mould dimorphic parasites protozoa helminths nematode tapeworm fluke
     - name: "Beta-lactamases: ESBL, AmpC, CPE and Ambler classes"
       url: "/beta-lactamases/"
       note: How beta-lactamases work, the Ambler classes, which drugs still work and how to spot them
