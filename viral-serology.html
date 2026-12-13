@@ -1,37 +1,30 @@
 ---
 layout: default
-title: Viral serology interpreter
+title: Viral serology
 permalink: /viral-serology/
-scripts:
-  - /assets/js/serology.js
 ---
 <div class="ie-wrap">
   <header class="page-head">
     <p class="page-kind k-interpreter">Interpreter</p>
-    <h1 class="page-title">Viral serology interpreter</h1>
-    <p class="lede">Pick the results for hepatitis A, B, C or E, EBV, CMV, VZV or measles to see the usual interpretation, the next tests and actions, and a plain note to copy into Epic.</p>
-    <p class="page-meta"><span class="pm-check">Checked November 2026</span><span>Main source: UKHSA Green Book and guidance</span></p>
+    <h1 class="page-title">Viral serology</h1>
+    <p class="lede">Serology now sits on each infection's own page, next to the UKHSA testing guide, so there is one place to look. Pick an infection.</p>
   </header>
-  <p class="ie-disclaimer">Interpretation depends on timing, symptoms, vaccination and immune status, and on the assay. Use this as a guide and discuss unexpected or discordant results with virology. Nothing you enter is stored. For the full UKHSA testing algorithms, see the <a href="{{ '/virology-smi/' | relative_url }}">virology SMI guides</a>.</p>
-
   <section class="card af-card">
-    <div id="sero"><noscript>This tool needs JavaScript turned on.</noscript></div>
-  </section>
-
-  <h2 class="section-title">Hepatitis B patterns at a glance</h2>
-  <div class="card af-card eo-tbl-wrap">
-  <table class="ab-tbl eo-tbl sero-tbl">
-    <thead><tr><th class="res-h">HBsAg</th><th class="res-h">Anti-HBc</th><th class="res-h">Anti-HBs</th><th>Meaning</th></tr></thead>
-    <tbody>
-      <tr><td class="smi-res res-neg"><span class="res-pill">Negative</span></td><td class="smi-res res-neg"><span class="res-pill">Negative</span></td><td class="smi-res res-neg"><span class="res-pill">Negative</span></td><td>Never infected, not immune: vaccinate if at risk</td></tr>
-      <tr><td class="smi-res res-neg"><span class="res-pill">Negative</span></td><td class="smi-res res-neg"><span class="res-pill">Negative</span></td><td class="smi-res res-pos"><span class="res-pill">Positive</span></td><td>Immune from vaccination</td></tr>
-      <tr><td class="smi-res res-neg"><span class="res-pill">Negative</span></td><td class="smi-res res-pos"><span class="res-pill">Positive</span></td><td class="smi-res res-pos"><span class="res-pill">Positive</span></td><td>Past infection, resolved (reactivation risk with immunosuppression)</td></tr>
-      <tr><td class="smi-res res-neg"><span class="res-pill">Negative</span></td><td class="smi-res res-pos"><span class="res-pill">Positive</span></td><td class="smi-res res-neg"><span class="res-pill">Negative</span></td><td>Isolated anti-HBc: past infection, occult infection, window period or false positive</td></tr>
-      <tr><td class="smi-res res-pos"><span class="res-pill">Positive</span></td><td class="smi-res res-pos"><span class="res-pill">Positive (IgM positive)</span></td><td class="smi-res res-neg"><span class="res-pill">Negative</span></td><td>Acute hepatitis B</td></tr>
-      <tr><td class="smi-res res-pos"><span class="res-pill">Positive</span></td><td class="smi-res res-pos"><span class="res-pill">Positive (IgM negative)</span></td><td class="smi-res res-neg"><span class="res-pill">Negative</span></td><td>Chronic hepatitis B if HBsAg positive over 6 months</td></tr>
-    </tbody>
-  </table>
+  <div class="vs-list">
+    <a class="vs-item" href="{{ '/diseases/' | relative_url }}#dz-hepa"><b>Hepatitis A</b><span>HAV IgM and IgG, with the serology picker</span></a>
+    <a class="vs-item" href="{{ '/diseases/' | relative_url }}#dz-hepb"><b>Hepatitis B</b><span>UKHSA testing guides and the full results table</span></a>
+    <a class="vs-item" href="{{ '/diseases/' | relative_url }}#dz-hepc"><b>Hepatitis C</b><span>Antibody and RNA: testing guide and results table</span></a>
+    <a class="vs-item" href="{{ '/diseases/' | relative_url }}#dz-hepe"><b>Hepatitis E</b><span>IgM, IgG and RNA: testing guides and results table</span></a>
+    <a class="vs-item" href="{{ '/diseases/' | relative_url }}#dz-ebv"><b>Glandular fever (EBV)</b><span>VCA and EBNA: testing guide and results table</span></a>
+    <a class="vs-item" href="{{ '/diseases/' | relative_url }}#dz-cmv"><b>Cytomegalovirus (CMV)</b><span>IgG, IgM and avidity, with the serology picker</span></a>
+    <a class="vs-item" href="{{ '/diseases/' | relative_url }}#dz-chickenpox"><b>Chickenpox (varicella)</b><span>VZV IgG and the serology picker</span></a>
+    <a class="vs-item" href="{{ '/diseases/' | relative_url }}#dz-shingles"><b>Shingles</b><span>VZV serology picker</span></a>
+    <a class="vs-item" href="{{ '/diseases/' | relative_url }}#dz-measles"><b>Measles</b><span>Measles IgG and IgM, with the serology picker</span></a>
+    <a class="vs-item" href="{{ '/diseases/' | relative_url }}#dz-rubella"><b>Rubella</b><span>Rubella IgM and IgG table</span></a>
+    <a class="vs-item" href="{{ '/diseases/' | relative_url }}#dz-parvo"><b>Parvovirus B19</b><span>B19 IgM and IgG table</span></a>
+    <a class="vs-item" href="{{ '/diseases/' | relative_url }}#dz-hiv"><b>HIV</b><span>HIV screening, confirmation and window periods</span></a>
+    <a class="vs-item" href="{{ '/diseases/' | relative_url }}#dz-syphilis"><b>Syphilis</b><span>Treponemal serology and RPR</span></a>
   </div>
-
-  <p class="ie-source">Sources: UKHSA Green Book chapter 18 (hepatitis B; anti-HBs of 10 mIU/mL or more is protective), chapter 21 (measles) and chapter 34 (varicella); UKHSA guidance on hepatitis A, hepatitis E, varicella and measles post-exposure prophylaxis; NICE PH43 (hepatitis B and C testing); EASL clinical practice guidelines on hepatitis B (2017) and hepatitis C (2020). Related: <a href="{{ '/organisms/' | relative_url }}">viruses on the organisms page</a>, <a href="{{ '/needlestick/' | relative_url }}">needlestick and BBV exposure</a>, <a href="{{ '/contact-prophylaxis/' | relative_url }}">contact prophylaxis</a>, <a href="{{ '/immunosuppression-screen/' | relative_url }}">immunosuppression screen</a>.</p>
+  </section>
+  <p class="ie-source">Rash in pregnancy, chlamydia and gonorrhoea NAAT and zoonotic chlamydia cover several infections, so they stay on the <a href="{{ '/virology-smi/' | relative_url }}">virology SMI page</a>.</p>
 </div>

@@ -63,7 +63,6 @@
     - { name: "Hepatitis B and C management", url: /hepatitis-b-c/, kind: guide }
     - { name: "C. difficile treatment", url: /cdiff/, kind: guide }
     - { name: "Spontaneous bacterial peritonitis", url: /sbp/, kind: guide }
-    - { name: "Viral serology interpreter (hepatitis A, B, C, E)", url: /viral-serology/, kind: tool }
     - { name: "Virology SMI guides (hepatitis A to E, EBV, CMV)", url: /virology-smi/, kind: guide }
     - { name: "Exclusion and clearance (enteric fever, STEC, Shigella)", url: /infection-control/#exclusion, kind: guide }
     - { name: "Returned traveller with fever (enteric fever)", url: /returned-traveller/, kind: guide }

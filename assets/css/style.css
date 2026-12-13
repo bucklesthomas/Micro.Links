@@ -2451,3 +2451,9 @@ td.smi-res { width: 136px; min-width: 136px; padding: 10px 8px !important; }
 a.ir-item.ir-go { display: flex; justify-content: space-between; text-decoration: none; color: var(--ink); }
 a.ir-item.ir-go span { color: var(--muted); }
 a.ir-item.ir-go:hover { color: var(--accent-ink); }
+
+/* Viral serology: list of disease pages */
+.vs-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+.vs-item { display: flex; flex-direction: column; gap: 3px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--ink); }
+.vs-item span { font-size: 13px; color: var(--muted); }
+.vs-item:hover { border-color: var(--accent); }

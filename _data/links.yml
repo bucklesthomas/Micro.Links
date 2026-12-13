@@ -214,16 +214,12 @@
       tags: lab test sample bottle container tube send reference laboratory ripl porton malaria parasitology mycology amrhai igra csf blood culture
     - name: Organisms
       url: "/organisms/"
-      note: Key facts, first-line treatment and resistance for common organisms
+      note: Organisms behind several infections (S. aureus, E. coli, Pseudomonas…); the rest open their disease page
       tags: organism bug pathogen bacteria species first line treatment
     - name: UK SMIs (Standards for Microbiology Investigations)
       url: "https://www.rcpath.org/profession/publications/standards-for-microbiology-investigations.html"
       note: Royal College of Pathologists
       tags: smi lab methods rcpath ukhsa
-    - name: Viral serology interpreter
-      url: "/viral-serology/"
-      note: Hepatitis A, B, C and E, EBV, CMV, VZV and measles results, with next steps and a note for Epic
-      tags: serology virology hepatitis b hbsag anti-hbc anti-hbs core hepatitis c hcv antibody rna hepatitis a hepatitis e hev ebv vca ebna glandular fever cmv avidity vzv varicella immunity measles igg igm interpreter
 
 - category: Public health & notification
   links:
@@ -457,12 +453,12 @@
       tags: rabies bite bat dog lyssavirus pep vaccine immunoglobulin
     - name: Virology SMI guides
       url: "/virology-smi/"
-      note: UKHSA SMI testing algorithms for EBV, hepatitis A to E, HIV, syphilis, CMV, encephalitis, rash in pregnancy, CT/NG and zoonotic chlamydia
+      note: UKHSA testing algorithms for rash in pregnancy, CT/NG and zoonotic chlamydia; single-infection SMIs (hepatitis, HIV, syphilis, EBV, CMV, encephalitis) are on their disease pages
       tags: smi standards microbiology investigations ukhsa algorithm flowchart flow diagram virology testing ebv hav hbv hcv hev hiv syphilis cmv encephalitis rash pregnancy parvovirus b19 rubella measles vzv chlamydia gonorrhoea naat psittacosis
-    - name: Viral serology interpreter
+    - name: Viral serology
       url: "/viral-serology/"
-      note: Hepatitis A, B, C and E, EBV, CMV, VZV and measles patterns
-      tags: serology hepatitis hbsag anti-hbc ebv vca ebna cmv avidity vzv measles interpreter
+      note: Pick an infection to open its page with the serology, testing guide and results table
+      tags: serology hepatitis a b c e hbsag anti-hbc anti-hbs hcv hev ebv vca ebna glandular fever cmv avidity vzv varicella measles rubella parvovirus interpreter
     - name: Viruses
       url: "/organisms/#bug-herpes-simplex-virus-hsv-1-and-hsv-2"
       note: Key points, diagnosis and treatment for 32 viruses including HTLV-1
