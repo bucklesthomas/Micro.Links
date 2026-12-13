@@ -9,6 +9,20 @@
   function href(path, hash) { return hashMode ? '#' + (hash || path.replace(/^\/|\/$/g, '')) : sbase + path + (hash ? '#' + hash : ''); }
   var SERO_NAME = { hbv: 'hepatitis B', hcv: 'hepatitis C', hav: 'hepatitis A', hev: 'hepatitis E', ebv: 'EBV', cmv: 'CMV', vzv: 'VZV', mea: 'measles' };
 
+  // Antibiotic activity, for organisms whose only home is this disease page.
+  function spectrum(o) {
+    var A = window.ABX_DATA; if (!A || !o.cov) return '';
+    var i = -1; A.orgs.forEach(function (x, j) { if (x[0] === o.cov) i = j; });
+    if (i < 0) return '';
+    var good = [], mid = [];
+    A.drugs.forEach(function (d) { var v = d.cov.charAt(i); if (v === '2') good.push(d); else if (v === '1') mid.push(d); });
+    function pills(ds, cls) { return ds.map(function (d) { return '<a class="org-pill ' + cls + '" href="' + esc(href('/antibiotics/', 'drug-' + d.id)) + '">' + esc(d.name) + '</a>'; }).join(''); }
+    var h = '';
+    if (good.length) h += '<p class="org-lab">Usually active (typical UK isolates)</p><p class="ab-pills">' + pills(good, 'g') + '</p>';
+    if (mid.length) h += '<p class="org-lab">Variable: check susceptibility</p><p class="ab-pills">' + pills(mid, 'm') + '</p>';
+    return h;
+  }
+
   function orgCard(o, open) {
     var h = '<details class="dzm-org"' + (open ? ' open' : '') + '><summary><b>' + esc(o.n) + '</b>' + (open ? '' : '<span>' + esc((o.facts || [])[0] || '') + '</span>') + '</summary><div class="dzm-org-in">';
     if (o.facts && o.facts.length) h += '<ul>' + o.facts.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul>';
@@ -18,7 +32,8 @@
     if (IR && o.ir) IR.groups.forEach(function (g) { g[1].forEach(function (x) { if (x[0] === o.ir) ir = x[1]; }); });
     if (am) h += '<div class="ir-flag ' + am[0] + '"><b>' + (am[0] === 'high' ? 'AmpC: high risk' : 'AmpC: low risk') + '</b> ' + esc(am[1]) + '</div>';
     if (ir && ir.length) h += '<p class="org-lab">Intrinsically resistant to (EUCAST)</p><p class="ab-pills">' + ir.map(function (n) { return '<span class="ir-pill">' + esc(n) + '</span>'; }).join('') + '</p>';
-    h += '<p class="dzm-link"><a href="' + esc(href('/organisms/', 'bug-' + o.id)) + '">Full organism card, spectrum and resistance</a></p>';
+    if ((window.INF_HOME || {})[o.id]) h += spectrum(o);
+    else h += '<p class="dzm-link"><a href="' + esc(href('/organisms/', 'bug-' + o.id)) + '">Full organism card, spectrum and resistance</a></p>';
     return h + '</div></details>';
   }
 
@@ -47,7 +62,7 @@
     if (smis.length) {
       secs.push(['dzm-smi', 'UKHSA testing guide']);
       h += '<section class="dzm-sec" id="dzm-smi"><h4 class="dzm-h">UKHSA testing guide (SMI)</h4>' + smis.map(function (id) { return '<div class="dzm-smi-host" data-smi="' + id + '"></div>'; }).join('') +
-        (ownSmi && m.sero ? '<p class="dzm-link"><a href="' + esc(href('/viral-serology/')) + '">Quick serology interpreter (pick each result)</a></p>' : '') + '</section>';
+        '</section>';
     }
     if (labs.length) {
       secs.push(['dzm-lab', 'Lab tests']);

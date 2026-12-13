@@ -126,10 +126,13 @@
     return true;
   };
 
+  // An SMI that belongs to one disease lives on that disease page; this page links to it.
+  function home(id) { return DZ_OF[id] && DZ_OF[id].length === 1 ? DZ_OF[id][0][1] : null; }
   function render(id) {
-    var s = D.filter(function (x) { return x.id === id; })[0] || D[0];
-    var h = '<div class="smi-chips" role="tablist" aria-label="Choose an SMI">';
-    D.forEach(function (x) { var on = x === s; h += '<button type="button" role="tab" class="sp-chip' + (on ? ' on' : '') + '" aria-selected="' + on + '" data-id="' + x.id + '">' + esc(x.short) + '</button>'; });
+    var s = D.filter(function (x) { return x.id === id && !home(x.id); })[0] || D.filter(function (x) { return !home(x.id); })[0];
+    var h = '<p class="smi-legend">On their disease pages: ' + D.filter(function (x) { return home(x.id); }).map(function (x) { return '<a href="' + esc(dzHref(home(x.id))) + '">' + esc(x.short) + '</a>'; }).join(', ') + '. Below are the SMIs that cover several infections.</p>';
+    h += '<div class="smi-chips" role="tablist" aria-label="Choose an SMI">';
+    D.forEach(function (x) { if (home(x.id)) return; var on = x === s; h += '<button type="button" role="tab" class="sp-chip' + (on ? ' on' : '') + '" aria-selected="' + on + '" data-id="' + x.id + '">' + esc(x.short) + '</button>'; });
     root.innerHTML = h + '</div>' + body(s);
     root.setAttribute('data-cur', s.id);
     activate(root);
@@ -161,6 +164,8 @@
       return;
     }
   });
+  var dh = fromHash() && home(fromHash());
+  if (dh && !hashMode) { location.replace(dzHref(dh)); return; }
   if (window.GUIDE_API) render(fromHash());
   else document.addEventListener('DOMContentLoaded', function () { render(fromHash()); });
   var m = /^#smi-[a-z0-9]+-\d+$/.exec(location.hash);
