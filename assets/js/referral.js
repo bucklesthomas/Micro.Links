@@ -16,12 +16,13 @@ NoteForm({
       { id: 'onset', k: 'text', l: 'Onset', ph: 'e.g. 5 days, gradual' },
       { id: 'sx', k: 'chips', l: 'Symptoms', neg: 'No', to: 'hpcd', o: ['Fever', 'Rigors', 'Night sweats', 'Weight loss', 'Headache', 'Confusion', 'Neck stiffness', 'Seizure', 'Cough', 'Breathlessness', 'Chest pain', 'Abdominal pain', 'Diarrhoea', 'Vomiting', 'Jaundice', 'Urinary symptoms', 'Back pain', 'Joint pain or swelling', 'Rash', 'Skin or wound infection', 'Line site problem', 'New murmur'] },
       { id: 'hpcd', k: 'area', l: 'History of presenting illness' }] },
-    { id: 'bg', t: 'Background', ask: ['Immune status and immunosuppressive drugs', 'Implants, devices and lines', 'Admissions, surgery and antibiotics in the last 3 months', 'Known resistant organisms', 'Occupation, smoking and alcohol'], f: [
+    { id: 'bg', t: 'Background', ask: ['Immune status and immunosuppressive drugs', 'Other past medical history', 'Implants, devices and lines', 'Admissions, surgery and antibiotics in the last 3 months', 'Known resistant organisms', 'Occupation, smoking and alcohol'], f: [
       { id: 'immuno', k: 'chips', l: 'Risk factors', to: 'pmh', none: 'None', nil: 'No immunosuppression or other risk factors', o: ['None', 'HIV', 'Solid organ transplant', 'Stem cell transplant', 'Chemotherapy', 'Neutropenic', 'Steroids', 'Biologics or DMARDs', 'Asplenia', 'Diabetes', 'CKD', 'Dialysis', 'Cirrhosis', 'Pregnant', 'Injecting drug use', 'Alcohol excess'] },
       { id: 'devices', k: 'chips', l: 'Devices and implants', to: 'pmh', none: 'None', nil: 'No devices or implants', o: ['None', 'Prosthetic valve', 'Pacemaker or ICD', 'Prosthetic joint', 'Vascular graft or stent', 'Central line or PICC', 'Port', 'Urinary catheter', 'CSF shunt or drain', 'Recent surgery'] },
       { id: 'mdro', k: 'chips', l: 'Known resistant organisms', to: 'pmh', none: 'None known', nil: 'No known resistant organisms', o: ['None known', 'MRSA', 'ESBL', 'CPE', 'VRE', 'Pseudomonas', 'C. difficile', 'Candida auris'] },
       { id: 'recent', k: 'text', l: 'Recent admissions or antibiotics' },
-      { id: 'pmh', k: 'area', l: 'Background: risk factors, devices, resistant organisms, other history and medicines', rows: 5 },
+      { id: 'pmh', k: 'area', l: 'Background: risk factors, devices, resistant organisms and medicines', rows: 5 },
+      { id: 'opmh', k: 'area', l: 'Other past medical history', rows: 3, ph: 'e.g. ischaemic heart disease, COPD, previous stroke', out: 'Other past medical history: ' },
       { id: 'occ', k: 'text', l: 'Occupation', ph: 'e.g. farmer, healthcare worker, sewage or water worker, vet', out: 'Occupation: ', nil: 'Not working', head: 'SOCIAL HISTORY' },
       { id: 'smoke', k: 'one', l: 'Smoking', to: 'socd', o: ['Never smoked', 'Ex-smoker', 'Current smoker'], out: 'Smoking: ' },
       { id: 'alc', k: 'one', l: 'Alcohol', to: 'socd', o: ['None', 'Within recommended limits', 'Above recommended limits', 'Alcohol dependence'], out: 'Alcohol: ', nil: 'No alcohol' },
