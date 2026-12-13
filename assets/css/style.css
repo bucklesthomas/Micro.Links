@@ -2446,3 +2446,8 @@ td.smi-res { width: 136px; min-width: 136px; padding: 10px 8px !important; }
 .ab-tbl:has(td.smi-res) th { padding: 10px 18px 12px !important; }
 .ab-tbl:has(td.smi-res) th.res-h { padding-left: 8px !important; padding-right: 8px !important; }
 .smi-foot, .sero-foot { margin-top: 16px; line-height: 1.55; }
+
+/* Organism list: entries that open their disease page */
+a.ir-item.ir-go { display: flex; justify-content: space-between; text-decoration: none; color: var(--ink); }
+a.ir-item.ir-go span { color: var(--muted); }
+a.ir-item.ir-go:hover { color: var(--accent-ink); }

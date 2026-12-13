@@ -140,3 +140,10 @@ window.INF_IPC = {
   legionella: [[], []],
   herpes: [[], ['Cold sores']]
 };
+
+/* Organisms that belong to exactly one disease page: that page is their only home. */
+(function () {
+  var M = window.INF_MAP || {}, c = {}, H = window.INF_HOME = {};
+  Object.keys(M).forEach(function (d) { (M[d].org || []).forEach(function (x) { (c[x] = c[x] || []).push(d); }); });
+  Object.keys(c).forEach(function (x) { if (c[x].length === 1) H[x] = c[x][0]; });
+})();

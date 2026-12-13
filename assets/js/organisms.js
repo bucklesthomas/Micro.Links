@@ -14,7 +14,11 @@
     if (hashMode) { var m = /^\/([^/]+)\/(#.*)?$/.exec(u); return m ? (m[2] || '#' + m[1]) : u; }
     return base + u;
   }
-  var st = { pick: O.orgs[0].id, q: '' };
+  // Organisms with exactly one disease page live there: the list links straight to it.
+  var HOME = window.INF_HOME || {};
+  function dzHref(id) { return hashMode ? '#dz-' + id : base + '/diseases/#dz-' + id; }
+  var first = O.orgs.filter(function (o) { return !HOME[o.id]; })[0] || O.orgs[0];
+  var st = { pick: first.id, q: '' };
   var IRO = {};
   if (IR) IR.groups.forEach(function (g) { g[1].forEach(function (o) { IRO[o[0]] = o[1]; }); });
 
@@ -25,7 +29,10 @@
       var os = O.orgs.filter(function (o) { return o.g === g && (!q || (o.n + ' ' + o.syn).toLowerCase().indexOf(q) !== -1); });
       if (!os.length) return;
       h += '<p class="ir-grp">' + esc(g) + '</p>';
-      os.forEach(function (o) { h += '<button type="button" class="ir-item' + (st.pick === o.id ? ' on' : '') + '" data-pick="' + o.id + '">' + esc(o.n) + '</button>'; });
+      os.forEach(function (o) {
+        if (HOME[o.id]) h += '<a class="ir-item ir-go" href="' + esc(dzHref(HOME[o.id])) + '">' + esc(o.n) + '<span aria-hidden="true">›</span></a>';
+        else h += '<button type="button" class="ir-item' + (st.pick === o.id ? ' on' : '') + '" data-pick="' + o.id + '">' + esc(o.n) + '</button>';
+      });
     });
     return h || '<p class="ir-empty">No match.</p>';
   }
@@ -90,6 +97,7 @@
   }
   host.addEventListener('click', function (e) {
     var p = e.target.closest('[data-pick]'); if (!p) return;
+    if (HOME[p.getAttribute('data-pick')]) { location.href = dzHref(HOME[p.getAttribute('data-pick')]); return; }
     st.pick = p.getAttribute('data-pick');
     host.querySelectorAll('.ir-item').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-pick') === st.pick); });
     host.querySelector('.ir-detail').innerHTML = detail();
@@ -99,7 +107,8 @@
     else if (window.innerWidth < 760) host.querySelector('.ir-detail').scrollIntoView({ block: 'start', behavior: 'smooth' });
   });
   host.addEventListener('input', function (e) { if (e.target.id === 'org-q') { st.q = e.target.value; draw(e.target.selectionStart || st.q.length); } });
-  function fromHash() { var m = /^#bug-(.+)$/.exec(location.hash); if (m && (m[1] === 'pearls' && O.pearls || O.orgs.some(function (o) { return o.id === m[1]; }))) { st.pick = m[1]; st.q = ''; return true; } return false; }
+  function fromHash() { var m = /^#bug-(.+)$/.exec(location.hash);
+    if (m && HOME[m[1]] && !hashMode) { location.replace(dzHref(HOME[m[1]])); return false; } if (m && (m[1] === 'pearls' && O.pearls || O.orgs.some(function (o) { return o.id === m[1]; }))) { st.pick = m[1]; st.q = ''; return true; } return false; }
   window.addEventListener('hashchange', function () { if (fromHash()) { draw(); host.scrollIntoView({ block: 'start' }); } });
   var deep = fromHash(); draw();
   if (deep) { var on = host.querySelector('.ir-item.on'); if (on) on.scrollIntoView({ block: 'nearest' }); host.scrollIntoView({ block: 'start' }); }
