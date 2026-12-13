@@ -18,7 +18,7 @@
   var HOME = window.INF_HOME || {};
   function dzHref(id) { return hashMode ? '#dz-' + id : base + '/diseases/#dz-' + id; }
   var first = O.orgs.filter(function (o) { return !HOME[o.id]; })[0] || O.orgs[0];
-  var st = { pick: first.id, q: '' };
+  var st = { pick: null, q: '' };
   var IRO = {};
   if (IR) IR.groups.forEach(function (g) { g[1].forEach(function (o) { IRO[o[0]] = o[1]; }); });
 
@@ -92,7 +92,7 @@
   }
 
   function draw(keep) {
-    host.innerHTML = '<div class="ir-layout"><div class="ir-list"><input id="org-q" type="search" placeholder="Search organisms…" value="' + esc(st.q) + '" aria-label="Search organisms" autocomplete="off"><div class="ir-items">' + list() + '</div></div><div class="ir-detail" aria-live="polite">' + detail() + '</div></div>';
+    host.innerHTML = '<div class="ir-layout top' + (st.pick ? '' : ' browse') + '"><div class="ir-list"><a class="ir-back" href="' + esc(location.pathname) + '">‹ All organisms</a><input id="org-q" type="search" placeholder="Search organisms…" value="' + esc(st.q) + '" aria-label="Search organisms" autocomplete="off"><div class="ir-items">' + list() + '</div></div><div class="ir-detail" aria-live="polite">' + detail() + '</div></div>';
     if (keep) { var i = host.querySelector('#org-q'); i.focus(); i.setSelectionRange(keep, keep); }
   }
   host.addEventListener('click', function (e) {
@@ -104,7 +104,7 @@
     try { history.replaceState(null, '', '#bug-' + st.pick); } catch (err) {}
     var dt = host.querySelector('.ir-detail');
     if (!p.classList.contains('ir-item') && dt.getBoundingClientRect().top < 0) dt.scrollIntoView({ block: 'start' });
-    else if (window.innerWidth < 760) host.querySelector('.ir-detail').scrollIntoView({ block: 'start', behavior: 'smooth' });
+    else if (host.getBoundingClientRect().top < 0) host.scrollIntoView({ block: 'start' });
   });
   host.addEventListener('input', function (e) { if (e.target.id === 'org-q') { st.q = e.target.value; draw(e.target.selectionStart || st.q.length); } });
   function fromHash() { var m = /^#bug-(.+)$/.exec(location.hash);

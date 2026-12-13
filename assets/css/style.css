@@ -2457,3 +2457,14 @@ a.ir-item.ir-go:hover { color: var(--accent-ink); }
 .vs-item { display: flex; flex-direction: column; gap: 3px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--ink); }
 .vs-item span { font-size: 13px; color: var(--muted); }
 .vs-item:hover { border-color: var(--accent); }
+
+/* Disease and organism pages: full width, no side list (search is the site search bar) */
+.ir-layout.top { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.ir-layout.top .ir-list input { display: none; }
+.ir-layout.top:not(.browse) .ir-items { display: none; }
+.ir-layout.top.browse .ir-back { display: none; }
+.ir-layout.top .ir-back { font-size: 14px; text-decoration: none; }
+.ir-layout.top .ir-items { display: block; max-height: none; columns: 230px; column-gap: 14px; padding: 8px; }
+.ir-layout.top .ir-items .ir-item { display: flex; width: 100%; break-inside: avoid; }
+.ir-layout.top .ir-grp { break-after: avoid; }
+.ir-layout.top.browse .ir-detail { order: -1; }
