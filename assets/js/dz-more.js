@@ -88,8 +88,9 @@
     if (top) top.id = 'dzm-top';
     if (sero) window.SERO_MOUNT(box.querySelector('.dzm-sero-host'), sero);
     Array.prototype.forEach.call(box.querySelectorAll('.dzm-smi-host'), function (x) { window.SMI_RENDER(x, x.getAttribute('data-smi')); });
-    if (!el.getAttribute('data-dzm')) {
-      el.setAttribute('data-dzm', '1');
+    // Marker must not be data-dzm itself: closest('[data-dzm]') would then match every click and block links and toggles.
+    if (!el.getAttribute('data-dzm-on')) {
+      el.setAttribute('data-dzm-on', '1');
       el.addEventListener('click', function (e) {
         var a = e.target.closest('[data-dzm]');
         if (!a) return;
