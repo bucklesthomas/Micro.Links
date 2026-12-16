@@ -79,9 +79,11 @@
       h += '<div class="om-end"><p><b>All ' + total + ' matched.</b> ' + (st.wrong ? st.wrong + ' wrong along the way.' : 'No mistakes!') + '</p><button type="button" class="sp-chip on" data-again>Play again</button></div>';
     }
     h += '<div class="om-grid"><div class="om-col"><p class="org-lab">Organism</p>' + st.names.map(function (x) {
+      if (st.done[x.id] && x.id !== st.just) return '';
       var cls = st.done[x.id] ? ' ok' : st.sel.n === x.id ? ' on' : flash && flash.n === x.id ? ' bad' : '';
       return '<button type="button" class="om-card om-name' + cls + '" data-n="' + x.id + '"' + (st.done[x.id] ? ' disabled' : '') + '><i>' + esc(x.n) + '</i></button>';
     }).join('') + '</div><div class="om-col"><p class="org-lab">Key point</p>' + st.clues.map(function (x) {
+      if (st.done[x.id] && x.id !== st.just) return '';
       var cls = st.done[x.id] ? ' ok' : st.sel.c === x.id ? ' on' : flash && flash.c === x.id ? ' bad' : '';
       return '<button type="button" class="om-card om-clue' + cls + '" data-c="' + x.id + '"' + (st.done[x.id] ? ' disabled' : '') + '>' + esc(x.c) + '</button>';
     }).join('') + '</div></div>';
@@ -90,7 +92,11 @@
 
   function check() {
     if (!st.sel.n || !st.sel.c) return draw();
-    if (st.sel.n === st.sel.c) { st.done[st.sel.n] = 1; st.score++; st.right++; st.sel = { n: null, c: null }; draw(); }
+    if (st.sel.n === st.sel.c) {
+      // Right: show the pair in green for a moment, then take it off the board.
+      st.done[st.sel.n] = 1; st.score++; st.right++; st.just = st.sel.n; st.sel = { n: null, c: null }; draw();
+      var j = st.just; setTimeout(function () { if (st.just === j) { st.just = null; draw(); } }, 450);
+    }
     else { var f = st.sel; st.score--; st.wrong++; st.sel = { n: null, c: null }; draw(f); }
   }
 

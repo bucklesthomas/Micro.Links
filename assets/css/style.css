@@ -2498,7 +2498,8 @@ a.ir-item.ir-go:hover { color: var(--accent-ink); }
 .om-card { font: inherit; font-size: 14.5px; line-height: 1.4; text-align: left; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); cursor: pointer; min-height: 48px; transition: background .15s, border-color .15s; }
 .om-card:hover { border-color: var(--accent); }
 .om-card.on { border-color: var(--accent); background: var(--accent-soft); box-shadow: 0 0 0 2px var(--accent); }
-.om-card.ok { background: var(--low-bg); border-color: var(--low); color: var(--low); cursor: default; opacity: .75; }
+.om-card.ok { background: var(--low-bg); border-color: var(--low); color: var(--low); cursor: default; animation: om-fade .45s forwards; }
+@keyframes om-fade { 60% { opacity: 1; } 100% { opacity: 0; transform: scale(.96); } }
 .om-card.bad { background: var(--high-bg); border-color: var(--high); animation: om-shake .35s; }
 @keyframes om-shake { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
 @media (max-width: 640px) { .om-grid { grid-template-columns: 1fr; } }
