@@ -2482,3 +2482,23 @@ a.ir-item.ir-go:hover { color: var(--accent-ink); }
 .fi-chip { padding: 6px 12px; font-size: 14px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); text-decoration: none; }
 .fi-chip:hover { background: var(--accent); color: #fff; }
 .fi-res.none::after { content: "No disease page matches. Try the search bar at the top for everything else."; font-size: 14px; color: var(--muted); }
+
+/* Organism match game */
+.om-lead { margin: 0 0 10px; }
+.om-decks .opt-text small { display: block; font-size: 12.5px; color: var(--muted); font-weight: 400; }
+.om-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-bottom: 12px; }
+.om-deck { font-weight: 700; }
+.om-score { margin-left: auto; }
+.om-score small { color: var(--muted); }
+.om-end { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding: 10px 14px; margin-bottom: 12px; border-radius: 10px; background: var(--low-bg); }
+.om-end p { margin: 0; }
+.om-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 5fr); gap: 14px; }
+.om-col { display: flex; flex-direction: column; gap: 8px; }
+.om-col .org-lab { margin: 0; }
+.om-card { font: inherit; font-size: 14.5px; line-height: 1.4; text-align: left; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); cursor: pointer; min-height: 48px; transition: background .15s, border-color .15s; }
+.om-card:hover { border-color: var(--accent); }
+.om-card.on { border-color: var(--accent); background: var(--accent-soft); box-shadow: 0 0 0 2px var(--accent); }
+.om-card.ok { background: var(--low-bg); border-color: var(--low); color: var(--low); cursor: default; opacity: .75; }
+.om-card.bad { background: var(--high-bg); border-color: var(--high); animation: om-shake .35s; }
+@keyframes om-shake { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+@media (max-width: 640px) { .om-grid { grid-template-columns: 1fr; } }
