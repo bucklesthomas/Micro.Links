@@ -2502,3 +2502,107 @@ a.ir-item.ir-go:hover { color: var(--accent-ink); }
 .om-card.bad { background: var(--high-bg); border-color: var(--high); animation: om-shake .35s; }
 @keyframes om-shake { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
 @media (max-width: 640px) { .om-grid { grid-template-columns: 1fr; } }
+
+/* Section colours: each home-page and Topics section has its own soft colour (cards, icons, jump chips). Green, amber and red elsewhere still mean results and risk. */
+.cat { border-top: 3px solid var(--sec, var(--line)); }
+.cat h2 { color: var(--ink); }
+.cat h2 svg, .cat h2 .ico { color: var(--sec, currentColor); }
+.jump a[style*="--sec"]::before, .jump a.secd::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+.cat .tp-dz .sp-chip { border-color: color-mix(in srgb, var(--sec, var(--accent)) 35%, transparent); }
+#local-on-call, .jump a[href="#local-on-call"] { --sec: #2f7fc1; }
+.jump a[href="#local-on-call"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#prescribing-interactions, .jump a[href="#prescribing-interactions"] { --sec: #7b4fc9; }
+.jump a[href="#prescribing-interactions"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#guidelines, .jump a[href="#guidelines"] { --sec: #4a5a73; }
+.jump a[href="#guidelines"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#microbiology-lab, .jump a[href="#microbiology-lab"] { --sec: #0f8a8a; }
+.jump a[href="#microbiology-lab"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#public-health-notification, .jump a[href="#public-health-notification"] { --sec: #d0701c; }
+.jump a[href="#public-health-notification"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#travel-imported-infection, .jump a[href="#travel-imported-infection"] { --sec: #2e8b57; }
+.jump a[href="#travel-imported-infection"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#click-through-guides, .jump a[href="#click-through-guides"] { --sec: #2563eb; }
+.jump a[href="#click-through-guides"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#mycology, .jump a[href="#mycology"] { --sec: #9a6b2f; }
+.jump a[href="#mycology"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#virology, .jump a[href="#virology"] { --sec: #c2407e; }
+.jump a[href="#virology"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#calculators-tools, .jump a[href="#calculators-tools"] { --sec: #5b55d6; }
+.jump a[href="#calculators-tools"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#tp-bloodstream-infection-and-sepsis, .jump a[href="#tp-bloodstream-infection-and-sepsis"] { --sec: #c2407e; }
+.jump a[href="#tp-bloodstream-infection-and-sepsis"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#tp-endocarditis, .jump a[href="#tp-endocarditis"] { --sec: #b4453a; }
+.jump a[href="#tp-endocarditis"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#tp-cns-infection, .jump a[href="#tp-cns-infection"] { --sec: #7b4fc9; }
+.jump a[href="#tp-cns-infection"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#tp-respiratory-infection, .jump a[href="#tp-respiratory-infection"] { --sec: #2f7fc1; }
+.jump a[href="#tp-respiratory-infection"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#tp-gastrointestinal-and-liver, .jump a[href="#tp-gastrointestinal-and-liver"] { --sec: #9a6b2f; }
+.jump a[href="#tp-gastrointestinal-and-liver"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#tp-urinary-tract-infection, .jump a[href="#tp-urinary-tract-infection"] { --sec: #c79a10; }
+.jump a[href="#tp-urinary-tract-infection"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#tp-bone-joint-and-soft-tissue, .jump a[href="#tp-bone-joint-and-soft-tissue"] { --sec: #4a5a73; }
+.jump a[href="#tp-bone-joint-and-soft-tissue"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#tp-fungal-infection, .jump a[href="#tp-fungal-infection"] { --sec: #7a8a2e; }
+.jump a[href="#tp-fungal-infection"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#tp-hiv-tb-and-sexual-health, .jump a[href="#tp-hiv-tb-and-sexual-health"] { --sec: #d0701c; }
+.jump a[href="#tp-hiv-tb-and-sexual-health"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#tp-travel-and-tropical-infection, .jump a[href="#tp-travel-and-tropical-infection"] { --sec: #2e8b57; }
+.jump a[href="#tp-travel-and-tropical-infection"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#tp-immunocompromised-host, .jump a[href="#tp-immunocompromised-host"] { --sec: #5b55d6; }
+.jump a[href="#tp-immunocompromised-host"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#tp-antimicrobials-and-resistance, .jump a[href="#tp-antimicrobials-and-resistance"] { --sec: #0f8a8a; }
+.jump a[href="#tp-antimicrobials-and-resistance"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+#tp-infection-control-and-public-health, .jump a[href="#tp-infection-control-and-public-health"] { --sec: #2563eb; }
+.jump a[href="#tp-infection-control-and-public-health"]::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 6px; vertical-align: 1px; }
+
+/* Section colours in dark mode */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) #local-on-call, :root:not([data-theme="light"]) .jump a[href="#local-on-call"] { --sec: #6fb0ea; }
+  :root:not([data-theme="light"]) #prescribing-interactions, :root:not([data-theme="light"]) .jump a[href="#prescribing-interactions"] { --sec: #b19af0; }
+  :root:not([data-theme="light"]) #guidelines, :root:not([data-theme="light"]) .jump a[href="#guidelines"] { --sec: #9fb0c8; }
+  :root:not([data-theme="light"]) #microbiology-lab, :root:not([data-theme="light"]) .jump a[href="#microbiology-lab"] { --sec: #4fd1c5; }
+  :root:not([data-theme="light"]) #public-health-notification, :root:not([data-theme="light"]) .jump a[href="#public-health-notification"] { --sec: #f5a45d; }
+  :root:not([data-theme="light"]) #travel-imported-infection, :root:not([data-theme="light"]) .jump a[href="#travel-imported-infection"] { --sec: #6fcf97; }
+  :root:not([data-theme="light"]) #click-through-guides, :root:not([data-theme="light"]) .jump a[href="#click-through-guides"] { --sec: #7ea6f8; }
+  :root:not([data-theme="light"]) #mycology, :root:not([data-theme="light"]) .jump a[href="#mycology"] { --sec: #d9a866; }
+  :root:not([data-theme="light"]) #virology, :root:not([data-theme="light"]) .jump a[href="#virology"] { --sec: #f08cbc; }
+  :root:not([data-theme="light"]) #calculators-tools, :root:not([data-theme="light"]) .jump a[href="#calculators-tools"] { --sec: #a5a1f5; }
+  :root:not([data-theme="light"]) #tp-bloodstream-infection-and-sepsis, :root:not([data-theme="light"]) .jump a[href="#tp-bloodstream-infection-and-sepsis"] { --sec: #f08cbc; }
+  :root:not([data-theme="light"]) #tp-endocarditis, :root:not([data-theme="light"]) .jump a[href="#tp-endocarditis"] { --sec: #f08a7e; }
+  :root:not([data-theme="light"]) #tp-cns-infection, :root:not([data-theme="light"]) .jump a[href="#tp-cns-infection"] { --sec: #b19af0; }
+  :root:not([data-theme="light"]) #tp-respiratory-infection, :root:not([data-theme="light"]) .jump a[href="#tp-respiratory-infection"] { --sec: #6fb0ea; }
+  :root:not([data-theme="light"]) #tp-gastrointestinal-and-liver, :root:not([data-theme="light"]) .jump a[href="#tp-gastrointestinal-and-liver"] { --sec: #d9a866; }
+  :root:not([data-theme="light"]) #tp-urinary-tract-infection, :root:not([data-theme="light"]) .jump a[href="#tp-urinary-tract-infection"] { --sec: #f2c94c; }
+  :root:not([data-theme="light"]) #tp-bone-joint-and-soft-tissue, :root:not([data-theme="light"]) .jump a[href="#tp-bone-joint-and-soft-tissue"] { --sec: #9fb0c8; }
+  :root:not([data-theme="light"]) #tp-fungal-infection, :root:not([data-theme="light"]) .jump a[href="#tp-fungal-infection"] { --sec: #c5d36b; }
+  :root:not([data-theme="light"]) #tp-hiv-tb-and-sexual-health, :root:not([data-theme="light"]) .jump a[href="#tp-hiv-tb-and-sexual-health"] { --sec: #f5a45d; }
+  :root:not([data-theme="light"]) #tp-travel-and-tropical-infection, :root:not([data-theme="light"]) .jump a[href="#tp-travel-and-tropical-infection"] { --sec: #6fcf97; }
+  :root:not([data-theme="light"]) #tp-immunocompromised-host, :root:not([data-theme="light"]) .jump a[href="#tp-immunocompromised-host"] { --sec: #a5a1f5; }
+  :root:not([data-theme="light"]) #tp-antimicrobials-and-resistance, :root:not([data-theme="light"]) .jump a[href="#tp-antimicrobials-and-resistance"] { --sec: #4fd1c5; }
+  :root:not([data-theme="light"]) #tp-infection-control-and-public-health, :root:not([data-theme="light"]) .jump a[href="#tp-infection-control-and-public-health"] { --sec: #7ea6f8; }
+}
+:root[data-theme="dark"] #local-on-call, :root[data-theme="dark"] .jump a[href="#local-on-call"] { --sec: #6fb0ea; }
+:root[data-theme="dark"] #prescribing-interactions, :root[data-theme="dark"] .jump a[href="#prescribing-interactions"] { --sec: #b19af0; }
+:root[data-theme="dark"] #guidelines, :root[data-theme="dark"] .jump a[href="#guidelines"] { --sec: #9fb0c8; }
+:root[data-theme="dark"] #microbiology-lab, :root[data-theme="dark"] .jump a[href="#microbiology-lab"] { --sec: #4fd1c5; }
+:root[data-theme="dark"] #public-health-notification, :root[data-theme="dark"] .jump a[href="#public-health-notification"] { --sec: #f5a45d; }
+:root[data-theme="dark"] #travel-imported-infection, :root[data-theme="dark"] .jump a[href="#travel-imported-infection"] { --sec: #6fcf97; }
+:root[data-theme="dark"] #click-through-guides, :root[data-theme="dark"] .jump a[href="#click-through-guides"] { --sec: #7ea6f8; }
+:root[data-theme="dark"] #mycology, :root[data-theme="dark"] .jump a[href="#mycology"] { --sec: #d9a866; }
+:root[data-theme="dark"] #virology, :root[data-theme="dark"] .jump a[href="#virology"] { --sec: #f08cbc; }
+:root[data-theme="dark"] #calculators-tools, :root[data-theme="dark"] .jump a[href="#calculators-tools"] { --sec: #a5a1f5; }
+:root[data-theme="dark"] #tp-bloodstream-infection-and-sepsis, :root[data-theme="dark"] .jump a[href="#tp-bloodstream-infection-and-sepsis"] { --sec: #f08cbc; }
+:root[data-theme="dark"] #tp-endocarditis, :root[data-theme="dark"] .jump a[href="#tp-endocarditis"] { --sec: #f08a7e; }
+:root[data-theme="dark"] #tp-cns-infection, :root[data-theme="dark"] .jump a[href="#tp-cns-infection"] { --sec: #b19af0; }
+:root[data-theme="dark"] #tp-respiratory-infection, :root[data-theme="dark"] .jump a[href="#tp-respiratory-infection"] { --sec: #6fb0ea; }
+:root[data-theme="dark"] #tp-gastrointestinal-and-liver, :root[data-theme="dark"] .jump a[href="#tp-gastrointestinal-and-liver"] { --sec: #d9a866; }
+:root[data-theme="dark"] #tp-urinary-tract-infection, :root[data-theme="dark"] .jump a[href="#tp-urinary-tract-infection"] { --sec: #f2c94c; }
+:root[data-theme="dark"] #tp-bone-joint-and-soft-tissue, :root[data-theme="dark"] .jump a[href="#tp-bone-joint-and-soft-tissue"] { --sec: #9fb0c8; }
+:root[data-theme="dark"] #tp-fungal-infection, :root[data-theme="dark"] .jump a[href="#tp-fungal-infection"] { --sec: #c5d36b; }
+:root[data-theme="dark"] #tp-hiv-tb-and-sexual-health, :root[data-theme="dark"] .jump a[href="#tp-hiv-tb-and-sexual-health"] { --sec: #f5a45d; }
+:root[data-theme="dark"] #tp-travel-and-tropical-infection, :root[data-theme="dark"] .jump a[href="#tp-travel-and-tropical-infection"] { --sec: #6fcf97; }
+:root[data-theme="dark"] #tp-immunocompromised-host, :root[data-theme="dark"] .jump a[href="#tp-immunocompromised-host"] { --sec: #a5a1f5; }
+:root[data-theme="dark"] #tp-antimicrobials-and-resistance, :root[data-theme="dark"] .jump a[href="#tp-antimicrobials-and-resistance"] { --sec: #4fd1c5; }
+:root[data-theme="dark"] #tp-infection-control-and-public-health, :root[data-theme="dark"] .jump a[href="#tp-infection-control-and-public-health"] { --sec: #7ea6f8; }
+.cat > h2::before { background: var(--sec, var(--accent-ink)) !important; }
