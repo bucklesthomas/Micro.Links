@@ -8,9 +8,9 @@
     - { name: "Blood culture report (note template)", url: /blood-culture-report/, kind: tool }
     - { name: "ID clinic review (note template)", url: /id-clinic/, kind: tool }
     - { name: "OPAT review (note template)", url: /opat-review/, kind: tool }
-    - { name: "S. aureus bacteraemia", url: /sab/, kind: guide }
-    - { name: "Gram-negative bacteraemia", url: /gram-negative-bacteraemia/, kind: guide }
-    - { name: "Neutropenic sepsis", url: /neutropenic-sepsis/, kind: guide }
+    - { name: "S. aureus bacteraemia", url: /diseases/#dz-sab, kind: guide }
+    - { name: "Gram-negative bacteraemia", url: /diseases/#dz-gnb, kind: guide }
+    - { name: "Neutropenic sepsis", url: /diseases/#dz-neutsep, kind: guide }
     - { name: "Pyrexia of unknown origin (PUO)", url: /puo/, kind: guide }
     - { name: "qSOFA", url: "/scores/#qsofa", kind: score }
     - { name: "IV-to-oral switch and durations", url: /iv-oral-durations/, kind: tool }
@@ -21,8 +21,8 @@
 - title: Endocarditis
   diseases: [ie, sab]
   items:
-    - { name: "Endocarditis workup and treatment", url: /endocarditis/, kind: guide }
-    - { name: "S. aureus bacteraemia", url: /sab/, kind: guide }
+    - { name: "Endocarditis workup and treatment", url: /diseases/#dz-ie, kind: guide }
+    - { name: "S. aureus bacteraemia", url: /diseases/#dz-sab, kind: guide }
     - { name: "Strep species and endocarditis risk", url: /strep-ie-risk/, kind: tool }
     - { name: "Duke-ISCVID criteria (2023)", url: "/scores/#duke", kind: score }
     - { name: "Endocarditis trials (POET, POET II, EASE)", url: "/trials/#endocarditis", kind: trials }
@@ -49,8 +49,8 @@
   items:
     - { name: "Non-tuberculous mycobacteria (NTM)", url: /ntm/, kind: guide }
     - { name: "CURB-65", url: "/scores/#curb65", kind: score }
-    - { name: "Tuberculosis", url: /tb/, kind: guide }
-    - { name: "Invasive aspergillosis treatment", url: /aspergillosis/, kind: guide }
+    - { name: "Tuberculosis", url: /diseases/#dz-tb, kind: guide }
+    - { name: "Invasive aspergillosis treatment", url: /diseases/#dz-aspergillosis, kind: guide }
     - { name: "Invasive aspergillosis (EORTC/MSGERC)", url: "/scores/#ipa", kind: score }
     - { name: "Isolation and precautions", url: /infection-control/#isolation, kind: tool }
     - { name: "Pneumonia and respiratory trials", url: "/trials/#pneumonia-and-respiratory-infection-including-covid-19", kind: trials }
@@ -61,8 +61,8 @@
   diseases: [cdiff, campylobacter, salmonella, shigella, stec, norovirus, giardia, typhoid, hpylori, sbp, cholangitis, liverabscess, intraabdo, diverticulitis, hepa, hepb, hepc, hepe]
   items:
     - { name: "Hepatitis B and C management", url: /hepatitis-b-c/, kind: guide }
-    - { name: "C. difficile treatment", url: /cdiff/, kind: guide }
-    - { name: "Spontaneous bacterial peritonitis", url: /sbp/, kind: guide }
+    - { name: "C. difficile treatment", url: /diseases/#dz-cdiff, kind: guide }
+    - { name: "Spontaneous bacterial peritonitis", url: /diseases/#dz-sbp, kind: guide }
     - { name: "Virology SMI guides (hepatitis A to E, EBV, CMV)", url: /virology-smi/, kind: guide }
     - { name: "Exclusion and clearance (enteric fever, STEC, Shigella)", url: /infection-control/#exclusion, kind: guide }
     - { name: "Returned traveller with fever (enteric fever)", url: /returned-traveller/, kind: guide }
@@ -73,7 +73,7 @@
 - title: Urinary tract infection
   diseases: [cystitis, pyelo, cauti, prostatitis, epididymo]
   items:
-    - { name: "Gram-negative bacteraemia", url: /gram-negative-bacteraemia/, kind: guide }
+    - { name: "Gram-negative bacteraemia", url: /diseases/#dz-gnb, kind: guide }
     - { name: "IV-to-oral switch and durations", url: /iv-oral-durations/, kind: tool }
     - { name: "Antimicrobials in pregnancy and breastfeeding", url: "/pregnancy/#drugs", kind: tool }
     - { name: "Treatment duration trials", url: "/trials/#treatment-duration", kind: trials }
@@ -85,7 +85,7 @@
   items:
     - { name: "Animal and human bites (NICE NG184)", url: /zoonoses/, kind: guide }
     - { name: "Bone and joint infection pathways", url: /bone-joint/, kind: guide }
-    - { name: "S. aureus bacteraemia (bone, joint and implant foci)", url: /sab/, kind: guide }
+    - { name: "S. aureus bacteraemia (bone, joint and implant foci)", url: /diseases/#dz-sab, kind: guide }
     - { name: "LRINEC", url: "/scores/#lrinec", kind: score }
     - { name: "IV-to-oral switch and durations", url: /iv-oral-durations/, kind: tool }
     - { name: "Bone and joint infection trials (OVIVA, DATIPO)", url: "/trials/#bone-and-joint-infection", kind: trials }
@@ -96,8 +96,8 @@
   diseases: [candidaemia, aspergillosis, crypto, pjp, vvc]
   items:
     - { name: "Endemic fungi and mucormycosis", url: /endemic-fungi/, kind: guide }
-    - { name: "Candidaemia treatment", url: /candidaemia/, kind: guide }
-    - { name: "Invasive aspergillosis treatment", url: /aspergillosis/, kind: guide }
+    - { name: "Candidaemia treatment", url: /diseases/#dz-candidaemia, kind: guide }
+    - { name: "Invasive aspergillosis treatment", url: /diseases/#dz-aspergillosis, kind: guide }
     - { name: "Cryptococcal disease treatment", url: /cryptococcus/, kind: guide }
     - { name: "Fungal markers interpretation", url: /fungal-markers/, kind: tool }
     - { name: "Antifungal spectrum and TDM", url: /antifungals/, kind: tool }
@@ -116,9 +116,9 @@
     - { name: "HIV treatment step by step", url: /hiv-art/, kind: guide }
     - { name: "HIV opportunistic infections", url: /hiv-oi/, kind: guide }
     - { name: "Antivirals including HIV antiretrovirals", url: /antivirals/, kind: tool }
-    - { name: "Tuberculosis", url: /tb/, kind: guide }
+    - { name: "Tuberculosis", url: /diseases/#dz-tb, kind: guide }
     - { name: "TB drug monographs", url: "https://www.tbdrugmonographs.co.uk/", kind: link }
-    - { name: "Syphilis serology", url: /syphilis/, kind: guide }
+    - { name: "Syphilis serology", url: /diseases/#dz-syphilis, kind: guide }
     - { name: "Needlestick and BBV exposure", url: /needlestick/, kind: guide }
     - { name: "HIV, TB, malaria and sexual health trials", url: "/trials/#hiv-tb-malaria-and-sexual-health", kind: trials }
     - { name: "BHIVA guidelines", url: "https://www.bhiva.org/guidelines", kind: link }
@@ -134,10 +134,10 @@
     - { name: "Tick-borne infections in travellers", url: /lyme-tick-borne/, kind: guide }
     - { name: "Returned traveller with fever", url: /returned-traveller/, kind: guide }
     - { name: "Pyrexia of unknown origin (PUO)", url: /puo/, kind: guide }
-    - { name: "Malaria treatment", url: /malaria/, kind: guide }
+    - { name: "Malaria treatment", url: /diseases/#dz-malaria, kind: guide }
     - { name: "Eosinophilia in travellers and migrants", url: /eosinophilia/, kind: guide }
     - { name: "Antiparasitics", url: /antiparasitics/, kind: tool }
-    - { name: "Rabies post-exposure advice", url: /rabies/, kind: guide }
+    - { name: "Rabies post-exposure advice", url: /diseases/#dz-rabies, kind: guide }
     - { name: "Country lookup", url: /countries/, kind: tool }
     - { name: "Lab test finder: malaria, arboviruses, rickettsia, leptospira", url: /lab-tests/, kind: tool }
     - { name: "HIV, TB, malaria and sexual health trials", url: "/trials/#hiv-tb-malaria-and-sexual-health", kind: trials }
@@ -151,11 +151,11 @@
   items:
     - { name: "Transplant and haematology prophylaxis", url: /transplant-prophylaxis/, kind: guide }
     - { name: "Hepatitis B reactivation prophylaxis", url: /hepatitis-b-c/, kind: guide }
-    - { name: "Neutropenic sepsis", url: /neutropenic-sepsis/, kind: guide }
+    - { name: "Neutropenic sepsis", url: /diseases/#dz-neutsep, kind: guide }
     - { name: "HIV opportunistic infections", url: /hiv-oi/, kind: guide }
-    - { name: "Invasive aspergillosis treatment", url: /aspergillosis/, kind: guide }
-    - { name: "Candidaemia treatment", url: /candidaemia/, kind: guide }
-    - { name: "Tuberculosis (screening before biologics)", url: /tb/, kind: guide }
+    - { name: "Invasive aspergillosis treatment", url: /diseases/#dz-aspergillosis, kind: guide }
+    - { name: "Candidaemia treatment", url: /diseases/#dz-candidaemia, kind: guide }
+    - { name: "Tuberculosis (screening before biologics)", url: /diseases/#dz-tb, kind: guide }
     - { name: "Infection screen before immunosuppression", url: /immunosuppression-screen/, kind: tool }
     - { name: "Asplenia and hyposplenism", url: /asplenia/, kind: tool }
     - { name: "Fungal markers interpretation", url: /fungal-markers/, kind: tool }
@@ -195,7 +195,7 @@
     - { name: "Exclusion and clearance", url: /infection-control/#exclusion, kind: guide }
     - { name: "Contact prophylaxis", url: /contact-prophylaxis/, kind: guide }
     - { name: "Needlestick and BBV exposure", url: /needlestick/, kind: guide }
-    - { name: "Rabies post-exposure advice", url: /rabies/, kind: guide }
+    - { name: "Rabies post-exposure advice", url: /diseases/#dz-rabies, kind: guide }
     - { name: "Stewardship, diagnostics and infection prevention trials", url: "/trials/#stewardship-diagnostics-and-infection-prevention", kind: trials }
     - { name: "Notifiable diseases (UKHSA)", url: "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report", kind: link }
     - { name: "Find your local health protection team", url: "https://www.gov.uk/health-protection-team", kind: link }

@@ -77,7 +77,7 @@
         ['Which traveller group is at highest malaria risk?', ['Business travellers', 'Visiting friends and relatives', 'Cruise passengers', 'Skiers'], 1, 'VFR travellers.']] }
     ],
     take: 'Fever after the tropics is malaria until three tests are negative; use the incubation period and the history to narrow the rest.',
-    see: [['Returned traveller guide', '/returned-traveller/'], ['Malaria guide', '/malaria/'], ['Country lookup', '/countries/'], ['Teaching hub', '/teaching/']],
+    see: [['Returned traveller guide', '/returned-traveller/'], ['Malaria guide', '/diseases/#dz-malaria'], ['Country lookup', '/countries/'], ['Teaching hub', '/teaching/']],
     on: {
       day: function (el, S, redraw) { S.day = +el.value; var bd = el.closest('.tp-body'), v = vis(S); bd.querySelector('.tt-rows').innerHTML = v.rows; bd.querySelector('.tt-out').textContent = S.day + ' days'; bd.querySelector('.tt-fit').textContent = v.fit + ' of ' + INC.length + ' fit'; }
     }

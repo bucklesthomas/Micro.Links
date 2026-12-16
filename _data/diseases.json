@@ -546,7 +546,7 @@
    "site": [
     [
      "Rabies",
-     "/rabies/"
+     "/diseases/#dz-rabies"
     ],
     [
      "Needlestick and BBV exposure",
@@ -822,11 +822,11 @@
    "site": [
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "S. aureus bacteraemia",
-     "/sab/"
+     "/diseases/#dz-sab"
     ]
    ]
   },
@@ -962,17 +962,9 @@
     [
      "ESC 2023 endocarditis guideline",
      "https://doi.org/10.1093/eurheartj/ehad193"
-    ],
-    [
-     "Endocarditis guide (this site)",
-     "/endocarditis/"
     ]
    ],
    "site": [
-    [
-     "Endocarditis guide",
-     "/endocarditis/"
-    ],
     [
      "Duke criteria",
      "/scores/#duke"
@@ -1008,19 +1000,11 @@
    "notes": [],
    "src": [
     [
-     "S. aureus bacteraemia guide (this site, with sources)",
-     "/sab/"
-    ],
-    [
      "SNAP trial",
      "https://pubmed.ncbi.nlm.nih.gov/?term=SNAP+Staphylococcus+aureus+Network+Adaptive+Platform+trial"
     ]
    ],
    "site": [
-    [
-     "S. aureus bacteraemia guide",
-     "/sab/"
-    ],
     [
      "Vancomycin AUC",
      "/vancomycin-auc/"
@@ -1063,11 +1047,11 @@
     ],
     [
      "S. aureus bacteraemia",
-     "/sab/"
+     "/diseases/#dz-sab"
     ],
     [
      "Candidaemia",
-     "/candidaemia/"
+     "/diseases/#dz-candidaemia"
     ]
    ]
   },
@@ -1102,10 +1086,6 @@
    ],
    "site": [
     [
-     "Gram-negative bacteraemia guide",
-     "/gram-negative-bacteraemia/"
-    ],
-    [
      "β-lactamases",
      "/beta-lactamases/"
     ]
@@ -1139,7 +1119,7 @@
     ],
     [
      "Neutropenic sepsis",
-     "/neutropenic-sepsis/"
+     "/diseases/#dz-neutsep"
     ]
    ]
   },
@@ -1165,10 +1145,6 @@
     ]
    ],
    "site": [
-    [
-     "C. difficile guide",
-     "/cdiff/"
-    ],
     [
      "Isolation",
      "/infection-control/#isolation"
@@ -1203,18 +1179,9 @@
     [
      "BSG/BASL ascites guideline 2020",
      "https://pubmed.ncbi.nlm.nih.gov/?term=Aithal+guidelines+management+ascites+cirrhosis+BSG+BASL+2020"
-    ],
-    [
-     "SBP guide (this site)",
-     "/sbp/"
     ]
    ],
-   "site": [
-    [
-     "SBP guide",
-     "/sbp/"
-    ]
-   ]
+   "site": []
   },
   {
    "id": "cholangitis",
@@ -1240,7 +1207,7 @@
    "site": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ]
   },
@@ -1978,18 +1945,9 @@
     [
      "BASHH syphilis guideline",
      "https://pubmed.ncbi.nlm.nih.gov/?term=UK+national+guidelines+management+syphilis+BASHH"
-    ],
-    [
-     "Syphilis guide (this site)",
-     "/syphilis/"
     ]
    ],
-   "site": [
-    [
-     "Syphilis guide",
-     "/syphilis/"
-    ]
-   ],
+   "site": [],
    "cause": "Treponema pallidum subsp. pallidum; sexual and vertical transmission; rising in MSM.",
    "clin": "Primary painless chancre; secondary rash on palms and soles, condylomata lata, mucous patches; latent; tertiary gummas, aortitis, neurosyphilis.",
    "pearl": "Jarisch–Herxheimer reaction within 24 h of first dose. Prozone effect: false-negative RPR at very high titre — dilute.",
@@ -2587,19 +2545,11 @@
      "https://pubmed.ncbi.nlm.nih.gov/?term=Lalloo+UK+malaria+treatment+guidelines+2016+J+Infect"
     ],
     [
-     "Malaria guide (this site)",
-     "/malaria/"
-    ],
-    [
      "Notifiable diseases (UKHSA)",
      "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
     ]
    ],
    "site": [
-    [
-     "Malaria guide",
-     "/malaria/"
-    ],
     [
      "Country lookup",
      "/countries/"
@@ -2910,10 +2860,6 @@
    ],
    "site": [
     [
-     "TB guide",
-     "/tb/"
-    ],
-    [
      "TB drug monographs",
      "https://www.tbdrugmonographs.co.uk/"
     ]
@@ -2974,18 +2920,9 @@
     [
      "UKHSA rabies post-exposure guidelines",
      "https://www.gov.uk/government/publications/rabies-post-exposure-prophylaxis-management-guidelines"
-    ],
-    [
-     "Rabies guide (this site)",
-     "/rabies/"
     ]
    ],
-   "site": [
-    [
-     "Rabies guide",
-     "/rabies/"
-    ]
-   ]
+   "site": []
   },
   {
    "id": "neutsep",
@@ -3005,18 +2942,9 @@
     [
      "NICE CG151 neutropenic sepsis",
      "https://www.nice.org.uk/guidance/cg151"
-    ],
-    [
-     "Neutropenic sepsis guide (this site)",
-     "/neutropenic-sepsis/"
     ]
    ],
-   "site": [
-    [
-     "Neutropenic sepsis guide",
-     "/neutropenic-sepsis/"
-    ]
-   ],
+   "site": [],
    "cause": "Gram-negatives including P. aeruginosa; CoNS and S. aureus from lines; viridans strep with mucositis; Candida and moulds if prolonged.",
    "clin": "Often fever alone — inflammation is blunted. Assess lines, mucosa, perianal region, lungs; septic shock can develop rapidly.",
    "pearl": "Door-to-needle under an hour. MASCC ≥21 identifies low-risk patients suitable for oral co-amoxiclav plus ciprofloxacin.",
@@ -3089,18 +3017,9 @@
     [
      "IDSA candidiasis guideline 2016",
      "https://pubmed.ncbi.nlm.nih.gov/?term=Pappas+clinical+practice+guideline+management+candidiasis+2016"
-    ],
-    [
-     "Candidaemia guide (this site)",
-     "/candidaemia/"
     ]
    ],
-   "site": [
-    [
-     "Candidaemia guide",
-     "/candidaemia/"
-    ]
-   ],
+   "site": [],
    "cause": "C. albicans; C. glabrata (reduced fluconazole, older adults); C. parapsilosis (lines, neonates); C. krusei (intrinsic fluconazole resistance); C. auris.",
    "clin": "Fever in ICU patients with CVCs, TPN, abdominal surgery, broad-spectrum antibiotics; endophthalmitis, endocarditis, hepatosplenic disease.",
    "pearl": "C. auris is misidentified by older biochemical systems; persists on surfaces — use chlorine or hydrogen peroxide.",
@@ -3128,17 +3047,9 @@
     [
      "ESCMID-ECMM-ERS aspergillus guideline 2018",
      "https://pubmed.ncbi.nlm.nih.gov/?term=Ullmann+diagnosis+management+Aspergillus+diseases+ESCMID+ECMM+ERS+guideline"
-    ],
-    [
-     "Aspergillosis guide (this site)",
-     "/aspergillosis/"
     ]
    ],
    "site": [
-    [
-     "Aspergillosis guide",
-     "/aspergillosis/"
-    ],
     [
      "Fungal markers",
      "/fungal-markers/"

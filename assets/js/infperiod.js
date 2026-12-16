@@ -99,7 +99,7 @@
       }
     },
     tb: {
-      n: 'Pulmonary or laryngeal TB', a: 'Earliest respiratory symptom or abnormal finding (e.g. CXR)', b: 'Effective treatment started (optional)', link: ['/tb/', 'TB guide'],
+      n: 'Pulmonary or laryngeal TB', a: 'Earliest respiratory symptom or abnormal finding (e.g. CXR)', b: 'Effective treatment started (optional)', link: ['/diseases/#dz-tb', 'TB guide'],
       calc: function (a, b) {
         return { inf: [addMonths(a, -3), b != null ? add(b, 14) : null], infTxt: 'Look-back from 3 months before the earliest of respiratory symptom onset or the first finding consistent with TB, until 2 weeks of effective treatment (drug-sensitive TB)',
           excl: b != null ? 'Conventionally non-infectious after 2 weeks of effective treatment: ' + fmt(add(b, 14)) + ' (risk assess before discharge: adherence, extent of disease, microbiology, drug resistance).' : 'Infectious until 2 weeks of effective treatment (drug-sensitive TB).',

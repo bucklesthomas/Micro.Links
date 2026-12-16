@@ -282,7 +282,7 @@
       note: Septic arthritis, prosthetic joint, vertebral, diabetic foot and fracture-related infection pathways
       tags: bone joint septic arthritis prosthetic joint infection pji dair revision vertebral osteomyelitis discitis diabetic foot osteomyelitis fracture-related infection fri rifampicin oviva datipo boa orthopaedic
     - name: C. difficile treatment
-      url: "/cdiff/"
+      url: "/diseases/#dz-cdiff"
       note: First episode, relapse, recurrence, life-threatening (NICE NG199)
       tags: cdiff c diff clostridioides difficile clostridium vancomycin fidaxomicin fmt diarrhoea guide
     - name: Contact prophylaxis
@@ -290,7 +290,7 @@
       note: Meningococcal, iGAS, varicella, measles, pertussis, hepatitis A and Hib contacts
       tags: contact prophylaxis pep post exposure chemoprophylaxis meningococcal ciprofloxacin igas group a strep varicella chickenpox shingles vzig measles hnig ivig pertussis whooping cough hepatitis a hib rifampicin
     - name: Endocarditis workup and treatment
-      url: "/endocarditis/"
+      url: "/diseases/#dz-ie"
       note: Start-to-finish pathway (ECG, echo, CTA, PET, surgery triggers, oral step-down) and antibiotic choice, ESC 2023
       tags: ie infective endocarditis workup pathway ecg av block toe tte cta ct pet spect surgery surgeon cardiac surgery embolism stroke cied pacemaker oral step down poet opat follow up antibiotics regimen treatment staphylococcus streptococcus enterococcus hacek empirical esc guide
     - name: Eosinophilia in travellers and migrants
@@ -302,7 +302,7 @@
       note: Cases and contacts in risk groups (food handlers, care staff, childcare); school exclusion periods
       tags: exclusion clearance work school nursery childcare food handler risk group typhoid paratyphoid enteric fever stec e coli o157 hus shigella hepatitis a norovirus salmonella campylobacter cryptosporidium giardia cholera amoebiasis stool samples return to work chickenpox impetigo scarlet fever
     - name: Gram-negative bacteraemia
-      url: "/gram-negative-bacteraemia/"
+      url: "/diseases/#dz-gnb"
       note: Empirical, ESBL, AmpC, CPE, Pseudomonas; duration and oral switch
       tags: gram negative bacteraemia bacteremia sepsis esbl ampc cpe carbapenemase kpc oxa-48 ndm pseudomonas acinetobacter stenotrophomonas typhoid balance merino
     - name: HIV opportunistic infections
@@ -310,7 +310,7 @@
       note: Prophylaxis by CD4, treatment and ART timing (BHIVA)
       tags: hiv aids opportunistic infection cd4 pcp pneumocystis toxoplasmosis cryptococcal cmv retinitis mac tb art timing iris co-trimoxazole prophylaxis pml
     - name: Malaria treatment
-      url: "/malaria/"
+      url: "/diseases/#dz-malaria"
       note: Severe and uncomplicated, by species (UK guidelines)
       tags: malaria falciparum vivax ovale malariae knowlesi artesunate riamet primaquine returning traveller guide
     - name: Meningitis and encephalitis
@@ -322,7 +322,7 @@
       note: HIV PEP, hepatitis B prophylaxis and follow-up
       tags: needlestick sharps injury pep hiv hepatitis b hbig hepatitis c bbv occupational splash bite guide
     - name: Neutropenic sepsis
-      url: "/neutropenic-sepsis/"
+      url: "/diseases/#dz-neutsep"
       note: Initial antibiotics and when to add antifungals
       tags: neutropenic sepsis febrile neutropenia fn chemotherapy haematology piperacillin tazobactam antifungal empirical pre-emptive caspofungin guide
     - name: Penicillin allergy and cross-reactivity
@@ -338,7 +338,7 @@
       note: Staged workup, clues, PET-CT, no empirical treatment, when nothing is found
       tags: puo fuo pyrexia fever of unknown origin prolonged fever unexplained fever night sweats weight loss pet-ct fdg giant cell arteritis gca still's disease ferritin hlh lymphoma tb endocarditis q fever brucella drug fever factitious
     - name: Rabies post-exposure advice
-      url: "/rabies/"
+      url: "/diseases/#dz-rabies"
       note: UKHSA composite risk, vaccine and HRIG
       tags: rabies bat dog bite scratch hrig rigs post-exposure pet vaccine animal guide
     - name: Returned traveller with fever
@@ -346,15 +346,15 @@
       note: HCID screen, differential by region and incubation, first-line tests
       tags: returned traveller travel fever imported malaria dengue typhoid enteric rickettsia leptospirosis schistosomiasis vhf hcid incubation
     - name: S. aureus bacteraemia
-      url: "/sab/"
+      url: "/diseases/#dz-sab"
       note: First-line treatment, SAB bundle, risk, duration and oral switch
       tags: sab staph aureus bacteraemia bacteremia mssa mrsa cefazolin flucloxacillin echo toe snap sabato duration oral switch
     - name: Spontaneous bacterial peritonitis
-      url: "/sbp/"
+      url: "/diseases/#dz-sbp"
       note: Diagnosis, empirical treatment, albumin and prophylaxis (BSG 2021)
       tags: sbp spontaneous bacterial peritonitis ascites cirrhosis paracentesis albumin bacterascites liver prophylaxis ciprofloxacin variceal bleed
     - name: Syphilis serology
-      url: "/syphilis/"
+      url: "/diseases/#dz-syphilis"
       note: Interpret treponemal tests and RPR; treatment and follow-up
       tags: syphilis serology rpr tppa tpha treponemal benzathine penicillin neurosyphilis serofast reinfection
     - name: Teaching (all teaching pages)
@@ -362,7 +362,7 @@
       note: Topic teaching pages, interactive diagrams and practice for medical students
       tags: teaching hub medical students education topics ward round tutorial
     - name: Tuberculosis
-      url: "/tb/"
+      url: "/diseases/#dz-tb"
       note: Latent TB, standard treatment doses, liver toxicity, isolation
       tags: tb tuberculosis latent ltbi igra quantiferon mantoux rifampicin isoniazid pyrazinamide ethambutol rifater rifinah hepatotoxicity dili biologic anti-tnf mdr
 
@@ -385,7 +385,7 @@
       note: Laboratory, management and infection control guidance
       tags: candida auris candidozyma ipc screening isolation outbreak
     - name: Candidaemia treatment
-      url: "/candidaemia/"
+      url: "/diseases/#dz-candidaemia"
       note: By species, with step-down, line, eye and echo advice
       tags: candida candidaemia candidemia fungaemia echinocandin fluconazole glabrata krusei auris parapsilosis yeast blood culture guide
     - name: Cryptococcal disease treatment
@@ -401,7 +401,7 @@
       note: Galactomannan, beta-D-glucan, PCR, CrAg and more, with cut-offs and pitfalls
       tags: galactomannan gm beta-d-glucan bdg fungitell aspergillus pcr lateral flow crag cryptococcal antigen pneumocystis pcr mucorales histoplasma antigen aspergillus igg ige abpa cpa biomarker
     - name: Invasive aspergillosis treatment
-      url: "/aspergillosis/"
+      url: "/diseases/#dz-aspergillosis"
       note: First-line therapy and azole resistance (ESCMID 2017)
       tags: aspergillus aspergillosis ipa mould voriconazole isavuconazole posaconazole amphotericin galactomannan guide
     - name: UKHSA Mycology Reference Laboratory
@@ -444,7 +444,7 @@
       note: HIV PEP, hepatitis B and C after exposure
       tags: needlestick sharps bbv blood-borne pep hiv hepatitis b hbig exposure
     - name: Rabies post-exposure advice
-      url: "/rabies/"
+      url: "/diseases/#dz-rabies"
       note: Wound care, vaccine and immunoglobulin
       tags: rabies bite bat dog lyssavirus pep vaccine immunoglobulin
     - name: Virology SMI guides

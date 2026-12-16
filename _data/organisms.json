@@ -54,11 +54,11 @@
     ],
     [
      "Endocarditis therapy",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "S. aureus bacteraemia",
-     "/sab/"
+     "/diseases/#dz-sab"
     ]
    ],
    "id": "staphylococcus-aureus-mssa",
@@ -74,7 +74,7 @@
     ],
     [
      "S. aureus bacteraemia guide (this site)",
-     "/sab/"
+     "/diseases/#dz-sab"
     ]
    ]
   },
@@ -103,11 +103,11 @@
     ],
     [
      "Endocarditis therapy",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "S. aureus bacteraemia",
-     "/sab/"
+     "/diseases/#dz-sab"
     ],
     [
      "Vancomycin AUC calculator",
@@ -134,7 +134,7 @@
     ],
     [
      "S. aureus bacteraemia guide (this site)",
-     "/sab/"
+     "/diseases/#dz-sab"
     ]
    ]
   },
@@ -202,11 +202,11 @@
     ],
     [
      "Endocarditis therapy",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "S. aureus bacteraemia",
-     "/sab/"
+     "/diseases/#dz-sab"
     ]
    ],
    "id": "staphylococcus-lugdunensis",
@@ -410,7 +410,7 @@
     ],
     [
      "Endocarditis therapy",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "Positive blood culture triage",
@@ -432,7 +432,7 @@
     ],
     [
      "Endocarditis guide (this site)",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ]
    ]
   },
@@ -507,7 +507,7 @@
     ],
     [
      "Endocarditis therapy",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "Positive blood culture triage",
@@ -526,7 +526,7 @@
     ],
     [
      "Endocarditis guide (this site)",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ]
    ]
   },
@@ -634,7 +634,7 @@
     ],
     [
      "C. difficile treatment",
-     "/cdiff/"
+     "/diseases/#dz-cdiff"
     ],
     [
      "Isolation and precautions",
@@ -734,7 +734,7 @@
     ],
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ],
     [
      "Positive blood culture triage",
@@ -757,7 +757,7 @@
     ],
     [
      "Gram-negative bacteraemia guide (this site)",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ]
   },
@@ -786,7 +786,7 @@
     ],
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "id": "klebsiella-pneumoniae",
@@ -800,7 +800,7 @@
     ],
     [
      "Gram-negative bacteraemia guide (this site)",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ]
   },
@@ -820,7 +820,7 @@
    "links": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "id": "enterobacter-cloacae-complex",
@@ -853,7 +853,7 @@
    "links": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "id": "klebsiella-aerogenes",
@@ -886,7 +886,7 @@
    "links": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "id": "citrobacter-freundii",
@@ -920,7 +920,7 @@
    "links": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "id": "serratia-marcescens",
@@ -954,7 +954,7 @@
    "links": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "id": "proteus-mirabilis",
@@ -968,7 +968,7 @@
     ],
     [
      "Gram-negative bacteraemia guide (this site)",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ]
   },
@@ -988,7 +988,7 @@
    "links": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "id": "morganella-and-providencia",
@@ -1027,7 +1027,7 @@
     ],
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ],
     [
      "Returned traveller with fever",
@@ -1074,7 +1074,7 @@
     ],
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ],
     [
      "Returned traveller with fever",
@@ -1129,7 +1129,7 @@
     ],
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "id": "pseudomonas-aeruginosa",
@@ -1143,7 +1143,7 @@
     ],
     [
      "Gram-negative bacteraemia guide (this site)",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ]
   },
@@ -1164,7 +1164,7 @@
    "links": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "id": "acinetobacter-baumannii",
@@ -1178,7 +1178,7 @@
     ],
     [
      "Gram-negative bacteraemia guide (this site)",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ]
   },
@@ -1198,7 +1198,7 @@
    "links": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "id": "stenotrophomonas-maltophilia",
@@ -1212,7 +1212,7 @@
     ],
     [
      "Gram-negative bacteraemia guide (this site)",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ]
   },
@@ -1584,7 +1584,7 @@
     ],
     [
      "Candidaemia treatment",
-     "/candidaemia/"
+     "/diseases/#dz-candidaemia"
     ],
     [
      "Antifungal spectrum and TDM",
@@ -1619,7 +1619,7 @@
     ],
     [
      "Candidaemia treatment",
-     "/candidaemia/"
+     "/diseases/#dz-candidaemia"
     ],
     [
      "Antifungal spectrum and TDM",
@@ -1655,7 +1655,7 @@
     ],
     [
      "Candidaemia treatment",
-     "/candidaemia/"
+     "/diseases/#dz-candidaemia"
     ],
     [
      "Antifungal spectrum and TDM",
@@ -1699,7 +1699,7 @@
     ],
     [
      "Invasive aspergillosis treatment",
-     "/aspergillosis/"
+     "/diseases/#dz-aspergillosis"
     ],
     [
      "Antifungal spectrum and TDM",
@@ -1707,7 +1707,7 @@
     ],
     [
      "Neutropenic sepsis",
-     "/neutropenic-sepsis/"
+     "/diseases/#dz-neutsep"
     ]
    ],
    "id": "aspergillus-fumigatus",
@@ -2901,7 +2901,7 @@
     ],
     [
      "Rabies post-exposure advice",
-     "/rabies/"
+     "/diseases/#dz-rabies"
     ],
     [
      "Returned traveller with fever",
@@ -3095,7 +3095,7 @@
     ],
     [
      "Malaria treatment",
-     "/malaria/"
+     "/diseases/#dz-malaria"
     ],
     [
      "Returned traveller with fever",
@@ -3125,7 +3125,7 @@
     ],
     [
      "Malaria guide (this site)",
-     "/malaria/"
+     "/diseases/#dz-malaria"
     ]
    ]
   },
@@ -3148,7 +3148,7 @@
     ],
     [
      "Malaria treatment",
-     "/malaria/"
+     "/diseases/#dz-malaria"
     ],
     [
      "Returned traveller with fever",
@@ -3179,7 +3179,7 @@
     ],
     [
      "Malaria guide (this site)",
-     "/malaria/"
+     "/diseases/#dz-malaria"
     ]
    ]
   },

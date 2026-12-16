@@ -52,7 +52,7 @@
         ['Commonest indication for surgery?', ['Fever', 'Heart failure', 'Murmur', 'Raised CRP'], 1, 'Heart failure from valve damage.']] }
     ],
     take: 'Fever plus a murmur: three cultures, then echo, then the Duke criteria and the endocarditis team.',
-    see: [['Endocarditis guide', '/endocarditis/'], ['Duke criteria', '/scores/'], ['Strep species and IE risk', '/strep-ie-risk/'], ['Teaching hub', '/teaching/']],
+    see: [['Endocarditis guide', '/diseases/#dz-ie'], ['Duke criteria', '/scores/'], ['Strep species and IE risk', '/strep-ie-risk/'], ['Teaching hub', '/teaching/']],
     on: { dk: function (b, S, redraw) { var v = b.getAttribute('data-v'); S.dk[v] = !S.dk[v]; redraw('duke'); } }
   });
 })();

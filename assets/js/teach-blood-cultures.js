@@ -70,7 +70,7 @@
         ['When are negative cultures finally reported?', ['24 hours', '48 hours', '5 days', '14 days'], 2, 'Usually after 5 days of incubation.']] }
     ],
     take: 'Two sets, well filled, before antibiotics; act on the Gram stain; S. aureus and Candida are never contaminants.',
-    see: [['Blood culture triage', '/blood-culture-triage/'], ['S. aureus bacteraemia', '/sab/'], ['Teaching hub', '/teaching/']],
+    see: [['Blood culture triage', '/blood-culture-triage/'], ['S. aureus bacteraemia', '/diseases/#dz-sab'], ['Teaching hub', '/teaching/']],
     on: {
       bch: function (el, S, redraw, T) { S.bch = +el.value; var bd = el.closest('.tp-body'), v = tlVis(S, T); bd.querySelector('.tb-vis').innerHTML = v.svg; bd.querySelector('.tb-out').textContent = v.out; bd.querySelector('.tb-card').innerHTML = v.card; },
       bo: function (b, S, redraw) { S.bo = b.getAttribute('data-v'); redraw('judge'); },

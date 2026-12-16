@@ -75,7 +75,7 @@
       h += '<div class="rf-linkrow ie-links"><a href="' + esc(c.u) + '" target="_blank" rel="noopener">TravelHealthPro: ' + esc(c.n) + ' <span class="ext" aria-hidden="true">↗</span></a></div></section>';
       t.push('- ' + c.n + ': ' + (c.m === 'N' ? 'no malaria' : 'malaria ' + c.mt.charAt(0).toLowerCase() + c.mt.slice(1).replace(/\.$/, '')) + (c.f.length ? '; ' + c.f.map(function (f) { return F[f][0]; }).join(', ') : '') + '.');
     });
-    h += '<div class="rf-linkrow ie-links ct-site"><a href="' + esc(href('/returned-traveller/')) + '">Returned traveller with fever</a><a href="' + esc(href('/malaria/')) + '">Malaria guide</a><a href="' + esc(href('/isolation/')) + '">Isolation and precautions</a></div>';
+    h += '<div class="rf-linkrow ie-links ct-site"><a href="' + esc(href('/returned-traveller/')) + '">Returned traveller with fever</a><a href="' + esc(href('/diseases/#dz-malaria')) + '">Malaria guide</a><a href="' + esc(href('/isolation/')) + '">Isolation and precautions</a></div>';
     h += '<p class="ab-note">Any hospital stay abroad in the past 12 months: screen for carbapenemase-producing organisms and isolate until negative, whatever the country.</p>';
     h += '<div class="ie-actions"><button type="button" class="reset" data-copy>Copy for Epic</button></div>';
     t.push('', 'Country risks from Micro.Links country lookup (UKHSA malaria guidelines 2026); check TravelHealthPro for current outbreaks.');

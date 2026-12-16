@@ -55,7 +55,7 @@
         ['Which antibiotic is among the highest risk?', ['Doxycycline', 'Clindamycin', 'Nitrofurantoin', 'Gentamicin'], 1, 'Clindamycin is one of the 4 Cs.']] }
     ],
     take: 'Unformed stool, two-step test, side room, soap and water, oral vancomycin, and stop the antibiotic that caused it.',
-    see: [['C. difficile guide', '/cdiff/'], ['Isolation', '/isolation/'], ['Teaching hub', '/teaching/']],
+    see: [['C. difficile guide', '/diseases/#dz-cdiff'], ['Isolation', '/isolation/'], ['Teaching hub', '/teaching/']],
     on: {
       gdh: function (b, S, redraw) { S.gdh = b.getAttribute('data-v'); redraw('test'); },
       tox: function (b, S, redraw) { S.tox = b.getAttribute('data-v'); redraw('test'); },

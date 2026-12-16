@@ -56,7 +56,7 @@
         ['How long for TB meningitis?', ['6 months', '9 months', '12 months', '24 months'], 2, '12 months, with steroids.']] }
     ],
     take: 'Long cough and weight loss: isolate, three sputums, HIV test; four drugs for 2 months then two for 4, with monitoring and support.',
-    see: [['TB guide', '/tb/'], ['TB drug monographs', 'https://www.tbdrugmonographs.co.uk/'], ['Teaching hub', '/teaching/']],
+    see: [['TB guide', '/diseases/#dz-tb'], ['TB drug monographs', 'https://www.tbdrugmonographs.co.uk/'], ['Teaching hub', '/teaching/']],
     on: { month: function (el, S, redraw, T) { S.month = +el.value; var bd = el.closest('.tp-body'), v = draw(S, T); bd.querySelector('.tb6-bars').innerHTML = v.bars; bd.querySelector('.tb6-card').innerHTML = v.card; bd.querySelector('.tb6-out').textContent = v.out; } }
   });
 })();

@@ -37,6 +37,22 @@
     return h + '</div></details>';
   }
 
+  // Load a guide's scripts in order (each time, so page-level scripts such as the endocarditis pathway run again), then start its click-through guides.
+  function loadGuide(gd, sec) {
+    var i = 0;
+    (function next() {
+      if (!sec.isConnected) return;
+      if (i >= gd.js.length) {
+        Array.prototype.forEach.call(sec.querySelectorAll('[data-guide]'), function (g) { if (window.GUIDE_API) window.GUIDE_API.mount(g); });
+        return;
+      }
+      var sc = document.createElement('script');
+      sc.src = sbase + gd.js[i++];
+      sc.onload = next; sc.onerror = next;
+      document.body.appendChild(sc);
+    })();
+  }
+
   window.DZ_MORE = function (d, el) {
     // Called before the other scripts have loaded: try again once the page is ready.
     if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', function () { if (el.isConnected && !el.querySelector('.dzm')) window.DZ_MORE(d, el); }); return; }
@@ -51,6 +67,11 @@
     var ownSmi = smis.some(function (id) { var x = (window.SMI_DATA || []).filter ? (window.SMI_DATA || []).filter(function (q) { return q.id === id; })[0] : (window.SMI_DATA || {})[id]; return id !== 'rash' && x && x.tables && x.tables.length; });
     var sero = m.sero && window.SERO_MOUNT && !ownSmi ? m.sero : null;
     var secs = [], h = '';
+    var gd = (window.DZ_GUIDES || {})[d.id];
+    if (gd) {
+      secs.push(['dzm-guide', 'Step-by-step guide']);
+      h += '<section class="dzm-sec dzm-guide" id="dzm-guide"><h4 class="dzm-h">Step-by-step guide: ' + gd.t + '</h4><p class="dzm-note">' + gd.lede + '</p>' + gd.body + '<p class="page-meta dzm-meta">' + gd.meta + '</p></section>';
+    }
     if (orgs.length) {
       secs.push(['dzm-org', orgs.length > 1 ? 'Organisms' : 'Organism']);
       h += '<section class="dzm-sec" id="dzm-org"><h4 class="dzm-h">' + (orgs.length > 1 ? 'Organisms' : 'Organism') + '</h4>' + orgs.map(function (o, i) { return orgCard(o, orgs.length === 1); }).join('') + '</section>';
@@ -103,6 +124,7 @@
     if (top) top.id = 'dzm-top';
     if (sero) window.SERO_MOUNT(box.querySelector('.dzm-sero-host'), sero);
     Array.prototype.forEach.call(box.querySelectorAll('.dzm-smi-host'), function (x) { window.SMI_RENDER(x, x.getAttribute('data-smi')); });
+    if (gd) loadGuide(gd, box.querySelector('#dzm-guide'));
     // Marker must not be data-dzm itself: closest('[data-dzm]') would then match every click and block links and toggles.
     if (!el.getAttribute('data-dzm-on')) {
       el.setAttribute('data-dzm-on', '1');

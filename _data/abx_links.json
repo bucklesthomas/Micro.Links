@@ -205,7 +205,7 @@
     ],
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "Meningitis and encephalitis",
@@ -213,7 +213,7 @@
     ],
     [
      "Syphilis serology",
-     "/syphilis/"
+     "/diseases/#dz-syphilis"
     ]
    ],
    "o": [
@@ -260,11 +260,11 @@
     ],
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ],
     [
      "Meningitis and encephalitis",
@@ -310,11 +310,11 @@
     ],
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "S. aureus bacteraemia",
-     "/sab/"
+     "/diseases/#dz-sab"
     ]
    ],
    "o": [
@@ -336,7 +336,7 @@
     ],
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "o": [
@@ -370,15 +370,15 @@
    "g": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ],
     [
      "Neutropenic sepsis",
-     "/neutropenic-sepsis/"
+     "/diseases/#dz-neutsep"
     ],
     [
      "Spontaneous bacterial peritonitis",
-     "/sbp/"
+     "/diseases/#dz-sbp"
     ]
    ],
    "o": [
@@ -404,7 +404,7 @@
    "g": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "o": []
@@ -413,7 +413,7 @@
    "g": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "o": [
@@ -427,7 +427,7 @@
    "g": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ],
     [
      "Penicillin allergy and cross-reactivity",
@@ -444,7 +444,7 @@
     ],
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "Penicillin allergy and cross-reactivity",
@@ -452,7 +452,7 @@
     ],
     [
      "S. aureus bacteraemia",
-     "/sab/"
+     "/diseases/#dz-sab"
     ]
    ],
    "o": [
@@ -487,11 +487,11 @@
     ],
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ],
     [
      "Meningitis and encephalitis",
@@ -507,11 +507,11 @@
     ],
     [
      "Spontaneous bacterial peritonitis",
-     "/sbp/"
+     "/diseases/#dz-sbp"
     ],
     [
      "Syphilis serology",
-     "/syphilis/"
+     "/diseases/#dz-syphilis"
     ]
    ],
    "o": [
@@ -589,11 +589,11 @@
     ],
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ],
     [
      "Meningitis and encephalitis",
@@ -601,7 +601,7 @@
     ],
     [
      "Spontaneous bacterial peritonitis",
-     "/sbp/"
+     "/diseases/#dz-sbp"
     ]
    ],
    "o": []
@@ -610,7 +610,7 @@
    "g": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ],
     [
      "Penicillin allergy and cross-reactivity",
@@ -632,7 +632,7 @@
    "g": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "o": [
@@ -666,7 +666,7 @@
    "g": [
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ]
    ],
    "o": [
@@ -680,7 +680,7 @@
    "g": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "o": [
@@ -698,7 +698,7 @@
    "g": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "o": [
@@ -712,7 +712,7 @@
    "g": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "o": [
@@ -726,7 +726,7 @@
    "g": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ],
     [
      "Meningitis and encephalitis",
@@ -738,7 +738,7 @@
     ],
     [
      "Spontaneous bacterial peritonitis",
-     "/sbp/"
+     "/diseases/#dz-sbp"
     ]
    ],
    "o": [
@@ -764,11 +764,11 @@
    "g": [
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "o": []
@@ -777,7 +777,7 @@
    "g": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ],
     [
      "Penicillin allergy and cross-reactivity",
@@ -799,11 +799,11 @@
     ],
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ],
     [
      "Meningitis and encephalitis",
@@ -811,7 +811,7 @@
     ],
     [
      "S. aureus bacteraemia",
-     "/sab/"
+     "/diseases/#dz-sab"
     ]
    ],
    "o": [
@@ -829,11 +829,11 @@
    "g": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ],
     [
      "Tuberculosis",
-     "/tb/"
+     "/diseases/#dz-tb"
     ]
    ],
    "o": []
@@ -842,7 +842,7 @@
    "g": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "o": []
@@ -855,7 +855,7 @@
     ],
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "Meningitis and encephalitis",
@@ -863,7 +863,7 @@
     ],
     [
      "Neutropenic sepsis",
-     "/neutropenic-sepsis/"
+     "/diseases/#dz-neutsep"
     ],
     [
      "Penicillin allergy and cross-reactivity",
@@ -871,11 +871,11 @@
     ],
     [
      "S. aureus bacteraemia",
-     "/sab/"
+     "/diseases/#dz-sab"
     ],
     [
      "Spontaneous bacterial peritonitis",
-     "/sbp/"
+     "/diseases/#dz-sbp"
     ]
    ],
    "o": [
@@ -909,7 +909,7 @@
    "g": [
     [
      "C. difficile",
-     "/cdiff/"
+     "/diseases/#dz-cdiff"
     ]
    ],
    "o": [
@@ -927,7 +927,7 @@
     ],
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "Penicillin allergy and cross-reactivity",
@@ -935,7 +935,7 @@
     ],
     [
      "S. aureus bacteraemia",
-     "/sab/"
+     "/diseases/#dz-sab"
     ]
    ],
    "o": [
@@ -973,15 +973,15 @@
     ],
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "S. aureus bacteraemia",
-     "/sab/"
+     "/diseases/#dz-sab"
     ],
     [
      "Spontaneous bacterial peritonitis",
-     "/sbp/"
+     "/diseases/#dz-sbp"
     ]
    ],
    "o": [
@@ -1003,7 +1003,7 @@
     ],
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "Penicillin allergy and cross-reactivity",
@@ -1011,11 +1011,11 @@
     ],
     [
      "S. aureus bacteraemia",
-     "/sab/"
+     "/diseases/#dz-sab"
     ],
     [
      "Tuberculosis",
-     "/tb/"
+     "/diseases/#dz-tb"
     ]
    ],
    "o": [
@@ -1041,7 +1041,7 @@
     ],
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "HIV opportunistic infections",
@@ -1075,7 +1075,7 @@
     ],
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ],
     [
      "HIV opportunistic infections",
@@ -1114,7 +1114,7 @@
     ],
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "HIV opportunistic infections",
@@ -1122,7 +1122,7 @@
     ],
     [
      "Malaria",
-     "/malaria/"
+     "/diseases/#dz-malaria"
     ],
     [
      "Penicillin allergy and cross-reactivity",
@@ -1130,7 +1130,7 @@
     ],
     [
      "S. aureus bacteraemia",
-     "/sab/"
+     "/diseases/#dz-sab"
     ]
    ],
    "o": [
@@ -1160,11 +1160,11 @@
    "g": [
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "Malaria",
-     "/malaria/"
+     "/diseases/#dz-malaria"
     ],
     [
      "Penicillin allergy and cross-reactivity",
@@ -1176,7 +1176,7 @@
     ],
     [
      "Syphilis serology",
-     "/syphilis/"
+     "/diseases/#dz-syphilis"
     ]
    ],
    "o": [
@@ -1210,7 +1210,7 @@
    "g": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "o": [
@@ -1228,11 +1228,11 @@
     ],
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ],
     [
      "Meningitis and encephalitis",
@@ -1240,7 +1240,7 @@
     ],
     [
      "Spontaneous bacterial peritonitis",
-     "/sbp/"
+     "/diseases/#dz-sbp"
     ]
    ],
    "o": [
@@ -1274,15 +1274,15 @@
    "g": [
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ],
     [
      "Tuberculosis",
-     "/tb/"
+     "/diseases/#dz-tb"
     ]
    ],
    "o": [
@@ -1312,7 +1312,7 @@
    "g": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ],
     [
      "HIV opportunistic infections",
@@ -1342,11 +1342,11 @@
     ],
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ],
     [
      "HIV opportunistic infections",
@@ -1362,11 +1362,11 @@
     ],
     [
      "S. aureus bacteraemia",
-     "/sab/"
+     "/diseases/#dz-sab"
     ],
     [
      "Spontaneous bacterial peritonitis",
-     "/sbp/"
+     "/diseases/#dz-sbp"
     ]
    ],
    "o": [
@@ -1404,7 +1404,7 @@
    "g": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "o": [
@@ -1430,11 +1430,11 @@
    "g": [
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "S. aureus bacteraemia",
-     "/sab/"
+     "/diseases/#dz-sab"
     ]
    ],
    "o": [
@@ -1460,7 +1460,7 @@
     ],
     [
      "C. difficile",
-     "/cdiff/"
+     "/diseases/#dz-cdiff"
     ],
     [
      "Exclusion and clearance",
@@ -1468,7 +1468,7 @@
     ],
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "o": [
@@ -1490,7 +1490,7 @@
    "g": [
     [
      "Gram-negative bacteraemia",
-     "/gram-negative-bacteraemia/"
+     "/diseases/#dz-gnb"
     ]
    ],
    "o": [
@@ -1508,7 +1508,7 @@
     ],
     [
      "Endocarditis",
-     "/endocarditis/"
+     "/diseases/#dz-ie"
     ],
     [
      "HIV opportunistic infections",
@@ -1520,11 +1520,11 @@
     ],
     [
      "S. aureus bacteraemia",
-     "/sab/"
+     "/diseases/#dz-sab"
     ],
     [
      "Tuberculosis",
-     "/tb/"
+     "/diseases/#dz-tb"
     ]
    ],
    "o": [
@@ -1555,7 +1555,7 @@
    "g": [
     [
      "C. difficile",
-     "/cdiff/"
+     "/diseases/#dz-cdiff"
     ]
    ],
    "o": [

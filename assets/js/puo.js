@@ -27,7 +27,7 @@
     hs: ['HScore', 'https://doi.org/10.1002/art.38690', 'Fardet L et al. Development and validation of the HScore, a score for the diagnosis of reactive hemophagocytic syndrome. Arthritis Rheumatol 2014;66:2613-20'],
     aosd: ['Yamaguchi 1992', 'https://pubmed.ncbi.nlm.nih.gov/?term=Yamaguchi+preliminary+criteria+classification+adult+Still%27s+disease', 'Yamaguchi M et al. Preliminary criteria for classification of adult Still\'s disease. J Rheumatol 1992;19:424-30'],
     ds: ['Durack 1991', 'https://pubmed.ncbi.nlm.nih.gov/?term=Durack+Street+fever+of+unknown+origin+reexamined+and+redefined', 'Durack DT, Street AC. Fever of unknown origin: reexamined and redefined. Curr Clin Top Infect Dis 1991;11:35-51'],
-    ie: ['Site IE guide', '/endocarditis/', 'Endocarditis workup and treatment (ESC 2023)'],
+    ie: ['Site IE guide', '/diseases/#dz-ie', 'Endocarditis workup and treatment (ESC 2023)'],
     zo: ['Site zoonoses', '/zoonoses/', 'Zoonoses and animal exposure'],
     pp: ['Practice point', '', 'Common UK practice rather than a specific guideline recommendation']
   };
@@ -93,7 +93,7 @@
   var CAT = [
     ['Classic', 'Fever of 38.3°C or more for at least 3 weeks, no cause after a set of baseline tests (in hospital or as an outpatient).', 'This page', '', ['ds', 'cm']],
     ['Nosocomial', 'Fever starting in hospital, not present or incubating on admission, no cause after 3 days including 2 days of cultures.', 'Think lines, C. difficile, drugs, VTE, sinusitis, acalculous cholecystitis', '', ['ds']],
-    ['Neutropenic', 'Neutrophils under 0.5 × 10⁹/L, no cause after 3 days.', 'Neutropenic sepsis', '/neutropenic-sepsis/', ['ds']],
+    ['Neutropenic', 'Neutrophils under 0.5 × 10⁹/L, no cause after 3 days.', 'Neutropenic sepsis', '/diseases/#dz-neutsep', ['ds']],
     ['HIV-associated', 'Fever over 4 weeks as an outpatient or 3 days as an inpatient in someone with HIV.', 'HIV opportunistic infections (BHIVA PUO guideline if CD4 under 350)', '/hiv-oi/', ['ds', 'bh']],
     ['Returned traveller', 'Fever within weeks of travel to the tropics.', 'Returned traveller with fever (exclude malaria first)', '/returned-traveller/', ['ifs']]
   ];
