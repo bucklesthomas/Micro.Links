@@ -1,19 +1,36 @@
-/* Organism match: pick a group, then pair each organism with its first key point (name blanked out).
-   Right pair +1, wrong pair -1; play on until every pair in the group is found. Data: org-data.js. */
+/* Organism match: pick a group from the family trees, then pair every organism with its summary (name blanked out).
+   Right pair +1, wrong pair -1; play on until every pair in the group is found. Data: org-data.js and familymap-data.js. */
 (function () {
   var host = document.getElementById('om'), O = window.ORG_DATA;
   if (!host || !O) return;
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  var VIR = O.groups.filter(function (g) { return /virus/i.test(g); });
+  var T = window.FAM_TREES;
+  if (!T) return;
+  // Every organism on the family trees: those with an organism card use its first key point (as the tree's summary does),
+  // the rest use their one-line tree note. No treatment is shown.
+  var ORG = {}; O.orgs.forEach(function (o) { ORG[o.id] = o; });
+  function leaves(kind) {
+    var out = [];
+    (T[kind] ? T[kind].tree : []).forEach(function (p) { p[3].forEach(function (f) { f[1].forEach(function (g) { g[1].forEach(function (l) {
+      var o = ORG[l[0]];
+      if (o) out.push({ id: o.id, n: o.n, syn: o.syn, k: l[1], d: (o.facts || [])[0] || '' });
+      else out.push({ id: kind + ':' + l[0], n: l[0], syn: l[3] || '', k: l[1], d: l[2] || '' });
+    }); }); }); });
+    return out;
+  }
+  var B = leaves('bacteria');
+  function only(keys) { return B.filter(function (x) { return keys.indexOf(x.k) !== -1; }); }
   var DECKS = [
-    ['Gram-positive bacteria', ['Gram-positive']],
-    ['Gram-negative bacteria', ['Gram-negative']],
-    ['Anaerobes and atypicals', ['Anaerobes', 'Atypicals']],
-    ['Fungi', ['Fungi']],
-    ['Viruses', VIR],
-    ['Parasites', ['Protozoa', 'Helminths', 'Ectoparasites']],
-    ['Everything', O.groups]
+    ['Gram-positive bacteria', only(['p'])],
+    ['Gram-negative bacteria', only(['n'])],
+    ['Acid-fast bacteria and bacteria without a cell wall', only(['a', 'x'])],
+    ['Viruses', leaves('viruses')],
+    ['Fungi', leaves('fungi')],
+    ['Parasites', leaves('parasites')]
   ];
+  var seen = {}, every = [];
+  DECKS.forEach(function (d) { d[1].forEach(function (x) { if (!seen[x.id]) { seen[x.id] = 1; every.push(x); } }); });
+  DECKS.push(['Everything', every]);
 
   // Blank out the organism's own name, abbreviations and synonyms so the description doesn't give it away.
   // Name words (4+ letters) and abbreviations; synonyms only when they are abbreviations written in capitals (MRSA, CMV).
@@ -35,24 +52,15 @@
     return t.charAt(0).toUpperCase() + t.slice(1);
   }
 
-  var ALL = O.orgs.map(function (o) { return { id: o.id, n: o.n, g: o.g, c: clue(o) }; }).filter(function (x) { return x.c; });
-  // Organisms that only appear in the clinical pearls (no card of their own): use their pearl line.
-  var have = {}; O.orgs.forEach(function (o) { have[o.id] = 1; });
-  if (O.pearls) O.pearls.secs.forEach(function (sec, si) {
-    sec.items.forEach(function (it, ii) {
-      if (it[2] && have[it[2]]) return;
-      var g = /Coxiella|Chlamydia/.test(it[0]) ? 'Atypicals' : /naerob/.test(sec.sub) || /Fusobacterium/.test(it[0]) ? 'Anaerobes' : sec.g;
-      ALL.push({ id: 'p' + si + '-' + ii, n: it[0], g: g, c: clue({ n: it[0], facts: [it[1]] }) });
-    });
-  });
+  DECKS.forEach(function (d) { d[1] = d[1].filter(function (x) { if (!('c' in x)) x.c = clue({ n: x.n, syn: x.syn, facts: [x.d] }); return x.c; }); });
   var st = { deck: null, round: [], names: [], clues: [], done: {}, sel: { n: null, c: null }, score: 0, wrong: 0, right: 0 };
 
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
-  function inDeck(d) { return ALL.filter(function (x) { return d[1].indexOf(x.g) !== -1; }); }
+  function inDeck(d) { return d[1]; }
 
   function menu() {
     host.innerHTML = '<p class="om-lead">Choose a group to play:</p><div class="opts wide om-decks">' + DECKS.map(function (d, i) {
-      var n = inDeck(d).length; if (n < 3) return '';
+      var n = inDeck(d).length; if (n < 2) return '';
       return '<button type="button" class="opt" data-deck="' + i + '"><span class="opt-text"><b>' + esc(d[0]) + '</b><small>' + n + ' organisms</small></span></button>';
     }).join('') + '</div>';
   }

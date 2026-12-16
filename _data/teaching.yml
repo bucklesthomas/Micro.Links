@@ -24,5 +24,5 @@ tools:
   - { name: "HIV: CD4 explorer", url: /hiv-oi/, note: "Drag the CD4 count to see which infections become possible" }
 practice:
   - { name: "Antibiotic coverage quiz", url: /coverage-quiz/, note: "Every antibiotic on the site: tick Gram positive, MRSA, Gram negative, Pseudomonas, atypicals, anaerobes" }
-  - { name: "Organism match", url: /organism-match/, note: "Match every organism to its key point: Gram positives, Gram negatives, anaerobes, fungi, viruses, parasites or all 131" }
+  - { name: "Organism match", url: /organism-match/, note: "Match every organism on the family trees to its summary: Gram positives, Gram negatives, viruses, fungi, parasites or everything" }
   - { name: "Disease lookup", url: /diseases/, note: "Quick guideline-directed summaries for over 90 infections" }
