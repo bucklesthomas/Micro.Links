@@ -1,5 +1,5 @@
 /* Organism match: pick a group, then pair each organism with its first key point (name blanked out).
-   Right pair +1, wrong pair -1; play on until all pairs in the round are found. Data: org-data.js. */
+   Right pair +1, wrong pair -1; play on until every pair in the group is found. Data: org-data.js. */
 (function () {
   var host = document.getElementById('om'), O = window.ORG_DATA;
   if (!host || !O) return;
@@ -14,7 +14,6 @@
     ['Parasites', ['Protozoa', 'Helminths', 'Ectoparasites']],
     ['Everything', O.groups]
   ];
-  var PER = 6;
 
   // Blank out the organism's own name, abbreviations and synonyms so the description doesn't give it away.
   // Name words (4+ letters) and abbreviations; synonyms only when they are abbreviations written in capitals (MRSA, CMV).
@@ -32,11 +31,21 @@
     if (!best) return '';
     var t = re ? best[0].replace(re, '…') : best[0];
     if (re2) t = t.replace(re2, '…');
-    return t.replace(/\b[A-Z]\.\s*…/g, '…').replace(/…(\s*…)+/g, '…');
+    t = t.replace(/\b[A-Z]\.\s*…/g, '…').replace(/…(\s*…)+/g, '…');
+    return t.charAt(0).toUpperCase() + t.slice(1);
   }
 
   var ALL = O.orgs.map(function (o) { return { id: o.id, n: o.n, g: o.g, c: clue(o) }; }).filter(function (x) { return x.c; });
-  var st = { deck: null, pool: [], round: [], names: [], clues: [], done: {}, sel: { n: null, c: null }, score: 0, wrong: 0, right: 0, rounds: 0 };
+  // Organisms that only appear in the clinical pearls (no card of their own): use their pearl line.
+  var have = {}; O.orgs.forEach(function (o) { have[o.id] = 1; });
+  if (O.pearls) O.pearls.secs.forEach(function (sec, si) {
+    sec.items.forEach(function (it, ii) {
+      if (it[2] && have[it[2]]) return;
+      var g = /Coxiella|Chlamydia/.test(it[0]) ? 'Atypicals' : /naerob/.test(sec.sub) || /Fusobacterium/.test(it[0]) ? 'Anaerobes' : sec.g;
+      ALL.push({ id: 'p' + si + '-' + ii, n: it[0], g: g, c: clue({ n: it[0], facts: [it[1]] }) });
+    });
+  });
+  var st = { deck: null, round: [], names: [], clues: [], done: {}, sel: { n: null, c: null }, score: 0, wrong: 0, right: 0 };
 
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function inDeck(d) { return ALL.filter(function (x) { return d[1].indexOf(x.g) !== -1; }); }
@@ -49,24 +58,17 @@
   }
 
   function start(i) {
-    st.deck = DECKS[i]; st.pool = shuffle(inDeck(st.deck)); st.score = 0; st.wrong = 0; st.right = 0; st.rounds = 0;
-    next();
-  }
-  function next() {
-    if (!st.pool.length) st.pool = shuffle(inDeck(st.deck));
-    st.round = st.pool.splice(0, PER);
-    if (st.round.length < 3 && st.pool.length) st.round = st.round.concat(st.pool.splice(0, 3 - st.round.length));
-    st.names = shuffle(st.round); st.clues = shuffle(st.round); st.done = {}; st.sel = { n: null, c: null }; st.rounds++;
+    st.deck = DECKS[i]; st.score = 0; st.wrong = 0; st.right = 0;
+    st.round = inDeck(st.deck); st.names = shuffle(st.round); st.clues = shuffle(st.round); st.done = {}; st.sel = { n: null, c: null };
     draw();
   }
-
   function draw(flash) {
     var left = Object.keys(st.done).length, total = st.round.length;
-    var h = '<div class="om-bar"><span class="om-deck">' + esc(st.deck[0]) + ' · round ' + st.rounds + '</span>' +
+    var h = '<div class="om-bar"><span class="om-deck">' + esc(st.deck[0]) + ' · ' + left + ' of ' + total + ' matched</span>' +
       '<span class="om-score">Marks <b>' + st.score + '</b> <small>(' + st.right + ' right, ' + st.wrong + ' wrong)</small></span>' +
       '<button type="button" class="reset" data-menu>Change group</button></div>';
     if (left === total) {
-      h += '<div class="om-end"><p><b>Round complete.</b> ' + (st.roundWrong ? st.roundWrong + ' wrong this round.' : 'No mistakes this round.') + '</p><button type="button" class="sp-chip on" data-next>Next round</button></div>';
+      h += '<div class="om-end"><p><b>All ' + total + ' matched.</b> ' + (st.wrong ? st.wrong + ' wrong along the way.' : 'No mistakes!') + '</p><button type="button" class="sp-chip on" data-again>Play again</button></div>';
     }
     h += '<div class="om-grid"><div class="om-col"><p class="org-lab">Organism</p>' + st.names.map(function (x) {
       var cls = st.done[x.id] ? ' ok' : st.sel.n === x.id ? ' on' : flash && flash.n === x.id ? ' bad' : '';
@@ -81,14 +83,14 @@
   function check() {
     if (!st.sel.n || !st.sel.c) return draw();
     if (st.sel.n === st.sel.c) { st.done[st.sel.n] = 1; st.score++; st.right++; st.sel = { n: null, c: null }; draw(); }
-    else { var f = st.sel; st.score--; st.wrong++; st.roundWrong = (st.roundWrong || 0) + 1; st.sel = { n: null, c: null }; draw(f); }
+    else { var f = st.sel; st.score--; st.wrong++; st.sel = { n: null, c: null }; draw(f); }
   }
 
   host.addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) return;
     if (b.hasAttribute('data-deck')) return start(+b.getAttribute('data-deck'));
     if (b.hasAttribute('data-menu')) return menu();
-    if (b.hasAttribute('data-next')) { st.roundWrong = 0; return next(); }
+    if (b.hasAttribute('data-again')) return start(DECKS.indexOf(st.deck));
     if (b.hasAttribute('data-n')) { var n = b.getAttribute('data-n'); st.sel.n = st.sel.n === n ? null : n; return check(); }
     if (b.hasAttribute('data-c')) { var c = b.getAttribute('data-c'); st.sel.c = st.sel.c === c ? null : c; return check(); }
   });
