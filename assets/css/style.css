@@ -2468,3 +2468,17 @@ a.ir-item.ir-go:hover { color: var(--accent-ink); }
 .ir-layout.top .ir-items .ir-item { display: flex; width: 100%; break-inside: avoid; }
 .ir-layout.top .ir-grp { break-after: avoid; }
 .ir-layout.top.browse .ir-detail { order: -1; }
+
+/* Home page: Find an infection */
+.find-inf { margin: 0 0 16px; padding: 16px 18px; border-left: 4px solid var(--accent); }
+.fi-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.fi-head h2 { margin: 0; font-size: 20px; }
+.fi-all { font-size: 14px; white-space: nowrap; }
+.fi-sub { margin: 4px 0 10px; font-size: 14px; color: var(--muted); }
+#fi-q { width: 100%; padding: 11px 14px; font: inherit; font-size: 16px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; box-sizing: border-box; }
+#fi-q:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.fi-res { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.fi-res:not(:has(.fi-chip:not([hidden]))):not(.none) { margin-top: 0; }
+.fi-chip { padding: 6px 12px; font-size: 14px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); text-decoration: none; }
+.fi-chip:hover { background: var(--accent); color: #fff; }
+.fi-res.none::after { content: "No disease page matches. Try the search bar at the top for everything else."; font-size: 14px; color: var(--muted); }

@@ -4,6 +4,7 @@ scripts:
   - /assets/js/search.js
   - /assets/js/cases-data.js
   - /assets/js/cases.js
+  - /assets/js/findinf.js
 ---
 {% assign nlinks = 0 %}{% for c in site.data.links %}{% assign nlinks = nlinks | plus: c.links.size %}{% endfor %}
 <header class="page-head">
@@ -12,6 +13,18 @@ scripts:
   <p class="lede">Local, national and international guidance, laboratory and public health resources, and this site’s own guides, calculators and note templates.</p>
   <p class="page-meta"><span class="pm-check">Checked November 2026</span><span>{{ nlinks }} links in {{ site.data.links | size }} sections</span><span>Press / to search the whole site</span></p>
 </header>
+
+<section class="find-inf card" aria-label="Find an infection">
+  <div class="fi-head">
+    <h2>Find an infection</h2>
+    <a class="fi-all" href="{{ '/diseases/' | relative_url }}">Browse all {{ site.data.diseases.dz | size }} ›</a>
+  </div>
+  <p class="fi-sub">Diagnosis, treatment, organism, testing guides, samples and infection control, all on one page.</p>
+  <input id="fi-q" type="search" placeholder="Type an infection, e.g. cellulitis, SBP, hepatitis E…" autocomplete="off" aria-label="Find an infection">
+  <div class="fi-res" id="fi-res" aria-live="polite">
+  {%- for d in site.data.diseases.dz %}<a class="fi-chip" href="{{ '/diseases/' | relative_url }}#dz-{{ d.id }}" data-k="{{ d.n | downcase }} {{ d.syn | downcase }}" hidden>{{ d.n }}</a>{% endfor -%}
+  </div>
+</section>
 
 <section class="cotd" id="cotd" aria-label="Case of the day"></section>
 
