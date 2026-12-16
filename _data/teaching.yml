@@ -25,5 +25,4 @@ tools:
 practice:
   - { name: "Antibiotic coverage quiz", url: /coverage-quiz/, note: "Every antibiotic on the site: tick Gram positive, MRSA, Gram negative, Pseudomonas, atypicals, anaerobes" }
   - { name: "Organism match", url: /organism-match/, note: "Match organisms to their key point: Gram positives, Gram negatives, anaerobes, fungi, viruses or parasites" }
-  - { name: "Case of the day", url: /, note: "A new short case every day on the home page" }
   - { name: "Disease lookup", url: /diseases/, note: "Quick guideline-directed summaries for over 90 infections" }
