@@ -19,10 +19,12 @@
     return out;
   }
   var B = leaves('bacteria');
-  function paged(x) { return !!ORG[x.id]; }
+  // Easy = organisms with their own card plus these classic exam organisms from the trees; hard = the rest.
+  var CLASSIC = ["Staphylococcus epidermidis", "Staphylococcus saprophyticus", "Bacillus anthracis", "Bacillus cereus", "Streptococcus dysgalactiae", "Streptococcus gallolyticus", "Streptococcus mitis/oralis", "Clostridium botulinum", "Clostridium tetani", "Clostridium septicum", "Nocardia species", "Corynebacterium diphtheriae", "Cutibacterium acnes", "Actinomyces israelii", "Gardnerella vaginalis", "Erysipelothrix rhusiopathiae", "Klebsiella oxytoca", "Shigella sonnei", "Shigella flexneri", "Yersinia enterocolitica", "Yersinia pestis", "Vibrio cholerae", "Vibrio vulnificus", "Haemophilus ducreyi", "Pasteurella multocida", "Francisella tularensis", "Coxiella burnetii", "Burkholderia pseudomallei", "Bordetella pertussis", "Eikenella corrodens", "Brucella melitensis", "Bartonella henselae", "Helicobacter pylori", "Fusobacterium necrophorum", "Capnocytophaga canimorsus", "Leptospira interrogans", "Treponema pallidum", "Chlamydia trachomatis", "Borreliella burgdorferi"];
+  function paged(x) { return !!ORG[x.id] || CLASSIC.indexOf(x.n) !== -1; }
   function only(keys) { return B.filter(function (x) { return keys.indexOf(x.k) !== -1; }); }
   var DECKS = [
-    // Easy: the common organisms that have their own organism card. Hard: the rarer ones that only appear on the trees.
+    // Easy: common and classic organisms. Hard: the rarer ones.
     ['Gram-positive bacteria: easy', only(['p']).filter(paged)],
     ['Gram-positive bacteria: hard', only(['p']).filter(function (x) { return !paged(x); })],
     ['Gram-negative bacteria: easy', only(['n']).filter(paged)],
