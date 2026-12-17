@@ -19,10 +19,14 @@
     return out;
   }
   var B = leaves('bacteria');
+  function paged(x) { return !!ORG[x.id]; }
   function only(keys) { return B.filter(function (x) { return keys.indexOf(x.k) !== -1; }); }
   var DECKS = [
-    ['Gram-positive bacteria', only(['p'])],
-    ['Gram-negative bacteria', only(['n'])],
+    // Easy: the common organisms that have their own organism card. Hard: the rarer ones that only appear on the trees.
+    ['Gram-positive bacteria: easy', only(['p']).filter(paged)],
+    ['Gram-positive bacteria: hard', only(['p']).filter(function (x) { return !paged(x); })],
+    ['Gram-negative bacteria: easy', only(['n']).filter(paged)],
+    ['Gram-negative bacteria: hard', only(['n']).filter(function (x) { return !paged(x); })],
     ['Acid-fast bacteria and bacteria without a cell wall', only(['a', 'x'])],
     ['Viruses', leaves('viruses')],
     ['Fungi', leaves('fungi')],
