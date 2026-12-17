@@ -2607,3 +2607,8 @@ a.ir-item.ir-go:hover { color: var(--accent-ink); }
 :root[data-theme="dark"] #tp-antimicrobials-and-resistance, :root[data-theme="dark"] .jump a[href="#tp-antimicrobials-and-resistance"] { --sec: #4fd1c5; }
 :root[data-theme="dark"] #tp-infection-control-and-public-health, :root[data-theme="dark"] .jump a[href="#tp-infection-control-and-public-health"] { --sec: #7ea6f8; }
 .cat > h2::before { background: var(--sec, var(--accent-ink)) !important; }
+
+/* Organism match: names A-Z, and the name boxes stretch so both columns end level */
+.om-grid { align-items: stretch; }
+.om-col .om-name { flex: 1 1 auto; display: flex; align-items: center; }
+@media (max-width: 640px) { .om-col .om-name { flex: none; } }

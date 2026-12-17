@@ -67,7 +67,7 @@
 
   function start(i) {
     st.deck = DECKS[i]; st.score = 0; st.wrong = 0; st.right = 0;
-    st.round = inDeck(st.deck); st.names = shuffle(st.round); st.clues = shuffle(st.round); st.done = {}; st.sel = { n: null, c: null };
+    st.round = inDeck(st.deck); st.names = st.round.slice().sort(function (a, b) { return a.n.localeCompare(b.n, 'en', { sensitivity: 'base' }); }); st.clues = shuffle(st.round); st.done = {}; st.sel = { n: null, c: null };
     draw();
   }
   function draw(flash) {
