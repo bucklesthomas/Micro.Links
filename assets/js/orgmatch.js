@@ -55,28 +55,36 @@
   DECKS.forEach(function (d) { d[1] = d[1].filter(function (x) { if (!('c' in x)) x.c = clue({ n: x.n, syn: x.syn, facts: [x.d] }); return x.c; }); });
   var st = { deck: null, round: [], names: [], clues: [], done: {}, sel: { n: null, c: null }, score: 0, wrong: 0, right: 0 };
 
+  // High scores per group, kept only in this browser (localStorage).
+  var HS_KEY = 'orgmatch-best';
+  function bests() { try { return JSON.parse(localStorage.getItem(HS_KEY)) || {}; } catch (e) { return {}; } }
+  function best(d) { var b = bests()[d[0]]; return b == null ? null : b; }
+  function saveBest(d, v) { var b = bests(); if (b[d[0]] == null || v > b[d[0]]) { b[d[0]] = v; try { localStorage.setItem(HS_KEY, JSON.stringify(b)); } catch (e) {} return true; } return false; }
+
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function inDeck(d) { return d[1]; }
 
   function menu() {
     host.innerHTML = '<p class="om-lead">Choose a group to play:</p><div class="opts wide om-decks">' + DECKS.map(function (d, i) {
       var n = inDeck(d).length; if (n < 2) return '';
-      return '<button type="button" class="opt" data-deck="' + i + '"><span class="opt-text"><b>' + esc(d[0]) + '</b><small>' + n + ' organisms</small></span></button>';
+      return '<button type="button" class="opt" data-deck="' + i + '"><span class="opt-text"><b>' + esc(d[0]) + '</b><small>' + n + ' organisms' + (best(d) != null ? ' · best ' + best(d) + ' / ' + n : '') + '</small></span></button>';
     }).join('') + '</div>';
   }
 
   function start(i) {
-    st.deck = DECKS[i]; st.score = 0; st.wrong = 0; st.right = 0;
+    st.deck = DECKS[i]; st.score = 0; st.wrong = 0; st.right = 0; st.newBest = undefined;
     st.round = inDeck(st.deck); st.names = st.round.slice().sort(function (a, b) { return a.n.localeCompare(b.n, 'en', { sensitivity: 'base' }); }); st.clues = shuffle(st.round); st.done = {}; st.sel = { n: null, c: null };
     draw();
   }
   function draw(flash) {
     var left = Object.keys(st.done).length, total = st.round.length;
     var h = '<div class="om-bar"><span class="om-deck">' + esc(st.deck[0]) + ' · ' + left + ' of ' + total + ' matched</span>' +
-      '<span class="om-score">Marks <b>' + st.score + '</b> <small>(' + st.right + ' right, ' + st.wrong + ' wrong)</small></span>' +
+      '<span class="om-score">Marks <b>' + st.score + '</b> <small>(' + st.right + ' right, ' + st.wrong + ' wrong)' + (best(st.deck) != null ? ' · best ' + best(st.deck) : '') + '</small></span>' +
       '<button type="button" class="reset" data-menu>Change group</button></div>';
     if (left === total) {
-      h += '<div class="om-end"><p><b>All ' + total + ' matched.</b> ' + (st.wrong ? st.wrong + ' wrong along the way.' : 'No mistakes!') + '</p><button type="button" class="sp-chip on" data-again>Play again</button></div>';
+      if (st.newBest === undefined) { var prev = best(st.deck); st.newBest = saveBest(st.deck, st.score) ? { was: prev } : false; }
+      h += '<div class="om-end"><p><b>All ' + total + ' matched: ' + st.score + ' marks.</b> ' + (st.wrong ? st.wrong + ' wrong along the way.' : 'No mistakes!') +
+        (st.newBest ? ' <b class="om-hs">New high score' + (st.newBest.was != null ? ' (was ' + st.newBest.was + ')' : '') + '!</b>' : ' High score: ' + best(st.deck) + '.') + '</p><button type="button" class="sp-chip on" data-again>Play again</button></div>';
     }
     h += '<div class="om-grid"><div class="om-col"><p class="org-lab">Organism</p>' + st.names.map(function (x) {
       if (st.done[x.id] && x.id !== st.just) return '';

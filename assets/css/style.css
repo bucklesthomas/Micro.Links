@@ -2612,3 +2612,4 @@ a.ir-item.ir-go:hover { color: var(--accent-ink); }
 .om-grid { align-items: stretch; }
 .om-col .om-name { flex: 1 1 auto; display: flex; align-items: center; }
 @media (max-width: 640px) { .om-col .om-name { flex: none; } }
+.om-hs { color: var(--low); }
