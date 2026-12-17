@@ -68,7 +68,15 @@
     host.innerHTML = '<p class="om-lead">Choose a group to play:</p><div class="opts wide om-decks">' + DECKS.map(function (d, i) {
       var n = inDeck(d).length; if (n < 2) return '';
       return '<button type="button" class="opt" data-deck="' + i + '"><span class="opt-text"><b>' + esc(d[0]) + '</b><small>' + n + ' organisms' + (best(d) != null ? ' · best ' + best(d) + ' / ' + n : '') + '</small></span></button>';
-    }).join('') + '</div>';
+    }).join('') + '</div>' + table();
+  }
+  // Always-visible high-score table under the group buttons.
+  function canStore() { try { localStorage.setItem('om-t', '1'); localStorage.removeItem('om-t'); return true; } catch (e) { return false; } }
+  function table() {
+    if (!canStore()) return '<p class="ab-note om-hst">High scores can’t be saved in this browser (storage is blocked, e.g. private browsing).</p>';
+    return '<div class="om-hst"><p class="org-lab">Your high scores (this browser)</p><table class="ab-tbl"><tbody>' + DECKS.map(function (d) {
+      var b = best(d); return '<tr><th scope="row">' + esc(d[0]) + '</th><td>' + (b == null ? '<span class="om-none">Not finished yet</span>' : '<b>' + b + '</b> / ' + d[1].length) + '</td></tr>';
+    }).join('') + '</tbody></table><p class="ab-note">A score is saved when you match every organism in a group.</p></div>';
   }
 
   function start(i) {
