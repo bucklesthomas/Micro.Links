@@ -1763,6 +1763,7 @@ table.bl-spec .spec-corner { min-width: 210px; }
 .fm-hit { fill: transparent; }
 .fm-node:hover .fm-hit, .fm-node:focus-visible .fm-hit { fill: var(--accent-soft); }
 .fm-node.sel .fm-hit { fill: var(--accent-soft); stroke: var(--accent); }
+.fm-node:hover .fm-hit, .fm-node:focus-visible .fm-hit, .fm-node.sel .fm-hit { fill-opacity: 1; }
 .fm-node.hit .fm-t { font-weight: 700; }
 .fm-t { fill: var(--ink); font-size: 13.5px; }
 .fm-t.l0 { font-size: 15px; font-weight: 700; }

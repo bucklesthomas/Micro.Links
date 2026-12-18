@@ -82,12 +82,12 @@
     var ef = nodes.filter(function (n) { return ENTERO.indexOf(n.name) !== -1 && visible(n); });
     if (ef.length) {
       var y1 = Math.min.apply(null, ef.map(function (n) { return n.y; })) - 10, y2 = Math.max.apply(null, ef.map(function (n) { return n.y; })) + 10;
-      h += '<path class="fm-brk" d="M' + (X[1] - 8) + ' ' + y1 + ' h-6 V' + y2 + ' h6"/><text class="fm-brkt" transform="translate(' + (X[1] - 20) + ',' + ((y1 + y2) / 2) + ') rotate(-90)" text-anchor="middle">' + BRK + '</text>';
+      h += '<path class="fm-brk" fill="none" stroke="#8a94a3" d="M' + (X[1] - 8) + ' ' + y1 + ' h-6 V' + y2 + ' h6"/><text class="fm-brkt" transform="translate(' + (X[1] - 20) + ',' + ((y1 + y2) / 2) + ') rotate(-90)" text-anchor="middle">' + BRK + '</text>';
     }
     nodes.forEach(function (n) {
       if (!visible(n) || !n.up) return;
       var a = n.up, x1 = X[a.lvl] + 6, x2 = X[n.lvl] - 6, mx = (x1 + x2) / 2;
-      h += '<path class="fm-link c-' + n.c + (onPath(n) ? '' : ' dim') + '" d="M' + x1 + ' ' + a.y + ' C' + mx + ' ' + a.y + ' ' + mx + ' ' + n.y + ' ' + x2 + ' ' + n.y + '"/>';
+      h += '<path fill="none" stroke="#8a94a3" class="fm-link c-' + n.c + (onPath(n) ? '' : ' dim') + '" d="M' + x1 + ' ' + a.y + ' C' + mx + ' ' + a.y + ' ' + mx + ' ' + n.y + ' ' + x2 + ' ' + n.y + '"/>';
     });
     nodes.forEach(function (n) {
       if (!visible(n)) return;
@@ -95,7 +95,7 @@
       var label = esc(n.name), cnt = '';
       if (closed) { var c = 0; all(n, function (k) { if (k.leaf) c++; }); cnt = '<tspan class="fm-cnt"> (' + c + ')</tspan>'; }
       h += '<g class="' + cls + '" data-n="' + esc(n.id) + '" tabindex="0" role="treeitem" aria-label="' + label + (n.leaf ? ', ' + GRAM[n.gram] : (closed ? ', folded' : '')) + '"' + (n.leaf ? '' : ' aria-expanded="' + !closed + '"') + '>' +
-        '<rect class="fm-hit" x="' + (x - 8) + '" y="' + (y - 11) + '" width="' + (n.leaf ? 340 : X[n.lvl + 1] - x - 4) + '" height="22" rx="6"/>' +
+        '<rect class="fm-hit" fill="#fff" fill-opacity="0" x="' + (x - 8) + '" y="' + (y - 11) + '" width="' + (n.leaf ? 340 : X[n.lvl + 1] - x - 4) + '" height="22" rx="6"/>' +
         (n.leaf ? '<circle class="fm-gram g-' + n.gram + '" cx="' + x + '" cy="' + y + '" r="5.5"/>' : '<circle class="fm-dot" cx="' + x + '" cy="' + y + '" r="' + (n.lvl === 0 ? 7 : 5.5) + '"/>') +
         '<text class="fm-t l' + n.lvl + (n.it || (n.leaf && /^[A-Z][a-z]+ [a-z]/.test(n.name)) ? ' it' : '') + '" x="' + (x + 11) + '" y="' + (y + 4.5) + '">' + label + cnt + '</text>' +
         (n.sub ? '<text class="fm-sub" x="' + (x + 11) + '" y="' + (y + 18) + '">' + esc(n.sub) + '</text>' : '') + '</g>';
