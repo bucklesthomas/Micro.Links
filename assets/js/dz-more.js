@@ -1,5 +1,5 @@
 /* Disease pages: adds everything else on the site about an infection to its disease lookup entry:
-   the organism card, the viral serology interpreter for that virus, the UKHSA SMI click-through guides and the lab tests.
+   the organism card, the viral serology interpreter for that virus, the UKHSA SMI flowcharts and the lab tests.
    Links come from infection-map.js; content from org-data.js, serology.js, smi-data.js/smi.js and labtests.js. */
 (function () {
   var MAP = window.INF_MAP || {};

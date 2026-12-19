@@ -17,43 +17,11 @@
     return h + '</li>';
   }
 
-  // Turn a flowchart tree into a click-through guide for the shared guide engine (guide.js).
-  var PROMPT = { s: 'Which applies?', t: 'What is the result?', a: 'What happens next?', q: '' };
-  function guide(f, s) {
-    var Q = {}, R = {}, n = 0;
-    function notes(ls) { var seen = {}; return ls.filter(function (l) { if (seen[l] || !(f.fn && f.fn[l])) return false; seen[l] = 1; return true; }).map(function (l) { return l + ') ' + f.fn[l]; }); }
-    function at(nd, carry, isStart, ctx) {
-      var kids = nd[3] || [], fl = carry.concat(letters(nd[2]));
-      // A step with one follow-on is folded into that follow-on, so every click is a real choice.
-      if (kids.length === 1 && (kids[0][0] !== 'q' || (kids[0][3] || []).length > 1)) return at(kids[0], fl, isStart, (ctx ? ctx + ' → ' : '') + nd[1]);
-      var id = isStart ? 'start' : 'n' + (++n);
-      if (!kids.length) {
-        R[id] = { title: nd[1], tone: nd[0] === 'a' ? 'amber' : 'green', eyebrow: nd[0] === 'a' ? 'Next step' : nd[0] === 'r' ? 'Report' : 'Outcome', summary: ctx ? 'First: ' + ctx : '', notes: notes(fl) };
-        return id;
-      }
-      var allQ = kids.every(function (c) { return c[0] === 'q'; });
-      var prompt = nd[0] === 'q' ? '' : (allQ ? PROMPT[nd[0]] : 'These run alongside each other: pick one to follow.');
-      var q = Q[id] = { q: nd[1], help: (ctx ? 'First: ' + ctx + '. ' : '') + prompt, notes: notes(fl), options: [] };
-      kids.forEach(function (c) {
-        var ck = c[3] || [], next;
-        if (c[0] === 'q' && ck.length === 1) next = at(ck[0], letters(c[2]), false, '');
-        else next = at(c, [], false, '');
-        q.options.push({ label: c[1], sub: c[0] !== 'q' ? KIND[c[0]] : '', next: next });
-      });
-      return id;
-    }
-    at(f.tree, [], true, '');
-    return { Q: Q, R: R, eyebrow: 'Outcome', ref: 'UKHSA SMI ' + s.code + ' (issue ' + s.issue + ', ' + s.date + '): ' + f.title + '.' };
-  }
-
   function flow(f, i, s) {
     var h = '<section class="card smi-flow" id="smi-' + s.id + '-' + (i + 1) + '"><h3 class="smi-h3">' + esc(f.title) + '</h3>';
-    var gid = 'smi-' + s.id + '-' + i;
-    (window.GUIDES = window.GUIDES || {})[gid] = guide(f, s);
-    h += '<div class="ie smi-guide" data-smi-guide="' + gid + '" aria-live="polite"></div>';
     if (f.note) h += '<p class="smi-note">' + esc(f.note) + '</p>';
-    h += '<details class="smi-chart"><summary>Show the whole flowchart</summary><div class="smi-chart-in"><button type="button" class="sp-chip smi-view" aria-pressed="false">Show as list</button>';
-    h += '<div class="smi-tree" tabindex="0" aria-label="Flowchart: ' + esc(f.title) + '"><ul>' + node(f.tree, f.fn, 0) + '</ul></div></div></details>';
+    h += '<div class="smi-chart-in smi-chart-open"><button type="button" class="sp-chip smi-view" aria-pressed="false">Show as list</button>';
+    h += '<div class="smi-tree" tabindex="0" aria-label="Flowchart: ' + esc(f.title) + '"><ul>' + node(f.tree, f.fn, 0) + '</ul></div></div>';
     var keys = f.fn ? Object.keys(f.fn) : [];
     if (keys.length) {
       h += '<details class="smi-fns"><summary>Footnotes (' + keys.length + ')</summary><dl>';
@@ -87,7 +55,7 @@
   var sbase = ((document.querySelector('script[data-base]') || { getAttribute: function () { return ''; } }).getAttribute('data-base') || '').replace(/\/$/, '');
   function dzHref(id) { return hashMode ? '#dz-' + id : sbase + '/diseases/#dz-' + id; }
 
-  // The SMI's content: header, key points, click-through guides and tables. opts.inline: shown inside a disease page.
+  // The SMI's content: header, key points, flowcharts and tables. opts.inline: shown inside a disease page.
   function body(s, opts) {
     opts = opts || {};
     var h = '<article class="smi-doc">';
@@ -99,20 +67,18 @@
     h += '</header>';
     if (s.key && s.key.length) h += '<section class="card smi-key"><h3 class="smi-h3">Key points</h3><ul>' + s.key.map(function (k) { return '<li>' + esc(k) + '</li>'; }).join('') + '</ul></section>';
     if (s.flows.length > 1) h += '<nav class="smi-jump">Guides: ' + s.flows.map(function (f, i) { return '<a href="#smi-' + s.id + '-' + (i + 1) + '" data-jump="smi-' + s.id + '-' + (i + 1) + '">' + esc(f.title.replace(/^Algorithm \d+:\s*/, '')) + '</a>'; }).join('') + '</nav>';
-    if (s.flows.length) h += '<p class="smi-legend smi-lg-guide">Each algorithm is a click-through guide: pick the answer that fits at each step. Open the whole flowchart under any guide if you want to see every branch at once.</p>';
     h += s.flows.map(function (f, i) { return flow(f, i, s); }).join('');
     h += (s.tables || []).map(table).join('');
     return h + '</article>';
   }
   function activate(box) {
-    Array.prototype.forEach.call(box.querySelectorAll('[data-smi-guide]'), function (g) { g.setAttribute('data-guide', g.getAttribute('data-smi-guide')); if (window.GUIDE_API && window.GUIDE_API.mount) window.GUIDE_API.mount(g); });
     fit(box);
     if (box.getAttribute('data-smi-on')) return;
     box.setAttribute('data-smi-on', '1');
-    box.addEventListener('toggle', function (e) { if (e.target.classList && e.target.classList.contains('smi-chart') && e.target.open) fit(box); }, true);
+    box.addEventListener('toggle', function (e) { if (e.target.open) fit(box); }, true);
     box.addEventListener('click', function (e) {
       var v = e.target.closest('.smi-view');
-      if (v) { var tr = v.parentNode.querySelector('.smi-tree'); tr.setAttribute('data-user', '1'); setList(tr, !tr.classList.contains('as-list')); return; }
+      if (v) { var tr = v.parentNode.querySelector('.smi-tree'); tr.setAttribute('data-user', '1'); setList(tr, !tr.classList.contains('as-list')); fitOne(tr); return; }
       var j = e.target.closest('a[data-jump]');
       if (j && (hashMode || !root || !root.contains(j))) { e.preventDefault(); var t = document.getElementById(j.getAttribute('data-jump')); if (t) t.scrollIntoView({ behavior: 'smooth' }); }
     });
@@ -145,13 +111,26 @@
     if (!on && t.scrollWidth > t.clientWidth) t.scrollLeft = (t.scrollWidth - t.clientWidth) / 2;
   }
   // Charts more than twice as wide as the screen start as an indented list; the button switches views.
+  // Wide charts are fitted to the screen with no sideways scrolling: first narrower boxes, then a gentle shrink (to 70%),
+  // and only charts that would still be too wide (or small screens) become an indented list.
+  function fitOne(t) {
+    var u = t.firstElementChild; if (!u) return;
+    t.classList.remove('tight'); u.style.zoom = '';
+    if (t.classList.contains('as-list')) return;
+    var w = t.clientWidth; if (!w || t.scrollWidth <= w + 1) return;
+    t.classList.add('tight'); if (t.scrollWidth <= w + 1) return;
+    var z = w / t.scrollWidth;
+    if (z >= 0.7) u.style.zoom = String(Math.floor(z * 1000) / 1000);
+    else if (!t.getAttribute('data-user')) setList(t, true);
+  }
   function fit(box) {
     Array.prototype.forEach.call((box || document).querySelectorAll('.smi-tree'), function (t) {
-      if (t.getAttribute('data-user') || !t.clientWidth) return;
-      setList(t, false);
-      setList(t, t.scrollWidth > 2 * t.clientWidth);
+      if (!t.clientWidth) return;
+      if (!t.getAttribute('data-user')) setList(t, false);
+      fitOne(t);
     });
   }
+  var rsz; window.addEventListener('resize', function () { clearTimeout(rsz); rsz = setTimeout(function () { fit(); }, 150); });
   window.addEventListener('load', function () { fit(); });
   if (hashMode) window.addEventListener('hashchange', function () { setTimeout(fit, 60); });
   if (!root) return;
