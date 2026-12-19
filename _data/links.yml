@@ -453,7 +453,7 @@
       note: Pick an infection to open its page with the serology, testing guide and results table
       tags: serology hepatitis a b c e hbsag anti-hbc anti-hbs hcv hev ebv vca ebna glandular fever cmv avidity vzv varicella measles rubella parvovirus interpreter
     - name: Viruses
-      url: "/organisms/#bug-herpes-simplex-virus-hsv-1-and-hsv-2"
+      url: "/organisms/#viruses"
       note: Key points, diagnosis and treatment for 32 viruses including HTLV-1
       tags: virus viruses virology herpes hsv vzv cmv ebv hiv htlv hepatitis influenza rsv covid norovirus measles dengue mpox organisms
 

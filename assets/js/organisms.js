@@ -18,14 +18,17 @@
   var HOME = window.INF_HOME || {};
   function dzHref(id) { return hashMode ? '#dz-' + id : base + '/diseases/#dz-' + id; }
   var first = O.orgs.filter(function (o) { return !HOME[o.id]; })[0] || O.orgs[0];
-  var st = { pick: null, q: '' };
+  var st = { pick: null, q: '', kind: null };
+  var KINDS = { bacteria: 'Bacteria', viruses: 'Viruses', fungi: 'Fungi', parasites: 'Parasites' };
+  function kindOf(g) { return /virus/i.test(g) ? 'viruses' : g === 'Fungi' ? 'fungi' : /Protozoa|Helminths|Ectoparasites/.test(g) ? 'parasites' : 'bacteria'; }
   var IRO = {};
   if (IR) IR.groups.forEach(function (g) { g[1].forEach(function (o) { IRO[o[0]] = o[1]; }); });
 
   function list() {
     var q = st.q.toLowerCase().trim(), h = '';
-    if (O.pearls && (!q || 'clinical pearls exam traps'.indexOf(q) !== -1)) h += '<button type="button" class="ir-item org-pearlbtn' + (st.pick === 'pearls' ? ' on' : '') + '" data-pick="pearls">Clinical pearls: all organisms</button>';
+    if (O.pearls && !st.kind && (!q || 'clinical pearls exam traps'.indexOf(q) !== -1)) h += '<button type="button" class="ir-item org-pearlbtn' + (st.pick === 'pearls' ? ' on' : '') + '" data-pick="pearls">Clinical pearls: all organisms</button>';
     O.groups.forEach(function (g) {
+      if (st.kind && kindOf(g) !== st.kind) return;
       var os = O.orgs.filter(function (o) { return o.g === g && (!q || (o.n + ' ' + o.syn).toLowerCase().indexOf(q) !== -1); });
       if (!os.length) return;
       h += '<p class="ir-grp">' + esc(g) + '</p>';
@@ -92,7 +95,7 @@
   }
 
   function draw(keep) {
-    host.innerHTML = '<div class="ir-layout top' + (st.pick ? '' : ' browse') + '"><div class="ir-list"><a class="ir-back" href="' + esc(location.pathname) + '">‹ All organisms</a><input id="org-q" type="search" placeholder="Search organisms…" value="' + esc(st.q) + '" aria-label="Search organisms" autocomplete="off"><div class="ir-items">' + list() + '</div></div><div class="ir-detail" aria-live="polite">' + detail() + '</div></div>';
+    host.innerHTML = '<div class="ir-layout top' + (st.pick ? '' : ' browse') + '"><div class="ir-list"><a class="ir-back" href="' + esc(location.pathname) + '">‹ All organisms</a>' + (st.kind && !st.pick ? '<h2 class="org-kind-h">' + KINDS[st.kind] + '</h2>' : '') + '<input id="org-q" type="search" placeholder="Search organisms…" value="' + esc(st.q) + '" aria-label="Search organisms" autocomplete="off"><div class="ir-items">' + list() + '</div></div><div class="ir-detail" aria-live="polite">' + detail() + '</div></div>';
     if (keep) { var i = host.querySelector('#org-q'); i.focus(); i.setSelectionRange(keep, keep); }
   }
   host.addEventListener('click', function (e) {
@@ -107,7 +110,8 @@
     else if (host.getBoundingClientRect().top < 0) host.scrollIntoView({ block: 'start' });
   });
   host.addEventListener('input', function (e) { if (e.target.id === 'org-q') { st.q = e.target.value; draw(e.target.selectionStart || st.q.length); } });
-  function fromHash() { var m = /^#bug-(.+)$/.exec(location.hash);
+  function fromHash() { var k = /^#(bacteria|viruses|fungi|parasites)$/.exec(location.hash); if (k) { st.kind = k[1]; st.pick = null; st.q = ''; return true; }
+    var m = /^#bug-(.+)$/.exec(location.hash);
     if (m && HOME[m[1]] && !hashMode) { location.replace(dzHref(HOME[m[1]])); return false; } if (m && (m[1] === 'pearls' && O.pearls || O.orgs.some(function (o) { return o.id === m[1]; }))) { st.pick = m[1]; st.q = ''; return true; } return false; }
   window.addEventListener('hashchange', function () { if (fromHash()) { draw(); host.scrollIntoView({ block: 'start' }); } });
   var deep = fromHash(); draw();
