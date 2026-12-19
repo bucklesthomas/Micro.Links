@@ -69,7 +69,7 @@
   function detail() {
     var d = D.dz.filter(function (x) { return x.id === st.pick; })[0];
     if (!d) return '<div class="dz-empty"><p class="ir-eyebrow">Disease lookup</p><h3>Pick an infection</h3><p>Choose one below, or search from the bar at the top of any page (names and abbreviations such as CAP, UTI, PID, SBP). Each entry gives diagnosis, first-line treatment, alternatives, duration and infection control, with links to the guideline and to the full guides on this site.</p></div>';
-    var h = '<p class="ir-eyebrow">' + esc(d.g) + '</p><h3>' + esc(d.n) + '</h3>';
+    var h = '<p class="ir-eyebrow">' + esc(d.g) + '</p><h3 class="one-title">' + esc(d.n) + '</h3>';
     if (d.s) h += '<p class="dz-sum">' + esc(d.s) + '</p>';
     var bg = [];
     if (d.cause) bg.push(['Cause', d.cause]);
@@ -115,8 +115,16 @@
     if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(function () { done(true); }, fallback); else fallback();
   }
 
+  // With one disease open, the page is about that disease: its name replaces the general "Diseases" header and the tab title.
+  var T0 = document.title;
+  function single() {
+    var d = D.dz.filter(function (x) { return x.id === st.pick; })[0];
+    document.body.classList.toggle('one-item', !!d);
+    document.title = d ? d.n + ' · Micro.Links' : T0;
+  }
   function draw(keep) {
     host.innerHTML = '<div class="ir-layout dz-layout top' + (st.pick ? '' : ' browse') + '"><div class="ir-list"><a class="ir-back" href="' + esc(location.pathname) + '">‹ All diseases</a><input id="dz-q" type="search" placeholder="Search diseases…" value="' + esc(st.q) + '" aria-label="Search diseases" autocomplete="off" enterkeyhint="go"><div class="ir-items">' + list() + '</div></div><div class="ir-detail" aria-live="polite">' + detail() + '</div></div>';
+    single();
     if (keep != null) { var i = host.querySelector('#dz-q'); i.focus(); i.setSelectionRange(keep, keep); }
   }
   function pick(id, scroll) {
@@ -124,7 +132,7 @@
     var L = host.querySelector('.ir-layout'); if (L) { L.classList.remove('browse'); L.classList.remove('open'); }
     host.querySelectorAll('.ir-item').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-pick') === id); });
     host.querySelector('.ir-detail').innerHTML = detail();
-    more();
+    more(); single();
     try { history.replaceState(null, '', '#dz-' + id); } catch (err) {}
     if (scroll && host.getBoundingClientRect().top < 0) host.scrollIntoView({ block: 'start' });
   }

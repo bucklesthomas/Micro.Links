@@ -72,7 +72,7 @@
   function detail() {
     if (st.pick === 'pearls' && O.pearls) return pearlsAll();
     var o = O.orgs.filter(function (x) { return x.id === st.pick; })[0]; if (!o) return '';
-    var h = '<p class="ir-eyebrow">' + esc(o.g) + '</p><h3>' + esc(o.n) + '</h3>';
+    var h = '<p class="ir-eyebrow">' + esc(o.g) + '</p><h3 class="one-title">' + esc(o.n) + '</h3>';
     var am = IR && IR.ampc && o.ir ? IR.ampc[o.ir] : null;
     if (am) h += '<div class="ir-flag ' + am[0] + '"><b>' + (am[0] === 'high' ? 'AmpC: high risk' : 'AmpC: low risk') + '</b> ' + esc(am[1]) + '</div>';
     h += '<div class="ab-sec"><h4>Key points</h4><ul>' + o.facts.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul></div>';
@@ -94,8 +94,16 @@
     return h;
   }
 
+  // With one organism open, its name replaces the general "Organisms" header and the tab title.
+  var T0 = document.title;
+  function single() {
+    var o = O.orgs.filter(function (x) { return x.id === st.pick; })[0];
+    document.body.classList.toggle('one-item', !!o);
+    document.title = o ? o.n + ' · Micro.Links' : T0;
+  }
   function draw(keep) {
     host.innerHTML = '<div class="ir-layout top' + (st.pick ? '' : ' browse') + '"><div class="ir-list"><a class="ir-back" href="' + esc(location.pathname) + '">‹ All organisms</a>' + (st.kind && !st.pick ? '<h2 class="org-kind-h">' + KINDS[st.kind] + '</h2>' : '') + '<input id="org-q" type="search" placeholder="Search organisms…" value="' + esc(st.q) + '" aria-label="Search organisms" autocomplete="off"><div class="ir-items">' + list() + '</div></div><div class="ir-detail" aria-live="polite">' + detail() + '</div></div>';
+    single();
     if (keep) { var i = host.querySelector('#org-q'); i.focus(); i.setSelectionRange(keep, keep); }
   }
   host.addEventListener('click', function (e) {
@@ -103,7 +111,7 @@
     if (HOME[p.getAttribute('data-pick')]) { location.href = dzHref(HOME[p.getAttribute('data-pick')]); return; }
     st.pick = p.getAttribute('data-pick');
     host.querySelectorAll('.ir-item').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-pick') === st.pick); });
-    host.querySelector('.ir-detail').innerHTML = detail();
+    host.querySelector('.ir-detail').innerHTML = detail(); single();
     try { history.replaceState(null, '', '#bug-' + st.pick); } catch (err) {}
     var dt = host.querySelector('.ir-detail');
     if (!p.classList.contains('ir-item') && dt.getBoundingClientRect().top < 0) dt.scrollIntoView({ block: 'start' });

@@ -2633,3 +2633,7 @@ a.ir-item.ir-go:hover { color: var(--accent-ink); }
 /* SMI flowcharts fitted to the page: narrower boxes before any shrinking */
 .smi-tree.tight .smi-n { min-width: 70px; max-width: 150px; padding: 5px 7px; font-size: 12.5px; }
 .smi-tree.tight li { padding-left: 3px; padding-right: 3px; }
+/* One disease or organism open: drop the general page header; the item's own name is the page title */
+body.one-item .page-head { display: none; }
+body.one-item .ie-disclaimer { margin-top: 24px; }
+.one-item .ir-detail h3.one-title { font-size: 30px; line-height: 1.2; letter-spacing: -0.02em; margin: 2px 0 8px; }
