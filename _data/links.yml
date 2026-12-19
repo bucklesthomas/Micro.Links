@@ -82,10 +82,6 @@
       url: "/pkpd/"
       note: Diagrams of fT>MIC, Cmax/MIC and AUC/MIC, with an interactive dosing curve
       tags: pkpd pk pd pharmacokinetics pharmacodynamics auc mic auc/mic cmax ft>mic time above mic extended continuous infusion beta-lactam aminoglycoside vancomycin tdm teaching
-    - name: Renal Drug Database
-      url: "https://renaldrugdatabase.com/"
-      note: Subscription
-      tags: renal dosing ckd
 
     - name: Resistance takeover (animation)
       url: "/resistance-takeover/"
