@@ -30,12 +30,19 @@
   }
   function href(u) { return /^(https?:|#)/.test(u) ? u : base + u; }
   function mark(text, terms) {
-    var out = esc(text);
-    terms.forEach(function (t) {
-      var re = new RegExp('(' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig');
-      out = out.replace(re, '<mark>$1</mark>');
-    });
-    return out;
+    // One pass over the plain text, so a short term (e.g. the "a" in "hep a") never matches inside an earlier <mark> tag.
+    var ts = terms.filter(Boolean).slice().sort(function (x, y) { return y.length - x.length; });
+    if (!ts.length) return esc(text);
+    var re = new RegExp('(^|[^a-z0-9])(' + ts.map(function (t) { return t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('|') + ')', 'ig');
+    var out = '', last = 0, m;
+    text = String(text);
+    while ((m = re.exec(text))) {
+      var st = m.index + m[1].length;
+      out += esc(text.slice(last, st)) + '<mark>' + esc(m[2]) + '</mark>';
+      last = st + m[2].length;
+      if (re.lastIndex === m.index) re.lastIndex++;
+    }
+    return out + esc(text.slice(last));
   }
 
   // Shorthand, abbreviations and brand names -> words that appear in the index
