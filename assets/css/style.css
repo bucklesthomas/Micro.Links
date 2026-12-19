@@ -2621,3 +2621,11 @@ a.ir-item.ir-go:hover { color: var(--accent-ink); }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .jump.home-jump { margin-top: 24px; }
 .org-kind-h { margin: 6px 0 4px; font-size: 22px; }
+
+/* Breathing space in step-by-step guides (bone and joint, PUO and others not wrapped in the .iep flex column) */
+:not(.iep) > .iep-ph + .iep-ph { margin-top: 18px; }
+:not(.iep) > .ie-result { margin: 16px 0 22px; }
+:not(.iep) > .ie-result + .iep-ph { margin-top: 0; }
+.ab-sec + .iep-lede { margin-top: 14px; }
+:not(.iep) > .iep-ph + .gd-actions, :not(.iep) > .iep-ph + p, :not(.iep) > .iep-ph + div { margin-top: 18px; }
+:not(.iep) > .ie-result + h2, :not(.iep) > .ie-result + h3 { margin-top: 26px; }
