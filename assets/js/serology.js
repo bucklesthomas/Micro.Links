@@ -124,12 +124,14 @@
       return '<button type="button" class="sp-chip' + (on ? ' on' : '') + (o[0] === 'P' ? ' sp-pos' : o[0] === 'N' ? ' sp-neg' : '') + '" aria-pressed="' + on + '" data-mk="' + m[0] + '" data-val="' + o[0] + '">' + esc(o[1]) + '</button>';
     }).join('') + '</div></div>';
   }
+  // Only offer the patient context that changes the interpretation for that virus.
+  var CTX = { hev: ['imm'], cmv: ['preg', 'imm'], vzv: ['preg', 'imm'] };
   function tog(id, label, on) { return '<label class="opt toggle"><input type="checkbox" id="' + id + '"' + (on ? ' checked' : '') + '><span class="tick" aria-hidden="true"></span><span class="opt-text">' + esc(label) + '</span></label>'; }
   function draw() {
     var vir = V.filter(function (x) { return x.id === st.v; })[0];
     host.innerHTML = (only ? '' : '<div class="ab-sec" style="margin-top:0"><h4>Virus</h4><div class="opts wide">' + V.map(function (x) { return '<button type="button" class="opt' + (st.v === x.id ? ' on' : '') + '" aria-pressed="' + (st.v === x.id) + '" data-vir="' + x.id + '"><span class="opt-text">' + esc(x.n) + '</span></button>'; }).join('') + '</div></div>') +
       '<div class="ab-sec"' + (only ? ' style="margin-top:0"' : '') + '><h4>Results</h4>' + vir.m.map(chips).join('') + (vir.foot ? '<p class="ab-note sero-foot">' + esc(vir.foot) + '</p>' : '') + '</div>' +
-      '<div class="ab-sec"><div class="iep-list sero-ctx">' + tog('se-preg', 'Pregnant', st.ctx.preg) + tog('se-imm', 'Immunosuppressed', st.ctx.imm) + '</div></div>' +
+      (CTX[st.v] ? '<div class="ab-sec"><div class="iep-list sero-ctx">' + (CTX[st.v].indexOf('preg') !== -1 ? tog('se-preg', 'Pregnant', st.ctx.preg) : '') + (CTX[st.v].indexOf('imm') !== -1 ? tog('se-imm', 'Immunosuppressed', st.ctx.imm) : '') + '</div></div>' : '') +
       '<div id="se-out" class="bp-result" aria-live="polite"></div>' +
       (only || !DZ[st.v] ? '' : '<p class="dzm-link"><a href="' + esc(dzHref(DZ[st.v][0])) + '">' + esc(DZ[st.v][1]) + ': everything on one page</a></p>');
     calc();
