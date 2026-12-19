@@ -75,6 +75,9 @@
     - name: Liverpool HIV drug interactions
       url: "https://www.hiv-druginteractions.org/checker"
       tags: hiv arv interactions
+    - name: Liverpool COVID-19 drug interactions
+      url: "https://www.covid19-druginteractions.org/checker"
+      tags: covid sars-cov-2 paxlovid nirmatrelvir ritonavir molnupiravir remdesivir interactions
     - name: PK/PD targets explained
       url: "/pkpd/"
       note: Diagrams of fT>MIC, Cmax/MIC and AUC/MIC, with an interactive dosing curve
@@ -428,6 +431,10 @@
       url: "https://www.hiv-druginteractions.org/checker"
       note: Check every co-prescribed drug, especially with ritonavir or cobicistat
       tags: interactions hiv antiretroviral liverpool ritonavir cobicistat booster
+    - name: COVID-19 drug interactions (Liverpool)
+      url: "https://www.covid19-druginteractions.org/checker"
+      note: Interaction checker for COVID-19 treatments, especially nirmatrelvir/ritonavir (Paxlovid)
+      tags: interactions covid sars-cov-2 paxlovid nirmatrelvir ritonavir molnupiravir remdesivir liverpool
     - name: HIV opportunistic infections
       url: "/hiv-oi/"
       note: PCP, toxoplasmosis, CMV, cryptococcus and more by CD4 count
