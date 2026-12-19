@@ -141,7 +141,7 @@
       var wrap = document.createElement('div'); wrap.innerHTML = detail(d);
       var after = box ? box.parentNode : host.querySelector('.ab-list');
       after.parentNode.insertBefore(wrap.firstChild, after.nextSibling);
-      if (focus) { var el = host.querySelector('.ab-detail'); var tb = document.querySelector('.topbar'), off = (tb ? tb.getBoundingClientRect().bottom : 0) + 12; window.scrollTo({ top: el.getBoundingClientRect().top + window.pageYOffset - off, behavior: 'smooth' }); el.focus({ preventScroll: true }); }
+      if (focus) { var el = host.querySelector('.ab-detail'); var tb = document.querySelector('.topbar'), fl = document.querySelector('.jump-float'), off = (tb ? tb.getBoundingClientRect().height : 0) + (fl && host.querySelector('nav.jump') ? fl.getBoundingClientRect().height : 0) + 12; window.scrollTo({ top: el.getBoundingClientRect().top + window.pageYOffset - off, behavior: 'smooth' }); el.focus({ preventScroll: true }); }
     }
   }
 
