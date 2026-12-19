@@ -257,9 +257,6 @@
       url: "/countries/"
       note: Malaria advice, VHF and other risks, resistance and TravelHealthPro link by country
       tags: country countries travel malaria prophylaxis lassa ebola marburg cchf mers yellow fever dengue typhoid xdr mdr tb cpe carbapenemase destination migrant
-    - name: Fit for Travel
-      url: "https://www.fitfortravel.nhs.uk/"
-      tags: travel vaccines
     - name: HCID (high consequence infectious diseases)
       url: "https://www.gov.uk/guidance/high-consequence-infectious-diseases-hcid"
       tags: vhf ebola lassa mpox
