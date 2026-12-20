@@ -62,6 +62,25 @@
       }
       var v = ls.join('\n'); if (ta) ta.value = v; st.v[target] = v; st.v._ml = ml;
     }
+    // Some samples come with their own components to fill in (e.g. CSF: protein, glucose): added once after the result, blanks marked __.
+    function tmplLine(target, key) {
+      var ta = host.querySelector('[data-v="' + target + '"]'), old = obj('_ml')[key] || '', ls = String(ta ? ta.value : val(target)).split('\n'), idx = -1;
+      if (old) ls.forEach(function (l, i) { if (idx === -1 && l.indexOf(old) === 0) idx = i; });
+      return { ta: ta, ls: ls, idx: idx, old: old };
+    }
+    function addTmpl(target, key, t) {
+      var x = tmplLine(target, key); if (x.idx === -1 || x.ls[x.idx].slice(x.old.length).trim()) return;
+      x.ls[x.idx] = x.old + ': ' + t;
+      var v = x.ls.join('\n'); st.v[target] = v;
+      if (x.ta) { x.ta.value = v; var at = x.ls.slice(0, x.idx).join('\n').length + (x.idx ? 1 : 0) + x.ls[x.idx].indexOf('__'); x.ta.focus(); x.ta.setSelectionRange(at, at + 2); }
+    }
+    function dropTmpl(target, key, t) {
+      var x = tmplLine(target, key); if (x.idx === -1) return;
+      var rest = x.ls[x.idx].slice(x.old.length);
+      // Untouched components go with the result; filled-in ones stay under the sample's name.
+      x.ls[x.idx] = rest === ': ' + t ? x.old : key.split('|').slice(1).join('|') + rest;
+      var v = x.ls.join('\n'); st.v[target] = v; if (x.ta) x.ta.value = v;
+    }
     function resText(f, o) {
       var a = arr(f.id), n = arr(f.id + '_no');
       if (hasPn(f.id, o)) {
@@ -382,7 +401,7 @@
         st.v[id] = a; setChipStates(id);
         if (!b.isConnected) { var nb2 = host.querySelector('[data-chips="' + id + '"][data-o="' + o.replace(/"/g, '\\"') + '"]'); if (nb2) nb2.focus(); }
         syncTo(fd);
-        if (fd.ins && fd.pnres) manage(fd.ins, id + '|' + o, resText(fd, o));
+        if (fd.ins && fd.pnres) { var rt = resText(fd, o); if (!rt && fd.tmpl && fd.tmpl[o]) dropTmpl(fd.ins, id + '|' + o, fd.tmpl[o]); manage(fd.ins, id + '|' + o, rt); if (rt && fd.tmpl && fd.tmpl[o]) addTmpl(fd.ins, id + '|' + o, fd.tmpl[o]); }
         else if (fd.ins && !hasPn(id, o)) insertLine(fd.ins, o, i === -1);
         if (fd.region) relabel(fd);
         if (i !== -1) S.forEach(function (sx) { sx.f.forEach(function (g) { if (g.region && g.dep && g.dep.id === id && g.dep.v === o) { st.v[g.id] = []; setChipStates(g.id); } }); });
