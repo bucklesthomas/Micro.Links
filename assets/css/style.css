@@ -1410,7 +1410,7 @@ table.spec tbody tr:not(.spec-cls):hover th[scope="row"] a { color: var(--accent
 table.spec tbody tr:not(.spec-cls):hover td i, table.spec td.hl i { filter: brightness(.94); }
 table.spec thead th.hl span { color: var(--accent-ink); font-weight: 700; }
 table.spec .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-@media (max-width: 760px) { #spec .ab-aw { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; margin-right: -12px; } #spec .ab-aw::-webkit-scrollbar { display: none; } #spec .sp-chip { flex: none; } table.spec .spec-corner { min-width: 0; } table.spec tbody th[scope="row"] { white-space: normal; min-width: 120px; max-width: 140px; font-size: 13px; } .spectrum-wrap .af-card { padding-left: 12px; padding-right: 12px; } }
+@media (max-width: 760px) { #spec .ab-aw { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; margin-right: -12px; } #spec .ab-aw::-webkit-scrollbar { display: none; } #spec .sp-chip { flex: none; } table.spec .spec-corner { min-width: 0; } table.spec tbody th[scope="row"] { white-space: normal; min-width: 120px; max-width: 140px; font-size: 13px; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; } .spectrum-wrap .af-card { padding-left: 12px; padding-right: 12px; } }
 
 /* ── PK/PD page ───────────────────────────────────────── */
 .pk-wrap { max-width: 1120px; }
