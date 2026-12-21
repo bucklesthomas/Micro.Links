@@ -2640,3 +2640,13 @@ body.one-item .ie-disclaimer { margin-top: 24px; }
 .footer-check { margin: 0 0 6px; }
 .footer-check .pm-check { display: inline-flex; align-items: center; gap: 6px; }
 .footer-check .pm-check::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--low); }
+/* Organism match landing: roomier group buttons, high scores as coloured percentages underneath */
+.om-lead { margin: 4px 0 14px; font-size: 16px; }
+.om-decks { gap: 12px; }
+.om-decks .opt { padding: 14px 16px; min-height: 64px; }
+.om-hst { margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--line); }
+.om-hst-h { margin: 0 0 10px; font-size: 18px; }
+.om-hst-h small { font-size: 13px; font-weight: 400; color: var(--muted); }
+.om-hst td { vertical-align: middle; }
+.om-pct { display: inline-block; min-width: 52px; padding: 3px 9px; border-radius: 999px; color: #fff; text-align: center; font-variant-numeric: tabular-nums; }
+.om-raw { margin-left: 8px; color: var(--muted); }

@@ -73,15 +73,20 @@
   function menu() {
     host.innerHTML = '<p class="om-lead">Choose a group to play:</p><div class="opts wide om-decks">' + DECKS.map(function (d, i) {
       var n = inDeck(d).length; if (n < 2) return '';
-      return '<button type="button" class="opt" data-deck="' + i + '"><span class="opt-text"><b>' + esc(d[0]) + '</b><small>' + n + ' organisms' + (best(d) != null ? ' · best ' + best(d) + ' / ' + n : '') + '</small></span></button>';
+      return '<button type="button" class="opt" data-deck="' + i + '"><span class="opt-text"><b>' + esc(d[0]) + '</b><small>' + n + ' organisms</small></span></button>';
     }).join('') + '</div>' + table();
   }
   // Always-visible high-score table under the group buttons.
   function canStore() { try { localStorage.setItem('om-t', '1'); localStorage.removeItem('om-t'); return true; } catch (e) { return false; } }
+  // Percentage of the maximum marks, graded from red (0%) through amber to dark green (100%).
+  function pct(b, n) {
+    var p = Math.max(0, Math.min(100, Math.round(100 * b / n))), hue = Math.round(p * 1.3), lig = 46 - Math.round(p * 0.18);
+    return '<b class="om-pct" style="background:hsl(' + hue + ' 70% ' + lig + '%)">' + p + '%</b>';
+  }
   function table() {
     if (!canStore()) return '<p class="ab-note om-hst">High scores can’t be saved in this browser (storage is blocked, e.g. private browsing).</p>';
-    return '<div class="om-hst"><p class="org-lab">Your high scores (this browser)</p><table class="ab-tbl"><tbody>' + DECKS.map(function (d) {
-      var b = best(d); return '<tr><th scope="row">' + esc(d[0]) + '</th><td>' + (b == null ? '<span class="om-none">Not finished yet</span>' : '<b>' + b + '</b> / ' + d[1].length) + '</td></tr>';
+    return '<div class="om-hst"><h3 class="om-hst-h">Your high scores <small>(this browser)</small></h3><table class="ab-tbl"><tbody>' + DECKS.map(function (d) {
+      var b = best(d); return '<tr><th scope="row">' + esc(d[0]) + '</th><td>' + (b == null ? '<span class="om-none">Not finished yet</span>' : pct(b, d[1].length) + ' <small class="om-raw">' + b + ' / ' + d[1].length + '</small>') + '</td></tr>';
     }).join('') + '</tbody></table><p class="ab-note">A score is saved when you match every organism in a group.</p></div>';
   }
 
