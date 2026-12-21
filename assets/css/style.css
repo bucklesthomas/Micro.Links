@@ -1376,7 +1376,7 @@ button.opt { font: inherit; color: var(--ink); }
 .sp-key { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 14px; font-family: var(--sans); font-size: 13px; color: var(--muted); }
 .sp-key span { display: inline-flex; align-items: center; gap: 6px; }
 .sp-key i { display: inline-block; width: 14px; height: 14px; border-radius: 3px; }
-.spec-scroll { max-height: 80vh; overflow: auto; }
+.spec-scroll { position: relative; max-height: 80vh; overflow: auto; }
 table.spec { width: auto; border-collapse: separate; border-spacing: 0; font-family: var(--sans); }
 /* Sticky header cells (works in Safari too). Whole-pixel row heights and overlapping offsets, plus a solid
    shadow below each row, so nothing shows through between or above the header rows when scrolling. */
