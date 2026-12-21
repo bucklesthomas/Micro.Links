@@ -64,7 +64,7 @@ sections:
     p: Complicated SAB after bloodstream clearance
     i: Two doses of dalbavancin
     c: Standard IV therapy
-    o: Dalbavancin not superior on desirability of outcome ranking; outcomes broadly similar
+    o: Not superior on desirability of outcome ranking; clinical efficacy 73% vs 72% (non-inferior)
     takeaway: Dalbavancin is an option where prolonged IV access is a problem; check the paper for detail
     pubmed: dalbavancin Staphylococcus aureus JAMA[ta] 2025[dp]
 - title: Endocarditis

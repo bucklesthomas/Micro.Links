@@ -129,6 +129,10 @@
    "gepotidacin"
   ],
   [
+   "Dalbavancin",
+   "dalbavancin"
+  ],
+  [
    "Temocillin",
    "temocillin"
   ],
@@ -1587,6 +1591,15 @@
     [
      "Lower UTI (cystitis)",
      "/diseases/#dz-cystitis"
+    ]
+   ],
+   "o": []
+  },
+  "dalbavancin": {
+   "g": [
+    [
+     "S. aureus bacteraemia",
+     "/diseases/#dz-sab"
     ]
    ],
    "o": []

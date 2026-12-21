@@ -1690,6 +1690,93 @@
    "site": ""
   },
   {
+   "name": "Dalbavancin",
+   "cls": "Glycopeptides and lipopeptides",
+   "aware": "Reserve",
+   "routes": "IV",
+   "brands": "xydalba, lipoglycopeptide, long-acting glycopeptide",
+   "dose": [
+    [
+     "IV, skin and soft tissue (licensed)",
+     "1500 mg single dose, or 1000 mg then 500 mg one week later; each infused over 30 minutes",
+     [
+      [
+       "UK SmPC (Xydalba)",
+       "https://www.medicines.org.uk/emc/product/2270/smpc"
+      ],
+      [
+       "SAPG OPAT 2023",
+       "https://rightdecisions.scot.nhs.uk/media/2opdoh2d/202302-sapg-opatgoodprescribing-dalbavancin.pdf"
+      ]
+     ]
+    ],
+    [
+     "IV, bone and joint, first-stage revision (off licence)",
+     "1500 mg on days 1 and 8 (equivalent to about 4–6 weeks)",
+     [
+      [
+       "SAPG OPAT 2023",
+       "https://rightdecisions.scot.nhs.uk/media/2opdoh2d/202302-sapg-opatgoodprescribing-dalbavancin.pdf"
+      ]
+     ]
+    ],
+    [
+     "IV, implant retention or endocarditis (off licence, specialist)",
+     "1000 mg on day 1, then 500 mg weekly from day 8; duration by source and oral options",
+     [
+      [
+       "SAPG OPAT 2023",
+       "https://rightdecisions.scot.nhs.uk/media/2opdoh2d/202302-sapg-opatgoodprescribing-dalbavancin.pdf"
+      ]
+     ]
+    ],
+    [
+     "IV, S. aureus bacteraemia after clearance (off licence, specialist)",
+     "Uncomplicated: 1500 mg once if 7 days or less since the last positive culture, 1000 mg once if longer (SAPG). Complicated: 1500 mg on days 1 and 8 (DOTS trial)",
+     [
+      [
+       "SAPG OPAT 2023",
+       "https://rightdecisions.scot.nhs.uk/media/2opdoh2d/202302-sapg-opatgoodprescribing-dalbavancin.pdf"
+      ],
+      [
+       "DOTS (JAMA 2025)",
+       "https://pmc.ncbi.nlm.nih.gov/articles/pmid/40802264"
+      ]
+     ]
+    ]
+   ],
+   "uses": [
+    "Acute bacterial skin and soft tissue infection when daily IV treatment or a line is best avoided",
+    "OPAT for Gram-positive bone and joint infection, S. aureus bacteraemia or endocarditis, including MRSA (off licence, infection specialist decision)",
+    "DOTS: two doses were not superior to standard IV therapy for complicated S. aureus bacteraemia, but clinical efficacy was non-inferior; left-sided endocarditis was excluded"
+   ],
+   "pkpd": {
+    "idx": "fAUC/MIC",
+    "target": "Very long half-life: one or two doses give weeks of cover"
+   },
+   "pk": {
+    "t12": "≈ 15 days (372 hours)",
+    "pb": "≈ 93%",
+    "f": "IV only",
+    "elim": "Renal (≈ 19–33% unchanged) and faecal",
+    "pen": "Skin blister fluid ≈ 60% of plasma"
+   },
+   "tdm": "No drug levels needed. During repeated dosing: weekly U&E, LFTs, CRP and FBC (SAPG).",
+   "renal": "CrCl < 30 mL/min and not on regular haemodialysis: 1000 mg once, or 750 mg then 375 mg a week later. No adjustment for regular haemodialysis or CrCl 30 or more.",
+   "cautions": [
+    "Dilute in 5% glucose only: not sodium chloride",
+    "Stays in the body for weeks: adverse reactions may be prolonged",
+    "Possible cross-allergy with vancomycin and teicoplanin",
+    "Flushing, urticaria or itching during the infusion: slow or stop it",
+    "Not active against VanA enterococci; no clinical trial evidence in other enterococci",
+    "Avoid in pregnancy unless the benefit clearly outweighs the risk"
+   ],
+   "ir": [],
+   "cov": "2222221101000000000000110000",
+   "id": "dalbavancin",
+   "site": ""
+  },
+  {
    "name": "Daptomycin",
    "cls": "Glycopeptides and lipopeptides",
    "aware": "Reserve",
