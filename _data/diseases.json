@@ -867,7 +867,7 @@
    ],
    "cause": "N. meningitidis and S. pneumoniae in adults; GBS, E. coli and Listeria in neonates; Listeria if >60 y, pregnant or immunosuppressed.",
    "clin": "Fever, headache, neck stiffness, photophobia, confusion; non-blanching rash in meningococcal sepsis. Infants: bulging fontanelle, poor feeding.",
-   "pearl": "CT first only if focal signs, GCS ≤12 or papilloedema. Terminal complement deficiency predisposes to recurrent Neisseria.",
+   "pearl": "CT first only for new focal signs (including seizures or posturing), abnormal pupils, GCS 9 or less, or a rapid or sustained fall in consciousness (NICE NG240). Terminal complement deficiency predisposes to recurrent Neisseria.",
    "trial": [
     "European Dexamethasone Study",
     "de Gans 2002, NEJM",
@@ -947,7 +947,7 @@
    "n": "Infective endocarditis",
    "g": "Heart, blood and lines",
    "syn": "endocarditis ie valve vegetation",
-   "s": "Three sets of blood cultures before antibiotics if stable; echo; modified Duke criteria; endocarditis team.",
+   "s": "Three sets of blood cultures before antibiotics if stable; echo; 2023 Duke–ISCVID criteria; endocarditis team.",
    "dx": [
     "Blood cultures ×3 from separate venepunctures",
     "TTE then TOE",
@@ -1012,11 +1012,11 @@
    ],
    "cause": "MSSA and MRSA from lines, skin and soft tissue, injecting drug use, surgical sites; 30-day mortality ~20–30%.",
    "clin": "Fever, rigors; metastatic foci in spine, joints, psoas, valves and lungs. Persistent bacteraemia suggests an undrained focus or endocarditis.",
-   "pearl": "Never dismiss as a contaminant. Cefazolin is an alternative to flucloxacillin; vancomycin is inferior for MSSA.",
+   "pearl": "Never dismiss as a contaminant. For MSSA, cefazolin is as effective as flucloxacillin with less kidney injury (SNAP 2026); vancomycin is inferior for MSSA.",
    "trial": [
-    "ARREST",
-    "Thwaites 2018, Lancet",
-    "Adjunctive rifampicin did not improve outcome in S. aureus bacteraemia, though it reduced recurrence."
+    "SNAP",
+    "NEJM 2026",
+    "Cefazolin was non-inferior to flucloxacillin for 90-day mortality in MSSA bacteraemia, with less acute kidney injury."
    ]
   },
   {
@@ -1072,8 +1072,8 @@
    "notes": [],
    "src": [
     [
-     "NICE NG51 sepsis",
-     "https://www.nice.org.uk/guidance/ng51"
+     "NICE NG253 sepsis",
+     "https://www.nice.org.uk/guidance/ng253"
     ],
     [
      "MERINO trial (JAMA 2018)",
@@ -1108,8 +1108,16 @@
    "notes": [],
    "src": [
     [
-     "NICE NG51",
-     "https://www.nice.org.uk/guidance/ng51"
+     "NICE NG253 (16 and over)",
+     "https://www.nice.org.uk/guidance/ng253"
+    ],
+    [
+     "NICE NG254 (under 16)",
+     "https://www.nice.org.uk/guidance/ng254"
+    ],
+    [
+     "NICE NG255 (pregnancy)",
+     "https://www.nice.org.uk/guidance/ng255"
     ]
    ],
    "site": [
@@ -1133,7 +1141,7 @@
     "Stool GDH and toxin testing",
     "WCC, creatinine and lactate for severity"
    ],
-   "rx": "First episode: vancomycin 125 mg QDS orally for 10 days. Recurrence or high risk of recurrence: fidaxomicin 200 mg BD for 10 days.",
+   "rx": "First episode: vancomycin 125 mg QDS orally for 10 days. Second line or recurrence: fidaxomicin 200 mg BD for 10 days.",
    "alt": "",
    "dur": "10 days.",
    "ipc": "Side room with enteric precautions; soap and water handwashing.",
@@ -1668,7 +1676,7 @@
     "Stool PCR or antigen"
    ],
    "rx": "Metronidazole 400 mg TDS for 5 days (or 2 g OD for 3 days).",
-   "alt": "Tinidazole 2 g single dose.",
+   "alt": "Tinidazole 2 g single dose (check UK availability with pharmacy).",
    "dur": "3–5 days.",
    "ipc": "Exclude risk groups until 48 hours free of symptoms.",
    "notes": [],
@@ -1725,12 +1733,17 @@
    "dur": "Women 3 days; men and pregnancy 7 days.",
    "ipc": "Remove or change catheters; avoid catheter dipsticks; prophylaxis for recurrent UTI after review; cranberry evidence weak.",
    "notes": [
-    "Pregnancy: nitrofurantoin (avoid at term); amoxicillin or cefalexin by culture."
+    "Pregnancy: nitrofurantoin (avoid at term); amoxicillin or cefalexin by culture.",
+    "Gepotidacin was licensed in the UK in August 2025 for uncomplicated UTI in women and girls aged 12 and over: follow local policy."
    ],
    "src": [
     [
      "NICE NG109",
      "https://www.nice.org.uk/guidance/ng109"
+    ],
+    [
+     "MHRA gepotidacin approval",
+     "https://www.gov.uk/government/news/mhra-approves-uks-first-new-type-of-antibiotic-for-urinary-tract-infections-in-nearly-30-years"
     ]
    ],
    "site": [
@@ -1859,18 +1872,23 @@
    "n": "Gonorrhoea",
    "g": "Sexual health",
    "syn": "gonorrhoea gonorrhea neisseria gonorrhoeae gc clap",
-   "s": "Culture before treatment when possible (resistance). Test of cure for all.",
+   "s": "Culture before treatment when possible (resistance). Test of cure for selected patients (see below).",
    "dx": [
     "NAAT plus culture from exposed sites"
    ],
-   "rx": "Ceftriaxone 1 g IM single dose. Ciprofloxacin 500 mg single dose if known susceptible.",
+   "rx": "Ceftriaxone 1 g IM single dose. Ciprofloxacin is no longer first line, even if susceptible (BASHH 2025).",
    "alt": "Refer to sexual health for allergy or resistance.",
    "dur": "Single dose.",
    "ipc": "Partner notification; screening of at-risk groups; 4CMenB offers partial cross-protection.",
    "notes": [
-    "Partner notification through sexual health services."
+    "Partner notification through sexual health services.",
+    "Test of cure (NAAT at least 2 weeks after treatment): pharyngeal infection, persistent symptoms, unknown susceptibility, treatment other than ceftriaxone, or pregnancy. Not routine for anogenital infection treated with ceftriaxone 1 g when the isolate is susceptible."
    ],
    "src": [
+    [
+     "BASHH gonorrhoea 2025",
+     "https://www.bashh.org/_userfiles/pages/files/gc_guideline_2025_final.pdf"
+    ],
     [
      "NICE CKS gonorrhoea",
      "https://cks.nice.org.uk/topics/gonorrhoea/"
@@ -1904,7 +1922,8 @@
    "dur": "7 days.",
    "ipc": "National Chlamydia Screening Programme for under-25s; partner notification; condoms.",
    "notes": [
-    "Partner notification."
+    "Partner notification.",
+    "DoxyPEP: doxycycline 200 mg once, within 24 hours and no later than 72 hours after sex (at most 200 mg in 24 hours). Recommended for GBMSM and trans women at raised risk of syphilis; case by case for others. It also protects against chlamydia, but not gonorrhoea."
    ],
    "src": [
     [
@@ -1914,6 +1933,10 @@
     [
      "BASHH guidelines",
      "https://www.bashh.org/resources/guidelines"
+    ],
+    [
+     "BASHH doxyPEP 2025",
+     "https://www.bashh.org/_userfiles/pages/files/guideline_doxypep_final_9thjune2025_v11.pdf"
     ]
    ],
    "site": [],
@@ -1940,11 +1963,17 @@
    "alt": "",
    "dur": "",
    "ipc": "Universal antenatal screening; partner notification; regular testing for MSM; treat pregnant women with penicillin (desensitise if allergic).",
-   "notes": [],
+   "notes": [
+    "DoxyPEP: doxycycline 200 mg once, within 24 hours and no later than 72 hours after sex (at most 200 mg in 24 hours). Recommended for GBMSM and trans women at raised risk of syphilis; case by case for others. Prevents syphilis and chlamydia, not gonorrhoea."
+   ],
    "src": [
     [
      "BASHH syphilis guideline",
      "https://pubmed.ncbi.nlm.nih.gov/?term=UK+national+guidelines+management+syphilis+BASHH"
+    ],
+    [
+     "BASHH doxyPEP 2025",
+     "https://www.bashh.org/_userfiles/pages/files/guideline_doxypep_final_9thjune2025_v11.pdf"
     ]
    ],
    "site": [],
@@ -2069,7 +2098,7 @@
    "rx": "First episode: aciclovir 400 mg TDS or valaciclovir 500 mg BD.",
    "alt": "",
    "dur": "5 days.",
-   "ipc": "Condoms reduce but don’t abolish risk; suppressive therapy reduces transmission. Near term: aciclovir from 36 weeks if recurrent.",
+   "ipc": "Condoms reduce but don’t abolish risk; suppressive therapy reduces transmission. Pregnancy: suppressive aciclovir 400 mg TDS from 32 weeks (400 mg BD from 22 weeks if high risk of preterm birth).",
    "notes": [
     "Late pregnancy: discuss with obstetrics and sexual health."
    ],
@@ -2081,6 +2110,10 @@
     [
      "BASHH guidelines",
      "https://www.bashh.org/resources/guidelines"
+    ],
+    [
+     "BASHH/RCOG herpes in pregnancy 2024",
+     "https://bashh.org/_userfiles/pages/files/clarkeetal2024jointbritishassociationforsexualhealthandhivandroyalcollegeofobstetriciansand.pdf"
     ]
    ],
    "site": [],
@@ -2156,7 +2189,8 @@
    "dur": "7 days.",
    "ipc": "Airborne and contact precautions until all lesions crusted.",
    "notes": [
-    "Post-exposure for susceptible high-risk contacts (pregnant, immunosuppressed): oral aciclovir or valaciclovir from day 7 to 14 after exposure (UKHSA)."
+    "Post-exposure for susceptible high-risk contacts (pregnant, immunosuppressed): oral aciclovir or valaciclovir from day 7 to 14 after exposure (UKHSA).",
+    "Vaccination: MMRV replaced MMR in the routine childhood schedule on 1 January 2026 (12 and 18 months). A single-dose catch-up for children born January 2020 to August 2022 runs from November 2026 to March 2028."
    ],
    "src": [
     [
@@ -2166,6 +2200,10 @@
     [
      "Green Book chapter 34",
      "https://www.gov.uk/government/publications/varicella-the-green-book-chapter-34"
+    ],
+    [
+     "UKHSA MMRV vaccination",
+     "https://www.gov.uk/government/publications/mmrv-programme-information-for-healthcare-practitioners/mmrv-vaccination-information-for-healthcare-professionals"
     ]
    ],
    "site": [
@@ -2193,7 +2231,8 @@
    "dur": "",
    "ipc": "Airborne precautions (negative-pressure room) from 4 days before to 4 days after rash onset. Notify on suspicion.",
    "notes": [
-    "Exposed contacts: MMR within 72 hours, or immunoglobulin within 6 days: IM HNIG for pregnant women and infants under 6 months, IVIG 0.4 g/kg for immunosuppressed contacts (UKHSA 2026)."
+    "Exposed contacts: MMR within 72 hours, or immunoglobulin within 6 days: IM HNIG for pregnant women and infants under 6 months, IVIG 0.4 g/kg for immunosuppressed contacts (UKHSA 2026).",
+    "Vaccination: MMRV replaced MMR in the routine childhood schedule on 1 January 2026 (12 and 18 months). MMR is still used for people born before 2020."
    ],
    "src": [
     [
@@ -2207,6 +2246,10 @@
     [
      "Notifiable diseases (UKHSA)",
      "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
+    ],
+    [
+     "UKHSA MMRV vaccination",
+     "https://www.gov.uk/government/publications/mmrv-programme-information-for-healthcare-practitioners/mmrv-vaccination-information-for-healthcare-professionals"
     ]
    ],
    "site": [
@@ -2233,7 +2276,9 @@
    "alt": "",
    "dur": "",
    "ipc": "Notifiable. Exclude for 5 days after onset of swelling; droplet precautions.",
-   "notes": [],
+   "notes": [
+    "Vaccination: MMRV replaced MMR in the routine childhood schedule on 1 January 2026 (12 and 18 months). MMR is still used for people born before 2020."
+   ],
    "src": [
     [
      "Green Book chapter 23",
@@ -2242,6 +2287,10 @@
     [
      "Notifiable diseases (UKHSA)",
      "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
+    ],
+    [
+     "UKHSA MMRV vaccination",
+     "https://www.gov.uk/government/publications/mmrv-programme-information-for-healthcare-practitioners/mmrv-vaccination-information-for-healthcare-professionals"
     ]
    ],
    "site": [
@@ -2444,7 +2493,7 @@
    "rx": "Supportive.",
    "alt": "",
    "dur": "",
-   "ipc": "Notifiable. Exclude for 5 days from the onset of the rash. Prevention is two doses of MMR.",
+   "ipc": "Notifiable. Exclude for 5 days from the onset of the rash. Prevention is two doses of a rubella-containing vaccine: MMRV has replaced MMR in the routine childhood schedule since January 2026; MMR is still used for people born before 2020.",
    "notes": [
     "Infection in the first 16 weeks of pregnancy carries a high risk of congenital rubella syndrome (deafness, cataracts, heart defects)."
    ],
@@ -2456,6 +2505,10 @@
     [
      "Green Book chapter 28: rubella",
      "https://www.gov.uk/government/publications/rubella-the-green-book-chapter-28"
+    ],
+    [
+     "UKHSA MMRV vaccination",
+     "https://www.gov.uk/government/publications/mmrv-programme-information-for-healthcare-practitioners/mmrv-vaccination-information-for-healthcare-professionals"
     ]
    ],
    "site": [
@@ -2475,10 +2528,10 @@
     "Lesion swab for mpox PCR (tell the laboratory)",
     "Sexual health screen"
    ],
-   "rx": "Supportive. Tecovirimat for severe disease or high risk, via national guidance.",
+   "rx": "Supportive. Tecovirimat only on specialist advice: four placebo-controlled trials found no benefit, and the EU withdrew the mpox indication in May 2026.",
    "alt": "",
    "dur": "",
-   "ipc": "Isolate; check UKHSA for the current infection-control status of each clade. Notifiable.",
+   "ipc": "Isolate; contact and droplet precautions if well with limited lesions; airborne precautions for respiratory symptoms, severe or extensive disease, or aerosol-generating procedures. No longer an HCID (any clade) since March 2025. Notifiable.",
    "notes": [
     "Vaccine (MVA-BN) for contacts, ideally within 4 days of exposure."
    ],
@@ -2490,6 +2543,14 @@
     [
      "Notifiable diseases (UKHSA)",
      "https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report"
+    ],
+    [
+     "NHS England mpox management",
+     "https://www.england.nhs.uk/long-read/management-of-mpox-following-removal-of-hcid-status/"
+    ],
+    [
+     "EMA tecovirimat referral 2026",
+     "https://www.ema.europa.eu/de/medicines/human/referrals/tecovirimat-siga"
     ]
    ],
    "site": [
@@ -2556,7 +2617,7 @@
     ]
    ],
    "cause": "Plasmodium falciparum via female Anopheles; sub-Saharan Africa; VFR travellers highest risk. Incubation ≥7 days, usually within 3 months.",
-   "clin": "Fever, rigors, headache, myalgia, diarrhoea. Severe: impaired consciousness, seizures, acidosis, hypoglycaemia, AKI, ARDS, Hb <80, parasitaemia ≥2%.",
+   "clin": "Fever, rigors, headache, myalgia, diarrhoea. Severe: impaired consciousness, seizures, acidosis, hypoglycaemia, AKI, ARDS, Hb ≤80, parasitaemia >10%. Give IV treatment if parasitaemia is >2%, even if the patient looks well.",
    "pearl": "Delayed haemolysis after artesunate — check FBC at 2–4 weeks. P. vivax/ovale hypnozoites: primaquine after G6PD.",
    "trial": [
     "SEAQUAMAT & AQUAMAT",
@@ -2933,7 +2994,7 @@
    "dx": [
     "Blood cultures (line and peripheral)"
    ],
-   "rx": "Piperacillin–tazobactam 4.5 g QDS IV per local policy.",
+   "rx": "Piperacillin–tazobactam 4.5 g IV every 6–8 hours, per local policy.",
    "alt": "",
    "dur": "",
    "ipc": "Quinolone prophylaxis in some high-risk haematology patients; G-CSF; neutropenic diet and line care; posaconazole in AML induction.",
@@ -3002,17 +3063,17 @@
    "s": "Never a contaminant.",
    "dx": [
     "Repeat blood cultures until negative",
-    "Eye examination, echo if persistent"
+    "Eye examination and echo in selected patients (see below)"
    ],
    "rx": "An echinocandin first; step down to fluconazole if susceptible and stable.",
    "alt": "",
    "dur": "14 days after the first negative culture.",
-   "ipc": "Echocardiography and fundoscopy in all candidaemia; C. auris: single room, contact precautions, admission screening (groin, axilla, nose).",
+   "ipc": "Echocardiography if endocarditis is suspected, candidaemia persists, or there is valve disease or a cardiac device. Fundoscopy for eye symptoms, persistent candidaemia, immunosuppression, or patients who cannot report symptoms. C. auris: single room, contact precautions, admission screening (groin, axilla, nose).",
    "notes": [],
    "src": [
     [
-     "ESCMID/ECMM candida guideline",
-     "https://pubmed.ncbi.nlm.nih.gov/?term=ESCMID+guideline+diagnosis+management+Candida+diseases+2012+non-neutropenic+adult"
+     "ECMM/ISHAM/ASM candidiasis guideline 2025",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=global+guideline+diagnosis+management+candidiasis+ECMM+ISHAM+ASM+2025"
     ],
     [
      "IDSA candidiasis guideline 2016",

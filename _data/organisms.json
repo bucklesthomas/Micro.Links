@@ -625,7 +625,7 @@
     "Highest risk with clindamycin, cephalosporins, co-amoxiclav and quinolones.",
     "Isolate with enteric precautions; alcohol gel does not kill spores."
    ],
-   "tx": "Oral vancomycin 125 mg every 6 hours for 10 days, or fidaxomicin 200 mg every 12 hours for 10 days.",
+   "tx": "Oral vancomycin 125 mg every 6 hours for 10 days. Second line: fidaxomicin 200 mg every 12 hours for 10 days.",
    "alt": "Recurrence: fidaxomicin; consider faecal microbiota transplant after multiple recurrences. See the C. difficile guide.",
    "links": [
     [
@@ -647,7 +647,7 @@
    ],
    "id": "clostridioides-difficile",
    "pearls": [
-    "C. difficile: oral vancomycin or fidaxomicin; faecal transplant for multiple recurrences."
+    "C. difficile: oral vancomycin first line, fidaxomicin second line or for recurrence; faecal transplant for multiple recurrences."
    ],
    "src": [
     [
@@ -1382,11 +1382,11 @@
    "bp": "Neisseria gonorrhoeae",
    "facts": [
     "Urethritis, cervicitis, pharyngeal and rectal infection; disseminated gonococcal infection (arthritis, rash).",
-    "Ceftriaxone-resistant strains are rising: always culture before treatment and test of cure.",
+    "Ceftriaxone-resistant strains are rising: always culture before treatment. Test of cure for pharyngeal infection, persistent symptoms, unknown susceptibility, non-ceftriaxone treatment or pregnancy (BASHH 2025).",
     "Refer to sexual health for partner notification."
    ],
    "tx": "Ceftriaxone 1 g IM single dose (BASHH).",
-   "alt": "If susceptibility known: ciprofloxacin 500 mg orally single dose. Disseminated infection: ceftriaxone 1 g IV daily.",
+   "alt": "Ciprofloxacin is no longer first line, even if susceptible: use only if clinically appropriate. Disseminated infection: ceftriaxone 1 g IV daily.",
    "links": [
     [
      "Pelvic inflammatory disease (disease page)",
@@ -2066,7 +2066,7 @@
    ],
    "dx": "Fourth-generation antigen/antibody test (window about 45 days); confirm on a second sample. Viral load and CD4 count at diagnosis.",
    "tx": "Antiretroviral therapy for everyone with HIV, started promptly by an HIV clinic. BHIVA 2025 preferred first line: Biktarvy, dolutegravir plus emtricitabine/tenofovir, or Dovato (dolutegravir/lamivudine).",
-   "alt": "PEP after a significant exposure: Truvada plus raltegravir for 28 days, ideally within 24 hours (and no later than 72 hours). PrEP: oral Truvada, or long-acting cabotegravir for people who cannot take oral PrEP (NICE TA1106).",
+   "alt": "PEP after a significant exposure: Truvada plus raltegravir for 28 days, ideally within 24 hours (and no later than 72 hours). PrEP: oral Truvada, or long-acting cabotegravir for people who cannot take oral PrEP (NICE TA1106). NICE draft guidance (September 2026) did not recommend lenacapavir for PrEP; check for a final decision.",
    "pearls": [
     "Always check interactions on the Liverpool HIV checker before prescribing anything to someone on antiretrovirals, especially with ritonavir or cobicistat boosters.",
     "Never stop emtricitabine, lamivudine or tenofovir in hepatitis B co-infection without specialist advice: risk of a severe HBV flare."
@@ -2380,7 +2380,7 @@
    "syn": "rsv respiratory syncytial bronchiolitis",
    "facts": [
     "Bronchiolitis in infants; pneumonia in older adults and transplant recipients.",
-    "UK vaccine programme for older adults and in pregnancy since 2024."
+    "UK vaccination (since 2024): in pregnancy, and older adults. In England that is now everyone aged 75 and over, residents of care homes for older adults, and from September 2026 people aged 65 to 74 with chronic respiratory disease or immunosuppression."
    ],
    "dx": "Respiratory PCR.",
    "tx": "Supportive care.",
@@ -2930,7 +2930,7 @@
    ],
    "dx": "Lesion swab for orthopoxvirus/mpox PCR; inform the laboratory.",
    "tx": "Supportive.",
-   "alt": "Severe disease or high risk: tecovirimat via national guidance. Vaccine for eligible contacts and groups.",
+   "alt": "Tecovirimat only on specialist advice: trials found no benefit, and the EU withdrew the mpox indication in 2026. Vaccine for eligible contacts and groups.",
    "links": [
     [
      "Mpox (disease page)",
@@ -3082,7 +3082,7 @@
     "P. knowlesi (South-East Asia) can also be rapidly severe: manage like falciparum."
    ],
    "dx": "Thick and thin blood films plus a rapid antigen test, repeated at 12–24 hours and again if negative (three sets). Parasitaemia on the thin film guides severity.",
-   "tx": "Severe or ≥ 2% parasitaemia: IV artesunate 2.4 mg/kg at 0, 12 and 24 hours, then daily. Uncomplicated: artemether–lumefantrine (Riamet), 6 doses over 60 hours.",
+   "tx": "Severe, or parasitaemia over 2%: IV artesunate 2.4 mg/kg at 0, 12 and 24 hours, then daily. Uncomplicated: artemether–lumefantrine (Riamet), 6 doses over 60 hours.",
    "alt": "Atovaquone–proguanil or artenimol–piperaquine are alternatives for uncomplicated malaria. Admit all falciparum malaria.",
    "pearls": [
     "Hypoglycaemia: check glucose often, especially with quinine and in pregnancy.",
@@ -3240,7 +3240,7 @@
    ],
    "dx": "Stool antigen or PCR (more sensitive than microscopy).",
    "tx": "Metronidazole 400 mg 3 times daily for 5 days (or 2 g once daily for 3 days).",
-   "alt": "Tinidazole 2 g single dose. Treatment failure: repeat with a different class (e.g. albendazole or nitazoxanide) with specialist advice.",
+   "alt": "Tinidazole 2 g single dose (check UK availability with pharmacy). Treatment failure: repeat with a different class (e.g. albendazole or nitazoxanide) with specialist advice.",
    "links": [
     [
      "Giardiasis (disease page)",
@@ -4419,7 +4419,7 @@
      ],
      [
       "C. difficile",
-      "oral vancomycin or fidaxomicin; faecal transplant for multiple recurrences.",
+      "oral vancomycin first line, fidaxomicin second line or for recurrence; faecal transplant for multiple recurrences.",
       "clostridioides-difficile"
      ],
      [

@@ -17,6 +17,10 @@
    "ceftazidime-avibactam"
   ],
   [
+   "Aztreonam–avibactam",
+   "aztreonam-avibactam"
+  ],
+  [
    "Benzylpenicillin",
    "benzylpenicillin"
   ],
@@ -119,6 +123,10 @@
   [
    "Fidaxomicin",
    "fidaxomicin"
+  ],
+  [
+   "Gepotidacin",
+   "gepotidacin"
   ],
   [
    "Temocillin",
@@ -1564,6 +1572,24 @@
      "clostridioides-difficile"
     ]
    ]
+  },
+  "aztreonam-avibactam": {
+   "g": [
+    [
+     "Gram-negative bacteraemia",
+     "/diseases/#dz-gnb"
+    ]
+   ],
+   "o": []
+  },
+  "gepotidacin": {
+   "g": [
+    [
+     "Lower UTI (cystitis)",
+     "/diseases/#dz-cystitis"
+    ]
+   ],
+   "o": []
   }
  }
 }

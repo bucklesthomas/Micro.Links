@@ -17,7 +17,7 @@
     mvb: ['Meropenem–vaborbactam', '2 g/2 g every 8 hours over 3 hours', '', 'UK licensed (Vaborem)'],
     irl: ['Imipenem–relebactam', '500 mg/500 mg/250 mg every 6 hours over 30 minutes', '', 'UK licensed (Recarbrio)'],
     fdc: ['Cefiderocol', '2 g every 8 hours over 3 hours (every 6 hours if creatinine clearance 120 mL/min or more)', 'cefiderocol', 'UK licensed (Fetcroja); in England funded through the NHS antimicrobial subscription model'],
-    aza: ['Aztreonam–avibactam', '2 g/0.67 g loading dose over 3 hours, then 1.5 g/0.5 g every 6 hours over 3 hours (creatinine clearance over 50)', '', 'UK licensed (Emblaveo)'],
+    aza: ['Aztreonam–avibactam', '2 g/0.67 g loading dose over 3 hours, then 1.5 g/0.5 g every 6 hours over 3 hours (creatinine clearance over 50)', 'aztreonam-avibactam', 'UK licensed (Emblaveo)'],
     czaatm: ['Ceftazidime–avibactam plus aztreonam', 'Ceftazidime–avibactam 2.5 g every 8 hours plus aztreonam 2 g every 8 hours, infused together over 3 hours (IDSA)', 'ceftazidime-avibactam', 'Both UK licensed; the combination is off licence'],
     c_t: ['Ceftolozane–tazobactam', '1.5 g every 8 hours (urinary, intra-abdominal); 3 g every 8 hours for pneumonia and most other invasive infections', 'ceftolozane-tazobactam', 'UK licensed (Zerbaxa)'],
     col: ['Colistimethate', '9 million units loading dose, then 4.5 million units every 12 hours', 'colistin', 'UK licensed (Colomycin, Promixin)'],

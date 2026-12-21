@@ -152,7 +152,7 @@
   "Tetracyclines": "Bind the 30S ribosome (bacteriostatic). Broad spectrum including atypicals and many intracellular organisms.",
   "Quinolones": "Inhibit DNA gyrase and topoisomerase IV (bactericidal). Concentration-dependent: fAUC/MIC ≥ 100–125 for Gram-negatives, ≥ 30–50 for pneumococcus. Excellent oral bioavailability.",
   "Folate antagonists": "Block folate synthesis (trimethoprim: dihydrofolate reductase; sulfamethoxazole: dihydropteroate synthase).",
-  "Urinary agents": "Concentrated in urine with little or no useful level in blood or tissue: lower urinary tract infection only.",
+  "Urinary agents": "For lower urinary tract infection only. Most are concentrated in urine, with little or no useful level in blood or tissue.",
   "Nitroimidazoles": "Reduced inside anaerobes to radicals that damage DNA (bactericidal). Concentration-dependent.",
   "Polymyxins": "Cationic peptides that disrupt the outer membrane of Gram-negatives (bactericidal). Narrow therapeutic window.",
   "Other agents": "Assorted mechanisms (see each drug).",
@@ -1300,6 +1300,52 @@
    ],
    "cov": "0000000000200110022210000000",
    "id": "aztreonam",
+   "tdm": "",
+   "site": ""
+  },
+  {
+   "name": "Aztreonam–avibactam",
+   "cls": "Carbapenems and monobactams",
+   "aware": "Not listed",
+   "routes": "IV",
+   "brands": "emblaveo, atm-avi",
+   "dose": [
+    [
+     "IV (CrCl over 50 mL/min)",
+     "2 g/0.67 g loading dose, then 1.5 g/0.5 g every 6 hours, each infused over 3 hours",
+     [
+      [
+       "UK SmPC (Emblaveo)",
+       "https://www.medicines.org.uk/emc/product/15895/smpc"
+      ]
+     ]
+    ]
+   ],
+   "uses": [
+    "Metallo-β-lactamase producers (NDM, VIM, IMP), and KPC or OXA-48 producers, with limited options (microbiology advice)",
+    "Licensed for complicated intra-abdominal infection, complicated UTI, hospital-acquired and ventilator-associated pneumonia"
+   ],
+   "pkpd": {
+    "idx": "fT>MIC",
+    "target": "Aztreonam fT>MIC, with avibactam above a threshold concentration"
+   },
+   "pk": {
+    "t12": "≈ 2–3 hours",
+    "pb": "Aztreonam ≈ 38%, avibactam ≈ 8%",
+    "f": "IV only",
+    "elim": "Renal",
+    "pen": "Avibactam in lung lining fluid ≈ 30% of plasma"
+   },
+   "renal": "Reduce dose when CrCl ≤ 50 mL/min. CrCl 31–50: usual loading dose, then 0.75 g/0.25 g every 6 hours. CrCl 16–30: 1.35 g/0.45 g loading, then 0.675 g/0.225 g every 8 hours. CrCl ≤ 15: only with renal replacement therapy.",
+   "cautions": [
+    "Last-line agent: microbiology approval",
+    "No useful activity against Gram-positives, anaerobes or most Acinetobacter: add metronidazole for intra-abdominal infection",
+    "Contraindicated after a severe reaction to any β-lactam",
+    "Monitor liver enzymes"
+   ],
+   "ir": [],
+   "cov": "0000000000222210122210000000",
+   "id": "aztreonam-avibactam",
    "tdm": "",
    "site": ""
   },
@@ -2453,6 +2499,57 @@
    "cov": "1110002110221100000000000000",
    "id": "fosfomycin",
    "tdm": ""
+  },
+  {
+   "name": "Gepotidacin",
+   "cls": "Urinary agents",
+   "aware": "Not listed",
+   "routes": "Oral",
+   "brands": "blujepa",
+   "dose": [
+    [
+     "Oral",
+     "1500 mg (two 750 mg tablets) every 12 hours for 5 days, after food",
+     [
+      [
+       "MHRA 2025",
+       "https://www.gov.uk/government/news/mhra-approves-uks-first-new-type-of-antibiotic-for-urinary-tract-infections-in-nearly-30-years"
+      ],
+      [
+       "US label (Blujepa)",
+       "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218230s001lbl.pdf"
+      ]
+     ]
+    ]
+   ],
+   "uses": [
+    "Uncomplicated lower UTI in women and girls aged 12 and over weighing at least 40 kg (UK licence, August 2025)",
+    "An option when first-line agents are unsuitable or resistant: follow local policy"
+   ],
+   "pkpd": {
+    "idx": "fAUC/MIC",
+    "target": "Bactericidal; blocks DNA gyrase and topoisomerase IV at a different site from quinolones"
+   },
+   "pk": {
+    "t12": "≈ 9 hours",
+    "pb": "≈ 25–41%",
+    "f": "≈ 45%",
+    "elim": "CYP3A4, faecal and renal",
+    "pen": "Licensed for lower UTI only"
+   },
+   "renal": "No adjustment for eGFR 30 or more; avoid below 30 or on dialysis (US label; check the UK SmPC).",
+   "cautions": [
+    "QT prolongation: avoid with other QT-prolonging drugs, significant cardiac disease or strong CYP3A4 inhibitors",
+    "Avoid with strong CYP3A4 inducers (e.g. rifampicin) and in severe hepatic impairment",
+    "Inhibits acetylcholinesterase: cholinergic effects, and interactions with neuromuscular blockers",
+    "Diarrhoea and nausea are common",
+    "Not for pyelonephritis or bacteraemia"
+   ],
+   "ir": [],
+   "cov": "0010001000221000000000000000",
+   "id": "gepotidacin",
+   "tdm": "",
+   "site": "Lower urinary tract only"
   },
   {
    "name": "Metronidazole",
@@ -3839,6 +3936,10 @@
       [
        "BIA 2024",
        "https://doi.org/10.1016/j.jinf.2024.106328"
+      ],
+      [
+       "UK SmPC",
+       "https://www.medicines.org.uk/emc/product/15513/smpc"
       ]
      ]
     ],
@@ -3849,6 +3950,10 @@
       [
        "CKS scabies",
        "https://cks.nice.org.uk/topics/scabies/"
+      ],
+      [
+       "UK SmPC",
+       "https://www.medicines.org.uk/emc/product/15513/smpc"
       ]
      ]
     ],
@@ -3880,7 +3985,7 @@
     "f": "Take on an empty stomach with water",
     "elim": "Hepatic (CYP3A4), faecal"
    },
-   "lic": "Unlicensed in the UK: supplied through hospital pharmacy.",
+   "lic": "Licensed in the UK (3 mg tablets, 2023) for strongyloidiasis, lymphatic filariasis (W. bancrofti) and scabies. Other uses are off licence.",
    "cautions": [
     "Exclude Loa loa before use in anyone from Central or West Africa (fatal encephalopathy with high microfilarial loads)",
     "Azithromycin can significantly raise ivermectin levels",
@@ -4481,7 +4586,7 @@
     "f": "IV",
     "elim": "Hepatic"
    },
-   "lic": "Held in designated centres and emergency stocks: know where yours is.",
+   "lic": "A UK-licensed IV product has been available since 2025: check where your hospital keeps it.",
    "cautions": [
     "Delayed haemolysis 1–3 weeks later: check haemoglobin",
     "Follow with a full oral course"
@@ -6960,7 +7065,8 @@
    "cautions": [
     "Injection site nodules",
     "Contraindicated with strong CYP3A inducers",
-    "Long tail: needs a fully active regimen"
+    "Long tail: needs a fully active regimen",
+    "PrEP: NICE draft guidance (September 2026) did not recommend it for the NHS"
    ],
    "acts": [
     [
@@ -7811,7 +7917,7 @@
    "brands": "tpoxx",
    "dose": [
     [
-     "Mpox (severe or high risk, via national guidance)",
+     "Mpox (specialist advice only; EU indication withdrawn 2026)",
      "600 mg twice daily with food for 14 days (40–120 kg; 600 mg 3 times daily if 120 kg or more)",
      [
       [
@@ -7821,6 +7927,10 @@
       [
        "BNF",
        "https://bnf.nice.org.uk/drugs/tecovirimat/"
+      ],
+      [
+       "EMA 2026",
+       "https://www.ema.europa.eu/de/medicines/human/referrals/tecovirimat-siga"
       ]
      ]
     ]
@@ -7832,8 +7942,9 @@
     "f": "Take with a fatty meal",
     "elim": "Hepatic, renal (metabolites)"
    },
-   "lic": "Supplied through UKHSA national arrangements.",
+   "lic": "Specialist supply through regional infectious disease centres.",
    "cautions": [
+    "Four placebo-controlled trials found no faster healing of mpox lesions",
     "Headache and nausea",
     "Interaction with midazolam and repaglinide"
    ],

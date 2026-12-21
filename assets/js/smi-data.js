@@ -310,7 +310,7 @@ S.push({ id: 'syphilis', short: 'Syphilis', title: 'Laboratory diagnosis of syph
       'Best samples: vulvovaginal swab (self-taken is fine) for people with a vagina; first-void urine (held at least 1 hour, first 20 mL) for people with a penis. Endocervical swabs are less sensitive than self-taken vulvovaginal swabs.',
       'C. trachomatis on a rectal swab, or any site in GBMSM living with HIV: do LGV typing on the original sample.',
       'Gonorrhoea from an extra-genital site, or where the test’s positive predictive value is under 90%: confirm with a second molecular target, because commensal Neisseria can cross-react (especially in the throat).',
-      'Every gonorrhoea NAAT positive needs a culture before treatment for susceptibility testing; ceftriaxone resistance is rising, mainly linked to Asia-Pacific travel. All gonorrhoea patients should return for test of cure.',
+      'Every gonorrhoea NAAT positive needs a culture before treatment for susceptibility testing; ceftriaxone resistance is rising, mainly linked to Asia-Pacific travel. The SMI asks for a test of cure in every patient; BASHH 2025 no longer does so routinely for susceptible anogenital infection treated with ceftriaxone 1 g.',
       'Chlamydia test of cure (at least 3 weeks after treatment) only in pregnancy, suspected LGV, poor adherence, persisting symptoms, or rectal infection treated with azithromycin or 1 week of doxycycline. Retest under-25s at 3–6 months.',
       'Medico-legal cases: confirm any positive with a second NAAT using a different target, and keep the chain of evidence.'
     ],

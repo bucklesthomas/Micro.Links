@@ -11,7 +11,7 @@ sections:
   id: bloodstream-infection-and-s-aureus-bacteraemia
   lead:
   - Adjuncts to standard SAB therapy have not helped; early oral switch in low-risk SAB is now supported.
-  - For MSSA, SNAP (2026) found cefazolin non-inferior to flucloxacillin with less kidney injury.
+  - For MSSA, SNAP (2026) found cefazolin non-inferior to flucloxacillin with less kidney injury; benzylpenicillin also caused less kidney injury in penicillin-susceptible strains.
   trials:
   - name: SNAP (cefazolin)
     cite: NEJM 2026
@@ -22,6 +22,15 @@ sections:
     o: 90-day mortality ~15.0% vs 17.0% (cefazolin non-inferior); acute kidney injury ~14% vs 20%; stopped early
     takeaway: Cefazolin is at least as good as flucloxacillin for MSSA bacteraemia and kinder to the kidneys; endocarditis numbers were small
     pubmed: cefazolin flucloxacillin Staphylococcus aureus N Engl J Med[ta] 2026[dp]
+  - name: SNAP (benzylpenicillin)
+    cite: Lancet 2026
+    uk: true
+    p: Adults with penicillin-susceptible S. aureus bacteraemia, confirmed by disc diffusion or blaZ PCR
+    i: Benzylpenicillin
+    c: Flucloxacillin or cloxacillin
+    o: Acute kidney injury 11% vs 22%; 90-day mortality 14% vs 21% (stopped early, just short of the formal non-inferiority threshold)
+    takeaway: Benzylpenicillin is a kinder option for the kidneys if the lab reliably confirms penicillin susceptibility
+    pubmed: SNAP benzylpenicillin penicillin-susceptible Staphylococcus aureus Lancet[ta] 2026[dp]
   - name: ARREST
     cite: Lancet 2018
     uk: true
@@ -507,7 +516,7 @@ sections:
     i: Twice-yearly lenacapavir injection
     c: Daily oral PrEP
     o: No infections in PURPOSE 1; ~96% fewer than background in PURPOSE 2
-    takeaway: Long-acting PrEP option; check current UK commissioning
+    takeaway: Long-acting PrEP option, but NICE draft guidance (September 2026) did not recommend it for the NHS; check for a final decision
     pubmed: lenacapavir pre-exposure prophylaxis N Engl J Med[ta] 2024[dp]
   - name: REPRIEVE
     cite: NEJM 2023
@@ -570,7 +579,7 @@ sections:
     i: Doxycycline 200 mg within 72 hours of sex
     c: Standard care
     o: Bacterial STI incidence reduced by about two-thirds
-    takeaway: Offered selectively in the UK; check current BASHH position, given resistance concerns
+    takeaway: BASHH 2025 recommends it for GBMSM and trans women at raised risk of syphilis; it prevents syphilis and chlamydia, not gonorrhoea
     pubmed: doxycycline postexposure prophylaxis N Engl J Med[ta] 2023[dp]
 - title: Stewardship, diagnostics and infection prevention
   short: Stewardship & IPC

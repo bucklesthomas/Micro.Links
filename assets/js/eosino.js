@@ -92,7 +92,7 @@
       tx.push(emp);
     }
     if (afr && (E.fw || st.who === 'mig')) tx.push('Schistosomiasis confirmed (or strongly suspected with African fresh water exposure): praziquantel 40 mg/kg single dose; repeat at 8 weeks if treated in the acute phase.');
-    tx.push('Ivermectin is unlicensed in the UK, and albendazole and praziquantel are also used off licence: involve pharmacy early.');
+    tx.push('Albendazole and praziquantel are unlicensed in the UK. Ivermectin 3 mg tablets are licensed for strongyloidiasis, lymphatic filariasis and scabies only: involve pharmacy early.');
     sec('Treatment', tx);
 
     var fu = ['Repeat FBC about 3 months after treatment (UKHSA migrant health algorithm).',
