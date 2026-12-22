@@ -2346,8 +2346,8 @@
     "Prolonged shedding and chronic infection in profound B-cell depletion."
    ],
    "dx": "Respiratory PCR or lateral flow test.",
-   "tx": "Needing oxygen: dexamethasone 6 mg daily for up to 10 days, with tocilizumab or baricitinib if progressing (NICE). Not in hospital but at high risk: nirmatrelvir–ritonavir within 5 days of symptoms.",
-   "alt": "Remdesivir as an alternative for high-risk outpatients (3 days) or inpatients on low-flow oxygen. Always check ritonavir drug interactions.",
+   "tx": "Needing oxygen: dexamethasone 6 mg daily for up to 10 days, with tocilizumab or baricitinib if progressing (NICE). Not needing oxygen but at high risk (NICE TA878): nirmatrelvir–ritonavir within 5 days of symptoms.",
+   "alt": "Molnupiravir if nirmatrelvir–ritonavir is unsuitable (NICE TA1056). Remdesivir is an option in hospital for people at high risk (NICE TA971). Always check ritonavir drug interactions.",
    "links": [
     [
      "COVID-19 (disease page)",

@@ -219,17 +219,30 @@
    "dx": [
     "Respiratory viral PCR or lateral flow test"
    ],
-   "rx": "Needing oxygen: dexamethasone 6 mg OD for up to 10 days; consider tocilizumab or baricitinib per NICE. Not in hospital but at high risk: nirmatrelvir with ritonavir (check interactions) within 5 days of symptoms, or other options listed by NICE.",
-   "alt": "",
+   "rx": "Needing oxygen: dexamethasone 6 mg OD for up to 10 days; consider tocilizumab or baricitinib per NICE. Not needing oxygen but at high risk: nirmatrelvir with ritonavir (check interactions) within 5 days of symptoms.",
+   "alt": "Nirmatrelvir with ritonavir unsuitable: molnupiravir (NICE TA1056). In hospital and at high risk: remdesivir is also an option (NICE TA971). Sotrovimab is no longer available in the UK.",
    "dur": "Dexamethasone up to 10 days; nirmatrelvir–ritonavir 5 days.",
    "ipc": "Follow local respiratory infection precautions.",
    "notes": [
-    "Use the Liverpool COVID drug interaction checker before ritonavir-containing treatment."
+    "Use the Liverpool COVID drug interaction checker before ritonavir-containing treatment.",
+    "High risk now means the NICE TA878 highest-risk list only: age 70 and over, diabetes, obesity and heart failure stopped counting on their own in May 2025."
    ],
    "src": [
     [
      "NICE NG191",
      "https://www.nice.org.uk/guidance/ng191"
+    ],
+    [
+     "NICE TA878",
+     "https://www.nice.org.uk/guidance/ta878"
+    ],
+    [
+     "NICE TA971",
+     "https://www.nice.org.uk/guidance/ta971"
+    ],
+    [
+     "NICE TA1056",
+     "https://www.nice.org.uk/guidance/ta1056"
     ]
    ],
    "site": [
@@ -2018,7 +2031,7 @@
    "pearl": "Reactive arthritis (urethritis, conjunctivitis, arthritis). Neonates: conjunctivitis and afebrile pneumonia — treat with a macrolide.",
    "trial": [
     "Dombrowski",
-    "2021, NEJM",
+    "2021, Clin Infect Dis",
     "Doxycycline cured 100% of rectal chlamydia in MSM vs 74% with azithromycin — doxycycline now first-line."
    ]
   },

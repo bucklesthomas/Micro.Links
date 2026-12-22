@@ -5661,7 +5661,7 @@
      ]
     ]
    ],
-   "renal": "eGFR 30–60: 150 mg/100 mg twice daily. Under 30: follow the current SmPC and specialist advice.",
+   "renal": "eGFR 30–60: 150 mg/100 mg twice daily. Under 30, including haemodialysis: 300 mg/100 mg once on day 1, then 150 mg/100 mg once daily on days 2–5 (after dialysis on dialysis days).",
    "moa": "Nirmatrelvir blocks the SARS-CoV-2 main protease; ritonavir boosts its levels by inhibiting CYP3A4.",
    "pk": {
     "t12": "≈ 6 hours",
@@ -5760,7 +5760,7 @@
    "dose": [
     [
      "COVID-19",
-     "200 mg on day 1, then 100 mg once daily: 3 days for high-risk outpatients, up to 5 days in hospital",
+     "200 mg on day 1, then 100 mg once daily: at least 5 days (maximum 10) if on oxygen; 3 days if not on oxygen but at high risk. NICE recommends it in hospital only",
      [
       [
        "NICE TA971",

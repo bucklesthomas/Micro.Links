@@ -55,7 +55,7 @@ sections:
     p: Low-risk SAB (no deep focus, no prosthetic material), after 5–7 days IV
     i: Switch to oral therapy
     c: Continued IV therapy
-    o: Oral non-inferior for SAB complications at 90 days (~14% vs 13%)
+    o: Oral non-inferior for SAB complications at 90 days (~13% vs 12%)
     takeaway: Supports early oral switch in carefully selected uncomplicated SAB
     pubmed: oral Staphylococcus aureus bloodstream Lancet Infect Dis[ta] 2024[dp]
   - name: DOTS

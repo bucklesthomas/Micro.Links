@@ -30,6 +30,7 @@
     ['Trimethoprim', 'Antibacterials', 'care', 'Folate antagonist: avoid in the first trimester (neural tube defects); give folic acid 5 mg if used early.', 'ok', 'Compatible for short courses.'],
     ['Co-trimoxazole', 'Antibacterials', 'care', 'Avoid in the first trimester (folate antagonist) and near term (neonatal jaundice); use high-dose folic acid if needed for PCP or toxoplasmosis.', 'care', 'Avoid in premature, jaundiced or G6PD-deficient infants.'],
     ['Nitrofurantoin', 'Antibacterials', 'care', 'Suitable for UTI, but avoid at term (and from 36 weeks) because of neonatal haemolysis.', 'ok', 'Compatible; avoid if the infant is G6PD deficient.'],
+    ['Methenamine hippurate', 'Antibacterials', 'care', 'Several hundred exposed pregnancies without clear harm; NICE advises specialist advice before using it to prevent UTI.', 'ok', 'Compatible.'],
     ['Fosfomycin (oral)', 'Antibacterials', 'ok', 'No evidence of harm; single-dose UTI treatment.', 'ok', 'Compatible.'],
     ['Metronidazole', 'Antibacterials', 'ok', 'No evidence of harm (UKTIS); BNF advises avoiding high-dose regimens.', 'care', 'Compatible with standard doses; after a single 2 g dose, stop breastfeeding for 12–24 hours.'],
     ['Rifampicin', 'Antibacterials', 'care', 'Used for TB in pregnancy; give vitamin K to mother and neonate at delivery.', 'ok', 'Compatible (orange milk).'],
@@ -45,6 +46,9 @@
     ['Nystatin and topical clotrimazole', 'Antifungals', 'ok', 'Minimal absorption; first choice for thrush.', 'ok', 'Compatible.'],
     ['Aciclovir and valaciclovir', 'Antivirals', 'ok', 'Extensive experience; used for genital herpes and varicella.', 'ok', 'Compatible.'],
     ['Oseltamivir', 'Antivirals', 'ok', 'Recommended for influenza in pregnancy.', 'ok', 'Compatible.'],
+    ['Baloxavir', 'Antivirals', 'avoid', 'Not recommended: use oseltamivir (UKHSA).', 'care', 'Little information: take specialist advice.'],
+    ['Nirmatrelvir–ritonavir', 'Antivirals', 'care', 'Limited data: use if the benefit outweighs the risk (SmPC).', 'care', 'The SmPC advises stopping breastfeeding during treatment and for 48 hours afterwards.'],
+    ['Remdesivir', 'Antivirals', 'care', 'Limited data, no signal of harm; avoid in the first trimester unless clearly needed (SmPC).', 'care', 'Very small amounts in milk; weigh benefit and risk.'],
     ['Ganciclovir and valganciclovir', 'Antivirals', 'avoid', 'Teratogenic and carcinogenic in animals; specialist use only.', 'avoid', 'Avoid.'],
     ['Antiretrovirals', 'Antivirals', 'care', 'Continue or start ART: follow BHIVA pregnancy guidelines for the regimen.', 'care', 'Follow BHIVA guidance on infant feeding.'],
     ['Chloroquine', 'Antimalarials', 'ok', 'Compatible.', 'ok', 'Compatible.'],
@@ -53,7 +57,9 @@
     ['Artemether–lumefantrine', 'Antimalarials', 'care', 'WHO now allows use in all trimesters; UK guidance has favoured the second and third trimesters.', 'ok', 'Compatible.'],
     ['Mefloquine', 'Antimalarials', 'care', 'Can be used for prophylaxis in all trimesters if needed.', 'ok', 'Compatible.'],
     ['Atovaquone–proguanil', 'Antimalarials', 'care', 'Limited data: avoid unless no suitable alternative.', 'care', 'BNF: avoid unless no suitable alternative.'],
-    ['Primaquine and tafenoquine', 'Antimalarials', 'avoid', 'Fetal G6PD status unknown (haemolysis): defer until after delivery.', 'avoid', 'Avoid unless the infant’s G6PD status is known to be normal.']
+    ['Primaquine and tafenoquine', 'Antimalarials', 'avoid', 'Fetal G6PD status unknown (haemolysis): defer until after delivery.', 'avoid', 'Avoid unless the infant’s G6PD status is known to be normal.'],
+    ['Permethrin 5% cream', 'Antiparasitics', 'ok', 'First choice for scabies in pregnancy (BASHH 2025); very little is absorbed.', 'ok', 'Compatible: wash off the nipples before feeding and reapply afterwards (BASHH 2025).'],
+    ['Ivermectin', 'Antiparasitics', 'avoid', 'Not recommended for scabies in pregnancy (BASHH 2025): use permethrin. Other infections: specialist advice.', 'care', 'Safety for the infant is uncertain (BASHH 2025): use permethrin for scabies.']
   ];
   var LBL = { ok: 'Generally compatible', care: 'Use with care', avoid: 'Avoid' };
   var st = { q: '', cls: 'All' };
