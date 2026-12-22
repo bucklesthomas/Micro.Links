@@ -78,7 +78,7 @@
         ['Most UTIs are caused by…', ['Pseudomonas', 'E. coli', 'Staph aureus', 'Candida'], 1, 'E. coli.']] }
     ],
     take: 'Treat symptoms, not urine: no dipsticks over 65 or with catheters, match the drug to the site, and drain an obstructed kidney.',
-    see: [['Lower UTI', '/diseases/#dz-cystitis'], ['Pyelonephritis', '/diseases/#dz-pyelo'], ['Teaching hub', '/teaching/']],
+    see: [['Lower UTI', '/diseases/#dz-cystitis'], ['Recurrent UTI', '/diseases/#dz-ruti'], ['Pyelonephritis', '/diseases/#dz-pyelo'], ['Teaching hub', '/teaching/']],
     on: {
       ug: function (b, S, redraw) { S.ug = b.getAttribute('data-v'); redraw('tool'); },
       us: function (b, S, redraw) { var v = b.getAttribute('data-v'); if (v === 'none') S.us = { none: !S.us.none }; else { S.us[v] = !S.us[v]; S.us.none = false; } redraw('tool'); },

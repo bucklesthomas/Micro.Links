@@ -53,6 +53,7 @@ window.INF_MAP = (function () {
     giardia: { org: ['giardia-duodenalis'], lab: ['Stool ova, cysts and parasites', ST] },
     norovirus: { org: ['norovirus'], lab: ['Norovirus PCR'] },
     cystitis: { org: [EC], lab: [UC] },
+    ruti: { org: [EC], lab: [UC] },
     pyelo: { org: [EC], lab: [UC, BC] },
     cauti: { org: [EC, PA], lab: [UC] },
     prostatitis: { org: [EC], lab: [UC] },

@@ -939,8 +939,8 @@
    "Chromosomal AmpC, but low risk of clinically significant derepression on treatment: treat according to the susceptibility results."
   ],
   "Hafnia alvei": [
-   "low",
-   "Chromosomal AmpC, but low risk of clinically significant derepression on treatment: treat according to the susceptibility results. Clinical data are limited."
+   "high",
+   "Moderate risk of clinically significant AmpC production (added to this group by IDSA in 2026). Avoid ceftriaxone, cefotaxime, ceftazidime and piperacillin–tazobactam for serious infection even if reported susceptible, as resistance can emerge on treatment. Cefepime is suggested if the cefepime MIC is ≤ 2 mg/L; otherwise a carbapenem."
   ],
   "Yersinia enterocolitica": [
    "low",

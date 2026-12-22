@@ -120,12 +120,12 @@
       (d.tdm ? '<tr><th>TDM</th><td>' + esc(d.tdm) + '</td></tr>' : '') + '</table>' +
       '<p class="ab-note">' + esc(A.classes[d.cls] || '') + '</p></div>';
     h += '</div></div>';
-    h += '<div class="ab-sec"><h4>Spectrum</h4><p class="ab-key"><span class="cv cv2"><span class="dot"></span>usually active</span><span class="cv cv1"><span class="dot"></span>variable or limited role</span><span class="cv cv0"><span class="dot"></span>not active</span></p>' + spectrum(d) + '</div>';
+    if (d.cov) h += '<div class="ab-sec"><h4>Spectrum</h4><p class="ab-key"><span class="cv cv2"><span class="dot"></span>usually active</span><span class="cv cv1"><span class="dot"></span>variable or limited role</span><span class="cv cv0"><span class="dot"></span>not active</span></p>' + spectrum(d) + '</div>';
     h += intrinsic(d);
     var X = window.ABX_XLINKS && window.ABX_XLINKS.by_drug ? window.ABX_XLINKS.by_drug[d.id] : null;
     if (X && X.g.length) h += '<div class="ab-sec"><h4>In the guides on this site</h4><p class="cov-chips">' + X.g.map(function (g) { return '<a class="sp-chip xl-guide" href="' + esc(link(g[1])) + '">' + esc(g[0]) + '</a>'; }).join('') + '</p></div>';
     if (X && X.o.length) h += '<div class="ab-sec"><h4>First line or an alternative for</h4><p class="ab-pills">' + X.o.map(function (o) { return '<a class="org-pill g" href="' + esc(link('/organisms/#bug-' + o[1])) + '"><i>' + esc(o[0]) + '</i></a>'; }).join('') + '</p></div>';
-    h += '<p class="ab-actions"><a class="sp-chip on" href="' + esc(covHref) + '#on-' + d.id + '">Check coverage with this antibiotic</a></p>';
+    if (d.cov) h += '<p class="ab-actions"><a class="sp-chip on" href="' + esc(covHref) + '#on-' + d.id + '">Check coverage with this antibiotic</a></p>';
     return h + '</div>';
   }
 

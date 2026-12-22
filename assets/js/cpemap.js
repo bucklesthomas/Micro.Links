@@ -47,7 +47,7 @@
       o.pref.push(['gen', 'Single dose, if susceptible']); o.doses.push('gen');
     }
     if (m === 'kpc') {
-      P('cza', 'ESCMID 2022 and IDSA 2026'); P('mvb', 'ESCMID 2022 and IDSA 2026'); P('irl', 'IDSA 2026');
+      P('mvb', 'ESCMID 2022; slight preference in IDSA 2026'); P('cza', 'ESCMID 2022 and IDSA 2026'); P('irl', 'IDSA 2026');
       A('fdc', 'If the newer β-lactam/β-lactamase inhibitors are inactive or not tolerated');
       o.no.push('Aztreonam alone, ceftolozane–tazobactam, piperacillin–tazobactam, all carbapenems alone: KPC hydrolyses them.');
       o.notes.push('KPC with ceftazidime–avibactam resistance can emerge on treatment (often D179Y mutation, which restores carbapenem activity): repeat susceptibility testing if relapse.');
@@ -60,9 +60,9 @@
       o.notes.push('OXA-48 producers often carry an ESBL too; some remain susceptible to non-β-lactams (aminoglycosides, fosfomycin, quinolones).');
     }
     if (m === 'mbl') {
-      P('aza', 'IDSA 2026: slight preference over ceftazidime–avibactam plus aztreonam; now UK licensed');
-      P('czaatm', 'ESCMID 2022 and IDSA; given at the same time, as avibactam protects aztreonam from co-carried ESBL and AmpC');
-      P('fdc', 'Check the MIC: NDM can raise cefiderocol MICs');
+      P('aza', 'IDSA 2026: preferred over ceftazidime–avibactam plus aztreonam; now UK licensed');
+      P('fdc', 'IDSA 2026. Check the MIC: NDM can raise cefiderocol MICs');
+      A('czaatm', 'If aztreonam–avibactam is unavailable (IDSA 2026; ESCMID 2022 prefers it); given at the same time, as avibactam protects aztreonam from co-carried ESBL and AmpC');
       o.no.push('Ceftazidime–avibactam alone, meropenem–vaborbactam, imipenem–relebactam, ceftolozane–tazobactam: avibactam, vaborbactam and relebactam do not inhibit metallo-β-lactamases.');
       o.no.push('Aztreonam alone: stable to metallo enzymes but destroyed by the ESBL or AmpC that nearly all MBL producers also carry.');
     }

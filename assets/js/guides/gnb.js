@@ -1,6 +1,6 @@
 /*
  * Gram-negative bacteraemia in adults: empirical choice, targeted therapy by organism and resistance, duration and oral step-down.
- * Resistant organisms: IDSA 2024 guidance on the treatment of antimicrobial-resistant Gram-negative infections (Tamma PD et al.).
+ * Resistant organisms: IDSA 2026 guidance on the treatment of antimicrobial-resistant Gram-negative infections (Tamma PD et al.).
  * ESBL and piperacillin–tazobactam: MERINO trial (Harris PNA et al. JAMA 2018).
  * Duration: BALANCE trial (Daneman N et al. N Engl J Med 2025), 7 vs 14 days.
  * IV-to-oral: UKHSA national IVOS criteria (2024). Empirical choices are examples only: local policy takes precedence.
@@ -20,6 +20,7 @@
     fep:  'Cefepime 2 g IV every 8 hours',
     caz:  'Ceftazidime 2 g IV every 8 hours',
     cza:  'Ceftazidime–avibactam 2.5 g IV every 8 hours over 2 hours',
+    aza:  'Aztreonam–avibactam 2 g/0.67 g IV loading dose, then 1.5 g/0.5 g every 6 hours, each over 3 hours',
     azt:  'Aztreonam 2 g IV every 8 hours, given at the same time as ceftazidime–avibactam',
     fdc:  'Cefiderocol 2 g IV every 8 hours over 3 hours',
     ct:   'Ceftolozane–tazobactam 1.5–3 g IV every 8 hours',
@@ -77,7 +78,7 @@
       options: [
         { label: 'E. coli, Klebsiella or Proteus, no ESBL', next: 'R_ent' },
         { label: 'ESBL-producing Enterobacterales', next: 'R_esbl' },
-        { label: 'Enterobacter, K. aerogenes or C. freundii', sub: 'High-risk chromosomal AmpC', next: 'R_ampc' },
+        { label: 'Enterobacter, K. aerogenes, C. freundii or Hafnia', sub: 'High-risk chromosomal AmpC', next: 'R_ampc' },
         { label: 'Serratia, Morganella or Providencia', sub: 'Low-risk AmpC', next: 'R_ampcLow' },
         { label: 'Carbapenemase producer (CPE)', next: 'cpe' },
         { label: 'Pseudomonas aeruginosa', next: 'psa' },
@@ -120,8 +121,8 @@
       tone = 'red';
       summary = 'Suspected carbapenemase producer: start a carbapenem-sparing agent active against the likely enzyme and call microbiology.';
       regs = [
-        { name: 'If the enzyme is known from screening', noOr: true, items: [I('KPC or OXA-48', D.cza), I('Metallo-β-lactamase', D.cza + ' plus ' + D.azt + '; or ' + D.fdc)] },
-        { name: 'If not known', items: [I('Discuss urgently with microbiology', 'Often ' + D.cza + ' plus ' + D.azt + ' until typing is back, plus ' + D.amik)] }
+        { name: 'If the enzyme is known from screening', noOr: true, items: [I('KPC or OXA-48', D.cza), I('Metallo-β-lactamase', D.aza + '; or ' + D.fdc)] },
+        { name: 'If not known', items: [I('Discuss urgently with microbiology', 'Often ' + D.aza + ' (or ' + D.cza + ' plus ' + D.azt + ') until typing is back, plus ' + D.amik)] }
       ];
     } else if (r === 1) {
       regs = [{ name: 'ESBL risk', items: [I('Meropenem', D.mero)] }, { name: 'Stable, no Pseudomonas risk', items: [I('Ertapenem', D.erta)] }];
@@ -160,62 +161,62 @@
       title: 'ESBL-producing Enterobacterales bacteraemia', tone: 'amber',
       summary: 'A carbapenem is preferred for bloodstream infection. Avoid piperacillin–tazobactam even if reported susceptible (MERINO).',
       regimens: [{ name: 'Preferred', items: [I('Meropenem', D.mero), I('or Ertapenem (if stable and albumin not very low)', D.erta)] }, { name: 'Carbapenem-sparing, urinary source (local policy)', items: [I('Temocillin', D.temo), I('or Amikacin', D.amik)] }, { name: 'Oral step-down when criteria met', noOr: true, items: [I('By susceptibility', D.cipro + '; or ' + D.sxt + '; pivmecillinam or nitrofurantoin only for cystitis, not bacteraemia')] }],
-      notes: ['IDSA 2024 prefers ciprofloxacin, levofloxacin or co-trimoxazole for oral step-down once improving, if susceptible.', N.dur7, N.ivos, N.source]
+      notes: ['IDSA 2026 prefers ciprofloxacin, levofloxacin or co-trimoxazole for oral step-down once improving, if susceptible.', N.dur7, N.ivos, N.source]
     },
     R_ampc: {
-      title: 'High-risk AmpC producer (Enterobacter, K. aerogenes, C. freundii)', tone: 'amber',
+      title: 'High-risk AmpC producer (Enterobacter, K. aerogenes, C. freundii, Hafnia)', tone: 'amber',
       summary: 'Avoid ceftriaxone, cefotaxime, ceftazidime and piperacillin–tazobactam for serious infection: resistance can emerge during treatment.',
       regimens: [{ name: 'Preferred if cefepime MIC ≤ 2 mg/L', items: [I('Cefepime', D.fep)] }, { name: 'Otherwise, or if ESBL also produced', items: [I('Meropenem or ertapenem', D.mero + '; or ' + D.erta)] }, { name: 'Oral step-down', noOr: true, items: [I('By susceptibility', D.cipro + '; or ' + D.sxt)] }],
-      notes: ['Temocillin is stable to AmpC, but EUCAST breakpoints cover only E. coli, Klebsiella (not K. aerogenes) and P. mirabilis: use for these species only on microbiology advice.', 'A cefepime MIC of 4–8 mg/L suggests ESBL co-production: use a carbapenem.', N.dur7, N.ivos, N.source]
+      notes: ['Temocillin is stable to AmpC, but EUCAST breakpoints cover only E. coli, Klebsiella (not K. aerogenes) and P. mirabilis: use for these species only on microbiology advice.', 'A cefepime MIC of 4–8 mg/L suggests ESBL co-production: use a carbapenem. IDSA 2026 accepts cefepime up to 8 mg/L if no ESBL gene is found, but that uses US breakpoints.', N.dur7, N.ivos, N.source]
     },
     R_ampcLow: {
       title: 'Low-risk AmpC producer (Serratia, Morganella, Providencia)', tone: 'green',
-      summary: 'Clinically significant AmpC derepression is uncommon: treat according to the susceptibility results (IDSA 2024).',
+      summary: 'Clinically significant AmpC derepression is uncommon: treat according to the susceptibility results (IDSA 2026).',
       regimens: [{ name: 'If susceptible', items: [I('Ceftriaxone', D.cro), I('or Cefepime', D.fep)] }, { name: 'Oral step-down', noOr: true, items: [I('By susceptibility', D.cipro + '; or ' + D.sxt)] }],
       notes: ['Serratia, Morganella and Providencia are intrinsically resistant to colistin and nitrofurantoin; Morganella and Providencia also to tetracyclines and tigecycline.', N.dur7, N.ivos]
     },
     R_kpc: {
       title: 'KPC-producing Enterobacterales', tone: 'red',
-      regimens: [{ name: 'Preferred (IDSA 2024)', items: [I('Ceftazidime–avibactam', D.cza), I('or Meropenem–vaborbactam', '4 g IV every 8 hours (where available)'), I('or Imipenem–relebactam', '1.25 g IV every 6 hours (where available)')] }, { name: 'Alternative', items: [I('Cefiderocol', D.fdc)] }],
+      regimens: [{ name: 'Preferred (IDSA 2026)', items: [I('Meropenem–vaborbactam (slight preference)', '2 g/2 g IV every 8 hours over 3 hours (where available)'), I('or Ceftazidime–avibactam', D.cza), I('or Imipenem–relebactam', '1.25 g IV every 6 hours (where available)')] }, { name: 'Alternative', items: [I('Cefiderocol', D.fdc)] }],
       notes: [N.micro, 'Polymyxin-based regimens are a last resort. Monitor for resistance to ceftazidime–avibactam on treatment.', N.source]
     },
     R_oxa: {
       title: 'OXA-48-like carbapenemase producer', tone: 'red',
-      regimens: [{ name: 'Preferred (IDSA 2024)', items: [I('Ceftazidime–avibactam', D.cza)] }, { name: 'Alternative', items: [I('Cefiderocol', D.fdc)] }],
+      regimens: [{ name: 'Preferred (IDSA 2026)', items: [I('Ceftazidime–avibactam', D.cza)] }, { name: 'Alternative', items: [I('Cefiderocol', D.fdc)] }],
       notes: [N.micro, 'Temocillin is not active against OXA-48 producers. Meropenem–vaborbactam and imipenem–relebactam are not reliable.', N.source]
     },
     R_mbl: {
       title: 'Metallo-β-lactamase producer (NDM, VIM or IMP)', tone: 'red',
-      regimens: [{ name: 'Preferred (IDSA 2024)', items: [I('Ceftazidime–avibactam plus aztreonam', D.cza + ' plus ' + D.azt)] }, { name: 'Alternative', items: [I('Cefiderocol', D.fdc)] }],
-      notes: [N.micro, 'Aztreonam is stable to metallo-β-lactamases but is broken down by the ESBL or AmpC enzymes these isolates usually also carry: avibactam protects it.', 'Aztreonam–avibactam (single product) may be available: discuss with microbiology.', N.source]
+      regimens: [{ name: 'Preferred (IDSA 2026)', items: [I('Aztreonam–avibactam', D.aza), I('or Cefiderocol', D.fdc)] }, { name: 'If aztreonam–avibactam is unavailable', items: [I('Ceftazidime–avibactam plus aztreonam', D.cza + ' plus ' + D.azt)] }],
+      notes: [N.micro, 'Aztreonam is stable to metallo-β-lactamases but is broken down by the ESBL or AmpC enzymes these isolates usually also carry: avibactam protects it.', 'Check the cefiderocol MIC: NDM can raise it.', 'IDSA makes its recommendation for NDM; the same drugs are used for VIM and IMP, by susceptibility.', N.source]
     },
     R_cpeUnk: {
       title: 'Carbapenemase producer, enzyme not yet known', tone: 'red',
       summary: 'Treat for the worst case until the enzyme is known.',
-      regimens: [{ items: [I('Ceftazidime–avibactam plus aztreonam', D.cza + ' plus ' + D.azt)] }, { items: [I('Cefiderocol', D.fdc)] }],
+      regimens: [{ items: [I('Aztreonam–avibactam', D.aza)] }, { items: [I('Cefiderocol', D.fdc)] }, { items: [I('Ceftazidime–avibactam plus aztreonam', D.cza + ' plus ' + D.azt)] }],
       notes: [N.mic, N.micro, 'Rapid lateral-flow or PCR enzyme tests are often available the same day: ask the laboratory.']
     },
     R_psa: {
       title: 'Pseudomonas aeruginosa bacteraemia', tone: 'amber',
       regimens: [{ name: 'By susceptibility', items: [I('Piperacillin–tazobactam', D.tazo), I('or Ceftazidime', D.caz), I('or Cefepime', D.fep), I('or Meropenem', D.mero)] }, { name: 'Oral step-down', noOr: true, items: [I('Ciprofloxacin', 'Ciprofloxacin 750 mg orally every 12 hours, if susceptible')] }],
-      notes: ['Combination therapy is not needed once susceptibilities are known (IDSA 2024). Use extended infusions of β-lactams in critical illness.', 'Remove any infected line or device.', N.dur7, N.ivos]
+      notes: ['Combination therapy is not needed once susceptibilities are known (IDSA). Use extended infusions of β-lactams in critical illness.', 'Remove any infected line or device.', N.dur7, N.ivos]
     },
     R_dtr: {
       title: 'Difficult-to-treat Pseudomonas aeruginosa', tone: 'red',
-      regimens: [{ name: 'Preferred (IDSA 2024), by susceptibility', items: [I('Ceftolozane–tazobactam', D.ct), I('or Ceftazidime–avibactam', D.cza), I('or Imipenem–relebactam', '1.25 g IV every 6 hours (where available)')] }, { name: 'Alternative', items: [I('Cefiderocol', D.fdc)] }],
+      regimens: [{ name: 'Preferred (IDSA 2026), by susceptibility', items: [I('Ceftolozane–tazobactam', D.ct), I('or Ceftazidime–avibactam', D.cza), I('or Imipenem–relebactam', '1.25 g IV every 6 hours (where available)')] }, { name: 'Alternative', items: [I('Cefiderocol', D.fdc)] }],
       notes: [N.micro, 'Aminoglycosides alone are not recommended except for a urinary source. Tobramycin or amikacin can be added while susceptibilities are pending.', 'Send the isolate for full susceptibility testing including newer agents; metallo-β-lactamase producers need cefiderocol or combination therapy.']
     },
     R_acb: {
       title: 'Acinetobacter baumannii bacteraemia', tone: 'red',
       summary: 'Check the line: Acinetobacter bacteraemia is often catheter-related. Discuss with microbiology.',
-      regimens: [{ name: 'Carbapenem-susceptible', items: [I('Meropenem', D.mero)] }, { name: 'Carbapenem-resistant (IDSA 2024)', items: [I('Sulbactam–durlobactam plus a carbapenem', 'Where available'), I('or High-dose ampicillin–sulbactam combination, cefiderocol, or colistin combinations', 'Microbiology advice')] }],
+      regimens: [{ name: 'Carbapenem-susceptible', items: [I('Meropenem', D.mero)] }, { name: 'Carbapenem-resistant (IDSA 2026)', items: [I('Sulbactam–durlobactam plus a carbapenem', 'Where available'), I('or High-dose ampicillin–sulbactam combination, cefiderocol, or colistin combinations', 'Microbiology advice')] }],
       notes: ['Remove the infected line.', 'Intrinsically resistant to ertapenem, aztreonam, trimethoprim and tetracycline. Tigecycline levels in blood are too low for bacteraemia.', 'Cefiderocol was associated with higher mortality in Acinetobacter infection in CREDIBLE-CR: use only in combination and with specialist advice.']
     },
     R_steno: {
       title: 'Stenotrophomonas maltophilia bacteraemia', tone: 'amber',
       summary: 'Usually line-related or in immunocompromised or ventilated patients: remove the line.',
-      regimens: [{ name: 'IDSA 2024: combination while improving, then often monotherapy', noOr: true, items: [I('Co-trimoxazole', D.sxtH), I('plus Minocycline, levofloxacin or cefiderocol', 'By susceptibility')] }, { name: 'Alternative', items: [I('Ceftazidime–avibactam plus aztreonam', D.cza + ' plus ' + D.azt)] }],
-      notes: ['Intrinsically resistant to carbapenems (L1 metallo-β-lactamase) and aminoglycosides.', 'Check potassium, renal function and blood count on high-dose co-trimoxazole.']
+      regimens: [{ name: 'Preferred for invasive infection (IDSA 2026)', items: [I('Cefiderocol', D.fdc)] }, { name: 'Alternatives, usually two together', noOr: true, items: [I('Co-trimoxazole', D.sxtH), I('Levofloxacin, minocycline or aztreonam–avibactam', 'By susceptibility')] }],
+      notes: ['UK practice: most units still use high-dose co-trimoxazole first line. The case for cefiderocol rests mainly on laboratory and animal data, so agree the choice with microbiology.', 'Intrinsically resistant to carbapenems (L1 metallo-β-lactamase) and aminoglycosides.', 'Check potassium, renal function and blood count on high-dose co-trimoxazole.']
     },
     R_typh: {
       title: 'Enteric fever (Salmonella Typhi or Paratyphi)', tone: 'amber',
@@ -238,13 +239,13 @@
 
   window.GUIDES.gnb = {
     Q: Q, R: R, eyebrow: 'Suggested treatment',
-    ref: 'From the IDSA 2024 guidance on antimicrobial-resistant Gram-negative infections, the MERINO and BALANCE trials and the UKHSA IV-to-oral switch criteria. Empirical choices are examples: follow local policy. Adult doses; adjust for renal function and weight.'
+    ref: 'From the IDSA 2026 guidance on antimicrobial-resistant Gram-negative infections, the MERINO and BALANCE trials and the UKHSA IV-to-oral switch criteria. Empirical choices are examples: follow local policy. Adult doses; adjust for renal function and weight.'
   };
 })();
 /* SRC: per-line source tags, generated by guide_src.py */
 (function () { var G = window.GUIDES && window.GUIDES["gnb"]; if (!G) return;
-  G.S = {"pp": ["Practice point", ""], "idsa24": ["IDSA 2024 AMR", "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"], "merino": ["MERINO", "https://pubmed.ncbi.nlm.nih.gov/?term=Harris+MERINO+piperacillin-tazobactam+meropenem+ceftriaxone-resistant+bloodstream+infection+JAMA+2018"], "balance": ["BALANCE", "https://pubmed.ncbi.nlm.nih.gov/?term=BALANCE+7+versus+14+days+antibiotic+treatment+bloodstream+infection+NEJM+2024"], "ivoral": ["UKHSA IV-to-oral", "https://www.gov.uk/government/publications/antimicrobial-intravenous-to-oral-switch-criteria-for-early-switch"], "credible": ["CREDIBLE-CR", "https://pubmed.ncbi.nlm.nih.gov/?term=Bassetti+cefiderocol+best+available+therapy+carbapenem-resistant+CREDIBLE-CR"], "eucast": ["EUCAST", "https://www.eucast.org/clinical_breakpoints"], "cg151": ["NICE CG151", "https://www.nice.org.uk/guidance/cg151"], "typh": ["UKHSA enteric fever", "https://www.gov.uk/government/publications/typhoid-and-paratyphoid-public-health-operational-guidelines"], "amrhai": ["UKHSA CPE framework", "https://www.gov.uk/government/publications/actions-to-contain-carbapenemase-producing-enterobacterales-cpe"]};
-  G.T = [["neutropenic sepsis|neutropeni", "cg151"], ["7 days is|7 days in total|BALANCE", "balance"], ["IV-to-oral|oral when", "ivoral"], ["Avoid piperacillin|MERINO|carbapenem is preferred", "merino idsa24"], ["CREDIBLE", "credible"], ["EUCAST|breakpoints", "eucast"], ["typhoid|South Asia|Azithromycin: 500 mg|azithromycin orally|Notify the case|exclusion", "typh"], ["infection prevention|carbapenemase typing|lateral-flow", "amrhai idsa24"], ["returned traveller", "pp"]];
-  G.def = "idsa24";
+  G.S = {"pp": ["Practice point", ""], "idsa26": ["IDSA 2026 AMR", "https://www.idsociety.org/practice-guideline/amr-guidance/"], "merino": ["MERINO", "https://pubmed.ncbi.nlm.nih.gov/?term=Harris+MERINO+piperacillin-tazobactam+meropenem+ceftriaxone-resistant+bloodstream+infection+JAMA+2018"], "balance": ["BALANCE", "https://pubmed.ncbi.nlm.nih.gov/?term=BALANCE+7+versus+14+days+antibiotic+treatment+bloodstream+infection+NEJM+2024"], "ivoral": ["UKHSA IV-to-oral", "https://www.gov.uk/government/publications/antimicrobial-intravenous-to-oral-switch-criteria-for-early-switch"], "credible": ["CREDIBLE-CR", "https://pubmed.ncbi.nlm.nih.gov/?term=Bassetti+cefiderocol+best+available+therapy+carbapenem-resistant+CREDIBLE-CR"], "eucast": ["EUCAST", "https://www.eucast.org/clinical_breakpoints"], "cg151": ["NICE CG151", "https://www.nice.org.uk/guidance/cg151"], "typh": ["UKHSA enteric fever", "https://www.gov.uk/government/publications/typhoid-and-paratyphoid-public-health-operational-guidelines"], "amrhai": ["UKHSA CPE framework", "https://www.gov.uk/government/publications/actions-to-contain-carbapenemase-producing-enterobacterales-cpe"]};
+  G.T = [["neutropenic sepsis|neutropeni", "cg151"], ["7 days is|7 days in total|BALANCE", "balance"], ["IV-to-oral|oral when", "ivoral"], ["Avoid piperacillin|MERINO|carbapenem is preferred", "merino idsa26"], ["CREDIBLE", "credible"], ["EUCAST|breakpoints", "eucast"], ["typhoid|South Asia|Azithromycin: 500 mg|azithromycin orally|Notify the case|exclusion", "typh"], ["infection prevention|carbapenemase typing|lateral-flow", "amrhai idsa26"], ["returned traveller|UK practice", "pp"]];
+  G.def = "idsa26";
 })();
 /* /SRC */

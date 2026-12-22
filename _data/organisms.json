@@ -752,8 +752,8 @@
    ],
    "src": [
     [
-     "IDSA 2024 AMR Gram-negative guidance",
-     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+     "IDSA 2026 AMR Gram-negative guidance",
+     "https://www.idsociety.org/practice-guideline/amr-guidance/"
     ],
     [
      "Gram-negative bacteraemia guide (this site)",
@@ -795,8 +795,8 @@
    ],
    "src": [
     [
-     "IDSA 2024 AMR Gram-negative guidance",
-     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+     "IDSA 2026 AMR Gram-negative guidance",
+     "https://www.idsociety.org/practice-guideline/amr-guidance/"
     ],
     [
      "Gram-negative bacteraemia guide (this site)",
@@ -829,8 +829,8 @@
    ],
    "src": [
     [
-     "IDSA 2024 AMR Gram-negative guidance",
-     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+     "IDSA 2026 AMR Gram-negative guidance",
+     "https://www.idsociety.org/practice-guideline/amr-guidance/"
     ],
     [
      "EUCAST expected phenotypes",
@@ -862,8 +862,8 @@
    ],
    "src": [
     [
-     "IDSA 2024 AMR Gram-negative guidance",
-     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+     "IDSA 2026 AMR Gram-negative guidance",
+     "https://www.idsociety.org/practice-guideline/amr-guidance/"
     ],
     [
      "EUCAST expected phenotypes",
@@ -895,8 +895,8 @@
    ],
    "src": [
     [
-     "IDSA 2024 AMR Gram-negative guidance",
-     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+     "IDSA 2026 AMR Gram-negative guidance",
+     "https://www.idsociety.org/practice-guideline/amr-guidance/"
     ],
     [
      "EUCAST expected phenotypes",
@@ -925,12 +925,12 @@
    ],
    "id": "serratia-marcescens",
    "pearls": [
-    "In the old ESCPPM group, but resistance rarely emerges on treatment: use ceftriaxone if susceptible (IDSA 2024)."
+    "In the old ESCPPM group, but resistance rarely emerges on treatment: use ceftriaxone if susceptible (IDSA 2026)."
    ],
    "src": [
     [
-     "IDSA 2024 AMR Gram-negative guidance",
-     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+     "IDSA 2026 AMR Gram-negative guidance",
+     "https://www.idsociety.org/practice-guideline/amr-guidance/"
     ],
     [
      "EUCAST expected phenotypes",
@@ -993,12 +993,12 @@
    ],
    "id": "morganella-and-providencia",
    "pearls": [
-    "In the old ESCPPM group, but resistance rarely emerges on treatment: use ceftriaxone if susceptible (IDSA 2024)."
+    "In the old ESCPPM group, but resistance rarely emerges on treatment: use ceftriaxone if susceptible (IDSA 2026)."
    ],
    "src": [
     [
-     "IDSA 2024 AMR Gram-negative guidance",
-     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+     "IDSA 2026 AMR Gram-negative guidance",
+     "https://www.idsociety.org/practice-guideline/amr-guidance/"
     ],
     [
      "EUCAST expected phenotypes",
@@ -1138,8 +1138,8 @@
    ],
    "src": [
     [
-     "IDSA 2024 AMR Gram-negative guidance",
-     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+     "IDSA 2026 AMR Gram-negative guidance",
+     "https://www.idsociety.org/practice-guideline/amr-guidance/"
     ],
     [
      "Gram-negative bacteraemia guide (this site)",
@@ -1173,8 +1173,8 @@
    ],
    "src": [
     [
-     "IDSA 2024 AMR Gram-negative guidance",
-     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+     "IDSA 2026 AMR Gram-negative guidance",
+     "https://www.idsociety.org/practice-guideline/amr-guidance/"
     ],
     [
      "Gram-negative bacteraemia guide (this site)",
@@ -1193,8 +1193,8 @@
     "Opportunist after carbapenems, in ventilated, neutropenic or line-dependent patients; often colonisation in sputum.",
     "Intrinsically resistant to carbapenems and aminoglycosides."
    ],
-   "tx": "High-dose co-trimoxazole (trimethoprim 8–12 mg/kg/day), often initially combined with minocycline, levofloxacin or cefiderocol.",
-   "alt": "Ceftazidime–avibactam plus aztreonam. Remove infected lines.",
+   "tx": "UK practice: high-dose co-trimoxazole (trimethoprim 8–12 mg/kg/day), usually with a second agent for invasive infection. IDSA 2026 now prefers cefiderocol alone for invasive infection, mainly on laboratory data.",
+   "alt": "Levofloxacin, minocycline or aztreonam–avibactam by susceptibility, usually in combination. Remove infected lines.",
    "links": [
     [
      "Gram-negative bacteraemia",
@@ -1203,12 +1203,12 @@
    ],
    "id": "stenotrophomonas-maltophilia",
    "pearls": [
-    "Stenotrophomonas maltophilia: emerges under carbapenem pressure; co-trimoxazole is the drug of choice."
+    "Stenotrophomonas maltophilia: emerges under carbapenem pressure; co-trimoxazole is the usual UK choice, and cefiderocol is preferred by IDSA 2026."
    ],
    "src": [
     [
-     "IDSA 2024 AMR Gram-negative guidance",
-     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+     "IDSA 2026 AMR Gram-negative guidance",
+     "https://www.idsociety.org/practice-guideline/amr-guidance/"
     ],
     [
      "Gram-negative bacteraemia guide (this site)",
@@ -1236,8 +1236,8 @@
    ],
    "src": [
     [
-     "IDSA 2024 AMR Gram-negative guidance",
-     "https://pubmed.ncbi.nlm.nih.gov/?term=Tamma+IDSA+2024+guidance+treatment+antimicrobial-resistant+gram-negative+infections"
+     "IDSA 2026 AMR Gram-negative guidance",
+     "https://www.idsociety.org/practice-guideline/amr-guidance/"
     ],
     [
      "EUCAST expected phenotypes",
@@ -2294,15 +2294,15 @@
   {
    "n": "Influenza",
    "g": "Respiratory viruses",
-   "syn": "flu influenza a b h1n1 h3n2 avian h5n1",
+   "syn": "flu influenza a b h1n1 h3n2 avian h5n1 baloxavir xofluza",
    "facts": [
     "Seasonal epidemics; severe in the elderly, pregnancy, immunosuppression and chronic disease.",
     "Secondary bacterial pneumonia (S. aureus, pneumococcus) and myocarditis.",
     "Droplet precautions; avian influenza (H5N1) exposure needs urgent UKHSA discussion."
    ],
    "dx": "Respiratory PCR (nose and throat swab).",
-   "tx": "Oseltamivir 75 mg twice daily for 5 days (10 days if severely immunocompromised); reduce the dose if creatinine clearance is 60 mL/min or less. Start in hospital even after 48 hours.",
-   "alt": "Severe immunosuppression or suspected oseltamivir resistance: zanamivir. Prophylaxis for at-risk contacts: oseltamivir 75 mg once daily for 10 days.",
+   "tx": "Oseltamivir 75 mg twice daily for 5 days (10 days if severely immunocompromised); reduce the dose if creatinine clearance is 30 mL/min or less. Start in hospital even after 48 hours.",
+   "alt": "Severe immunosuppression or suspected oseltamivir resistance: zanamivir. Severe influenza not responding: adding baloxavir is an option with specialist advice. Prophylaxis for at-risk contacts: oseltamivir 75 mg once daily for 10 days.",
    "links": [
     [
      "Influenza (disease page)",
@@ -2319,6 +2319,10 @@
     [
      "Zanamivir",
      "/antivirals/#drug-zanamivir"
+    ],
+    [
+     "Baloxavir",
+     "/antivirals/#drug-baloxavir"
     ]
    ],
    "pearls": [],

@@ -1,7 +1,7 @@
 /* Coverage checker: pick the current antibiotics and the organisms (or groups) of concern; shows whether the regimen is likely to cover each. Data in abx-data.js. */
 (function () {
   var host = document.getElementById('cov');
-  var A = window.ABX_DATA;
+  var A = window.ABX_DATA && Object.assign({}, window.ABX_DATA, { drugs: window.ABX_DATA.drugs.filter(function (d) { return d.cov; }) }); // methenamine has no spectrum
   if (!host || !A) return;
   var abxHref = host.getAttribute('data-abx') || '';
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }

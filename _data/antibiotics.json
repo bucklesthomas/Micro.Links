@@ -152,7 +152,7 @@
   "Tetracyclines": "Bind the 30S ribosome (bacteriostatic). Broad spectrum including atypicals and many intracellular organisms.",
   "Quinolones": "Inhibit DNA gyrase and topoisomerase IV (bactericidal). Concentration-dependent: fAUC/MIC ≥ 100–125 for Gram-negatives, ≥ 30–50 for pneumococcus. Excellent oral bioavailability.",
   "Folate antagonists": "Block folate synthesis (trimethoprim: dihydrofolate reductase; sulfamethoxazole: dihydropteroate synthase).",
-  "Urinary agents": "For lower urinary tract infection only. Most are concentrated in urine, with little or no useful level in blood or tissue.",
+  "Urinary agents": "For lower urinary tract infection only (methenamine is an antiseptic for prevention). Most are concentrated in urine, with little or no useful level in blood or tissue.",
   "Nitroimidazoles": "Reduced inside anaerobes to radicals that damage DNA (bactericidal). Concentration-dependent.",
   "Polymyxins": "Cationic peptides that disrupt the outer membrane of Gram-negatives (bactericidal). Narrow therapeutic window.",
   "Other agents": "Assorted mechanisms (see each drug).",
@@ -161,7 +161,7 @@
   "Antimalarials": "Drugs for malaria treatment. See the malaria guide for choosing a regimen; doses here match it.",
   "Ectoparasiticides": "Topical treatments for scabies and lice.",
   "Anti-herpes antivirals": "Nucleoside analogues and others for HSV, VZV and CMV. Aciclovir, valaciclovir and ganciclovir need renal dose adjustment.",
-  "Influenza and COVID-19 antivirals": "Neuraminidase inhibitors for influenza; protease and polymerase inhibitors for SARS-CoV-2.",
+  "Influenza and COVID-19 antivirals": "Neuraminidase inhibitors and baloxavir (a polymerase inhibitor) for influenza; protease and polymerase inhibitors for SARS-CoV-2.",
   "Hepatitis B and C antivirals": "Started by hepatology or the hepatitis C Operational Delivery Network. Check interactions on the Liverpool HEP checker.",
   "Other antivirals": "Specialist antivirals for orthopoxviruses and resistant infections.",
   "HIV NRTIs": "Nucleoside and nucleotide reverse transcriptase inhibitors: the backbone of most regimens. Emtricitabine, lamivudine and tenofovir also treat hepatitis B, so stopping them can cause an HBV flare.",
@@ -609,6 +609,20 @@
       [
        "BNF",
        "https://bnf.nice.org.uk/drugs/cefalexin/"
+      ]
+     ]
+    ],
+    [
+     "Recurrent UTI prevention (second choice, off licence)",
+     "125 mg at night, or 500 mg once after a trigger (NICE)",
+     [
+      [
+       "NICE NG112",
+       "https://www.nice.org.uk/guidance/ng112"
+      ],
+      [
+       "SAPG recurrent UTI 2026",
+       "https://www.sapg.scot/guidance-qi-tools/infection-specific-guidance/urinary-tract-infections-utis/management-of-recurrent-urinary-tract-infection-uti-in-non-pregnant-women/"
       ]
      ]
     ]
@@ -2373,7 +2387,7 @@
    "dose": [
     [
      "Oral",
-     "200 mg every 12 hours (3 days for lower UTI in women, 7 days in men); 100 mg at night for prophylaxis",
+     "200 mg every 12 hours (3 days for lower UTI in women, 7 days in men)",
      [
       [
        "NICE NG109",
@@ -2382,6 +2396,20 @@
       [
        "BNF",
        "https://bnf.nice.org.uk/drugs/trimethoprim/"
+      ]
+     ]
+    ],
+    [
+     "Recurrent UTI prevention",
+     "100 mg at night, or 200 mg once after a trigger such as sex",
+     [
+      [
+       "NICE NG112",
+       "https://www.nice.org.uk/guidance/ng112"
+      ],
+      [
+       "SAPG recurrent UTI 2026",
+       "https://www.sapg.scot/guidance-qi-tools/infection-specific-guidance/urinary-tract-infections-utis/management-of-recurrent-urinary-tract-infection-uti-in-non-pregnant-women/"
       ]
      ]
     ]
@@ -2485,7 +2513,7 @@
    "dose": [
     [
      "Oral",
-     "100 mg modified-release every 12 hours (3 days for lower UTI in women, 7 days in men); 50–100 mg at night for prophylaxis",
+     "100 mg modified-release every 12 hours (3 days for lower UTI in women, 7 days in men)",
      [
       [
        "NICE NG109",
@@ -2494,6 +2522,20 @@
       [
        "BNF",
        "https://bnf.nice.org.uk/drugs/nitrofurantoin/"
+      ]
+     ]
+    ],
+    [
+     "Recurrent UTI prevention",
+     "50–100 mg at night, or 100 mg once after a trigger such as sex (NICE); only if eGFR is 45 or more",
+     [
+      [
+       "NICE NG112",
+       "https://www.nice.org.uk/guidance/ng112"
+      ],
+      [
+       "SAPG recurrent UTI 2026",
+       "https://www.sapg.scot/guidance-qi-tools/infection-specific-guidance/urinary-tract-infections-utis/management-of-recurrent-urinary-tract-infection-uti-in-non-pregnant-women/"
       ]
      ]
     ]
@@ -2637,6 +2679,72 @@
    "id": "gepotidacin",
    "tdm": "",
    "site": "Lower urinary tract only"
+  },
+  {
+   "name": "Methenamine hippurate",
+   "cls": "Urinary agents",
+   "aware": "Not listed",
+   "routes": "Oral",
+   "brands": "hiprex",
+   "dose": [
+    [
+     "Prevention of recurrent UTI",
+     "1 g twice daily. Review within 6 months, then every 12 months (NICE); SAPG: at least 6 months, up to a year if it helps",
+     [
+      [
+       "NICE NG112",
+       "https://www.nice.org.uk/guidance/ng112"
+      ],
+      [
+       "SAPG recurrent UTI 2026",
+       "https://www.sapg.scot/guidance-qi-tools/infection-specific-guidance/urinary-tract-infections-utis/management-of-recurrent-urinary-tract-infection-uti-in-non-pregnant-women/"
+      ],
+      [
+       "UK SmPC",
+       "https://www.medicines.org.uk/emc/product/12707/smpc"
+      ]
+     ]
+    ],
+    [
+     "With a catheter",
+     "1 g two or three times daily",
+     [
+      [
+       "UK SmPC",
+       "https://www.medicines.org.uk/emc/product/12707/smpc"
+      ]
+     ]
+    ]
+   ],
+   "uses": [
+    "Prevention of recurrent lower UTI, as an alternative to daily antibiotics",
+    "Not a treatment for active infection: treat that first"
+   ],
+   "pkpd": {
+    "idx": "Urinary antiseptic",
+    "target": "Breaks down to formaldehyde in acidic urine"
+   },
+   "pk": {
+    "t12": "≈ 4 hours",
+    "pb": "—",
+    "f": "Well absorbed; working in urine within about 30 minutes",
+    "elim": "Renal (about 80%)",
+    "pen": "Urine only"
+   },
+   "renal": "Contraindicated in renal insufficiency (UK SmPC gives no eGFR cut-off).",
+   "cautions": [
+    "Contraindicated in hepatic impairment, severe dehydration, gout, metabolic acidosis and kidney infection",
+    "Do not give with sulfonamides, including co-trimoxazole (crystalluria)",
+    "Avoid urine alkalinisers (potassium or sodium citrate sachets) and antacids: they stop it working",
+    "Less effective against urease producers such as Proteus, which make urine alkaline",
+    "Pregnancy, men, upper or complicated UTI, and children: specialist advice (NICE)",
+    "Nausea, rash and bladder irritation"
+   ],
+   "ir": [],
+   "cov": "",
+   "id": "methenamine",
+   "tdm": "",
+   "site": "Prevention only, lower urinary tract"
   },
   {
    "name": "Metronidazole",
@@ -5754,6 +5862,79 @@
    "para": true,
    "aware": "Not listed",
    "id": "zanamivir"
+  },
+  {
+   "name": "Baloxavir marboxil",
+   "cls": "Influenza and COVID-19 antivirals",
+   "routes": "Oral",
+   "brands": "xofluza",
+   "dose": [
+    [
+     "Treatment or prophylaxis",
+     "Single dose: 40 mg if 20–79 kg; 80 mg if 80 kg or over; 2 mg/kg if under 20 kg (granules)",
+     [
+      [
+       "UKHSA influenza",
+       "https://www.gov.uk/government/publications/influenza-treatment-and-prophylaxis-using-anti-viral-agents"
+      ],
+      [
+       "UK SmPC (Xofluza)",
+       "https://www.medicines.org.uk/emc/product/14764/smpc"
+      ]
+     ]
+    ],
+    [
+     "Severe influenza",
+     "Specialist advice. Third line: add to oseltamivir if the response is poor or resistance is a concern. In critical illness: alone or with oseltamivir if oseltamivir cannot be started promptly. Repeat doses are off licence",
+     [
+      [
+       "UKHSA influenza",
+       "https://www.gov.uk/government/publications/influenza-treatment-and-prophylaxis-using-anti-viral-agents"
+      ]
+     ]
+    ],
+    [
+     "After exposure",
+     "Not first choice. Consider after exposure to oseltamivir-resistant influenza, within 48 hours",
+     [
+      [
+       "UKHSA influenza",
+       "https://www.gov.uk/government/publications/influenza-treatment-and-prophylaxis-using-anti-viral-agents"
+      ]
+     ]
+    ]
+   ],
+   "renal": "No adjustment.",
+   "moa": "Blocks the cap-dependent endonuclease of the influenza polymerase (PA subunit), so the virus cannot start making its messenger RNA. Active against strains resistant to oseltamivir.",
+   "pk": {
+    "t12": "≈ 79 hours",
+    "f": "With or without food; avoid antacids, laxatives, and iron, zinc, calcium or magnesium supplements",
+    "elim": "Mainly faecal"
+   },
+   "lic": "Licensed from 3 weeks of age for uncomplicated influenza and post-exposure prophylaxis. No NICE appraisal. Use in severe influenza is off licence.",
+   "cautions": [
+    "Oseltamivir remains first line; do not delay treatment to obtain baloxavir",
+    "Avoid in pregnancy; specialist advice in breastfeeding",
+    "Resistance (PA I38T) can emerge on treatment, more often in children, severe immunosuppression and A(H3N2)",
+    "Severe liver impairment (Child-Pugh C): safety not established",
+    "Adding it to a neuraminidase inhibitor did not speed clinical improvement in hospital patients (FLAGSTONE)"
+   ],
+   "acts": [
+    [
+     "Influenza",
+     "influenza"
+    ]
+   ],
+   "guides": [
+    [
+     "Influenza",
+     "/diseases/#dz-influenza"
+    ]
+   ],
+   "kind": "vir",
+   "para": true,
+   "aware": "Not listed",
+   "id": "baloxavir"
   },
   {
    "name": "Entecavir",

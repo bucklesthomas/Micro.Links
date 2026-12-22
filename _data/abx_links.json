@@ -1,6 +1,10 @@
 {
  "index": [
   [
+   "Methenamine hippurate",
+   "methenamine"
+  ],
+  [
    "Phenoxymethylpenicillin",
    "phenoxymethylpenicillin"
   ],
@@ -203,6 +207,10 @@
   [
    "Colistin",
    "colistin"
+  ],
+  [
+   "Methenamine",
+   "methenamine"
   ]
  ],
  "oral": {
@@ -444,6 +452,10 @@
     [
      "Penicillin allergy and cross-reactivity",
      "/penicillin-allergy/"
+    ],
+    [
+     "Recurrent UTI",
+     "/diseases/#dz-ruti"
     ]
    ],
    "o": []
@@ -1333,6 +1345,10 @@
     [
      "Meningitis and encephalitis",
      "/meningitis-encephalitis/"
+    ],
+    [
+     "Recurrent UTI",
+     "/diseases/#dz-ruti"
     ]
    ],
    "o": [
@@ -1417,6 +1433,10 @@
     [
      "Gram-negative bacteraemia",
      "/diseases/#dz-gnb"
+    ],
+    [
+     "Recurrent UTI",
+     "/diseases/#dz-ruti"
     ]
    ],
    "o": [
@@ -1600,6 +1620,15 @@
     [
      "S. aureus bacteraemia",
      "/diseases/#dz-sab"
+    ]
+   ],
+   "o": []
+  },
+  "methenamine": {
+   "g": [
+    [
+     "Recurrent UTI",
+     "/diseases/#dz-ruti"
     ]
    ],
    "o": []

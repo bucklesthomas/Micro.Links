@@ -2679,3 +2679,15 @@ body.one-item .ie-disclaimer { background: none; border: 0; box-shadow: none; pa
 .one-item .dzm-link { font-size: 13px; }
 .one-item .dzm-link a { color: var(--muted); }
 .one-item .dzm-link a:hover { color: var(--accent-ink); }
+
+/* Recurrent UTI steps */
+.ruti-tbl { table-layout: fixed; width: 100%; }
+.ruti-tbl th, .ruti-tbl td { width: auto; padding-right: 12px; overflow-wrap: break-word; vertical-align: top; }
+.ruti-tbl tbody th { font-weight: 600; }
+@media (max-width: 600px) {
+  .ruti-tbl thead { display: none; }
+  .ruti-tbl, .ruti-tbl tbody, .ruti-tbl tr, .ruti-tbl th, .ruti-tbl td { display: block; width: 100%; }
+  .ruti-tbl tr { padding: 10px 0; border-bottom: 1px solid var(--line, #dde5ec); }
+  .ruti-tbl th, .ruti-tbl td { border: 0; padding: 2px 0; }
+  .ruti-tbl td:last-child:not(:empty)::before { content: "Review or timing: "; font-weight: 600; }
+}

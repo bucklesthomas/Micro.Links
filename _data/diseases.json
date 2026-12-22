@@ -169,13 +169,13 @@
    "id": "influenza",
    "n": "Influenza",
    "g": "Respiratory",
-   "syn": "flu influenza oseltamivir tamiflu zanamivir",
+   "syn": "flu influenza oseltamivir tamiflu zanamivir baloxavir",
    "s": "Antivirals for people in hospital or at risk of complications, started as soon as possible.",
    "dx": [
     "Nose and throat swab for respiratory viral PCR"
    ],
    "rx": "Oseltamivir 75 mg BD for 5 days (adjust for kidney function). Start in hospitalised patients even after 48 hours of symptoms.",
-   "alt": "Severe immunosuppression or suspected oseltamivir resistance: zanamivir (inhaled, or IV in severe illness via specialist advice).",
+   "alt": "Severe immunosuppression or suspected oseltamivir resistance: zanamivir (inhaled, or IV in severe illness via specialist advice). Severe influenza not responding, or oseltamivir cannot be started: baloxavir single dose is a specialist option.",
    "dur": "5 days (10 days often used if severely immunosuppressed).",
    "ipc": "Droplet precautions in hospital; side room or cohort.",
    "notes": [
@@ -1745,10 +1745,11 @@
    "rx": "Nitrofurantoin 100 mg MR BD (if eGFR 45 or more), or trimethoprim 200 mg BD (if low resistance risk).",
    "alt": "Second line: pivmecillinam 400 mg then 200 mg TDS, or fosfomycin 3 g single dose.",
    "dur": "Women 3 days; men and pregnancy 7 days.",
-   "ipc": "Remove or change catheters; avoid catheter dipsticks; prophylaxis for recurrent UTI after review; cranberry evidence weak.",
+   "ipc": "Remove or change catheters; avoid catheter dipsticks.",
    "notes": [
     "Pregnancy: nitrofurantoin (avoid at term); amoxicillin or cefalexin by culture.",
-    "Gepotidacin was licensed in the UK in August 2025 for uncomplicated UTI in women and girls aged 12 and over: follow local policy."
+    "Gepotidacin was licensed in the UK in August 2025 for uncomplicated UTI in women and girls aged 12 and over: follow local policy.",
+    "2 or more UTIs in 6 months, or 3 or more in 12 months: see recurrent UTI."
    ],
    "src": [
     [
@@ -1764,6 +1765,10 @@
     [
      "Pregnancy and breastfeeding",
      "/pregnancy/#drugs"
+    ],
+    [
+     "Recurrent UTI",
+     "/diseases/#dz-ruti"
     ]
    ],
    "cause": "E. coli ~80%; Klebsiella, Proteus, enterococci; S. saprophyticus in young women; Pseudomonas with catheters and instrumentation.",
@@ -1773,6 +1778,49 @@
     "Huttner",
     "2018, JAMA",
     "Nitrofurantoin for 5 days gave better clinical resolution of cystitis than single-dose fosfomycin (70% vs 58%)."
+   ]
+  },
+  {
+   "id": "ruti",
+   "n": "Recurrent UTI in women",
+   "g": "Urinary",
+   "syn": "recurrent uti rutis recurrent cystitis prophylaxis methenamine hiprex vaginal oestrogen nightly trimethoprim",
+   "s": "Non-pregnant women with 2 or more symptomatic lower UTIs in 6 months, or 3 or more in 12 months. Bacteriuria without symptoms does not count.",
+   "dx": [
+    "Mid-stream urine culture before treatment, and check previous results",
+    "Ultrasound of the renal tract and post-void bladder scan if prevention fails (SAPG)",
+    "Chlamydia test if dysuria recurs and does not respond to antibiotics",
+    "Suspected cancer: follow the suspected cancer pathway"
+   ],
+   "rx": "Treat the current infection, then prevent in steps: self-care, vaginal oestrogen around or after the menopause, a single antibiotic dose after a trigger, or methenamine hippurate 1 g BD. Keep nightly antibiotics for last.",
+   "alt": "Breakthrough infection on prophylaxis: send a culture, stop the prophylaxis and treat with a different antibiotic. Stop it for good if the isolate is resistant, or after 2 or more UTIs in 6 months.",
+   "dur": "Nightly antibiotics: 3–6 months, then review and aim to stop.",
+   "ipc": "",
+   "notes": [
+    "Refer or get specialist advice: men, pregnancy, under 16, recurrent upper UTI, unknown cause, or previous surgery that altered the urethra (NICE).",
+    "SGLT2 inhibitors may raise the risk of recurrence: weigh up with the diabetes or heart failure team.",
+    "Oral vaccines (Uromune, Uro-Vaxom) are unlicensed in the UK: specialist advice only."
+   ],
+   "src": [
+    [
+     "SAPG recurrent UTI 2026",
+     "https://www.sapg.scot/guidance-qi-tools/infection-specific-guidance/urinary-tract-infections-utis/management-of-recurrent-urinary-tract-infection-uti-in-non-pregnant-women/"
+    ],
+    [
+     "NICE NG112",
+     "https://www.nice.org.uk/guidance/ng112"
+    ]
+   ],
+   "site": [
+    [
+     "Pregnancy and breastfeeding",
+     "/pregnancy/#drugs"
+    ]
+   ],
+   "trial": [
+    "ALTAR",
+    "2022, BMJ",
+    "Methenamine was non-inferior to daily antibiotics in 240 women: 1.38 against 0.89 treated UTIs per person-year, within the agreed margin of 1."
    ]
   },
   {
@@ -1788,7 +1836,7 @@
    "rx": "Oral: cefalexin 500 mg BD–TDS (up to 1–1.5 g TDS–QDS); co-amoxiclav or trimethoprim only if culture susceptible. Ciprofloxacin 500 mg BD only if the others are unsuitable (MHRA restrictions). IV: amoxicillin (if susceptible), co-amoxiclav, cefuroxime, ceftriaxone, gentamicin; ciprofloxacin with the same restriction.",
    "alt": "",
    "dur": "Cefalexin or co-amoxiclav 7–10 days; ciprofloxacin 7 days; trimethoprim 14 days.",
-   "ipc": "Remove or change catheters; avoid catheter dipsticks; prophylaxis for recurrent UTI after review; cranberry evidence weak.",
+   "ipc": "Remove or change catheters; avoid catheter dipsticks.",
    "notes": [],
    "src": [
     [
@@ -1800,6 +1848,10 @@
     [
      "IV to oral switch",
      "/iv-oral-durations/"
+    ],
+    [
+     "Recurrent UTI",
+     "/diseases/#dz-ruti"
     ]
    ],
    "cause": "E. coli ~80%; Klebsiella, Proteus, enterococci; S. saprophyticus in young women; Pseudomonas with catheters and instrumentation.",

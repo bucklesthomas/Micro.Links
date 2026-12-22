@@ -244,7 +244,7 @@ window.FAM_TREES = (function () {
           L('Shigella sonnei', 'n', 'Commonest UK Shigella: dysentery, nursery and travel outbreaks; increasingly ESBL. Genetically part of E. coli.')]]]],
       ['Erwiniaceae', [['Pantoea', [L('Pantoea agglomerans', 'n', 'Plant-associated: penetrating thorn injuries, septic arthritis, contaminated infusions.', 'Enterobacter agglomerans')]]]],
       ['Hafniaceae', [['Edwardsiella', [L('Edwardsiella tarda', 'n', 'From fish and reptiles: gastroenteritis and wound infection; bacteraemia in liver disease.')]],
-        ['Hafnia', [L('Hafnia alvei', 'n', 'Occasional opportunist; inducible AmpC.')]]]],
+        ['Hafnia', [L('Hafnia alvei', 'n', 'Occasional opportunist; inducible AmpC, so avoid third-generation cephalosporins for serious infection.')]]]],
       ['Morganellaceae', [['Morganella, Providencia', [['morganella-and-providencia', 'n']]],
         ['Proteus', [['proteus-mirabilis', 'n'], L('Proteus vulgaris', 'n', 'Indole-positive Proteus: UTI and wounds. Chromosomal cefuroximase, so cefuroxime-resistant.')]]]],
       ['Yersiniaceae', [['Serratia', [['serratia-marcescens', 'n']]],

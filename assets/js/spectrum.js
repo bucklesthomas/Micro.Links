@@ -3,7 +3,7 @@
    1 variable, 0 not reliable). */
 (function () {
   var host = document.getElementById('spec');
-  var A = window.ABX_DATA;
+  var A = window.ABX_DATA && Object.assign({}, window.ABX_DATA, { drugs: window.ABX_DATA.drugs.filter(function (d) { return d.cov; }) }); // methenamine has no spectrum
   if (!host || !A) return;
   var abxHref = host.getAttribute('data-abx') || '';
   var hashMode = !!document.getElementById('view-links');
