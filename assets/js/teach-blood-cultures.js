@@ -53,7 +53,7 @@
       { id: 'trial', t: 'Key trial: BALANCE', k: 'Evidence', type: 'trial', trial: {"name": "BALANCE", "cite": "BALANCE Investigators. N Engl J Med 2025", "q": "Is 7 days of antibiotics as good as 14 days for bloodstream infection?", "who": "3608 hospitalised patients (including intensive care) with bacteraemia; S. aureus and fungi excluded", "outcome": "Death at 90 days", "newArm": "the 7-day course", "arms": [["7 days", 14.5], ["14 days", 16.1]], "ans": 1, "result": "Death at 90 days was 14.5% with 7 days and 16.1% with 14 days: 7 days was non-inferior.", "meaning": "Seven days is enough for most bacteraemia once the source is controlled, cutting side effects, C. difficile and resistance. Not for S. aureus, Candida or endovascular infection."} },
       { id: 'pearls', t: 'Clinical pearls', k: 'Remember', type: 'pearls', items: [
         ['S. aureus is never a contaminant', 'Repeat cultures, echo, remove lines, infection specialist review.'],
-        ['Candida in blood is never a contaminant', 'Remove lines, eye examination, echinocandin.'],
+        ['Candida in blood is never a contaminant', 'Start an echinocandin, remove lines, repeat cultures, and look for eye and heart involvement as indicated.'],
         ['Volume beats timing', 'Under-filled bottles miss bacteraemia; you do not need to wait for a fever spike.'],
         ['Do not take cultures through an old line', 'Unless you are looking for line infection, with a paired peripheral set.'],
         ['Time to positivity matters', 'Fast-flagging bottles (under 24 hours) are more likely to be real.'],

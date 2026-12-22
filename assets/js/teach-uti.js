@@ -1,34 +1,43 @@
 /* Teaching page: urinary tract infection (uses teachpage.js). */
 (function () {
-  var GROUPS = [['w', 'Woman under 65'], ['m', 'Man'], ['o', 'Aged 65 or over'], ['c', 'Has a catheter'], ['p', 'Pregnant']];
-  var SX = [['dys', 'Dysuria'], ['freq', 'New frequency or urgency'], ['supra', 'Suprapubic pain'], ['loin', 'Loin pain, fever or rigors'], ['conf', 'New confusion only'], ['none', 'No urinary symptoms']];
+  var GROUPS = [['w', 'Woman under 65'], ['m', 'Man under 65'], ['o', 'Aged 65 or over'], ['c', 'Has a catheter'], ['p', 'Pregnant']];
+  var SX = [['dys', 'Dysuria'], ['noct', 'New nocturia'], ['cloud', 'Cloudy urine'], ['freq', 'New frequency or urgency'], ['supra', 'Suprapubic pain'], ['haem', 'Visible haematuria'], ['inc', 'New incontinence'], ['loin', 'Loin pain or rigors'], ['fev', 'Fever'], ['conf', 'New confusion'], ['none', 'No urinary symptoms']];
+  /* Rules follow the UKHSA diagnosis of UTI quick reference tools (July 2025). */
   function verdict(S) {
-    var g = S.ug, s = S.us, lower = ['dys', 'freq', 'supra'].filter(function (k) { return s[k]; }).length;
+    var g = S.ug, s = S.us;
+    function count(a) { return a.filter(function (k) { return s[k]; }).length; }
     if (!g) return null;
-    if (g === 'p') return ['amber', 'Send a urine culture', 'In pregnancy, treat bacteriuria even without symptoms (it can lead to pyelonephritis and preterm birth). Choose an antibiotic safe in pregnancy; 7 days.'];
-    if (s.loin) return ['red', 'Possible pyelonephritis or urosepsis', 'Send urine (and blood) cultures; treat with an antibiotic that reaches the kidney (not nitrofurantoin). Look for sepsis.'];
+    var urinary = count(['dys', 'noct', 'cloud', 'freq', 'supra', 'haem', 'inc']);
+    if (g === 'p') {
+      if (s.loin || s.fev) return ['red', 'Possible pyelonephritis in pregnancy', 'Send urine and blood cultures, look for sepsis and discuss with obstetrics today. Choose an antibiotic that is safe in pregnancy and reaches the kidney (not nitrofurantoin).'];
+      return ['amber', 'Send a urine culture', 'In pregnancy, treat bacteriuria even without symptoms (it can lead to pyelonephritis and preterm birth). Choose an antibiotic safe in pregnancy; 7 days.'];
+    }
+    if (!urinary && !s.loin && !s.fev && !s.conf && !s.none) return null;
     if (g === 'c') {
-      if (lower || s.conf) return ['amber', 'Catheter: do not dipstick', 'Look for systemic signs (fever, rigors, loin pain). If present, change the catheter, send urine from the new one and treat. Bacteria in catheter urine are expected and alone do not need treating.'];
+      if (s.loin || s.fev) return ['red', 'Possible catheter-associated UTI', 'Do not dipstick. Look for sepsis and other sources. Change or remove the catheter if it has been in for more than 7 days, send urine from the new one and treat; do not delay antibiotics to do this.'];
+      if (urinary || s.conf) return ['amber', 'Catheter: do not dipstick', 'Look for systemic signs (fever, rigors, loin pain) and other causes. If you suspect infection, change the catheter, send urine from the new one and treat. Bacteria in catheter urine are expected and alone do not need treating.'];
       return ['green', 'Do not test or treat', 'Bacteria in urine from a long-term catheter are almost universal.'];
     }
+    if (s.loin || (s.fev && g !== 'o')) return ['red', 'Possible pyelonephritis or urosepsis', 'Send urine (and blood) cultures; treat with an antibiotic that reaches the kidney (not nitrofurantoin). Look for sepsis and for other sources of fever.'];
     if (s.none) return ['green', 'Asymptomatic: do not test or treat', 'Asymptomatic bacteriuria is common, especially in older people, and treating it causes harm without benefit (except in pregnancy and before urological surgery).'];
+    if (s.conf && !urinary) return ['green', 'Look for other causes first', (s.fev ? 'Fever with confusion but no urinary symptoms' : 'Confusion alone') + ' is not enough for a UTI diagnosis: think of other infections, dehydration, constipation, pain, medicines and hypoxia. Review if urinary symptoms develop.'];
     if (g === 'o') {
-      if (lower >= 2) return ['amber', 'UTI likely', 'Do not dipstick over 65. Send a urine culture and treat (for example nitrofurantoin for lower UTI if kidney function allows).'];
-      if (s.conf && !lower) return ['green', 'Look for other causes first', 'Confusion alone is not enough for a UTI diagnosis: think dehydration, constipation, pain, medicines, hypoxia and other infections. Review if urinary symptoms develop.'];
-      return ['amber', 'Possible UTI', 'Not dipstick-guided over 65: assess clinically, send a culture, and consider other causes or a back-up prescription.'];
+      if (s.dys || count(['fev', 'freq', 'inc', 'conf', 'supra', 'haem']) >= 2) return ['amber', 'UTI likely', 'Over 65, new dysuria alone is enough, or two or more of: fever, new frequency or urgency, new incontinence, new confusion, suprapubic pain, visible haematuria. Do not dipstick. Send a urine culture and treat (for example nitrofurantoin for lower UTI if kidney function allows).' + (s.fev ? ' With fever, look for pyelonephritis and sepsis.' : '')];
+      if (s.fev && !urinary) return ['amber', 'Look for the source of the fever', 'Fever without urinary symptoms is not enough for a UTI diagnosis: assess for sepsis and other infections.'];
+      return ['amber', 'UTI less likely', 'Do not dipstick over 65. Look for other causes, watch for new symptoms, and send a culture if you still suspect UTI.' + (s.haem ? ' Visible haematuria needs its own follow-up.' : '')];
     }
-    if (g === 'm') return ['amber', 'Send a urine culture', 'UTI in men is never “simple”: culture, treat for 7 days, and consider prostatitis (perineal pain, tender prostate) or obstruction.'];
-    if (lower >= 2) return ['amber', 'UTI likely', 'In women under 65, two or more key symptoms make UTI likely: treat (nitrofurantoin for 3 days) without needing a dipstick.'];
-    if (s.conf) return ['green', 'Look for other causes', 'Confusion alone does not point to a UTI.'];
-    return ['amber', 'UTI less certain', 'With one symptom, a dipstick can help (nitrite or leucocytes with red cells); consider other causes, including sexually transmitted infection.'];
+    if (g === 'm') return ['amber', 'Send a urine culture', 'Always send a culture in men: a positive dipstick supports UTI but a negative one does not rule it out. Treat for 7 days, and consider prostatitis (perineal pain, tender prostate), obstruction and sexually transmitted infection.'];
+    var key = count(['dys', 'noct', 'cloud']);
+    if (key >= 2) return ['amber', 'UTI likely', 'In women under 65, two or three of dysuria, new nocturia and cloudy urine make UTI likely: treat (nitrofurantoin for 3 days) without needing a dipstick.'];
+    return ['amber', 'Use a dipstick', (key ? 'Only one' : 'None') + ' of the three key symptoms (dysuria, new nocturia, cloudy urine): dipstick the urine. Nitrite, or leucocytes with red cells, makes UTI likely. Consider other causes, including sexually transmitted infection.' + (s.haem ? ' Visible haematuria needs its own follow-up.' : '')];
   }
   function tool(S, T) {
     var v = verdict(S);
     return '<div class="tq-uti"><div><div class="ab-sec"><h4>Patient</h4>' + T.opts('ug', GROUPS, S.ug, 'wide tq-g') + '</div>' +
       '<div class="ab-sec"><h4>Symptoms (tap all that apply)</h4><div class="ab-aw">' + SX.map(function (x) { var on = !!S.us[x[0]]; return '<button type="button" class="sp-chip' + (on ? ' on' : '') + '" aria-pressed="' + on + '" data-x="us" data-v="' + x[0] + '">' + T.esc(x[1]) + '</button>'; }).join('') + '</div></div></div>' +
       '<div class="tq-verdict ' + (v ? v[0] : 'none') + '" aria-live="polite">' + (v ? '<b>' + T.esc(v[1]) + '</b><p>' + T.esc(v[2]) + '</p>' : '<p class="ab-note">Choose a patient group and symptoms.</p>') + '</div></div>' +
-      T.p('Based on the UKHSA diagnostic flowcharts and NICE NG109 and NG111. Treat symptoms, not urine.') +
-      T.ask('Try “Aged 65 or over” with “New confusion only”. Why is this a common trap?', 'Older people often have bacteria in their urine without infection; a positive dipstick plus confusion leads to unnecessary antibiotics and missed real causes of delirium.');
+      T.p('Based on the UKHSA diagnosis of UTI quick reference tools (July 2025) and NICE NG109, NG111 and NG113. In women under 65, first exclude vaginal discharge or irritation, which points away from UTI. Treat symptoms, not urine.') +
+      T.ask('Try “Aged 65 or over” with only “New confusion”. Why is this a common trap?', 'Older people often have bacteria in their urine without infection; a positive dipstick plus confusion leads to unnecessary antibiotics and missed real causes of delirium.');
   }
   var PARTS = [['kid', 'Kidney', 'Pyelonephritis', 'Loin pain, fever, rigors, vomiting', 'Antibiotic that reaches the kidney (cefalexin, co-amoxiclav or ciprofloxacin by culture); 7–10 days'], ['ure', 'Ureter', 'Obstructed infected kidney', 'Pyelonephritis with a stone: severe pain, sepsis', 'Emergency: urology to decompress (nephrostomy or stent)'], ['bla', 'Bladder', 'Cystitis', 'Dysuria, frequency, urgency, suprapubic pain', 'Nitrofurantoin 3 days (women), 7 days (men)'], ['pro', 'Prostate', 'Prostatitis', 'Fever, perineal pain, tender prostate, retention', 'Quinolone (or trimethoprim) for 14 days, then review'], ['cath', 'Catheter', 'Catheter-associated UTI', 'Fever, rigors, loin pain, new confusion with signs', 'Change the catheter, culture from the new one, treat 7 days']];
   function tract(S, T) {
@@ -52,7 +61,7 @@
       { id: 'trial', t: 'Key trial: Nitrofurantoin versus fosfomycin', k: 'Evidence', type: 'trial', trial: {"name": "Nitrofurantoin versus fosfomycin", "cite": "Huttner A et al. JAMA 2018;319:1781–9", "q": "Is single-dose fosfomycin as good as 5 days of nitrofurantoin for cystitis?", "who": "513 non-pregnant women with uncomplicated lower UTI", "outcome": "Clinical resolution at 28 days", "newArm": "single-dose fosfomycin", "arms": [["Nitrofurantoin for 5 days", 70], ["Fosfomycin 3 g single dose", 58]], "ans": 2, "result": "Clinical resolution was 70% with nitrofurantoin and 58% with fosfomycin; microbiological cure was also better with nitrofurantoin.", "meaning": "Nitrofurantoin stays first line for cystitis when kidney function allows; fosfomycin is a useful second-line option, especially for resistant organisms."} },
       { id: 'pearls', t: 'Clinical pearls', k: 'Remember', type: 'pearls', items: [
         ['No dipsticks over 65 or with catheters', 'They are positive in most people without infection.'],
-        ['Smelly or cloudy urine is not a UTI', 'Without symptoms it usually means dehydration.'],
+        ['Smelly or cloudy urine alone is not a UTI', 'Without symptoms it often just means dehydration. Cloudy urine only counts in women under 65, alongside dysuria or new nocturia.'],
         ['Nitrofurantoin stays in the bladder', 'Do not use it for pyelonephritis or urosepsis.'],
         ['Men get 7 days', 'And a culture; think about the prostate.'],
         ['An infected obstructed kidney needs draining', 'Antibiotics alone fail: call urology.'],

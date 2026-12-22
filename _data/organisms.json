@@ -825,7 +825,7 @@
    ],
    "id": "enterobacter-cloacae-complex",
    "pearls": [
-    "ESCPPM group: inducible AmpC, so cephalosporin resistance emerges on treatment."
+    "High-risk AmpC: resistance to third-generation cephalosporins can emerge on treatment even if the first isolate is susceptible."
    ],
    "src": [
     [
@@ -858,7 +858,7 @@
    ],
    "id": "klebsiella-aerogenes",
    "pearls": [
-    "ESCPPM group: inducible AmpC, so cephalosporin resistance emerges on treatment."
+    "High-risk AmpC: resistance to third-generation cephalosporins can emerge on treatment even if the first isolate is susceptible."
    ],
    "src": [
     [
@@ -891,7 +891,7 @@
    ],
    "id": "citrobacter-freundii",
    "pearls": [
-    "ESCPPM group: inducible AmpC, so cephalosporin resistance emerges on treatment."
+    "High-risk AmpC: resistance to third-generation cephalosporins can emerge on treatment even if the first isolate is susceptible."
    ],
    "src": [
     [
@@ -925,7 +925,7 @@
    ],
    "id": "serratia-marcescens",
    "pearls": [
-    "ESCPPM group: inducible AmpC, so cephalosporin resistance emerges on treatment."
+    "In the old ESCPPM group, but resistance rarely emerges on treatment: use ceftriaxone if susceptible (IDSA 2024)."
    ],
    "src": [
     [
@@ -993,7 +993,7 @@
    ],
    "id": "morganella-and-providencia",
    "pearls": [
-    "ESCPPM group: inducible AmpC, so cephalosporin resistance emerges on treatment."
+    "In the old ESCPPM group, but resistance rarely emerges on treatment: use ceftriaxone if susceptible (IDSA 2024)."
    ],
    "src": [
     [
@@ -3086,7 +3086,7 @@
    "alt": "Atovaquone–proguanil or artenimol–piperaquine are alternatives for uncomplicated malaria. Admit all falciparum malaria.",
    "pearls": [
     "Hypoglycaemia: check glucose often, especially with quinine and in pregnancy.",
-    "Delayed haemolysis: check haemoglobin 1–2 weeks after artesunate."
+    "Delayed haemolysis 1–3 weeks after artesunate: check haemoglobin at about 14 days."
    ],
    "links": [
     [
@@ -4464,8 +4464,8 @@
       "klebsiella-pneumoniae"
      ],
      [
-      "ESCPPM group",
-      "inducible AmpC, so cephalosporin resistance emerges on treatment.",
+      "Enterobacter cloacae complex, K. aerogenes and C. freundii",
+      "high-risk inducible AmpC, so cephalosporin resistance can emerge on treatment.",
       "enterobacter-cloacae-complex"
      ],
      [
@@ -4642,7 +4642,7 @@
    ],
    [
     "Gram-negative",
-    "antibiotics worsen STEC O157 · Proteus is nitrofurantoin-resistant · cephalosporins fail against ESCPPM organisms on treatment · aminoglycosides are inactive in abscess pus · hazard group 3: Brucella, Francisella, Y. pestis, B. pseudomallei."
+    "antibiotics worsen STEC O157 · Proteus is nitrofurantoin-resistant · third-generation cephalosporins can fail on treatment against Enterobacter, K. aerogenes and C. freundii · aminoglycosides are inactive in abscess pus · hazard group 3: Brucella, Francisella, Y. pestis, B. pseudomallei."
    ]
   ]
  }

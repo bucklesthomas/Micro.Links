@@ -2618,7 +2618,7 @@
    ],
    "cause": "Plasmodium falciparum via female Anopheles; sub-Saharan Africa; VFR travellers highest risk. Incubation ≥7 days, usually within 3 months.",
    "clin": "Fever, rigors, headache, myalgia, diarrhoea. Severe: impaired consciousness, seizures, acidosis, hypoglycaemia, AKI, ARDS, Hb ≤80, parasitaemia >10%. Give IV treatment if parasitaemia is >2%, even if the patient looks well.",
-   "pearl": "Delayed haemolysis after artesunate — check FBC at 2–4 weeks. P. vivax/ovale hypnozoites: primaquine after G6PD.",
+   "pearl": "Delayed haemolysis 1–3 weeks after artesunate: check haemoglobin at about 14 days. P. vivax/ovale hypnozoites: primaquine after G6PD.",
    "trial": [
     "SEAQUAMAT & AQUAMAT",
     "Dondorp 2005 & 2010, Lancet",
@@ -2672,7 +2672,7 @@
    ],
    "rx": "Erythema migrans or non-focal: doxycycline 100 mg BD (or 200 mg OD) for 21 days. Cranial nerve, peripheral nerve or Lyme carditis: doxycycline 21 days (or ceftriaxone). Central nervous system: ceftriaxone 2 g BD or 4 g OD for 21 days.",
    "alt": "Doxycycline unsuitable: amoxicillin 1 g TDS for 21 days, or azithromycin 500 mg OD for 17 days (erythema migrans).",
-   "dur": "21 days.",
+   "dur": "21 days; 28 days for Lyme arthritis or acrodermatitis chronica atrophicans.",
    "ipc": "Tick checks and prompt removal; long clothing and repellent. No UK vaccine.",
    "notes": [],
    "src": [
