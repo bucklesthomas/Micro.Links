@@ -1,7 +1,7 @@
 /* Infection screen before immunosuppression.
    Sources: Green Book chapters 6 (live vaccines and immunosuppression), 7, 25 (PCV20, 2026) and 28a (Shingrix for severely
    immunosuppressed adults from 18, September 2025); EULAR 2022 recommendations for screening and prophylaxis of chronic and
-   opportunistic infections in AIIRD (and supporting SLR, Fragoulis et al. RMD Open 2022); EASL 2017 hepatitis B guideline;
+   opportunistic infections in AIIRD (and supporting SLR, Fragoulis et al. RMD Open 2022); EASL 2025 hepatitis B guideline;
    MHRA Drug Safety Update (rituximab: screen all for HBV); UKHSA migrant health guide (Strongyloides); NICE NG33 (TB). */
 (function () {
   var host = document.getElementById('imms');
@@ -15,7 +15,7 @@
     eular6: { l: 'EULAR 2022 R6', t: 'EULAR 2022 recommendation 6: HIV screening recommended before bDMARDs', u: 'https://doi.org/10.1136/ard-2022-223335' },
     eular7: { l: 'EULAR 2022 R7', t: 'EULAR 2022 recommendation 7: VZV non-immune patients to be told about post-exposure prophylaxis', u: 'https://doi.org/10.1136/ard-2022-223335' },
     eular8: { l: 'EULAR 2022 R8', t: 'EULAR 2022 recommendation 8: PJP prophylaxis with high-dose glucocorticoids (over 15–30 mg prednisolone for over 2–4 weeks)', u: 'https://doi.org/10.1136/ard-2022-223335' },
-    easl: { l: 'EASL 2017', t: 'EASL 2017 clinical practice guidelines on hepatitis B (prophylaxis 18 months after B-cell depleting therapy, 12 months after others)', u: 'https://doi.org/10.1016/j.jhep.2017.03.021' },
+    easl: { l: 'EASL 2025', t: 'EASL 2025 clinical practice guidelines on hepatitis B', u: 'https://pubmed.ncbi.nlm.nih.gov/?term=EASL+clinical+practice+guidelines+management+hepatitis+B+virus+infection+2025+J+Hepatol' },
     ng33: { l: 'NICE NG33', t: 'NICE NG33 Tuberculosis', u: 'https://www.nice.org.uk/guidance/ng33' },
     bia: { l: 'BIA 2024', t: 'UK guidelines for eosinophilia in returning travellers and migrants (BIA 2024): Strongyloides screening before immunosuppression', u: 'https://doi.org/10.1016/j.jinf.2024.106328' },
     mhg: { l: 'UKHSA migrant guide', t: 'UKHSA migrant health guide: helminth infections', u: 'https://www.gov.uk/guidance/helminth-infections-migrant-health-guide' },
@@ -91,8 +91,8 @@
 
     // Before starting
     pre.push(L('HBsAg positive: refer to hepatology and start entecavir or tenofovir before treatment.', ['easl', 'eular4']));
-    if (tx('cd20') || tx('hsct') || tx('alem')) pre.push(L('HBsAg negative, anti-HBc positive: high reactivation risk with this treatment. Give antiviral prophylaxis (entecavir or tenofovir) and continue for at least 18 months after the last anti-CD20 dose (12 months for other treatments).', ['easl', 'mhra']));
-    else pre.push(L('HBsAg negative, anti-HBc positive: monitor HBsAg, HBV DNA and ALT every 1–3 months (or prophylaxis if high risk, e.g. long courses of high-dose steroids with other agents). Discuss with hepatology.', ['easl']));
+    if (tx('cd20') || tx('hsct') || tx('alem')) pre.push(L('HBsAg negative, anti-HBc positive: high reactivation risk with this treatment. Give antiviral prophylaxis (entecavir or tenofovir) and continue for at least 18 months after the last anti-CD20 dose or a stem cell transplant, and at least 12 months after other treatments.', ['easl', 'mhra']));
+    else pre.push(L('HBsAg negative, anti-HBc positive: check HBV DNA first. If detectable, treat as high risk and give prophylaxis, including with anti-TNF or JAK inhibitors. If not, monitor HBV DNA (or HBsAg) every 3 months, because ALT alone is not enough. Discuss with hepatology.', ['easl']));
     pre.push(L('Positive IGRA or other evidence of TB infection: exclude active TB, then treat TB infection (e.g. 3 months rifampicin plus isoniazid) through the TB service, ideally before starting.', ['ng33', 'eular3']));
     if (pf('trop')) pre.push(L('Strongyloides serology positive: treat with ivermectin before starting. If treatment is urgent and results will be late, consider empirical ivermectin.', ['bia']));
     if (tx('comp')) pre.push(L('Complement inhibitor: MenACWY and MenB at least 2 weeks before the first dose. If treatment cannot wait, give antibiotic prophylaxis until 2 weeks after vaccination; many UK services continue phenoxymethylpenicillin throughout treatment. Give a patient alert card.', ['gb7', 'smpc']));

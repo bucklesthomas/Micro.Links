@@ -28,7 +28,7 @@ sections:
     p: Adults with penicillin-susceptible S. aureus bacteraemia, confirmed by disc diffusion or blaZ PCR
     i: Benzylpenicillin
     c: Flucloxacillin or cloxacillin
-    o: Acute kidney injury 11% vs 22%; 90-day mortality 14% vs 21% (stopped early, just short of the formal non-inferiority threshold)
+    o: Acute kidney injury 11% vs 22%; 90-day mortality 14% vs 22% (stopped early, just short of the formal non-inferiority threshold)
     takeaway: Benzylpenicillin is a kinder option for the kidneys if the lab reliably confirms penicillin susceptibility
     pubmed: SNAP benzylpenicillin penicillin-susceptible Staphylococcus aureus Lancet[ta] 2026[dp]
   - name: ARREST
