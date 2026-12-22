@@ -4157,8 +4157,8 @@
     "Crusted scabies (immunosuppressed, elderly) carries huge numbers of mites and causes care home outbreaks."
    ],
    "dx": "Clinical; dermoscopy or skin scraping for mites.",
-   "tx": "Permethrin 5% cream to the whole body (including scalp and face in older people and children), repeated after 7 days. Treat all household and close contacts at the same time.",
-   "alt": "Crusted scabies or outbreaks: add oral ivermectin 200 micrograms/kg (specialist advice). Itch can last 4 weeks after successful treatment.",
+   "tx": "Either permethrin 5% cream to the whole body (including scalp and face in older people and children), repeated after 7 days, or oral ivermectin 200 micrograms/kg, repeated about 7 days later. Treat all household and close contacts at the same time.",
+   "alt": "Pregnancy: permethrin, not ivermectin. Crusted scabies: 3, 5 or 7 doses of ivermectin over 28 days plus topical treatment (specialist advice). Itch can last 4 weeks after successful treatment.",
    "links": [
     [
      "Scabies (disease page)",
@@ -4183,6 +4183,10 @@
    "cov": "",
    "bp": "",
    "src": [
+    [
+     "BASHH scabies 2025",
+     "https://bashh.org/_userfiles/pages/files/morrisetal2025britishassociationforsexualhealthandhivnationalguidelineonthemanagementofscabiesin_1.pdf"
+    ],
     [
      "NICE CKS scabies",
      "https://cks.nice.org.uk/topics/scabies/"

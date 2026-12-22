@@ -9,7 +9,7 @@
     lassa: ['Lassa fever', 'red', 'Endemic. Fever within 21 days of return: VHF risk assessment.', ['VHF algorithm', VHF]],
     filo: ['Ebola or Marburg', 'red', 'Outbreaks have occurred: check for a current outbreak. Fever within 21 days of return: VHF risk assessment.', ['VHF algorithm', VHF]],
     cchf: ['Crimean-Congo haemorrhagic fever', 'red', 'Tick bite, livestock slaughter or healthcare exposure, with fever within 21 days of return: VHF risk assessment.', ['VHF algorithm', VHF]],
-    mers: ['MERS coronavirus', 'red', 'Fever and respiratory illness within 14 days of return, especially with camel or healthcare contact: follow the UKHSA MERS guidance (HCID).', ['UKHSA MERS guidance', 'https://www.gov.uk/guidance/mers-cov-diagnosis-and-management-of-cases-and-contacts']],
+    mers: ['MERS coronavirus', 'red', 'Fever and respiratory illness within 14 days of return, especially with camel or healthcare contact: follow the UKHSA MERS guidance (HCID). In Kenya, Morocco and Nigeria the risk applies to people who work with camels.', ['UKHSA MERS guidance', 'https://www.gov.uk/guidance/mers-cov-diagnosis-and-management-of-cases-and-contacts']],
     yf: ['Yellow fever', 'amber', 'Risk of transmission (WHO list): check vaccination status; consider in fever with jaundice.', null],
     mb: ['Meningitis belt', 'amber', 'Meningococcal disease, especially in the dry season (December to June).', null],
     xdrt: ['XDR typhoid', 'red', 'Extensively drug-resistant Salmonella Typhi: use a carbapenem (often with azithromycin) for suspected enteric fever.', null],

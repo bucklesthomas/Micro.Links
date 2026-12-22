@@ -985,7 +985,7 @@
      [
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/ceftaroline/"
+       "https://bnf.nice.org.uk/drugs/ceftaroline-fosamil/"
       ]
      ]
     ]
@@ -2709,7 +2709,7 @@
      [
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/colistin/"
+       "https://bnf.nice.org.uk/drugs/colistimethate-sodium/"
       ]
      ]
     ],
@@ -2719,7 +2719,7 @@
      [
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/colistin/"
+       "https://bnf.nice.org.uk/drugs/colistimethate-sodium/"
       ]
      ]
     ]
@@ -4031,16 +4031,26 @@
      ]
     ],
     [
-     "Scabies (crusted or outbreaks)",
-     "200 micrograms/kg, repeated after 7–14 days, with topical treatment (specialist advice)",
+     "Scabies",
+     "200 micrograms/kg, repeated about 7 days later (day 8, up to day 15); first line alongside permethrin",
      [
       [
-       "CKS scabies",
-       "https://cks.nice.org.uk/topics/scabies/"
+       "BASHH scabies 2025",
+       "https://bashh.org/_userfiles/pages/files/morrisetal2025britishassociationforsexualhealthandhivnationalguidelineonthemanagementofscabiesin_1.pdf"
       ],
       [
        "UK SmPC",
        "https://www.medicines.org.uk/emc/product/15513/smpc"
+      ]
+     ]
+    ],
+    [
+     "Crusted scabies",
+     "200 micrograms/kg for 3, 5 or 7 doses over 28 days, with topical treatment (specialist advice)",
+     [
+      [
+       "BASHH scabies 2025",
+       "https://bashh.org/_userfiles/pages/files/morrisetal2025britishassociationforsexualhealthandhivnationalguidelineonthemanagementofscabiesin_1.pdf"
       ]
      ]
     ],
@@ -4077,7 +4087,7 @@
     "Exclude Loa loa before use in anyone from Central or West Africa (fatal encephalopathy with high microfilarial loads)",
     "Azithromycin can significantly raise ivermectin levels",
     "Alcohol is reported to worsen side effects",
-    "Limited pregnancy data, with no harm seen so far: specialist advice"
+    "Limited pregnancy data, with no harm seen so far: specialist advice. For scabies in pregnancy use permethrin (BASHH)"
    ],
    "acts": [
     [
@@ -4975,6 +4985,10 @@
      "5% cream to the whole body (including scalp and face in older people and children), wash off after 8–12 hours, repeat after 7 days",
      [
       [
+       "BASHH scabies 2025",
+       "https://bashh.org/_userfiles/pages/files/morrisetal2025britishassociationforsexualhealthandhivnationalguidelineonthemanagementofscabiesin_1.pdf"
+      ],
+      [
        "CKS scabies",
        "https://cks.nice.org.uk/topics/scabies/"
       ],
@@ -5180,7 +5194,7 @@
      [
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/foscarnet/"
+       "https://bnf.nice.org.uk/drugs/foscarnet-sodium/"
       ]
      ]
     ]
@@ -5606,7 +5620,7 @@
      ]
     ]
    ],
-   "renal": "UKHSA: creatinine clearance 31–60 mL/min, 30 mg twice daily (prophylaxis 30 mg once daily); 11–30, 30 mg once daily (prophylaxis 30 mg every 48 hours); 10 or under or dialysis, see UKHSA guidance.",
+   "renal": "UKHSA 2026: creatinine clearance over 30 mL/min, full dose. 11–30: 75 mg once daily (prophylaxis 75 mg every 48 hours). 10 or under: 75 mg once, with a second dose after 7 days if immunocompromised (prophylaxis 30 mg once, repeated after 7 days). Dialysis: see UKHSA guidance.",
    "moa": "Neuraminidase inhibitor: stops release of new virus from infected cells.",
    "pk": {
     "t12": "≈ 6–10 hours (active carboxylate)",
@@ -6534,7 +6548,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/bictegravir/"
+       "https://bnf.nice.org.uk/drugs/bictegravir-with-emtricitabine-and-tenofovir-alafenamide/"
       ]
      ]
     ]
@@ -7371,7 +7385,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/doravirine-with-lamivudine-and-tenofovir-disoproxil/"
+       "https://bnf.nice.org.uk/drugs/lamivudine-with-tenofovir-disoproxil-and-doravirine/"
       ]
      ]
     ]
@@ -7467,7 +7481,7 @@
       ],
       [
        "BNF",
-       "https://bnf.nice.org.uk/drugs/dolutegravir-with-lamivudine/"
+       "https://bnf.nice.org.uk/drugs/lamivudine-with-dolutegravir/"
       ]
      ]
     ]

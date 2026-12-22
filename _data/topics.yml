@@ -108,7 +108,7 @@
     - { name: "UKHSA Mycology Reference Laboratory", url: "https://www.gov.uk/guidance/mycology-reference-laboratory-mrl-reference-and-diagnostic-services", kind: link }
 
 - title: HIV, TB and sexual health
-  diseases: [hiv, tb, syphilis, gonorrhoea, chlamydia, pid, trich, bv, herpes, mpox, epididymo]
+  diseases: [hiv, tb, syphilis, gonorrhoea, chlamydia, ngu, pid, trich, bv, herpes, mpox, epididymo]
   items:
     - { name: "Virology SMI: chlamydia and gonorrhoea testing", url: "/virology-smi/", kind: guide }
     - { name: "Infection in pregnancy (herpes, screening)", url: /pregnancy/#infections, kind: guide }

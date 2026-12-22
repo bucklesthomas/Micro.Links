@@ -131,7 +131,7 @@
     "Chest X-ray if pneumonia possible"
    ],
    "rx": "Amoxicillin 500 mg TDS, doxycycline 200 mg on day 1 then 100 mg OD, or clarithromycin 500 mg BD.",
-   "alt": "Higher risk of treatment failure: co-amoxiclav 500/125 mg TDS, levofloxacin 500 mg OD or co-trimoxazole 960 mg BD. IV: amoxicillin, co-amoxiclav, clarithromycin, co-trimoxazole or piperacillin–tazobactam.",
+   "alt": "Higher risk of treatment failure: co-amoxiclav 500/125 mg TDS; co-trimoxazole 960 mg BD if known to be susceptible; levofloxacin 500 mg OD with specialist advice. IV: amoxicillin, co-amoxiclav, clarithromycin, co-trimoxazole or piperacillin–tazobactam.",
    "dur": "5 days.",
    "ipc": "",
    "notes": [],
@@ -153,7 +153,7 @@
     "Sputum culture with every exacerbation"
    ],
    "rx": "Without previous results: amoxicillin 500 mg TDS, or clarithromycin 500 mg BD, or doxycycline 200 mg on day 1 then 100 mg OD, if allergic. Pseudomonas colonisation: ciprofloxacin 500 mg BD (750 mg BD for severe).",
-   "alt": "IV if severe: piperacillin–tazobactam or ceftazidime by previous susceptibility.",
+   "alt": "Higher risk of treatment failure: co-amoxiclav 500/125 mg TDS, or levofloxacin with specialist advice. IV if severe, by previous susceptibility: co-amoxiclav or piperacillin–tazobactam (levofloxacin with specialist advice); ceftazidime for Pseudomonas.",
    "dur": "7–14 days.",
    "ipc": "",
    "notes": [],
@@ -448,7 +448,7 @@
    ],
    "rx": "Flucloxacillin 500 mg–1 g QDS orally; IV flucloxacillin 1–2 g QDS if severe. Near the eyes or nose: co-amoxiclav.",
    "alt": "Penicillin allergy: clarithromycin 500 mg BD, erythromycin or doxycycline (200 mg on day 1 then 100 mg OD). Severe: cefuroxime, ceftriaxone or clindamycin. MRSA: vancomycin, teicoplanin or linezolid.",
-   "dur": "5–7 days, then review.",
+   "dur": "5–7 days, then review. 7 days if severe, or near the eyes or nose.",
    "ipc": "",
    "notes": [
     "Redness can spread for the first 24–48 hours even when treatment is working."
@@ -584,9 +584,9 @@
    "syn": "impetigo school sores",
    "s": "Golden crusted lesions; S. aureus or group A strep.",
    "dx": [],
-   "rx": "Localised, not bullous: hydrogen peroxide 1% cream BD–TDS (fusidic acid 2% TDS if unsuitable). Widespread, bullous or unwell: flucloxacillin 500 mg QDS.",
+   "rx": "Localised, not bullous: hydrogen peroxide 1% cream BD–TDS (fusidic acid 2% TDS if unsuitable; mupirocin 2% TDS if fusidic acid resistance). Widespread, bullous or unwell: flucloxacillin 500 mg QDS. Do not combine topical and oral antibiotics.",
    "alt": "Penicillin allergy: clarithromycin 250–500 mg BD.",
-   "dur": "5 days (topical can be 5–7 days).",
+   "dur": "5 days (7 days if clinically needed).",
    "ipc": "Exclude until lesions crusted and healed, or 48 hours after starting antibiotics.",
    "notes": [],
    "src": [
@@ -636,12 +636,22 @@
    "syn": "scabies sarcoptes itch mites crusted norwegian",
    "s": "Intense itch worse at night, burrows in finger webs and wrists. Crusted scabies is very contagious.",
    "dx": [],
-   "rx": "Permethrin 5% cream to the whole body, repeated after 7 days. Treat all household and close contacts at the same time.",
-   "alt": "Malathion 0.5% liquid if permethrin unsuitable. Crusted scabies or outbreaks: oral ivermectin 200 micrograms/kg (specialist advice) with topical treatment.",
-   "dur": "Two applications 7 days apart.",
+   "rx": "Either first line: permethrin 5% cream to the whole body, repeated after 7 days; or oral ivermectin 200 micrograms/kg, repeated about a week later (day 8, up to day 15). Treat all household and close contacts at the same time.",
+   "alt": "Malathion 0.5% liquid if neither is suitable. Pregnancy: permethrin, not ivermectin. Crusted scabies (specialist advice): 3, 5 or 7 doses of ivermectin over 28 days, plus topical treatment.",
+   "dur": "Two treatments about 7 days apart.",
    "ipc": "Contact precautions for crusted scabies; wash bedding and clothes at 50°C or above.",
-   "notes": [],
+   "notes": [
+    "Pharmacy First offers permethrin only (age 1 and over)."
+   ],
    "src": [
+    [
+     "BASHH scabies 2025",
+     "https://bashh.org/_userfiles/pages/files/morrisetal2025britishassociationforsexualhealthandhivnationalguidelineonthemanagementofscabiesin_1.pdf"
+    ],
+    [
+     "NHS England Pharmacy First scabies pathway",
+     "https://www.england.nhs.uk/wp-content/uploads/2026/10/prn02557-viii-pharmacy-first-scabies-prescribing-pathway.pdf"
+    ],
     [
      "NICE CKS scabies",
      "https://cks.nice.org.uk/topics/scabies/"
@@ -995,13 +1005,17 @@
    ],
    "rx": "MSSA: flucloxacillin 2 g QDS IV or cefazolin 2 g TDS. MRSA: vancomycin (AUC-guided).",
    "alt": "",
-   "dur": "At least 14 days IV from the first negative culture if uncomplicated; 4–6 weeks if complicated.",
+   "dur": "At least 14 days from the first negative culture if uncomplicated, or if there are risk features but no deep focus is found. 4–6 weeks or more for a deep focus or endocarditis.",
    "ipc": "MRSA screening and decolonisation; line care bundles; mandatory surveillance; ID consultation for every case.",
    "notes": [],
    "src": [
     [
      "SNAP trial",
      "https://pubmed.ncbi.nlm.nih.gov/?term=SNAP+Staphylococcus+aureus+Network+Adaptive+Platform+trial"
+    ],
+    [
+     "IDSA/ESCMID 2026",
+     "https://pubmed.ncbi.nlm.nih.gov/?term=IDSA+ESCMID+2026+consensus+management+Staphylococcus+aureus+bacteraemia"
     ]
    ],
    "site": [
@@ -1281,9 +1295,9 @@
    "dx": [
     "CT if complications suspected"
    ],
-   "rx": "Systemically unwell, immunosuppressed or significant comorbidity: co-amoxiclav 500/125 mg TDS. IV: co-amoxiclav, or cefuroxime plus metronidazole, or gentamicin plus metronidazole.",
-   "alt": "Penicillin allergy: cefalexin plus metronidazole, trimethoprim plus metronidazole, or ciprofloxacin plus metronidazole.",
-   "dur": "5 days.",
+   "rx": "Systemically unwell, immunosuppressed or significant comorbidity: co-amoxiclav 500/125 mg TDS. IV: co-amoxiclav, or cefuroxime plus metronidazole, or amoxicillin plus gentamicin plus metronidazole.",
+   "alt": "Penicillin allergy or co-amoxiclav unsuitable: cefalexin plus metronidazole, or trimethoprim plus metronidazole. Ciprofloxacin plus metronidazole only when switching from IV ciprofloxacin, with specialist advice.",
+   "dur": "5 days; up to 14 days for an abscess confirmed on CT.",
    "ipc": "",
    "notes": [],
    "src": [
@@ -1771,7 +1785,7 @@
     "Urine culture",
     "Imaging if obstruction or no response in 48–72 hours"
    ],
-   "rx": "Oral: cefalexin 500 mg BD–TDS (up to 1–1.5 g TDS–QDS), or ciprofloxacin 500 mg BD; co-amoxiclav or trimethoprim only if culture susceptible. IV: amoxicillin (if susceptible), co-amoxiclav, cefuroxime, ceftriaxone, ciprofloxacin, gentamicin.",
+   "rx": "Oral: cefalexin 500 mg BD–TDS (up to 1–1.5 g TDS–QDS); co-amoxiclav or trimethoprim only if culture susceptible. Ciprofloxacin 500 mg BD only if the others are unsuitable (MHRA restrictions). IV: amoxicillin (if susceptible), co-amoxiclav, cefuroxime, ceftriaxone, gentamicin; ciprofloxacin with the same restriction.",
    "alt": "",
    "dur": "Cefalexin or co-amoxiclav 7–10 days; ciprofloxacin 7 days; trimethoprim 14 days.",
    "ipc": "Remove or change catheters; avoid catheter dipsticks; prophylaxis for recurrent UTI after review; cranberry evidence weak.",
@@ -1806,9 +1820,9 @@
    "dx": [
     "Change a catheter in place over 7 days, then send urine from the new one"
    ],
-   "rx": "As for pyelonephritis (upper tract symptoms) or lower UTI by severity; check previous cultures.",
+   "rx": "Choose by symptoms: as for lower UTI, or as for pyelonephritis if there are upper tract symptoms. Check previous cultures. Remove or change a catheter that has been in for over 7 days, without delaying antibiotics.",
    "alt": "",
-   "dur": "7 days.",
+   "dur": "Lower UTI symptoms: 7 days. Upper tract symptoms: 7–10 days (ciprofloxacin 7 days, trimethoprim 14 days).",
    "ipc": "",
    "notes": [],
    "src": [
@@ -1828,9 +1842,9 @@
    "dx": [
     "Urine culture; consider STI testing"
    ],
-   "rx": "Ciprofloxacin 500 mg BD, ofloxacin 200 mg BD or levofloxacin 500 mg OD.",
-   "alt": "Quinolone unsuitable: trimethoprim 200 mg BD.",
-   "dur": "14 days, then review.",
+   "rx": "Ciprofloxacin 500 mg BD or ofloxacin 200 mg BD (note the MHRA fluoroquinolone restrictions).",
+   "alt": "Quinolone unsuitable: trimethoprim 200 mg BD. Second choice after specialist discussion: levofloxacin 500 mg OD or co-trimoxazole 960 mg BD.",
+   "dur": "14 days, then review; continue for another 14 days if needed.",
    "ipc": "",
    "notes": [],
    "src": [
@@ -1918,14 +1932,21 @@
     "NAAT (vulvovaginal swab or first-void urine; rectal or pharyngeal if exposed)"
    ],
    "rx": "Doxycycline 100 mg BD for 7 days.",
-   "alt": "Pregnancy or doxycycline unsuitable: azithromycin 1 g then 500 mg OD for 2 days. LGV: doxycycline 100 mg BD for 21 days.",
+   "alt": "Doxycycline unsuitable: azithromycin 1 g then 500 mg OD for 2 days. Pregnancy: the same azithromycin course, or erythromycin 500 mg QDS for 7 days (or BD for 14 days), or amoxicillin 500 mg TDS for 7 days. LGV: doxycycline 100 mg BD for 21 days.",
    "dur": "7 days.",
    "ipc": "National Chlamydia Screening Programme for under-25s; partner notification; condoms.",
    "notes": [
     "Partner notification.",
+    "Doxycycline is contraindicated in pregnancy. BASHH allows it only if the course finishes before 15 weeks and there is no alternative.",
+    "Test of cure (at least 3 weeks after treatment): pregnancy, poor adherence or persistent symptoms. Not routine otherwise.",
+    "Under 25: offer a repeat test 2–6 months after treatment.",
     "DoxyPEP: doxycycline 200 mg once, within 24 hours and no later than 72 hours after sex (at most 200 mg in 24 hours). Recommended for GBMSM and trans women at raised risk of syphilis; case by case for others. It also protects against chlamydia, but not gonorrhoea."
    ],
    "src": [
+    [
+     "BASHH chlamydia 2026",
+     "https://www.bashh.org/_userfiles/pages/files/bashh_chlamydia_guideline_july_2026.pdf"
+    ],
     [
      "NICE CKS chlamydia",
      "https://cks.nice.org.uk/topics/chlamydia-uncomplicated-genital/"
@@ -1948,6 +1969,45 @@
     "2021, NEJM",
     "Doxycycline cured 100% of rectal chlamydia in MSM vs 74% with azithromycin — doxycycline now first-line."
    ]
+  },
+  {
+   "id": "ngu",
+   "n": "Non-gonococcal urethritis",
+   "g": "Sexual health",
+   "syn": "ngu nsu non-specific urethritis urethral discharge mycoplasma genitalium mgen ureaplasma",
+   "s": "Urethral discharge, dysuria or irritation in men, with urethral inflammation confirmed and gonorrhoea excluded.",
+   "dx": [
+    "Gram or methylene blue urethral smear: 5 or more polymorphs per high-power field (average of 5 fields) and no Gram-negative intracellular diplococci. Automated urine count of 30 or more white cells/µL is an alternative",
+    "First-void urine NAATs for chlamydia, gonorrhoea and Mycoplasma genitalium",
+    "HSV NAAT if severe dysuria, meatitis, ulcers, lymph nodes or systemic symptoms",
+    "HIV and syphilis tests, as for any STI"
+   ],
+   "rx": "Doxycycline 100 mg BD for 7 days. If symptoms are severe, treat straight away; if mild, or the smear shows only 5–15 polymorphs, treatment can wait for the NAAT results.",
+   "alt": "Doxycycline unsuitable: azithromycin 1 g then 500 mg OD for 2 days. A single 1 g dose of azithromycin is no longer recommended.",
+   "dur": "7 days.",
+   "ipc": "Test and treat current partners. No sex until patient and partners have finished treatment and follow-up.",
+   "notes": [
+    "Persistent or recurrent (symptoms not resolved, or back within 90 days): retest, including M. genitalium, and consider a Trichomonas NAAT. After doxycycline: azithromycin 1 g then 500 mg OD for 2 days, plus metronidazole 400–500 mg BD for 7 days. After azithromycin: doxycycline 100 mg BD plus metronidazole 400–500 mg BD, both for 7 days.",
+    "M. genitalium, macrolide susceptible or not known: doxycycline 100 mg BD for 7 days, then azithromycin 1 g then 500 mg OD for 2 days.",
+    "M. genitalium, macrolide resistant or azithromycin failed: doxycycline 100 mg BD for 7 days, then moxifloxacin 400 mg OD for 7 days. Complicated infection (PID, epididymo-orchitis): moxifloxacin 400 mg OD for 14 days."
+   ],
+   "src": [
+    [
+     "BASHH NGU 2026",
+     "https://journals.sagepub.com/doi/10.1177/09564624261430584"
+    ],
+    [
+     "BASHH M. genitalium 2025",
+     "https://www.bashh.org/_userfiles/pages/files/bashh_mgen_2025.pdf"
+    ],
+    [
+     "BASHH guidelines",
+     "https://www.bashh.org/resources/guidelines"
+    ]
+   ],
+   "site": [],
+   "cause": "Chlamydia trachomatis and Mycoplasma genitalium are the main causes; also Trichomonas vaginalis, HSV and adenovirus. Often no organism is found.",
+   "clin": "Discharge, dysuria, penile irritation; may have no symptoms. Complications: epididymo-orchitis, sexually acquired reactive arthritis."
   },
   {
    "id": "syphilis",

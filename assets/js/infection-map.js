@@ -59,6 +59,7 @@ window.INF_MAP = (function () {
     epididymo: { org: [GC, EC], smi: ['ctng'], lab: [NAAT, UC] },
     gonorrhoea: { org: [GC], smi: ['ctng'], lab: [NAAT, 'Gonorrhoea culture'] },
     chlamydia: { smi: ['ctng'], lab: [NAAT] },
+    ngu: { org: ['trichomonas-vaginalis'], smi: ['ctng'], lab: [NAAT] },
     syphilis: { smi: ['syphilis'], lab: ['Syphilis serology', 'Treponema pallidum PCR'] },
     pid: { org: [GC], smi: ['ctng'], lab: [NAAT] },
     trich: { org: ['trichomonas-vaginalis'] },

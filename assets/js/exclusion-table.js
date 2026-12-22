@@ -1,5 +1,5 @@
 /* Exclusion periods in children and young people's settings (schools, nurseries, childminders).
-   From UKHSA "Public health exclusion periods in children and young people's settings" (updated September 2026). */
+   From UKHSA "Public health exclusion periods in children and young people's settings" (updated 17 December 2026). */
 (function () {
   var host = document.getElementById('excl-tbl');
   // [infection, exclusion, when to contact the HPT]
