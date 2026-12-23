@@ -2262,6 +2262,9 @@ a.src-tag:hover { border-color: var(--accent); }
 .tbl-wrap { overflow-x: auto; margin: 8px 0 14px; }
 .nt-tbl td { vertical-align: top; }
 .nt-tbl td:first-child { font-weight: 600; }
+.nt-out th:nth-child(1) { width: 21%; }
+.nt-out th:nth-child(2) { width: 32%; }
+.nt-out th:not(:last-child), .nt-out td:not(:last-child) { padding-right: 14px; }
 .nt-p { font-size: 14px; margin: 6px 0 12px; }
 .nt-cmp td { vertical-align: top; width: 50%; }
 

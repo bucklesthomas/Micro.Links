@@ -147,8 +147,8 @@
       tags: nice prescribing stewardship
     - name: Non-tuberculous mycobacteria (NTM)
       url: "/ntm/"
-      note: "When an isolate means disease; MAC, M. abscessus, kansasii and xenopi regimens and monitoring (BTS 2017)"
-      tags: ntm mac mycobacterium avium abscessus kansasii xenopi malmoense atypical mycobacteria arikayce amikacin bronchiectasis
+      note: "When an isolate means disease; MAC, M. abscessus, kansasii and xenopi regimens and monitoring (BTS 2017); chelonae, fortuitum, marinum and chimaera outside the lung"
+      tags: ntm mac mycobacterium avium abscessus kansasii xenopi malmoense chelonae fortuitum marinum chimaera fish tank granuloma heater cooler atypical mycobacteria arikayce amikacin bronchiectasis
     - name: Pneumonia (NICE NG250)
       url: "https://www.nice.org.uk/guidance/ng250"
       note: Community- and hospital-acquired pneumonia (2025)
