@@ -39,6 +39,7 @@ scripts:
           {%- if r.c.vzv %}<dt>HSV and VZV</dt><dd>{{ r.c.vzv.t }}</dd>{% endif %}
           {%- if r.c.cmv %}<dt>CMV</dt><dd>{{ r.c.cmv.t }}</dd>{% endif %}
           {%- if r.c.pml %}<dt>PML (JC virus)</dt><dd>{{ r.c.pml.t }}</dd>{% endif %}
+          {%- if r.az %}<dt>Azoles</dt><dd>{{ r.az }} Check the SmPC.</dd>{% endif %}
           {%- if r.rsv %}<dt>Other viruses</dt><dd>{{ r.rsv }}</dd>{% endif %}
         </dl>
       </details>
@@ -48,8 +49,8 @@ scripts:
   </div>
   <p class="ab-note" id="idr-none" hidden>No match. The full list of 234 drugs is on the IDSA dashboard.</p>
   <ul class="vc-notes">
-    <li>TB: for probable or definite risk, do an IGRA and clinical review before starting, and start TB infection treatment first when possible. For possible risk, consider an IGRA. <span class="src-tags"><a class="src-tag" href="https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/idsa-immunomod-mycobacterial-paper-12.23.26.pdf" target="_blank" rel="noopener" title="IDSA 2026 guidance: mycobacterial infections">IDSA mycobacterial</a></span></li>
-    <li>PJP: co-trimoxazole is the preferred prophylaxis. Other fungi: routine prophylaxis is not needed for most patients. <span class="src-tags"><a class="src-tag" href="https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/idsa-immunomod-fungal-paper-12.22.2026.pdf" target="_blank" rel="noopener" title="IDSA 2026 guidance: fungal infections">IDSA fungal</a></span></li>
+    <li>TB: for probable or definite risk, do an IGRA and clinical review before starting, and start TB infection treatment first when possible. For possible risk, consider an IGRA. Watch for TB and NTM during treatment, even if the first IGRA was negative. "No known risk" also includes drugs with little published data. <span class="src-tags"><a class="src-tag" href="https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/idsa-immunomod-mycobacterial-paper-12.23.26.pdf" target="_blank" rel="noopener" title="IDSA 2026 guidance: mycobacterial infections">IDSA mycobacterial</a></span></li>
+    <li>PJP: co-trimoxazole is the preferred prophylaxis. If it is not tolerated, use an alternative. Other fungi: routine prophylaxis is not needed for most patients. Do a serum cryptococcal antigen if there is a lung nodule or possible CNS infection. <span class="src-tags"><a class="src-tag" href="https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/idsa-immunomod-fungal-paper-12.22.2026.pdf" target="_blank" rel="noopener" title="IDSA 2026 guidance: fungal infections">IDSA fungal</a></span></li>
     <li>Hepatitis B: check serology in everyone. Use entecavir or tenofovir when antivirals are needed; monitoring means every 1–3 months. <span class="src-tags"><a class="src-tag" href="https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/idsa-immunomod-viral-paper-12.22.2026.pdf" target="_blank" rel="noopener" title="IDSA 2026 guidance: viral infections">IDSA viral</a></span></li>
     <li>Bacterial and parasitic infections are not included yet: IDSA plans that paper for early 2027. For complement inhibitors and meningococcal vaccines, use the checklist above. <span class="src-tags"><a class="src-tag" href="https://www.idsociety.org/practice-guideline/immunomodulators/" target="_blank" rel="noopener" title="IDSA 2026 guidance on infections associated with immunomodulatory therapies">IDSA 2026</a></span></li>
   </ul>

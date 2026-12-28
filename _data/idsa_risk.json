@@ -8,7 +8,7 @@
     "c": {
      "tb": {
       "r": "d",
-      "t": ""
+      "t": "Repeat testing is not usually needed after a negative result, unless there is new exposure risk."
      },
      "pjp": {
       "r": "d",
@@ -16,7 +16,7 @@
      },
      "fungi": {
       "r": "d",
-      "t": "Mucosal Candida, histoplasmosis. Possible: invasive Candida, moulds, Cryptococcus."
+      "t": "Mucosal Candida, histoplasmosis, coccidioidomycosis. Possible: invasive Candida, moulds, Cryptococcus. Withhold in severe invasive infection; restart once controlled (after 12 months of treatment for histoplasmosis)."
      },
      "hbv": {
       "r": "d",
@@ -44,7 +44,7 @@
     "c": {
      "tb": {
       "r": "d",
-      "t": "Siltuximab and satralizumab: possible."
+      "t": "Tocilizumab (highest) and sarilumab. Siltuximab and satralizumab: possible. In a Japanese tocilizumab study, NTM was three times as common as TB."
      },
      "pjp": {
       "r": "p",
@@ -85,7 +85,7 @@
      "pjp": null,
      "fungi": {
       "r": "d",
-      "t": "Mucosal Candida. Possible: moulds, endemic fungi."
+      "t": "Mucosal Candida (about 0.5–1%). Possible: moulds, endemic fungi."
      },
      "hbv": {
       "r": "d",
@@ -137,7 +137,7 @@
      "pjp": null,
      "fungi": {
       "r": "d",
-      "t": "Mucosal Candida, most with bimekizumab. Treat episodes; no routine prophylaxis."
+      "t": "Mucosal Candida, most with bimekizumab (about 7.5%), which also causes tinea. Brief antifungal courses usually work without stopping the drug."
      },
      "hbv": {
       "r": "d",
@@ -201,7 +201,7 @@
      "pjp": null,
      "fungi": {
       "r": "d",
-      "t": "Histoplasmosis and other endemic fungi."
+      "t": "Histoplasmosis (about 3%). Do not start until any histoplasmosis is being treated."
      },
      "hbv": null,
      "vzv": {
@@ -213,6 +213,32 @@
       "t": "Consider monitoring or prophylaxis, depending on the condition and CMV status."
      },
      "pml": null
+    }
+   },
+   {
+    "n": "IL-2 receptor blocker",
+    "eg": "Basiliximab",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": {
+      "r": "d",
+      "t": "The usual transplant prophylaxis is enough."
+     },
+     "fungi": {
+      "r": "p",
+      "t": "Mucosal and invasive Candida, moulds."
+     },
+     "hbv": null,
+     "vzv": null,
+     "cmv": null,
+     "pml": {
+      "r": "p",
+      "t": "A few reports.",
+      "w": "Low"
+     }
     }
    }
   ]
@@ -230,7 +256,7 @@
      },
      "pjp": {
       "r": "d",
-      "t": "Rituximab, ofatumumab, ocrelizumab. Prophylaxis mainly with prednisolone over 30 mg a day, not for rituximab alone."
+      "t": "Rituximab, ofatumumab, ocrelizumab. Prophylaxis if also on chemotherapy or steroids, or older. In rheumatic disease, not for rituximab alone."
      },
      "fungi": {
       "r": "p",
@@ -267,11 +293,11 @@
      },
      "pjp": {
       "r": "d",
-      "t": "Prophylaxis in blood cancer and transplant, for at least 6 months after and until CD4 is at least 200. Not routine in MS."
+      "t": "Prophylaxis in blood cancer and transplant, for at least 6 months after and until CD4 is at least 200. In MS, consider it if also on steroids."
      },
      "fungi": {
       "r": "d",
-      "t": "Mucosal Candida, Cryptococcus, histoplasmosis. Possible: moulds, invasive Candida."
+      "t": "Mucosal Candida, Cryptococcus, histoplasmosis. Possible: moulds, invasive Candida. Consider Cryptococcus prophylaxis with other immunosuppression or repeated doses."
      },
      "hbv": {
       "r": "d",
@@ -344,7 +370,7 @@
      },
      "fungi": {
       "r": "p",
-      "t": "Moulds; mucosal Candida with BCMA agents and talquetamab."
+      "t": "Moulds; mucosal Candida with BCMA agents and talquetamab; Cryptococcus with blinatumomab."
      },
      "hbv": {
       "r": "p",
@@ -405,11 +431,11 @@
      },
      "pjp": {
       "r": "d",
-      "t": "Prophylaxis with high-risk features."
+      "t": "Prophylaxis if also on methotrexate or steroids."
      },
      "fungi": {
       "r": "p",
-      "t": "Candida."
+      "t": "Mucosal and invasive Candida."
      },
      "hbv": {
       "r": "d",
@@ -466,7 +492,7 @@
      "pjp": null,
      "fungi": {
       "r": "d",
-      "t": "Eculizumab: invasive Candida and moulds. Possible: Cryptococcus with eculizumab and ravulizumab, endemic fungi with eculizumab."
+      "t": "Eculizumab: invasive Candida and moulds, mostly in transplant-associated TMA. Possible: Cryptococcus with eculizumab and ravulizumab, endemic fungi with eculizumab."
      },
      "hbv": {
       "r": "p",
@@ -486,7 +512,8 @@
       "t": "A few reports with eculizumab.",
       "w": "Low"
      }
-    }
+    },
+    "az": "Reduce the avacopan dose with itraconazole, voriconazole or posaconazole."
    }
   ]
  },
@@ -499,7 +526,7 @@
     "c": {
      "tb": {
       "r": "d",
-      "t": "PD-1 and PD-L1. CTLA-4 (ipilimumab): no known risk."
+      "t": "PD-1 and PD-L1: NTM is also reported. CTLA-4 (ipilimumab): no known risk."
      },
      "pjp": {
       "r": "d",
@@ -507,7 +534,7 @@
      },
      "fungi": {
       "r": "p",
-      "t": "Mucosal Candida with some agents. Moulds linked to steroids or anti-TNF given for side effects."
+      "t": "Atezolizumab, durvalumab: mucosal Candida. Moulds are linked to steroids or anti-TNF given for side effects."
      },
      "hbv": {
       "r": "d",
@@ -536,15 +563,15 @@
     "c": {
      "tb": {
       "r": "d",
-      "t": ""
+      "t": "Highest with ruxolitinib, which is also linked to NTM. Too little data to separate the others."
      },
      "pjp": {
       "r": "d",
-      "t": "Tofacitinib, baricitinib, upadacitinib, ruxolitinib. Consider prophylaxis in selected high-risk patients."
+      "t": "Tofacitinib, baricitinib, upadacitinib, ruxolitinib. Consider prophylaxis if high risk, such as steroids for graft-versus-host disease."
      },
      "fungi": {
       "r": "d",
-      "t": "Ruxolitinib: endemic fungi. Possible: Candida, moulds; Cryptococcus with ruxolitinib."
+      "t": "Ruxolitinib: coccidioidomycosis, so consider serology if from an endemic area. Possible: Candida, moulds; Cryptococcus with ruxolitinib."
      },
      "hbv": {
       "r": "d",
@@ -565,7 +592,8 @@
       "w": "Low"
      }
     },
-    "rsv": "Respiratory viruses: possible risk. Keep vaccines up to date."
+    "rsv": "Respiratory viruses: possible risk. Keep vaccines up to date.",
+    "az": "Reduce the dose or avoid, depending on the drug and azole."
    },
    {
     "n": "TYK2 inhibitor",
@@ -596,7 +624,7 @@
     "c": {
      "tb": {
       "r": "n",
-      "t": ""
+      "t": "A few case reports, but no strong signal."
      },
      "pjp": {
       "r": "d",
@@ -604,7 +632,7 @@
      },
      "fungi": {
       "r": "d",
-      "t": "Moulds and Cryptococcus. Possible: Candida, endemic fungi. Check azole interactions."
+      "t": "Moulds (including CNS aspergillosis) and Cryptococcus. Mould prophylaxis is indicated in CNS lymphoma with steroids and chemotherapy; consider it with steroids. Possible: Candida and endemic fungi with ibrutinib."
      },
      "hbv": {
       "r": "d",
@@ -625,7 +653,8 @@
       "w": "Low"
      }
     },
-    "rsv": "Respiratory viruses: possible risk. Keep vaccines up to date."
+    "rsv": "Respiratory viruses: possible risk. Keep vaccines up to date.",
+    "az": "Reduce the dose or avoid, depending on the drug and azole."
    },
    {
     "n": "PI3K inhibitors",
@@ -641,7 +670,7 @@
      },
      "fungi": {
       "r": "p",
-      "t": "Candida, moulds; Cryptococcus with idelalisib."
+      "t": "Moulds; Candida, Cryptococcus and coccidioidomycosis with idelalisib, which can cause false-negative serology."
      },
      "hbv": null,
      "vzv": {
@@ -657,7 +686,8 @@
       "t": "A few reports with idelalisib.",
       "w": "Low"
      }
-    }
+    },
+    "az": "Reduce the duvelisib dose with itraconazole, voriconazole or posaconazole."
    },
    {
     "n": "BCL-2 inhibitor",
@@ -673,13 +703,14 @@
      },
      "fungi": {
       "r": "d",
-      "t": "Moulds. Possible: Candida, Cryptococcus. Azoles need a venetoclax dose change."
+      "t": "Moulds (about 5% in AML): decide on prophylaxis case by case. Possible: Candida, Cryptococcus."
      },
      "hbv": null,
      "vzv": null,
      "cmv": null,
      "pml": null
-    }
+    },
+    "az": "Reduce the venetoclax dose. In CLL, itraconazole, voriconazole and posaconazole are contraindicated while starting and ramping up."
    },
    {
     "n": "BCR-ABL inhibitors",
@@ -704,7 +735,8 @@
       "t": "Dasatinib. Low incidence; no routine monitoring or prophylaxis."
      },
      "pml": null
-    }
+    },
+    "az": "Avoid or reduce the dose, depending on the drug and azole."
    },
    {
     "n": "FLT3 inhibitors",
@@ -726,7 +758,8 @@
       "t": "No routine monitoring or prophylaxis."
      },
      "pml": null
-    }
+    },
+    "az": "Consider an alternative to itraconazole, voriconazole and posaconazole. Reduce the quizartinib dose."
    },
    {
     "n": "EGFR inhibitors",
@@ -746,7 +779,8 @@
      "vzv": null,
      "cmv": null,
      "pml": null
-    }
+    },
+    "az": "Most need a lower dose, or should be avoided, with itraconazole, voriconazole or posaconazole."
    },
    {
     "n": "mTOR inhibitors",
@@ -778,7 +812,8 @@
       "t": "A few reports with sirolimus and everolimus.",
       "w": "Low"
      }
-    }
+    },
+    "az": "Avoid itraconazole, voriconazole and posaconazole, or reduce the dose and monitor levels closely."
    },
    {
     "n": "Proteasome inhibitors",
@@ -794,7 +829,7 @@
      },
      "fungi": {
       "r": "p",
-      "t": "Moulds."
+      "t": "Bortezomib, carfilzomib: moulds."
      },
      "hbv": null,
      "vzv": {
@@ -811,6 +846,29 @@
       "w": "Low"
      }
     }
+   },
+   {
+    "n": "MEK inhibitors",
+    "eg": "Selumetinib, trametinib",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": {
+      "r": "d",
+      "t": "Selumetinib; no cases so far with trametinib. Consider prophylaxis if also on steroids."
+     },
+     "fungi": {
+      "r": "d",
+      "t": "Trametinib: fungal folliculitis (Malassezia). May need a lower dose or stopping."
+     },
+     "hbv": null,
+     "vzv": null,
+     "cmv": null,
+     "pml": null
+    },
+    "az": "Avoid selumetinib with azoles, or reduce the dose."
    }
   ]
  },
@@ -857,7 +915,7 @@
      "pjp": null,
      "fungi": {
       "r": "p",
-      "t": "Mucosal Candida, endemic fungi."
+      "t": "Mucosal Candida, histoplasmosis."
      },
      "hbv": null,
      "vzv": {
@@ -903,7 +961,8 @@
       "w": "Moderate"
      }
     },
-    "rsv": "HPV warts: possible risk, reported with fingolimod. Offer HPV vaccine as per national guidance."
+    "rsv": "HPV warts: possible risk, reported with fingolimod. Offer HPV vaccine as per national guidance.",
+    "az": "Avoid etrasimod with fluconazole."
    }
   ]
  }
