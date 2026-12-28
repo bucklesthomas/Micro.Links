@@ -1,0 +1,375 @@
+[
+ {
+  "n": "Anti-TNF",
+  "eg": "Infliximab, adalimumab, etanercept, golimumab, certolizumab",
+  "tb": {
+   "r": "d",
+   "t": ""
+  },
+  "pjp": {
+   "r": "d",
+   "t": "Infliximab, adalimumab, etanercept. Prophylaxis if 65 or over, lung disease or steroids"
+  },
+  "fungi": {
+   "r": "d",
+   "t": "Mucosal Candida, histoplasmosis. Possible: invasive Candida, moulds, Cryptococcus"
+  },
+  "hbv": {
+   "r": "h",
+   "t": "Anti-HBc only: low to moderate"
+  },
+  "herpes": "Check VZV status and vaccinate. No routine antivirals"
+ },
+ {
+  "n": "IL-6 blockers",
+  "eg": "Tocilizumab, sarilumab",
+  "tb": {
+   "r": "d",
+   "t": "Siltuximab and satralizumab: possible"
+  },
+  "pjp": {
+   "r": "p",
+   "t": "Prophylaxis if also on steroids, methotrexate or chemotherapy"
+  },
+  "fungi": {
+   "r": "p",
+   "t": "Tocilizumab: Candida, moulds, endemic fungi"
+  },
+  "hbv": {
+   "r": "",
+   "t": "HBsAg positive: 60% reactivated without antivirals in a small series. Anti-HBc only: 1–2%"
+  },
+  "herpes": "No routine antivirals"
+ },
+ {
+  "n": "IL-12/23 blocker",
+  "eg": "Ustekinumab",
+  "tb": {
+   "r": "d",
+   "t": ""
+  },
+  "fungi": {
+   "r": "d",
+   "t": "Mucosal Candida. Possible: moulds, endemic fungi"
+  },
+  "hbv": {
+   "r": "h",
+   "t": "Anti-HBc only: moderate"
+  },
+  "herpes": "No routine antivirals"
+ },
+ {
+  "n": "IL-23 blockers",
+  "eg": "Guselkumab, risankizumab, tildrakizumab, mirikizumab",
+  "tb": {
+   "r": "p",
+   "t": ""
+  },
+  "fungi": {
+   "r": "p",
+   "t": "Mirikizumab: mucosal Candida"
+  },
+  "hbv": {
+   "r": "l",
+   "t": "Few patients studied"
+  }
+ },
+ {
+  "n": "IL-17 blockers",
+  "eg": "Secukinumab, ixekizumab, bimekizumab, brodalumab",
+  "tb": {
+   "r": "p",
+   "t": ""
+  },
+  "fungi": {
+   "r": "d",
+   "t": "Mucosal Candida, most with bimekizumab. Treat episodes; no routine prophylaxis"
+  },
+  "hbv": {
+   "r": "h",
+   "t": "Anti-HBc only: moderate"
+  }
+ },
+ {
+  "n": "IL-1 blockers",
+  "eg": "Anakinra, canakinumab, rilonacept",
+  "tb": {
+   "r": "p",
+   "t": ""
+  },
+  "fungi": {
+   "r": "p",
+   "t": "Anakinra: invasive Candida"
+  }
+ },
+ {
+  "n": "Anti-CD20",
+  "eg": "Rituximab, ocrelizumab, ofatumumab, obinutuzumab",
+  "tb": {
+   "r": "n",
+   "t": ""
+  },
+  "pjp": {
+   "r": "d",
+   "t": "Prophylaxis mainly with prednisolone over 30 mg a day, not for rituximab alone"
+  },
+  "fungi": {
+   "r": "p",
+   "t": "Endemic fungi"
+  },
+  "hbv": {
+   "r": "h",
+   "t": "30–60%: antivirals for all. Anti-HBc only: moderate"
+  },
+  "herpes": "Antivirals for rituximab in CLL, and obinutuzumab with severe neutropenia"
+ },
+ {
+  "n": "Alemtuzumab",
+  "eg": "Anti-CD52",
+  "tb": {
+   "r": "d",
+   "t": ""
+  },
+  "pjp": {
+   "r": "d",
+   "t": "Prophylaxis in blood cancer and transplant, for at least 6 months after and until CD4 is at least 200. Not routine in MS"
+  },
+  "fungi": {
+   "r": "d",
+   "t": "Mucosal Candida, Cryptococcus, histoplasmosis. Possible: moulds, invasive Candida"
+  },
+  "hbv": {
+   "r": "h",
+   "t": "Anti-HBc only: unclear, possibly moderate"
+  },
+  "herpes": "Aciclovir used in later trials. Consider CMV monitoring"
+ },
+ {
+  "n": "Co-stimulation blockers",
+  "eg": "Abatacept, belatacept",
+  "tb": {
+   "r": "n",
+   "t": ""
+  },
+  "pjp": {
+   "r": "d",
+   "t": "Prophylaxis with high-risk features"
+  },
+  "fungi": {
+   "r": "p",
+   "t": "Candida"
+  },
+  "hbv": {
+   "r": "",
+   "t": "Anti-HBc only: moderate. Little data if HBsAg positive"
+  },
+  "herpes": "Belatacept: CMV monitoring or prophylaxis as per transplant protocol"
+ },
+ {
+  "n": "Anti-CD38",
+  "eg": "Daratumumab, isatuximab",
+  "tb": {
+   "r": "n",
+   "t": ""
+  },
+  "pjp": {
+   "r": "p",
+   "t": "Prophylaxis not routine"
+  },
+  "fungi": {
+   "r": "p",
+   "t": "Moulds"
+  },
+  "hbv": {
+   "r": "",
+   "t": "Anti-HBc only: moderate. No data if HBsAg positive"
+  },
+  "herpes": "VZV prophylaxis was routine in daratumumab trials. No routine CMV prophylaxis"
+ },
+ {
+  "n": "Bispecific antibodies",
+  "eg": "BCMA/CD3 (teclistamab, elranatamab, linvoseltamab); CD20/CD3 (epcoritamab, glofitamab)",
+  "tb": {
+   "r": "n",
+   "t": ""
+  },
+  "pjp": {
+   "r": "d",
+   "t": "Prophylaxis indicated"
+  },
+  "fungi": {
+   "r": "p",
+   "t": "Moulds; mucosal Candida with BCMA/CD3"
+  },
+  "herpes": "Antivirals usually given for the underlying disease"
+ },
+ {
+  "n": "PD-1 and PD-L1 inhibitors",
+  "eg": "Nivolumab, pembrolizumab, atezolizumab, durvalumab",
+  "tb": {
+   "r": "d",
+   "t": "CTLA-4 (ipilimumab): no known risk"
+  },
+  "pjp": {
+   "r": "d",
+   "t": "Consider prophylaxis if also on steroids"
+  },
+  "fungi": {
+   "r": "p",
+   "t": "Mucosal Candida with some agents. Moulds linked to steroids or anti-TNF for side effects"
+  },
+  "hbv": {
+   "r": "m",
+   "t": "Anti-HBc only: low"
+  },
+  "herpes": "No routine antivirals"
+ },
+ {
+  "n": "JAK inhibitors",
+  "eg": "Tofacitinib, baricitinib, upadacitinib, ruxolitinib",
+  "tb": {
+   "r": "d",
+   "t": ""
+  },
+  "pjp": {
+   "r": "d",
+   "t": "Consider prophylaxis in selected high-risk patients"
+  },
+  "fungi": {
+   "r": "d",
+   "t": "Ruxolitinib: endemic fungi. Possible: Candida, moulds; Cryptococcus with ruxolitinib"
+  },
+  "hbv": {
+   "r": "h",
+   "t": "Anti-HBc only: monitoring rather than routine antivirals"
+  },
+  "herpes": "Zoster risk raised: consider vaccination before starting. No routine antivirals"
+ },
+ {
+  "n": "BTK inhibitors",
+  "eg": "Ibrutinib, acalabrutinib, zanubrutinib",
+  "tb": {
+   "r": "n",
+   "t": ""
+  },
+  "pjp": {
+   "r": "d",
+   "t": "Consider prophylaxis, especially with chemotherapy or steroids"
+  },
+  "fungi": {
+   "r": "d",
+   "t": "Moulds and Cryptococcus. Possible: Candida, endemic fungi. Check azole interactions"
+  },
+  "hbv": {
+   "r": "",
+   "t": "Anti-HBc only: 2.9–12.5%, with liver failure reported"
+  },
+  "herpes": "Not routine. Consider if recurrent HSV or VZV, or high-dose steroids"
+ },
+ {
+  "n": "PI3K inhibitors",
+  "eg": "Idelalisib, duvelisib",
+  "tb": {
+   "r": "n",
+   "t": ""
+  },
+  "pjp": {
+   "r": "d",
+   "t": "Prophylaxis indicated"
+  },
+  "fungi": {
+   "r": "p",
+   "t": "Candida, moulds; Cryptococcus with idelalisib"
+  },
+  "herpes": "CMV monitoring if seropositive (idelalisib); monitoring or prophylaxis (duvelisib)"
+ },
+ {
+  "n": "BCL-2 inhibitor",
+  "eg": "Venetoclax",
+  "tb": {
+   "r": "n",
+   "t": ""
+  },
+  "pjp": {
+   "r": "d",
+   "t": "Consider prophylaxis with low-dose cytarabine"
+  },
+  "fungi": {
+   "r": "d",
+   "t": "Moulds. Possible: Candida, Cryptococcus. Azoles need a venetoclax dose change"
+  }
+ },
+ {
+  "n": "mTOR inhibitors",
+  "eg": "Sirolimus, everolimus, temsirolimus",
+  "tb": {
+   "r": "n",
+   "t": ""
+  },
+  "pjp": {
+   "r": "d",
+   "t": "Consider prophylaxis with high-risk features"
+  },
+  "fungi": {
+   "r": "p",
+   "t": "Moulds; mucosal Candida with some agents"
+  },
+  "herpes": "No routine antivirals"
+ },
+ {
+  "n": "Proteasome inhibitors",
+  "eg": "Bortezomib, carfilzomib",
+  "tb": {
+   "r": "n",
+   "t": ""
+  },
+  "pjp": {
+   "r": "p",
+   "t": "Prophylaxis not routine"
+  },
+  "fungi": {
+   "r": "p",
+   "t": "Moulds"
+  },
+  "herpes": "HSV and VZV prophylaxis generally indicated. None for CMV"
+ },
+ {
+  "n": "Integrin blockers",
+  "eg": "Natalizumab, vedolizumab",
+  "tb": {
+   "r": "n",
+   "t": ""
+  },
+  "fungi": {
+   "r": "d",
+   "t": "Natalizumab: Cryptococcus. Possible: mucosal Candida, endemic fungi"
+  },
+  "herpes": "No routine antivirals; watch for CNS herpes with natalizumab"
+ },
+ {
+  "n": "S1P modulators",
+  "eg": "Fingolimod, siponimod, ozanimod, ponesimod",
+  "tb": {
+   "r": "n",
+   "t": ""
+  },
+  "fungi": {
+   "r": "d",
+   "t": "Fingolimod: Cryptococcus"
+  },
+  "herpes": "Check VZV status and vaccinate if susceptible. Consider antivirals with prolonged steroids"
+ },
+ {
+  "n": "C5 inhibitors",
+  "eg": "Eculizumab, ravulizumab",
+  "tb": {
+   "r": "n",
+   "t": ""
+  },
+  "fungi": {
+   "r": "d",
+   "t": "Eculizumab: invasive Candida and moulds. Possible: Cryptococcus"
+  },
+  "herpes": "No routine antivirals"
+ }
+]

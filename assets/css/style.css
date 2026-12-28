@@ -2694,3 +2694,25 @@ body.one-item .ie-disclaimer { background: none; border: 0; box-shadow: none; pa
   .ruti-tbl th, .ruti-tbl td { border: 0; padding: 2px 0; }
   .ruti-tbl td:last-child:not(:empty)::before { content: "Review or timing: "; font-weight: 600; }
 }
+
+/* IDSA infection risk by drug */
+.idr { display: inline-block; white-space: nowrap; padding: 1px 8px; border-radius: 999px; font-family: var(--sans); font-size: 12px; font-weight: 600; line-height: 1.5; }
+.idr-d, .idr-h { background: var(--high-bg); color: var(--high); }
+.idr-p, .idr-m { background: var(--mid-bg); color: var(--mid); }
+.idr-n, .idr-l { background: var(--low-bg); color: var(--low); }
+.idr-key { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 6px; }
+.idr-t { display: block; }
+.idr + .idr-t { margin-top: 3px; }
+.idr-tbl small { display: block; margin-top: 2px; font-size: 12px; color: var(--muted); }
+.idr-tbl thead th { width: 16.6%; }
+.idr-tbl th:not(:last-child), .idr-tbl td:not(:last-child) { padding-right: 14px; }
+.idr-tbl td { padding-top: 9px; padding-bottom: 9px; }
+@media (max-width: 760px) {
+  .idr-tbl thead { display: none; }
+  .idr-tbl tbody, .idr-tbl tr, .idr-tbl td { display: block; }
+  .idr-tbl tr { padding: 10px 0; border-top: 1px solid var(--line); }
+  .idr-tbl td, .idr-tbl td:not(:last-child) { border: 0; padding: 4px 0; }
+  .idr-tbl td[data-l] { display: grid; grid-template-columns: 104px 1fr; column-gap: 10px; justify-items: start; }
+  .idr-tbl td[data-l]::before { content: attr(data-l); grid-row: 1 / span 2; color: var(--muted); }
+  .idr-tbl td[data-l] > * { grid-column: 2; }
+}

@@ -468,8 +468,8 @@
       tags: curb qsofa lrinec duke endocarditis necrotising fasciitis
     - name: Infection screen before immunosuppression
       url: "/immunosuppression-screen/"
-      note: Tests, vaccines and prophylaxis before biologics, steroids, chemotherapy or transplant
-      tags: immunosuppression biologic screen screening anti-tnf rituximab jak steroids transplant hepatitis b reactivation igra strongyloides pjp shingrix vaccines eculizumab
+      note: Tests, vaccines and prophylaxis before biologics, steroids, chemotherapy or transplant, with infection risk by drug (IDSA 2026)
+      tags: immunosuppression biologic screen screening anti-tnf rituximab jak steroids transplant hepatitis b reactivation igra strongyloides pjp shingrix vaccines eculizumab idsa biologics infection risk checkpoint inhibitor ibrutinib venetoclax tocilizumab ustekinumab
     - name: Key ID & micro trials (this site)
       url: "/trials/"
       note: 60 trials in PICO format with UK takeaways
