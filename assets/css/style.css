@@ -2696,23 +2696,33 @@ body.one-item .ie-disclaimer { background: none; border: 0; box-shadow: none; pa
 }
 
 /* IDSA infection risk by drug */
-.idr { display: inline-block; white-space: nowrap; padding: 1px 8px; border-radius: 999px; font-family: var(--sans); font-size: 12px; font-weight: 600; line-height: 1.5; }
-.idr-d, .idr-h { background: var(--high-bg); color: var(--high); }
-.idr-p, .idr-m { background: var(--mid-bg); color: var(--mid); }
-.idr-n, .idr-l { background: var(--low-bg); color: var(--low); }
+.idr { display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 0; padding: 3px 2px; border-radius: 7px; font-family: var(--sans); font-size: 11px; line-height: 1.3; text-align: center; }
+.idr b { font-size: 12px; font-weight: 600; }
+.idr i { font-style: normal; }
+.idr-d { background: var(--high-bg); color: var(--high); }
+.idr-p { background: var(--mid-bg); color: var(--mid); }
+.idr-n { background: var(--low-bg); color: var(--low); }
+.idr-x { border: 1px solid var(--line); color: var(--muted); }
 .idr-key { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 6px; }
-.idr-t { display: block; }
-.idr + .idr-t { margin-top: 3px; }
-.idr-tbl small { display: block; margin-top: 2px; font-size: 12px; color: var(--muted); }
-.idr-tbl thead th { width: 16.6%; }
-.idr-tbl th:not(:last-child), .idr-tbl td:not(:last-child) { padding-right: 14px; }
-.idr-tbl td { padding-top: 9px; padding-bottom: 9px; }
+.idr-key .idr { padding: 2px 10px; font-size: 12px; font-weight: 600; }
+.idr-find { display: flex; align-items: center; gap: 10px; margin: 14px 0 4px; font-family: var(--sans); font-size: 14px; }
+.idr-find input { flex: 0 1 280px; min-width: 0; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--card, transparent); color: inherit; font: inherit; font-size: 16px; }
+.idr-grp h3 { margin: 20px 0 6px; font-size: 16px; }
+.idr-row { border-top: 1px solid var(--line); font-family: var(--sans); }
+.idr-row summary { display: grid; grid-template-columns: minmax(0, 1fr) 476px; gap: 14px; align-items: center; padding: 9px 0; cursor: pointer; list-style: none; }
+.idr-row summary::-webkit-details-marker { display: none; }
+.idr-n1 strong { font-size: 14px; }
+.idr-n1 strong::after { content: ' +'; color: var(--muted); font-weight: 400; }
+.idr-row[open] .idr-n1 strong::after { content: ' \2212'; }
+.idr-n1 small { display: block; font-size: 12px; line-height: 1.4; color: var(--muted); }
+.idr-cells { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+.idr-row dl { display: grid; grid-template-columns: 120px 1fr; gap: 6px 12px; margin: 2px 0 14px; font-size: 14px; line-height: 1.45; }
+.idr-row dt { color: var(--muted); }
+.idr-row dd { margin: 0; }
 @media (max-width: 760px) {
-  .idr-tbl thead { display: none; }
-  .idr-tbl tbody, .idr-tbl tr, .idr-tbl td { display: block; }
-  .idr-tbl tr { padding: 10px 0; border-top: 1px solid var(--line); }
-  .idr-tbl td, .idr-tbl td:not(:last-child) { border: 0; padding: 4px 0; }
-  .idr-tbl td[data-l] { display: grid; grid-template-columns: 104px 1fr; column-gap: 10px; justify-items: start; }
-  .idr-tbl td[data-l]::before { content: attr(data-l); grid-row: 1 / span 2; color: var(--muted); }
-  .idr-tbl td[data-l] > * { grid-column: 2; }
+  .idr-row summary { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .idr-cells { gap: 3px; }
+  .idr-cells .idr { font-size: 9.5px; padding: 3px 0; }
+  .idr-cells .idr b { font-size: 11px; }
+  .idr-row dl { grid-template-columns: 92px 1fr; }
 }

@@ -1,2 +1,3 @@
-{%- assign w = "" -%}{%- case include.c.r -%}{%- when "d" -%}{%- assign w = "Probable or definite" -%}{%- when "p" -%}{%- assign w = "Possible" -%}{%- when "n" -%}{%- assign w = "No known risk" -%}{%- when "h" -%}{%- assign w = "High" -%}{%- when "m" -%}{%- assign w = "Moderate" -%}{%- when "l" -%}{%- assign w = "Low" -%}{%- endcase -%}
-{%- if include.c == nil -%}<span class="idr-t">–</span>{%- else -%}{%- if w != "" -%}<span class="idr idr-{{ include.c.r }}">{{ w }}</span>{%- endif -%}{%- if include.c.t != "" -%}<span class="idr-t">{{ include.c.t }}</span>{%- endif -%}{%- endif -%}
+{%- assign x = include.c -%}
+{%- if x == nil -%}<span class="idr idr-x"><b>{{ include.l }}</b><i>Not listed</i></span>
+{%- else -%}<span class="idr idr-{{ x.r }}"><b>{{ include.l }}</b><i>{% if x.w %}{{ x.w }}{% elsif x.r == "d" %}Probable{% elsif x.r == "p" %}Possible{% else %}No known{% endif %}</i></span>{%- endif -%}

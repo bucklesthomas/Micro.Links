@@ -4,6 +4,7 @@ title: Infection screen before immunosuppression
 permalink: /immunosuppression-screen/
 scripts:
   - /assets/js/immscreen.js
+  - /assets/js/idr.js
 ---
 <div class="ie-wrap">
   <header class="page-head">
@@ -20,19 +21,36 @@ scripts:
 
   <h2 class="section-title" id="idsa-risk">Infection risk by drug (IDSA 2026)</h2>
   <p class="ie-disclaimer">US guidance, published 22 December 2026, summarised here. Where it differs from the UK checklist above, follow the checklist and your local protocol. For example, IDSA continues hepatitis B antivirals for 6–12 months after anti-CD20, but EASL advises at least 18. <span class="src-tags"><a class="src-tag" href="https://www.idsociety.org/practice-guideline/immunomodulators/" target="_blank" rel="noopener" title="IDSA 2026 guidance on infections associated with immunomodulatory therapies">IDSA 2026</a><a class="src-tag" href="https://www.idsociety.org/practice-guideline/immunomodulators/immunomodulators-infection-risk-dashboard/" target="_blank" rel="noopener" title="IDSA infection risk dashboard: search by individual drug (desktop only)">IDSA dashboard</a></span></p>
-  <p class="idr-key"><span class="idr idr-d">Probable or definite</span><span class="idr idr-p">Possible</span><span class="idr idr-n">No known risk</span></p>
-  <p class="ab-note">Hepatitis B uses IDSA's own bands for HBsAg-positive patients without antivirals: high (over 10%), moderate (1–10%), low (under 1%). A dash means no rating is recorded here, not that there is no risk.</p>
-  <div class="tbl-wrap"><table class="ab-tbl idr-tbl">
-    <thead><tr><th>Drug</th><th>TB</th><th>PJP</th><th>Other fungi</th><th>Hepatitis B</th><th>HSV, VZV, CMV</th></tr></thead><tbody>
-      {%- for r in site.data.idsa_risk %}
-      <tr><td><strong>{{ r.n }}</strong><small>{{ r.eg }}</small></td>
-        <td data-l="TB">{% include idr.html c=r.tb %}</td><td data-l="PJP">{% include idr.html c=r.pjp %}</td><td data-l="Other fungi">{% include idr.html c=r.fungi %}</td><td data-l="Hepatitis B">{% include idr.html c=r.hbv %}</td><td data-l="HSV, VZV, CMV"><span class="idr-t">{{ r.herpes | default: "–" }}</span></td></tr>
+  <p class="idr-key"><span class="idr idr-d"><i>Probable or definite</i></span><span class="idr idr-p"><i>Possible, or uncertain</i></span><span class="idr idr-n"><i>No known risk</i></span><span class="idr idr-x"><i>Not listed by IDSA</i></span></p>
+  <p class="ab-note">Tap a drug group for the advice. <strong>HBV</strong> shows the reactivation risk if HBsAg positive and untreated: high (over 10%), moderate (1–10%) or uncertain. <strong>PML</strong> shows how often it is reported: even a low rating means cases have occurred. If drugs in a group differ, the highest risk is shown.</p>
+  <div class="idr-find"><label for="idr-q">Find a drug</label><input type="search" id="idr-q" placeholder="e.g. ibrutinib" autocomplete="off"></div>
+  <div id="idr-list">
+  {%- for g in site.data.idsa_risk %}
+    <section class="idr-grp">
+      <h3>{{ g.t }}</h3>
+      {%- for r in g.rows %}
+      <details class="idr-row" data-s="{{ r.n | append: ' ' | append: r.eg | downcase | escape }}">
+        <summary><span class="idr-n1"><strong>{{ r.n }}</strong><small>{{ r.eg }}</small></span><span class="idr-cells">{% include idr.html l="TB" c=r.c.tb %}{% include idr.html l="PJP" c=r.c.pjp %}{% include idr.html l="Fungi" c=r.c.fungi %}{% include idr.html l="HBV" c=r.c.hbv %}{% include idr.html l="VZV" c=r.c.vzv %}{% include idr.html l="CMV" c=r.c.cmv %}{% include idr.html l="PML" c=r.c.pml %}</span></summary>
+        <dl>
+          <dt>TB</dt><dd>{% if r.c.tb.r == "d" %}IGRA and clinical review before starting. {% elsif r.c.tb.r == "p" %}Consider an IGRA before starting. {% else %}Test only if the patient has TB risk factors. {% endif %}{{ r.c.tb.t }}</dd>
+          {%- if r.c.pjp %}<dt>PJP</dt><dd>{{ r.c.pjp.t }}</dd>{% endif %}
+          {%- if r.c.fungi %}<dt>Other fungi</dt><dd>{{ r.c.fungi.t }}</dd>{% endif %}
+          {%- if r.c.hbv %}<dt>Hepatitis B</dt><dd>{{ r.c.hbv.t }}</dd>{% endif %}
+          {%- if r.c.vzv %}<dt>HSV and VZV</dt><dd>{{ r.c.vzv.t }}</dd>{% endif %}
+          {%- if r.c.cmv %}<dt>CMV</dt><dd>{{ r.c.cmv.t }}</dd>{% endif %}
+          {%- if r.c.pml %}<dt>PML (JC virus)</dt><dd>{{ r.c.pml.t }}</dd>{% endif %}
+          {%- if r.rsv %}<dt>Other viruses</dt><dd>{{ r.rsv }}</dd>{% endif %}
+        </dl>
+      </details>
       {%- endfor %}
-    </tbody></table></div>
+    </section>
+  {%- endfor %}
+  </div>
+  <p class="ab-note" id="idr-none" hidden>No match. The full list of 234 drugs is on the IDSA dashboard.</p>
   <ul class="vc-notes">
     <li>TB: for probable or definite risk, do an IGRA and clinical review before starting, and start TB infection treatment first when possible. For possible risk, consider an IGRA. <span class="src-tags"><a class="src-tag" href="https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/idsa-immunomod-mycobacterial-paper-12.23.26.pdf" target="_blank" rel="noopener" title="IDSA 2026 guidance: mycobacterial infections">IDSA mycobacterial</a></span></li>
     <li>PJP: co-trimoxazole is the preferred prophylaxis. Other fungi: routine prophylaxis is not needed for most patients. <span class="src-tags"><a class="src-tag" href="https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/idsa-immunomod-fungal-paper-12.22.2026.pdf" target="_blank" rel="noopener" title="IDSA 2026 guidance: fungal infections">IDSA fungal</a></span></li>
-    <li>Hepatitis B: high risk needs entecavir or tenofovir; moderate risk, either prophylaxis or monitoring every 1–3 months. <span class="src-tags"><a class="src-tag" href="https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/idsa-immunomod-viral-paper-12.22.2026.pdf" target="_blank" rel="noopener" title="IDSA 2026 guidance: viral infections">IDSA viral</a></span></li>
+    <li>Hepatitis B: check serology in everyone. Use entecavir or tenofovir when antivirals are needed; monitoring means every 1–3 months. <span class="src-tags"><a class="src-tag" href="https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/idsa-immunomod-viral-paper-12.22.2026.pdf" target="_blank" rel="noopener" title="IDSA 2026 guidance: viral infections">IDSA viral</a></span></li>
     <li>Bacterial and parasitic infections are not included yet: IDSA plans that paper for early 2027. For complement inhibitors and meningococcal vaccines, use the checklist above. <span class="src-tags"><a class="src-tag" href="https://www.idsociety.org/practice-guideline/immunomodulators/" target="_blank" rel="noopener" title="IDSA 2026 guidance on infections associated with immunomodulatory therapies">IDSA 2026</a></span></li>
   </ul>
 

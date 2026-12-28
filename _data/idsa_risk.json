@@ -1,375 +1,910 @@
 [
  {
-  "n": "Anti-TNF",
-  "eg": "Infliximab, adalimumab, etanercept, golimumab, certolizumab",
-  "tb": {
-   "r": "d",
-   "t": ""
-  },
-  "pjp": {
-   "r": "d",
-   "t": "Infliximab, adalimumab, etanercept. Prophylaxis if 65 or over, lung disease or steroids"
-  },
-  "fungi": {
-   "r": "d",
-   "t": "Mucosal Candida, histoplasmosis. Possible: invasive Candida, moulds, Cryptococcus"
-  },
-  "hbv": {
-   "r": "h",
-   "t": "Anti-HBc only: low to moderate"
-  },
-  "herpes": "Check VZV status and vaccinate. No routine antivirals"
+  "t": "Cytokines",
+  "rows": [
+   {
+    "n": "Anti-TNF",
+    "eg": "Infliximab, adalimumab, etanercept, golimumab, certolizumab",
+    "c": {
+     "tb": {
+      "r": "d",
+      "t": ""
+     },
+     "pjp": {
+      "r": "d",
+      "t": "Infliximab, adalimumab, etanercept. Prophylaxis if 65 or over, lung disease or steroids."
+     },
+     "fungi": {
+      "r": "d",
+      "t": "Mucosal Candida, histoplasmosis. Possible: invasive Candida, moulds, Cryptococcus."
+     },
+     "hbv": {
+      "r": "d",
+      "t": "HBsAg positive: give antivirals. Anti-HBc only: low to moderate risk, routine monitoring probably not needed.",
+      "w": "High"
+     },
+     "vzv": {
+      "r": "p",
+      "t": "Prophylaxis not routine. Steroids add risk."
+     },
+     "cmv": {
+      "r": "p",
+      "t": "No routine monitoring or prophylaxis."
+     },
+     "pml": {
+      "r": "p",
+      "t": "A few reports with infliximab, adalimumab and etanercept.",
+      "w": "Low"
+     }
+    }
+   },
+   {
+    "n": "IL-6 blockers",
+    "eg": "Tocilizumab, sarilumab, satralizumab, siltuximab",
+    "c": {
+     "tb": {
+      "r": "d",
+      "t": "Siltuximab and satralizumab: possible."
+     },
+     "pjp": {
+      "r": "p",
+      "t": "Tocilizumab, sarilumab. Prophylaxis if also on steroids, methotrexate or chemotherapy."
+     },
+     "fungi": {
+      "r": "p",
+      "t": "Tocilizumab: Candida, moulds, endemic fungi."
+     },
+     "hbv": {
+      "r": "d",
+      "t": "HBsAg positive: give antivirals. Anti-HBc only: moderate risk, monitor and treat if it reactivates.",
+      "w": "High"
+     },
+     "vzv": {
+      "r": "d",
+      "t": "Mainly VZV. Consider prophylaxis, depending on the underlying condition."
+     },
+     "cmv": {
+      "r": "p",
+      "t": "No routine monitoring or prophylaxis."
+     },
+     "pml": {
+      "r": "p",
+      "t": "A few reports with tocilizumab.",
+      "w": "Low"
+     }
+    }
+   },
+   {
+    "n": "IL-12/23 blocker",
+    "eg": "Ustekinumab",
+    "c": {
+     "tb": {
+      "r": "d",
+      "t": ""
+     },
+     "pjp": null,
+     "fungi": {
+      "r": "d",
+      "t": "Mucosal Candida. Possible: moulds, endemic fungi."
+     },
+     "hbv": {
+      "r": "d",
+      "t": "HBsAg positive: give antivirals. Anti-HBc only: moderate risk, monitor and treat if it reactivates.",
+      "w": "High"
+     },
+     "vzv": {
+      "r": "p",
+      "t": "Prophylaxis not routine."
+     },
+     "cmv": {
+      "r": "n",
+      "t": "No routine monitoring or prophylaxis."
+     },
+     "pml": null
+    }
+   },
+   {
+    "n": "IL-23 blockers",
+    "eg": "Guselkumab, risankizumab, tildrakizumab, mirikizumab",
+    "c": {
+     "tb": {
+      "r": "p",
+      "t": ""
+     },
+     "pjp": null,
+     "fungi": {
+      "r": "p",
+      "t": "Mirikizumab: mucosal Candida."
+     },
+     "hbv": {
+      "r": "p",
+      "t": "HBsAg positive: little data, consider monitoring. Anti-HBc only: low risk, routine monitoring probably not needed.",
+      "w": "Uncertain"
+     },
+     "vzv": null,
+     "cmv": null,
+     "pml": null
+    }
+   },
+   {
+    "n": "IL-17 blockers",
+    "eg": "Secukinumab, ixekizumab, bimekizumab, brodalumab",
+    "c": {
+     "tb": {
+      "r": "p",
+      "t": ""
+     },
+     "pjp": null,
+     "fungi": {
+      "r": "d",
+      "t": "Mucosal Candida, most with bimekizumab. Treat episodes; no routine prophylaxis."
+     },
+     "hbv": {
+      "r": "d",
+      "t": "HBsAg positive: give antivirals. Anti-HBc only: moderate risk, monitor and treat if it reactivates.",
+      "w": "High"
+     },
+     "vzv": null,
+     "cmv": null,
+     "pml": null
+    }
+   },
+   {
+    "n": "IL-1 blockers",
+    "eg": "Anakinra, canakinumab, rilonacept",
+    "c": {
+     "tb": {
+      "r": "p",
+      "t": ""
+     },
+     "pjp": null,
+     "fungi": {
+      "r": "p",
+      "t": "Anakinra: invasive Candida."
+     },
+     "hbv": null,
+     "vzv": null,
+     "cmv": null,
+     "pml": null
+    }
+   },
+   {
+    "n": "Type 1 interferon blocker",
+    "eg": "Anifrolumab",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": null,
+     "fungi": null,
+     "hbv": null,
+     "vzv": {
+      "r": "d",
+      "t": "VZV raised, not HSV. Consider prophylaxis."
+     },
+     "cmv": {
+      "r": "n",
+      "t": "No routine monitoring or prophylaxis."
+     },
+     "pml": null
+    }
+   },
+   {
+    "n": "Interferon gamma blocker",
+    "eg": "Emapalumab",
+    "c": {
+     "tb": {
+      "r": "d",
+      "t": "Monitor for TB during treatment."
+     },
+     "pjp": null,
+     "fungi": {
+      "r": "d",
+      "t": "Histoplasmosis and other endemic fungi."
+     },
+     "hbv": null,
+     "vzv": {
+      "r": "d",
+      "t": "Prophylaxis indicated."
+     },
+     "cmv": {
+      "r": "d",
+      "t": "Consider monitoring or prophylaxis, depending on the condition and CMV status."
+     },
+     "pml": null
+    }
+   }
+  ]
  },
  {
-  "n": "IL-6 blockers",
-  "eg": "Tocilizumab, sarilumab",
-  "tb": {
-   "r": "d",
-   "t": "Siltuximab and satralizumab: possible"
-  },
-  "pjp": {
-   "r": "p",
-   "t": "Prophylaxis if also on steroids, methotrexate or chemotherapy"
-  },
-  "fungi": {
-   "r": "p",
-   "t": "Tocilizumab: Candida, moulds, endemic fungi"
-  },
-  "hbv": {
-   "r": "",
-   "t": "HBsAg positive: 60% reactivated without antivirals in a small series. Anti-HBc only: 1–2%"
-  },
-  "herpes": "No routine antivirals"
+  "t": "B cells, T cells and complement",
+  "rows": [
+   {
+    "n": "Anti-CD20",
+    "eg": "Rituximab, ocrelizumab, ofatumumab, obinutuzumab, ublituximab",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": {
+      "r": "d",
+      "t": "Rituximab, ofatumumab, ocrelizumab. Prophylaxis mainly with prednisolone over 30 mg a day, not for rituximab alone."
+     },
+     "fungi": {
+      "r": "p",
+      "t": "Endemic fungi."
+     },
+     "hbv": {
+      "r": "d",
+      "t": "The highest risk of any group. HBsAg positive: give antivirals. Anti-HBc only: moderate risk, prophylaxis preferred to monitoring.",
+      "w": "High"
+     },
+     "vzv": {
+      "r": "d",
+      "t": "Consider prophylaxis, depending on the underlying condition."
+     },
+     "cmv": {
+      "r": "p",
+      "t": "No routine monitoring or prophylaxis."
+     },
+     "pml": {
+      "r": "d",
+      "t": "Rituximab: moderate. Ocrelizumab, ofatumumab, obinutuzumab: low.",
+      "w": "Moderate"
+     }
+    },
+    "rsv": "Respiratory viruses: possible risk. Keep vaccines up to date."
+   },
+   {
+    "n": "Anti-CD52",
+    "eg": "Alemtuzumab",
+    "c": {
+     "tb": {
+      "r": "d",
+      "t": ""
+     },
+     "pjp": {
+      "r": "d",
+      "t": "Prophylaxis in blood cancer and transplant, for at least 6 months after and until CD4 is at least 200. Not routine in MS."
+     },
+     "fungi": {
+      "r": "d",
+      "t": "Mucosal Candida, Cryptococcus, histoplasmosis. Possible: moulds, invasive Candida."
+     },
+     "hbv": {
+      "r": "d",
+      "t": "HBsAg positive: give antivirals. Anti-HBc only: moderate risk, prophylaxis preferred to monitoring.",
+      "w": "High"
+     },
+     "vzv": {
+      "r": "d",
+      "t": "Prophylaxis indicated."
+     },
+     "cmv": {
+      "r": "d",
+      "t": "Consider monitoring or prophylaxis, depending on the condition."
+     },
+     "pml": {
+      "r": "p",
+      "t": "A few reports.",
+      "w": "Low"
+     }
+    }
+   },
+   {
+    "n": "Anti-CD38",
+    "eg": "Daratumumab, isatuximab",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": {
+      "r": "p",
+      "t": "Prophylaxis not routine."
+     },
+     "fungi": {
+      "r": "p",
+      "t": "Moulds."
+     },
+     "hbv": {
+      "r": "d",
+      "t": "Estimated, as there are no direct data. HBsAg positive: give antivirals. Anti-HBc only: moderate risk, either prophylaxis or monitoring.",
+      "w": "High"
+     },
+     "vzv": {
+      "r": "d",
+      "t": "Prophylaxis indicated."
+     },
+     "cmv": {
+      "r": "d",
+      "t": "Low incidence. No routine monitoring or prophylaxis."
+     },
+     "pml": {
+      "r": "p",
+      "t": "A few reports with daratumumab.",
+      "w": "Low"
+     }
+    },
+    "rsv": "Respiratory viruses: possible risk. Keep vaccines up to date."
+   },
+   {
+    "n": "Bispecific antibodies",
+    "eg": "Teclistamab, elranatamab, linvoseltamab, epcoritamab, glofitamab, mosunetuzumab, talquetamab, blinatumomab",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": {
+      "r": "d",
+      "t": "BCMA (teclistamab, elranatamab, linvoseltamab) and CD20 (epcoritamab, glofitamab): prophylaxis indicated."
+     },
+     "fungi": {
+      "r": "p",
+      "t": "Moulds; mucosal Candida with BCMA agents and talquetamab."
+     },
+     "hbv": {
+      "r": "p",
+      "t": "Blinatumomab only: no clinical data, but prophylaxis suggested if HBsAg positive or anti-HBc only. The others are not listed.",
+      "w": "Uncertain"
+     },
+     "vzv": {
+      "r": "d",
+      "t": "Prophylaxis indicated."
+     },
+     "cmv": {
+      "r": "d",
+      "t": "Not routine. Consider monitoring or prophylaxis if at increased risk."
+     },
+     "pml": {
+      "r": "p",
+      "t": "A few reports with teclistamab, talquetamab, epcoritamab and blinatumomab.",
+      "w": "Low"
+     }
+    }
+   },
+   {
+    "n": "Anti-CD30",
+    "eg": "Brentuximab vedotin",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": {
+      "r": "d",
+      "t": "Prophylaxis not uniformly indicated."
+     },
+     "fungi": null,
+     "hbv": null,
+     "vzv": {
+      "r": "d",
+      "t": "Prophylaxis indicated."
+     },
+     "cmv": {
+      "r": "d",
+      "t": "Low incidence. Consider monitoring, and secondary prophylaxis if treatment continues."
+     },
+     "pml": {
+      "r": "p",
+      "t": "A few reports.",
+      "w": "Low"
+     }
+    }
+   },
+   {
+    "n": "Co-stimulation blockers",
+    "eg": "Abatacept, belatacept",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": {
+      "r": "d",
+      "t": "Prophylaxis with high-risk features."
+     },
+     "fungi": {
+      "r": "p",
+      "t": "Candida."
+     },
+     "hbv": {
+      "r": "d",
+      "t": "HBsAg positive: moderate to high risk, antivirals suggested. Anti-HBc only: moderate risk, either prophylaxis or monitoring.",
+      "w": "High"
+     },
+     "vzv": {
+      "r": "d",
+      "t": "Prophylaxis indicated in transplant."
+     },
+     "cmv": {
+      "r": "p",
+      "t": "No routine monitoring or prophylaxis, except as per transplant protocol."
+     },
+     "pml": {
+      "r": "p",
+      "t": "A few reports with belatacept.",
+      "w": "Low"
+     }
+    }
+   },
+   {
+    "n": "BAFF blocker",
+    "eg": "Belimumab",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": null,
+     "fungi": null,
+     "hbv": {
+      "r": "p",
+      "t": "Little data. Antivirals suggested if HBsAg positive; prophylaxis preferred to monitoring if anti-HBc only.",
+      "w": "Uncertain"
+     },
+     "vzv": null,
+     "cmv": null,
+     "pml": {
+      "r": "p",
+      "t": "A few reports.",
+      "w": "Low"
+     }
+    }
+   },
+   {
+    "n": "Complement inhibitors",
+    "eg": "Eculizumab, ravulizumab, crovalimab, pozelimab, zilucoplan, avacopan",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": null,
+     "fungi": {
+      "r": "d",
+      "t": "Eculizumab: invasive Candida and moulds. Possible: Cryptococcus with eculizumab and ravulizumab, endemic fungi with eculizumab."
+     },
+     "hbv": {
+      "r": "p",
+      "t": "Consider monitoring. Mainly from an avacopan report.",
+      "w": "Uncertain"
+     },
+     "vzv": {
+      "r": "n",
+      "t": "Prophylaxis not routine."
+     },
+     "cmv": {
+      "r": "p",
+      "t": "Mainly in atypical HUS. No routine monitoring or prophylaxis."
+     },
+     "pml": {
+      "r": "p",
+      "t": "A few reports with eculizumab.",
+      "w": "Low"
+     }
+    }
+   }
+  ]
  },
  {
-  "n": "IL-12/23 blocker",
-  "eg": "Ustekinumab",
-  "tb": {
-   "r": "d",
-   "t": ""
-  },
-  "fungi": {
-   "r": "d",
-   "t": "Mucosal Candida. Possible: moulds, endemic fungi"
-  },
-  "hbv": {
-   "r": "h",
-   "t": "Anti-HBc only: moderate"
-  },
-  "herpes": "No routine antivirals"
+  "t": "Checkpoint inhibitors",
+  "rows": [
+   {
+    "n": "PD-1, PD-L1 and CTLA-4 inhibitors",
+    "eg": "Nivolumab, pembrolizumab, cemiplimab, dostarlimab, atezolizumab, durvalumab, avelumab, ipilimumab",
+    "c": {
+     "tb": {
+      "r": "d",
+      "t": "PD-1 and PD-L1. CTLA-4 (ipilimumab): no known risk."
+     },
+     "pjp": {
+      "r": "d",
+      "t": "Pembrolizumab, nivolumab, durvalumab, atezolizumab, ipilimumab. Consider prophylaxis if also on steroids."
+     },
+     "fungi": {
+      "r": "p",
+      "t": "Mucosal Candida with some agents. Moulds linked to steroids or anti-TNF given for side effects."
+     },
+     "hbv": {
+      "r": "d",
+      "t": "HBsAg positive: antivirals preferred to monitoring. Anti-HBc only: low risk, routine monitoring probably not needed.",
+      "w": "Moderate"
+     },
+     "vzv": {
+      "r": "p",
+      "t": "Consider prophylaxis, depending on the underlying condition."
+     },
+     "cmv": {
+      "r": "p",
+      "t": "No routine monitoring or prophylaxis."
+     },
+     "pml": null
+    }
+   }
+  ]
  },
  {
-  "n": "IL-23 blockers",
-  "eg": "Guselkumab, risankizumab, tildrakizumab, mirikizumab",
-  "tb": {
-   "r": "p",
-   "t": ""
-  },
-  "fungi": {
-   "r": "p",
-   "t": "Mirikizumab: mucosal Candida"
-  },
-  "hbv": {
-   "r": "l",
-   "t": "Few patients studied"
-  }
+  "t": "Kinase inhibitors and other targeted drugs",
+  "rows": [
+   {
+    "n": "JAK inhibitors",
+    "eg": "Tofacitinib, baricitinib, upadacitinib, abrocitinib, ritlecitinib, ruxolitinib, fedratinib, momelotinib",
+    "c": {
+     "tb": {
+      "r": "d",
+      "t": ""
+     },
+     "pjp": {
+      "r": "d",
+      "t": "Tofacitinib, baricitinib, upadacitinib, ruxolitinib. Consider prophylaxis in selected high-risk patients."
+     },
+     "fungi": {
+      "r": "d",
+      "t": "Ruxolitinib: endemic fungi. Possible: Candida, moulds; Cryptococcus with ruxolitinib."
+     },
+     "hbv": {
+      "r": "d",
+      "t": "HBsAg positive: give antivirals. Anti-HBc only: low risk, routine monitoring probably not needed.",
+      "w": "High"
+     },
+     "vzv": {
+      "r": "d",
+      "t": "Consider prophylaxis, depending on the underlying condition. Consider zoster vaccination before starting."
+     },
+     "cmv": {
+      "r": "d",
+      "t": "Consider monitoring or prophylaxis, depending on the condition."
+     },
+     "pml": {
+      "r": "p",
+      "t": "A few reports with ruxolitinib.",
+      "w": "Low"
+     }
+    },
+    "rsv": "Respiratory viruses: possible risk. Keep vaccines up to date."
+   },
+   {
+    "n": "TYK2 inhibitor",
+    "eg": "Deucravacitinib",
+    "c": {
+     "tb": {
+      "r": "d",
+      "t": ""
+     },
+     "pjp": null,
+     "fungi": null,
+     "hbv": null,
+     "vzv": {
+      "r": "d",
+      "t": "Low incidence, no serious cases. Prophylaxis not routine. Vaccinate against zoster."
+     },
+     "cmv": {
+      "r": "n",
+      "t": "No routine monitoring or prophylaxis."
+     },
+     "pml": null
+    },
+    "rsv": "Respiratory viruses: possible risk. Keep vaccines up to date."
+   },
+   {
+    "n": "BTK inhibitors",
+    "eg": "Ibrutinib, acalabrutinib, zanubrutinib, pirtobrutinib",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": {
+      "r": "d",
+      "t": "Ibrutinib, acalabrutinib, zanubrutinib. Consider prophylaxis, especially with chemotherapy or steroids."
+     },
+     "fungi": {
+      "r": "d",
+      "t": "Moulds and Cryptococcus. Possible: Candida, endemic fungi. Check azole interactions."
+     },
+     "hbv": {
+      "r": "d",
+      "t": "HBsAg positive: give antivirals. Anti-HBc only: moderate risk, prophylaxis preferred to monitoring. Liver failure reported.",
+      "w": "High"
+     },
+     "vzv": {
+      "r": "d",
+      "t": "Low incidence. Consider prophylaxis, depending on the underlying condition."
+     },
+     "cmv": {
+      "r": "p",
+      "t": "No routine monitoring or prophylaxis."
+     },
+     "pml": {
+      "r": "p",
+      "t": "A few reports with ibrutinib and acalabrutinib.",
+      "w": "Low"
+     }
+    },
+    "rsv": "Respiratory viruses: possible risk. Keep vaccines up to date."
+   },
+   {
+    "n": "PI3K inhibitors",
+    "eg": "Idelalisib, duvelisib",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": {
+      "r": "d",
+      "t": "Prophylaxis indicated."
+     },
+     "fungi": {
+      "r": "p",
+      "t": "Candida, moulds; Cryptococcus with idelalisib."
+     },
+     "hbv": null,
+     "vzv": {
+      "r": "d",
+      "t": "Consider prophylaxis."
+     },
+     "cmv": {
+      "r": "d",
+      "t": "Idelalisib: monitor from the start. Duvelisib: consider prophylaxis."
+     },
+     "pml": {
+      "r": "p",
+      "t": "A few reports with idelalisib.",
+      "w": "Low"
+     }
+    }
+   },
+   {
+    "n": "BCL-2 inhibitor",
+    "eg": "Venetoclax",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": {
+      "r": "d",
+      "t": "Consider prophylaxis with low-dose cytarabine."
+     },
+     "fungi": {
+      "r": "d",
+      "t": "Moulds. Possible: Candida, Cryptococcus. Azoles need a venetoclax dose change."
+     },
+     "hbv": null,
+     "vzv": null,
+     "cmv": null,
+     "pml": null
+    }
+   },
+   {
+    "n": "BCR-ABL inhibitors",
+    "eg": "Imatinib, dasatinib, nilotinib, bosutinib, ponatinib, asciminib",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": null,
+     "fungi": {
+      "r": "p",
+      "t": "Imatinib, dasatinib: moulds."
+     },
+     "hbv": null,
+     "vzv": {
+      "r": "p",
+      "t": "Mostly imatinib. Consider prophylaxis, depending on the underlying condition."
+     },
+     "cmv": {
+      "r": "d",
+      "t": "Dasatinib. Low incidence; no routine monitoring or prophylaxis."
+     },
+     "pml": null
+    }
+   },
+   {
+    "n": "FLT3 inhibitors",
+    "eg": "Midostaurin, gilteritinib, quizartinib",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": null,
+     "fungi": null,
+     "hbv": null,
+     "vzv": {
+      "r": "d",
+      "t": "Prophylaxis indicated."
+     },
+     "cmv": {
+      "r": "n",
+      "t": "No routine monitoring or prophylaxis."
+     },
+     "pml": null
+    }
+   },
+   {
+    "n": "EGFR inhibitors",
+    "eg": "Osimertinib, erlotinib, gefitinib, afatinib, dacomitinib, lapatinib, neratinib",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": null,
+     "fungi": null,
+     "hbv": {
+      "r": "d",
+      "t": "HBsAg positive: give antivirals. Anti-HBc only: low risk, routine monitoring probably not needed.",
+      "w": "High"
+     },
+     "vzv": null,
+     "cmv": null,
+     "pml": null
+    }
+   },
+   {
+    "n": "mTOR inhibitors",
+    "eg": "Sirolimus, everolimus, temsirolimus",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": {
+      "r": "d",
+      "t": "Consider prophylaxis with high-risk features."
+     },
+     "fungi": {
+      "r": "p",
+      "t": "Moulds; mucosal Candida with everolimus."
+     },
+     "hbv": null,
+     "vzv": {
+      "r": "p",
+      "t": "Consider prophylaxis, depending on the condition and other drugs (for example in transplant)."
+     },
+     "cmv": {
+      "r": "n",
+      "t": "Lower CMV risk than other transplant drugs. Monitor only as per transplant protocol."
+     },
+     "pml": {
+      "r": "p",
+      "t": "A few reports with sirolimus and everolimus.",
+      "w": "Low"
+     }
+    }
+   },
+   {
+    "n": "Proteasome inhibitors",
+    "eg": "Bortezomib, carfilzomib, ixazomib",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": {
+      "r": "p",
+      "t": "Bortezomib, carfilzomib. Prophylaxis not routine."
+     },
+     "fungi": {
+      "r": "p",
+      "t": "Moulds."
+     },
+     "hbv": null,
+     "vzv": {
+      "r": "d",
+      "t": "Prophylaxis indicated."
+     },
+     "cmv": {
+      "r": "n",
+      "t": "No routine monitoring or prophylaxis."
+     },
+     "pml": {
+      "r": "p",
+      "t": "A few reports, mostly bortezomib.",
+      "w": "Low"
+     }
+    }
+   }
+  ]
  },
  {
-  "n": "IL-17 blockers",
-  "eg": "Secukinumab, ixekizumab, bimekizumab, brodalumab",
-  "tb": {
-   "r": "p",
-   "t": ""
-  },
-  "fungi": {
-   "r": "d",
-   "t": "Mucosal Candida, most with bimekizumab. Treat episodes; no routine prophylaxis"
-  },
-  "hbv": {
-   "r": "h",
-   "t": "Anti-HBc only: moderate"
-  }
- },
- {
-  "n": "IL-1 blockers",
-  "eg": "Anakinra, canakinumab, rilonacept",
-  "tb": {
-   "r": "p",
-   "t": ""
-  },
-  "fungi": {
-   "r": "p",
-   "t": "Anakinra: invasive Candida"
-  }
- },
- {
-  "n": "Anti-CD20",
-  "eg": "Rituximab, ocrelizumab, ofatumumab, obinutuzumab",
-  "tb": {
-   "r": "n",
-   "t": ""
-  },
-  "pjp": {
-   "r": "d",
-   "t": "Prophylaxis mainly with prednisolone over 30 mg a day, not for rituximab alone"
-  },
-  "fungi": {
-   "r": "p",
-   "t": "Endemic fungi"
-  },
-  "hbv": {
-   "r": "h",
-   "t": "30–60%: antivirals for all. Anti-HBc only: moderate"
-  },
-  "herpes": "Antivirals for rituximab in CLL, and obinutuzumab with severe neutropenia"
- },
- {
-  "n": "Alemtuzumab",
-  "eg": "Anti-CD52",
-  "tb": {
-   "r": "d",
-   "t": ""
-  },
-  "pjp": {
-   "r": "d",
-   "t": "Prophylaxis in blood cancer and transplant, for at least 6 months after and until CD4 is at least 200. Not routine in MS"
-  },
-  "fungi": {
-   "r": "d",
-   "t": "Mucosal Candida, Cryptococcus, histoplasmosis. Possible: moulds, invasive Candida"
-  },
-  "hbv": {
-   "r": "h",
-   "t": "Anti-HBc only: unclear, possibly moderate"
-  },
-  "herpes": "Aciclovir used in later trials. Consider CMV monitoring"
- },
- {
-  "n": "Co-stimulation blockers",
-  "eg": "Abatacept, belatacept",
-  "tb": {
-   "r": "n",
-   "t": ""
-  },
-  "pjp": {
-   "r": "d",
-   "t": "Prophylaxis with high-risk features"
-  },
-  "fungi": {
-   "r": "p",
-   "t": "Candida"
-  },
-  "hbv": {
-   "r": "",
-   "t": "Anti-HBc only: moderate. Little data if HBsAg positive"
-  },
-  "herpes": "Belatacept: CMV monitoring or prophylaxis as per transplant protocol"
- },
- {
-  "n": "Anti-CD38",
-  "eg": "Daratumumab, isatuximab",
-  "tb": {
-   "r": "n",
-   "t": ""
-  },
-  "pjp": {
-   "r": "p",
-   "t": "Prophylaxis not routine"
-  },
-  "fungi": {
-   "r": "p",
-   "t": "Moulds"
-  },
-  "hbv": {
-   "r": "",
-   "t": "Anti-HBc only: moderate. No data if HBsAg positive"
-  },
-  "herpes": "VZV prophylaxis was routine in daratumumab trials. No routine CMV prophylaxis"
- },
- {
-  "n": "Bispecific antibodies",
-  "eg": "BCMA/CD3 (teclistamab, elranatamab, linvoseltamab); CD20/CD3 (epcoritamab, glofitamab)",
-  "tb": {
-   "r": "n",
-   "t": ""
-  },
-  "pjp": {
-   "r": "d",
-   "t": "Prophylaxis indicated"
-  },
-  "fungi": {
-   "r": "p",
-   "t": "Moulds; mucosal Candida with BCMA/CD3"
-  },
-  "herpes": "Antivirals usually given for the underlying disease"
- },
- {
-  "n": "PD-1 and PD-L1 inhibitors",
-  "eg": "Nivolumab, pembrolizumab, atezolizumab, durvalumab",
-  "tb": {
-   "r": "d",
-   "t": "CTLA-4 (ipilimumab): no known risk"
-  },
-  "pjp": {
-   "r": "d",
-   "t": "Consider prophylaxis if also on steroids"
-  },
-  "fungi": {
-   "r": "p",
-   "t": "Mucosal Candida with some agents. Moulds linked to steroids or anti-TNF for side effects"
-  },
-  "hbv": {
-   "r": "m",
-   "t": "Anti-HBc only: low"
-  },
-  "herpes": "No routine antivirals"
- },
- {
-  "n": "JAK inhibitors",
-  "eg": "Tofacitinib, baricitinib, upadacitinib, ruxolitinib",
-  "tb": {
-   "r": "d",
-   "t": ""
-  },
-  "pjp": {
-   "r": "d",
-   "t": "Consider prophylaxis in selected high-risk patients"
-  },
-  "fungi": {
-   "r": "d",
-   "t": "Ruxolitinib: endemic fungi. Possible: Candida, moulds; Cryptococcus with ruxolitinib"
-  },
-  "hbv": {
-   "r": "h",
-   "t": "Anti-HBc only: monitoring rather than routine antivirals"
-  },
-  "herpes": "Zoster risk raised: consider vaccination before starting. No routine antivirals"
- },
- {
-  "n": "BTK inhibitors",
-  "eg": "Ibrutinib, acalabrutinib, zanubrutinib",
-  "tb": {
-   "r": "n",
-   "t": ""
-  },
-  "pjp": {
-   "r": "d",
-   "t": "Consider prophylaxis, especially with chemotherapy or steroids"
-  },
-  "fungi": {
-   "r": "d",
-   "t": "Moulds and Cryptococcus. Possible: Candida, endemic fungi. Check azole interactions"
-  },
-  "hbv": {
-   "r": "",
-   "t": "Anti-HBc only: 2.9–12.5%, with liver failure reported"
-  },
-  "herpes": "Not routine. Consider if recurrent HSV or VZV, or high-dose steroids"
- },
- {
-  "n": "PI3K inhibitors",
-  "eg": "Idelalisib, duvelisib",
-  "tb": {
-   "r": "n",
-   "t": ""
-  },
-  "pjp": {
-   "r": "d",
-   "t": "Prophylaxis indicated"
-  },
-  "fungi": {
-   "r": "p",
-   "t": "Candida, moulds; Cryptococcus with idelalisib"
-  },
-  "herpes": "CMV monitoring if seropositive (idelalisib); monitoring or prophylaxis (duvelisib)"
- },
- {
-  "n": "BCL-2 inhibitor",
-  "eg": "Venetoclax",
-  "tb": {
-   "r": "n",
-   "t": ""
-  },
-  "pjp": {
-   "r": "d",
-   "t": "Consider prophylaxis with low-dose cytarabine"
-  },
-  "fungi": {
-   "r": "d",
-   "t": "Moulds. Possible: Candida, Cryptococcus. Azoles need a venetoclax dose change"
-  }
- },
- {
-  "n": "mTOR inhibitors",
-  "eg": "Sirolimus, everolimus, temsirolimus",
-  "tb": {
-   "r": "n",
-   "t": ""
-  },
-  "pjp": {
-   "r": "d",
-   "t": "Consider prophylaxis with high-risk features"
-  },
-  "fungi": {
-   "r": "p",
-   "t": "Moulds; mucosal Candida with some agents"
-  },
-  "herpes": "No routine antivirals"
- },
- {
-  "n": "Proteasome inhibitors",
-  "eg": "Bortezomib, carfilzomib",
-  "tb": {
-   "r": "n",
-   "t": ""
-  },
-  "pjp": {
-   "r": "p",
-   "t": "Prophylaxis not routine"
-  },
-  "fungi": {
-   "r": "p",
-   "t": "Moulds"
-  },
-  "herpes": "HSV and VZV prophylaxis generally indicated. None for CMV"
- },
- {
-  "n": "Integrin blockers",
-  "eg": "Natalizumab, vedolizumab",
-  "tb": {
-   "r": "n",
-   "t": ""
-  },
-  "fungi": {
-   "r": "d",
-   "t": "Natalizumab: Cryptococcus. Possible: mucosal Candida, endemic fungi"
-  },
-  "herpes": "No routine antivirals; watch for CNS herpes with natalizumab"
- },
- {
-  "n": "S1P modulators",
-  "eg": "Fingolimod, siponimod, ozanimod, ponesimod",
-  "tb": {
-   "r": "n",
-   "t": ""
-  },
-  "fungi": {
-   "r": "d",
-   "t": "Fingolimod: Cryptococcus"
-  },
-  "herpes": "Check VZV status and vaccinate if susceptible. Consider antivirals with prolonged steroids"
- },
- {
-  "n": "C5 inhibitors",
-  "eg": "Eculizumab, ravulizumab",
-  "tb": {
-   "r": "n",
-   "t": ""
-  },
-  "fungi": {
-   "r": "d",
-   "t": "Eculizumab: invasive Candida and moulds. Possible: Cryptococcus"
-  },
-  "herpes": "No routine antivirals"
+  "t": "Cell movement",
+  "rows": [
+   {
+    "n": "Natalizumab",
+    "eg": "Integrin blocker used in MS",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": null,
+     "fungi": {
+      "r": "d",
+      "t": "Cryptococcus. Possible: mucosal Candida, endemic fungi."
+     },
+     "hbv": null,
+     "vzv": {
+      "r": "n",
+      "t": "Prophylaxis not routine, but CNS herpes infection is a concern."
+     },
+     "cmv": {
+      "r": "n",
+      "t": "No routine monitoring or prophylaxis."
+     },
+     "pml": {
+      "r": "d",
+      "t": "About 3.3 per 1,000 patients. Higher if JC virus positive, treated for 2 years or more, or previously immunosuppressed.",
+      "w": "High"
+     }
+    }
+   },
+   {
+    "n": "Vedolizumab",
+    "eg": "Gut-selective integrin blocker",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": null,
+     "fungi": {
+      "r": "p",
+      "t": "Mucosal Candida, endemic fungi."
+     },
+     "hbv": null,
+     "vzv": {
+      "r": "n",
+      "t": "Prophylaxis not routine."
+     },
+     "cmv": {
+      "r": "n",
+      "t": "No routine monitoring or prophylaxis."
+     },
+     "pml": {
+      "r": "p",
+      "t": "One case, with other risk factors.",
+      "w": "Low"
+     }
+    }
+   },
+   {
+    "n": "S1P modulators",
+    "eg": "Fingolimod, siponimod, ozanimod, ponesimod, etrasimod",
+    "c": {
+     "tb": {
+      "r": "n",
+      "t": ""
+     },
+     "pjp": null,
+     "fungi": {
+      "r": "d",
+      "t": "Fingolimod: Cryptococcus."
+     },
+     "hbv": null,
+     "vzv": {
+      "r": "d",
+      "t": "Check VZV status and vaccinate. Consider prophylaxis if steroids are also needed."
+     },
+     "cmv": {
+      "r": "n",
+      "t": "No routine monitoring or prophylaxis."
+     },
+     "pml": {
+      "r": "d",
+      "t": "Fingolimod: moderate, about 0.13 per 1,000. Others: low.",
+      "w": "Moderate"
+     }
+    },
+    "rsv": "HPV warts: possible risk, reported with fingolimod. Offer HPV vaccine as per national guidance."
+   }
+  ]
  }
 ]
